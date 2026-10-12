@@ -1,0 +1,15 @@
+One bot sends a thousand requests a second. Without rate limiting, your API won't survive it.
+
+It's a classic system design question. The classic answer? A token bucket:
+
+1. Every user gets a bucket of tokens.
+2. Each request spends one.
+3. Bucket empty? The request gets HTTP 429, Too Many Requests, and has to wait until the bucket refills.
+4. Tokens drip back in at a steady rate, say one per second.
+5. Spare tokens let short bursts through. The average stays capped.
+
+Interview tip: two numbers define it, and you'll want to say both. Bucket size sets how big a burst can get. Refill rate sets the long-run limit.
+
+Save it for your next interview. Part seven drops tomorrow.
+
+#systemdesign #softwareengineering #codinginterview #backend #api

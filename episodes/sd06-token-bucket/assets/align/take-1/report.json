@@ -1,0 +1,15 @@
+{
+  "script_words": 106,
+  "transcript_words": 106,
+  "match_ratio": 0.999,
+  "corrections": [
+    {
+      "heard": "APs",
+      "script": "APIs",
+      "at": 35.86
+    }
+  ],
+  "dropped_transcript_words": [],
+  "unheard_script_words": [],
+  "verdict": "ok"
+}

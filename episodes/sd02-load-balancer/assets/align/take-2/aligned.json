@@ -1,0 +1,529 @@
+{
+  "words": [
+    {
+      "text": "A",
+      "start": 0.06,
+      "end": 0.1
+    },
+    {
+      "text": "million",
+      "start": 0.1,
+      "end": 0.75
+    },
+    {
+      "text": "users,",
+      "start": 0.75,
+      "end": 1.6
+    },
+    {
+      "text": "but",
+      "start": 1.63,
+      "end": 1.83
+    },
+    {
+      "text": "your",
+      "start": 1.83,
+      "end": 2.1
+    },
+    {
+      "text": "app",
+      "start": 2.19,
+      "end": 2.37
+    },
+    {
+      "text": "has",
+      "start": 2.37,
+      "end": 2.59
+    },
+    {
+      "text": "only",
+      "start": 2.6,
+      "end": 2.91
+    },
+    {
+      "text": "one",
+      "start": 2.91,
+      "end": 3.14
+    },
+    {
+      "text": "server.",
+      "start": 3.14,
+      "end": 3.73
+    },
+    {
+      "text": "It",
+      "start": 3.93,
+      "end": 4.07
+    },
+    {
+      "text": "won't",
+      "start": 4.07,
+      "end": 4.6
+    },
+    {
+      "text": "last.",
+      "start": 4.6,
+      "end": 5.22
+    },
+    {
+      "text": "So",
+      "start": 5.22,
+      "end": 5.49
+    },
+    {
+      "text": "you",
+      "start": 5.49,
+      "end": 5.69
+    },
+    {
+      "text": "add",
+      "start": 5.69,
+      "end": 5.95
+    },
+    {
+      "text": "two",
+      "start": 5.95,
+      "end": 6.21
+    },
+    {
+      "text": "more",
+      "start": 6.21,
+      "end": 6.56
+    },
+    {
+      "text": "servers.",
+      "start": 6.56,
+      "end": 7.39
+    },
+    {
+      "text": "But",
+      "start": 7.47,
+      "end": 7.63
+    },
+    {
+      "text": "your",
+      "start": 7.63,
+      "end": 7.94
+    },
+    {
+      "text": "users",
+      "start": 7.94,
+      "end": 8.24
+    },
+    {
+      "text": "only",
+      "start": 8.37,
+      "end": 8.5
+    },
+    {
+      "text": "know",
+      "start": 8.71,
+      "end": 8.92
+    },
+    {
+      "text": "one",
+      "start": 9.03,
+      "end": 9.18
+    },
+    {
+      "text": "address.",
+      "start": 9.18,
+      "end": 9.99
+    },
+    {
+      "text": "Enter",
+      "start": 10.07,
+      "end": 10.29
+    },
+    {
+      "text": "the",
+      "start": 10.29,
+      "end": 10.46
+    },
+    {
+      "text": "load",
+      "start": 10.46,
+      "end": 10.69
+    },
+    {
+      "text": "balancer.",
+      "start": 10.69,
+      "end": 11.36
+    },
+    {
+      "text": "Like",
+      "start": 11.43,
+      "end": 11.55
+    },
+    {
+      "text": "a",
+      "start": 11.55,
+      "end": 11.59
+    },
+    {
+      "text": "restaurant",
+      "start": 11.59,
+      "end": 12.06
+    },
+    {
+      "text": "host,",
+      "start": 12.06,
+      "end": 12.36
+    },
+    {
+      "text": "it",
+      "start": 12.36,
+      "end": 12.46
+    },
+    {
+      "text": "meets",
+      "start": 12.46,
+      "end": 12.7
+    },
+    {
+      "text": "every",
+      "start": 12.99,
+      "end": 13.06
+    },
+    {
+      "text": "request",
+      "start": 13.11,
+      "end": 13.54
+    },
+    {
+      "text": "first,",
+      "start": 13.55,
+      "end": 13.9
+    },
+    {
+      "text": "and",
+      "start": 13.97,
+      "end": 14.08
+    },
+    {
+      "text": "picks",
+      "start": 14.08,
+      "end": 14.38
+    },
+    {
+      "text": "a",
+      "start": 14.38,
+      "end": 14.44
+    },
+    {
+      "text": "server.",
+      "start": 14.44,
+      "end": 15.0
+    },
+    {
+      "text": "The",
+      "start": 15.07,
+      "end": 15.28
+    },
+    {
+      "text": "simplest",
+      "start": 15.28,
+      "end": 15.78
+    },
+    {
+      "text": "rule",
+      "start": 15.96,
+      "end": 16.34
+    },
+    {
+      "text": "is",
+      "start": 16.34,
+      "end": 16.64
+    },
+    {
+      "text": "round",
+      "start": 16.64,
+      "end": 17.03
+    },
+    {
+      "text": "robin:",
+      "start": 17.03,
+      "end": 17.79
+    },
+    {
+      "text": "one,",
+      "start": 17.87,
+      "end": 18.58
+    },
+    {
+      "text": "two,",
+      "start": 18.58,
+      "end": 19.64
+    },
+    {
+      "text": "three,",
+      "start": 19.64,
+      "end": 20.92
+    },
+    {
+      "text": "and",
+      "start": 20.92,
+      "end": 21.07
+    },
+    {
+      "text": "back",
+      "start": 21.13,
+      "end": 21.39
+    },
+    {
+      "text": "to",
+      "start": 21.39,
+      "end": 21.51
+    },
+    {
+      "text": "one.",
+      "start": 21.68,
+      "end": 21.94
+    },
+    {
+      "text": "It",
+      "start": 22.02,
+      "end": 22.1
+    },
+    {
+      "text": "also",
+      "start": 22.1,
+      "end": 22.38
+    },
+    {
+      "text": "runs",
+      "start": 22.38,
+      "end": 22.66
+    },
+    {
+      "text": "health",
+      "start": 22.66,
+      "end": 23.03
+    },
+    {
+      "text": "checks.",
+      "start": 23.26,
+      "end": 23.72
+    },
+    {
+      "text": "If",
+      "start": 23.78,
+      "end": 23.87
+    },
+    {
+      "text": "a",
+      "start": 23.87,
+      "end": 23.94
+    },
+    {
+      "text": "server",
+      "start": 23.94,
+      "end": 24.4
+    },
+    {
+      "text": "dies,",
+      "start": 24.4,
+      "end": 24.82
+    },
+    {
+      "text": "it",
+      "start": 24.82,
+      "end": 25.03
+    },
+    {
+      "text": "stops",
+      "start": 25.03,
+      "end": 25.38
+    },
+    {
+      "text": "getting",
+      "start": 25.38,
+      "end": 25.91
+    },
+    {
+      "text": "traffic.",
+      "start": 25.91,
+      "end": 26.72
+    },
+    {
+      "text": "Big",
+      "start": 26.79,
+      "end": 26.98
+    },
+    {
+      "text": "sale",
+      "start": 26.98,
+      "end": 27.32
+    },
+    {
+      "text": "tonight?",
+      "start": 27.32,
+      "end": 28.2
+    },
+    {
+      "text": "Add",
+      "start": 28.27,
+      "end": 28.37
+    },
+    {
+      "text": "servers",
+      "start": 28.37,
+      "end": 28.77
+    },
+    {
+      "text": "behind",
+      "start": 28.77,
+      "end": 29.04
+    },
+    {
+      "text": "it.",
+      "start": 29.09,
+      "end": 29.3
+    },
+    {
+      "text": "Users",
+      "start": 29.49,
+      "end": 29.63
+    },
+    {
+      "text": "never",
+      "start": 29.83,
+      "end": 29.92
+    },
+    {
+      "text": "notice.",
+      "start": 29.95,
+      "end": 30.48
+    },
+    {
+      "text": "That's",
+      "start": 30.55,
+      "end": 30.79
+    },
+    {
+      "text": "horizontal",
+      "start": 30.79,
+      "end": 31.23
+    },
+    {
+      "text": "scaling.",
+      "start": 31.23,
+      "end": 31.84
+    },
+    {
+      "text": "Load",
+      "start": 31.84,
+      "end": 32.9
+    },
+    {
+      "text": "balancer,",
+      "start": 32.9,
+      "end": 33.93
+    },
+    {
+      "text": "round",
+      "start": 34.47,
+      "end": 34.71
+    },
+    {
+      "text": "robin,",
+      "start": 34.71,
+      "end": 35.8
+    },
+    {
+      "text": "health",
+      "start": 35.8,
+      "end": 36.05
+    },
+    {
+      "text": "checks,",
+      "start": 36.72,
+      "end": 36.98
+    },
+    {
+      "text": "horizontal",
+      "start": 37.06,
+      "end": 37.78
+    },
+    {
+      "text": "scaling.",
+      "start": 37.98,
+      "end": 38.87
+    },
+    {
+      "text": "One",
+      "start": 38.94,
+      "end": 39.3
+    },
+    {
+      "text": "address,",
+      "start": 39.3,
+      "end": 40.43
+    },
+    {
+      "text": "a",
+      "start": 40.43,
+      "end": 40.49
+    },
+    {
+      "text": "million",
+      "start": 40.88,
+      "end": 40.94
+    },
+    {
+      "text": "users.",
+      "start": 41.0,
+      "end": 41.48
+    },
+    {
+      "text": "Save",
+      "start": 41.48,
+      "end": 41.903
+    },
+    {
+      "text": "this",
+      "start": 41.903,
+      "end": 42.327
+    },
+    {
+      "text": "for",
+      "start": 42.327,
+      "end": 42.75
+    },
+    {
+      "text": "your",
+      "start": 42.75,
+      "end": 43.02
+    },
+    {
+      "text": "interview,",
+      "start": 43.02,
+      "end": 43.71
+    },
+    {
+      "text": "and",
+      "start": 43.95,
+      "end": 44.17
+    },
+    {
+      "text": "follow",
+      "start": 44.32,
+      "end": 44.55
+    },
+    {
+      "text": "for",
+      "start": 44.62,
+      "end": 44.78
+    },
+    {
+      "text": "part",
+      "start": 44.87,
+      "end": 45.07
+    },
+    {
+      "text": "three.",
+      "start": 45.07,
+      "end": 45.64
+    }
+  ]
+}

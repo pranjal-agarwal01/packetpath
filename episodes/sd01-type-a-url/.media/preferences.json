@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "preferences": {
+    "destination": {
+      "value": "instagram-reels",
+      "confirmed_in": [
+        "sd01-type-a-url"
+      ],
+      "updated_at": "2026-10-11T21:27:05.790Z"
+    },
+    "aspect": {
+      "value": "1080x1920",
+      "confirmed_in": [
+        "sd01-type-a-url"
+      ],
+      "updated_at": "2026-10-11T21:27:05.931Z"
+    },
+    "language": {
+      "value": "en",
+      "confirmed_in": [
+        "sd01-type-a-url"
+      ],
+      "updated_at": "2026-10-11T21:27:06.049Z"
+    },
+    "flow": {
+      "value": "companion",
+      "confirmed_in": [
+        "sd01-type-a-url"
+      ],
+      "updated_at": "2026-10-11T21:27:06.181Z"
+    },
+    "storyboard": {
+      "value": "yes",
+      "confirmed_in": [
+        "sd01-type-a-url"
+      ],
+      "updated_at": "2026-10-11T21:27:06.303Z"
+    }
+  },
+  "sightings": {}
+}

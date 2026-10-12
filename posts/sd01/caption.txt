@@ -1,0 +1,17 @@
+You type google.com. You press enter. Half a second later the page is just there, and getting it to you took seven separate steps, each one handing off to the next.
+
+Interviewers love this question. Here's the whole answer:
+
+1. URL: the browser checks if it already knows the address
+2. DNS: the internet's phone book turns the name into an IP address
+3. TCP: a three-way handshake (SYN, SYN-ACK, ACK)
+4. TLS: the connection gets locked so nobody can snoop
+5. HTTP: the browser asks for the page
+6. Server: builds the page and sends it back
+7. Render: your browser paints it on screen
+
+Under a second, start to finish.
+
+Save it for your next interview. Part two drops tomorrow.
+
+#systemdesign #softwareengineering #codinginterview #webdevelopment #computerscience

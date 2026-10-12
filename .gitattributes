@@ -1,0 +1,10 @@
+# LF everywhere, so every machine has byte-identical files
+* text=auto eol=lf
+*.mp4 binary
+*.mp3 binary
+*.wav binary
+*.png binary
+*.jpg binary
+*.ttf binary
+*.woff2 binary
+*.bin binary

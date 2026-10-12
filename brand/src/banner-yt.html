@@ -1,0 +1,81 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="UTF-8" />
+<style>
+  @font-face { font-family: "Geist"; src: url("../fonts/Geist-600.woff2") format("woff2"); font-weight: 600; }
+  @font-face { font-family: "Geist"; src: url("../fonts/Geist-500.woff2") format("woff2"); font-weight: 500; }
+  @font-face { font-family: "Geist Mono"; src: url("../fonts/GeistMono-500.woff2") format("woff2"); font-weight: 500; }
+  html, body { margin: 0; background: #050505; }
+  #art { width: 2560px; height: 1440px; display: block; }
+  .kicker { font: 500 28px "Geist Mono", monospace; letter-spacing: 0.16em; fill: #8c8c8a; }
+  .title { font: 600 120px "Geist", sans-serif; letter-spacing: -0.035em; fill: #f2f2f0; }
+  .tag { font: 500 40px "Geist", sans-serif; letter-spacing: -0.01em; fill: #8c8c8a; }
+  .lbl { font: 500 24px "Geist Mono", monospace; letter-spacing: 0.06em; text-anchor: middle; fill: #9a9a98; }
+  .edge { stroke: #c9c9c7; stroke-width: 3; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+  .edge-back { stroke: #3c3c3a; stroke-width: 2; fill: none; }
+  .hi .edge { stroke: #f2f2f0; stroke-width: 3.8; }
+  .rail { stroke: url(#railfade); stroke-width: 2.6; }
+  .rail-on { stroke: #f2f2f0; stroke-width: 5; stroke-linecap: round; }
+  .solid-y { fill: #f2f2f0; } .solid-x { fill: #b9b9b7; } .solid-z { fill: #d8d8d6; }
+  .solid-edge { stroke: #050505; stroke-width: 1.2; fill: none; }
+  .guide { fill: none; stroke: #ff3b30; stroke-width: 3; stroke-dasharray: 14 10; }
+</style>
+</head>
+<body>
+<svg id="art" viewBox="0 0 2560 1440" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- rails fade out past the right edge of the mobile safe area (x 2053) -->
+    <linearGradient id="railfade" gradientUnits="userSpaceOnUse" x1="1300" y1="0" x2="2560" y2="0">
+      <stop offset="0" stop-color="#5a5a58" />
+      <stop offset="0.6" stop-color="#5a5a58" />
+      <stop offset="1" stop-color="#5a5a58" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect width="2560" height="1440" fill="#050505" />
+  <!-- YouTube safe area on every device: 1546 x 423, centred (x 507-2053, y 508-931).
+       All text and the labelled stages stay inside it. -->
+  <text x="560" y="604" class="kicker">SYSTEM DESIGN · EVERY DAY</text>
+  <text x="553" y="728" class="title">Packet Path</text>
+  <text x="560" y="798" class="tag">System design interviews,</text>
+  <text x="560" y="850" class="tag">explained in under a minute.</text>
+  <g id="strip"></g>
+  <g id="guides"></g>
+</svg>
+<script src="lib.js"></script>
+<script>
+  var g = document.getElementById("strip"), el = G.el;
+  // Same camera family as the reel cover's strip: slight yaw so the path recedes to the right.
+  var P = G.persp({ yaw: 0.16, pitch: 0.36, dist: 2300, f: 1500, cx: 1702, cy: 738 });
+  var S = 84, SP = 176, ZF = S / 2 + 26, ZB = -S / 2 - 26;
+  var STAGES = ["CLIENT", "DNS", "CDN", "SERVER", "CACHE", "DB"];
+  var N = STAGES.length + 3;                       // three unlabelled stages run off the edge
+  function sx(k) { return (k - 2.6) * SP; }
+  function line3(a, b, cls) {
+    var p = P(a), q = P(b);
+    el("path", { d: "M" + p[0] + " " + p[1] + "L" + q[0] + " " + q[1], class: cls }, g);
+  }
+  line3([sx(0) - 110, 0, ZB], [sx(N + 2), 0, ZB], "rail");
+  line3([sx(0) - 110, 0, ZF], [sx(N + 2), 0, ZF], "rail");
+  line3([sx(0) - 92, 0, ZF], [sx(0), 0, ZF], "rail-on");
+  for (var k = 0; k < N; k++) {
+    var B = G.box(P, [sx(k) - S / 2, 0, -S / 2], [S, S, S]);
+    var fade = k < STAGES.length ? 1 : Math.max(0, 0.55 - (k - STAGES.length) * 0.2);
+    G.wire(el("g", { class: k === 0 ? "hi" : "", opacity: fade }, g), B);
+    if (k < STAGES.length) {
+      var lp = P([sx(k), 0, ZF + 36]);
+      el("text", { x: lp[0], y: lp[1] + 36, class: "lbl" }, g).textContent = STAGES[k];
+    }
+  }
+  G.solid(el("g", {}, g), G.box(P, [sx(0) - 18, 10, -18], [36, 36, 36]));
+
+  if (location.hash === "#guides") {
+    var gd = document.getElementById("guides");
+    el("rect", { x: 507, y: 508.5, width: 1546, height: 423, class: "guide" }, gd);   // all devices
+    el("rect", { x: 352.5, y: 508.5, width: 1855, height: 423, class: "guide" }, gd); // tablet
+    el("rect", { x: 0, y: 508.5, width: 2560, height: 423, class: "guide" }, gd);     // desktop
+  }
+  document.fonts.ready.then(function () { window.__ready = true; });
+</script>
+</body>
+</html>

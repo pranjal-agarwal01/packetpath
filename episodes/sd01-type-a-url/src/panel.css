@@ -1,0 +1,31 @@
+.pw { position: absolute; inset: 0; will-change: opacity, filter; }
+.pw svg { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; overflow: visible; }
+.edge { stroke: #9a9a98; stroke-width: 2.4; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+.edge-back { stroke: #3c3c3a; stroke-width: 1.8; fill: none; }
+.hi .edge { stroke: #f2f2f0; stroke-width: 3; }
+.hi .edge-back { stroke: #6a6a68; }
+.face { fill: #0b0b0b; stroke: none; }
+.solid { stroke: none; }
+.solid-y { fill: #f2f2f0; }
+.solid-x { fill: #b9b9b7; }
+.solid-z { fill: #d8d8d6; }
+.solid-edge { stroke: #050505; stroke-width: 1.2; fill: none; }
+.ln { stroke: #8c8c8a; stroke-width: 2.4; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+.ln-dim { stroke: #3c3c3a; stroke-width: 2; fill: none; stroke-linecap: round; }
+.ln-fg { stroke: #f2f2f0; stroke-width: 3; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+.dash { stroke: #8c8c8a; stroke-width: 2.4; stroke-dasharray: 2 10; stroke-linecap: round; fill: none; }
+.card { fill: #0b0b0b; stroke: #8c8c8a; stroke-width: 2.4; }
+.card-fg { fill: #0b0b0b; stroke: #f2f2f0; stroke-width: 2.6; }
+.fg { fill: #f2f2f0; }
+.bgfill { fill: #050505; }
+.mono { font: 400 30px "Geist Mono", monospace; fill: #8c8c8a; letter-spacing: 0.02em; }
+.mono-fg { font: 500 30px "Geist Mono", monospace; fill: #f2f2f0; letter-spacing: 0.02em; }
+.lab { font: 500 28px "Geist Mono", monospace; fill: #8c8c8a; letter-spacing: 0.1em; }
+.lab-fg { font: 500 28px "Geist Mono", monospace; fill: #f2f2f0; letter-spacing: 0.1em; }
+.pill { fill: #f2f2f0; }
+.pill-o { fill: #050505; stroke: #f2f2f0; stroke-width: 2.4; }
+.pill-t { font: 500 28px "Geist Mono", monospace; fill: #050505; letter-spacing: 0.04em; }
+.pill-ot { font: 500 28px "Geist Mono", monospace; fill: #f2f2f0; letter-spacing: 0.04em; }
+.sans { font-family: "Geist", sans-serif; fill: #f2f2f0; }
+.mid { text-anchor: middle; }
+.end { text-anchor: end; }

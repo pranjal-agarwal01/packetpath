@@ -1,0 +1,21 @@
+If an interviewer asks: what happens when you type google.com and press enter?
+
+Seven steps, in well under a second.
+
+First, the browser reads the URL and checks its cache for the address.
+
+If it's not there, it asks DNS, the internet's phone book, for google.com's IP address.
+
+Next, a TCP connection: a three-way handshake. SYN, SYN-ACK, ACK.
+
+Then TLS: the server shows its certificate, and both sides agree on encryption keys.
+
+Now the browser sends the request: GET, for the home page.
+
+A load balancer hands it to a server, which builds the page, maybe checking a cache or database.
+
+The HTML comes back. The browser parses it, loads the CSS and scripts, and paints the page.
+
+So the full flow: URL, DNS, TCP, TLS, request, server, render.
+
+All that, behind one enter key. Follow for System Design 02.

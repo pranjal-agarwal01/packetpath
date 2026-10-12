@@ -1,0 +1,584 @@
+{
+  "words": [
+    {
+      "text": "Your",
+      "start": 0.1,
+      "end": 0.22
+    },
+    {
+      "text": "first",
+      "start": 0.33,
+      "end": 0.47
+    },
+    {
+      "text": "request",
+      "start": 0.57,
+      "end": 0.91
+    },
+    {
+      "text": "took",
+      "start": 0.99,
+      "end": 1.08
+    },
+    {
+      "text": "two",
+      "start": 1.2,
+      "end": 1.33
+    },
+    {
+      "text": "seconds,",
+      "start": 1.33,
+      "end": 1.83
+    },
+    {
+      "text": "but",
+      "start": 1.83,
+      "end": 1.94
+    },
+    {
+      "text": "the",
+      "start": 1.94,
+      "end": 1.98
+    },
+    {
+      "text": "second",
+      "start": 2.05,
+      "end": 2.27
+    },
+    {
+      "text": "was",
+      "start": 2.32,
+      "end": 2.51
+    },
+    {
+      "text": "almost",
+      "start": 2.51,
+      "end": 2.95
+    },
+    {
+      "text": "instant.",
+      "start": 3.0,
+      "end": 3.73
+    },
+    {
+      "text": "Why?",
+      "start": 3.85,
+      "end": 4.82
+    },
+    {
+      "text": "The",
+      "start": 4.94,
+      "end": 5.0
+    },
+    {
+      "text": "first",
+      "start": 5.0,
+      "end": 5.27
+    },
+    {
+      "text": "time,",
+      "start": 5.27,
+      "end": 5.55
+    },
+    {
+      "text": "your",
+      "start": 5.6,
+      "end": 5.75
+    },
+    {
+      "text": "request",
+      "start": 5.83,
+      "end": 6.17
+    },
+    {
+      "text": "goes",
+      "start": 6.17,
+      "end": 6.36
+    },
+    {
+      "text": "all",
+      "start": 6.44,
+      "end": 6.54
+    },
+    {
+      "text": "the",
+      "start": 6.54,
+      "end": 6.7
+    },
+    {
+      "text": "way",
+      "start": 6.76,
+      "end": 6.83
+    },
+    {
+      "text": "to",
+      "start": 6.89,
+      "end": 6.96
+    },
+    {
+      "text": "the",
+      "start": 6.96,
+      "end": 7.11
+    },
+    {
+      "text": "database.",
+      "start": 7.11,
+      "end": 7.79
+    },
+    {
+      "text": "That's",
+      "start": 7.91,
+      "end": 8.26
+    },
+    {
+      "text": "the",
+      "start": 8.26,
+      "end": 8.42
+    },
+    {
+      "text": "slow",
+      "start": 8.49,
+      "end": 8.8
+    },
+    {
+      "text": "trip.",
+      "start": 8.8,
+      "end": 9.32
+    },
+    {
+      "text": "So",
+      "start": 9.48,
+      "end": 9.49
+    },
+    {
+      "text": "the",
+      "start": 9.49,
+      "end": 9.57
+    },
+    {
+      "text": "server",
+      "start": 9.71,
+      "end": 10.0
+    },
+    {
+      "text": "keeps",
+      "start": 10.0,
+      "end": 10.29
+    },
+    {
+      "text": "a",
+      "start": 10.29,
+      "end": 10.37
+    },
+    {
+      "text": "copy",
+      "start": 10.37,
+      "end": 10.46
+    },
+    {
+      "text": "in",
+      "start": 10.58,
+      "end": 10.68
+    },
+    {
+      "text": "memory,",
+      "start": 10.68,
+      "end": 11.1
+    },
+    {
+      "text": "in",
+      "start": 11.2,
+      "end": 11.36
+    },
+    {
+      "text": "a",
+      "start": 11.36,
+      "end": 11.45
+    },
+    {
+      "text": "cache",
+      "start": 11.46,
+      "end": 11.91
+    },
+    {
+      "text": "like",
+      "start": 11.91,
+      "end": 12.27
+    },
+    {
+      "text": "Redis.",
+      "start": 12.27,
+      "end": 13.06
+    },
+    {
+      "text": "Next",
+      "start": 13.17,
+      "end": 13.25
+    },
+    {
+      "text": "time,",
+      "start": 13.39,
+      "end": 13.76
+    },
+    {
+      "text": "it",
+      "start": 13.76,
+      "end": 13.9
+    },
+    {
+      "text": "checks",
+      "start": 13.9,
+      "end": 14.32
+    },
+    {
+      "text": "the",
+      "start": 14.34,
+      "end": 14.54
+    },
+    {
+      "text": "cache",
+      "start": 14.54,
+      "end": 14.9
+    },
+    {
+      "text": "first.",
+      "start": 14.9,
+      "end": 15.52
+    },
+    {
+      "text": "Found",
+      "start": 15.63,
+      "end": 16.23
+    },
+    {
+      "text": "it?",
+      "start": 16.23,
+      "end": 16.93
+    },
+    {
+      "text": "That's",
+      "start": 17.05,
+      "end": 17.41
+    },
+    {
+      "text": "a",
+      "start": 17.51,
+      "end": 17.56
+    },
+    {
+      "text": "cache",
+      "start": 17.56,
+      "end": 18.0
+    },
+    {
+      "text": "hit,",
+      "start": 18.0,
+      "end": 18.56
+    },
+    {
+      "text": "and",
+      "start": 18.67,
+      "end": 18.98
+    },
+    {
+      "text": "it's",
+      "start": 18.98,
+      "end": 19.47
+    },
+    {
+      "text": "fast.",
+      "start": 19.55,
+      "end": 20.54
+    },
+    {
+      "text": "Not",
+      "start": 20.67,
+      "end": 20.96
+    },
+    {
+      "text": "there?",
+      "start": 20.96,
+      "end": 22.06
+    },
+    {
+      "text": "That's",
+      "start": 22.17,
+      "end": 22.51
+    },
+    {
+      "text": "a",
+      "start": 22.51,
+      "end": 22.53
+    },
+    {
+      "text": "cache",
+      "start": 22.63,
+      "end": 22.96
+    },
+    {
+      "text": "miss.",
+      "start": 22.96,
+      "end": 23.52
+    },
+    {
+      "text": "It",
+      "start": 23.62,
+      "end": 23.64
+    },
+    {
+      "text": "asks",
+      "start": 23.64,
+      "end": 23.89
+    },
+    {
+      "text": "the",
+      "start": 23.89,
+      "end": 23.99
+    },
+    {
+      "text": "database,",
+      "start": 24.09,
+      "end": 24.6
+    },
+    {
+      "text": "then",
+      "start": 24.73,
+      "end": 24.94
+    },
+    {
+      "text": "saves",
+      "start": 24.97,
+      "end": 25.24
+    },
+    {
+      "text": "a",
+      "start": 25.24,
+      "end": 25.34
+    },
+    {
+      "text": "copy",
+      "start": 25.34,
+      "end": 25.58
+    },
+    {
+      "text": "for",
+      "start": 25.58,
+      "end": 25.77
+    },
+    {
+      "text": "next",
+      "start": 25.77,
+      "end": 26.02
+    },
+    {
+      "text": "time.",
+      "start": 26.02,
+      "end": 26.47
+    },
+    {
+      "text": "But",
+      "start": 26.63,
+      "end": 26.71
+    },
+    {
+      "text": "copies",
+      "start": 26.85,
+      "end": 27.36
+    },
+    {
+      "text": "get",
+      "start": 27.36,
+      "end": 27.6
+    },
+    {
+      "text": "old.",
+      "start": 27.73,
+      "end": 28.04
+    },
+    {
+      "text": "So",
+      "start": 28.12,
+      "end": 28.24
+    },
+    {
+      "text": "each",
+      "start": 28.34,
+      "end": 28.65
+    },
+    {
+      "text": "one",
+      "start": 28.65,
+      "end": 28.91
+    },
+    {
+      "text": "gets",
+      "start": 28.93,
+      "end": 29.19
+    },
+    {
+      "text": "a",
+      "start": 29.29,
+      "end": 29.39
+    },
+    {
+      "text": "timer,",
+      "start": 29.39,
+      "end": 29.7
+    },
+    {
+      "text": "called",
+      "start": 30.38,
+      "end": 30.41
+    },
+    {
+      "text": "a",
+      "start": 30.41,
+      "end": 30.5
+    },
+    {
+      "text": "TTL,",
+      "start": 30.5,
+      "end": 30.64
+    },
+    {
+      "text": "and",
+      "start": 30.83,
+      "end": 31.16
+    },
+    {
+      "text": "expires",
+      "start": 31.45,
+      "end": 31.72
+    },
+    {
+      "text": "when",
+      "start": 31.72,
+      "end": 31.84
+    },
+    {
+      "text": "it",
+      "start": 31.86,
+      "end": 31.92
+    },
+    {
+      "text": "runs",
+      "start": 31.92,
+      "end": 32.35
+    },
+    {
+      "text": "out.",
+      "start": 32.35,
+      "end": 32.98
+    },
+    {
+      "text": "Cache",
+      "start": 33.1,
+      "end": 33.62
+    },
+    {
+      "text": "hit,",
+      "start": 33.69,
+      "end": 34.3
+    },
+    {
+      "text": "cache",
+      "start": 34.3,
+      "end": 34.95
+    },
+    {
+      "text": "miss,",
+      "start": 35.08,
+      "end": 35.86
+    },
+    {
+      "text": "TTL.",
+      "start": 35.86,
+      "end": 36.28
+    },
+    {
+      "text": "That's",
+      "start": 36.38,
+      "end": 36.59
+    },
+    {
+      "text": "why",
+      "start": 36.61,
+      "end": 36.75
+    },
+    {
+      "text": "the",
+      "start": 36.75,
+      "end": 36.9
+    },
+    {
+      "text": "second",
+      "start": 36.97,
+      "end": 37.19
+    },
+    {
+      "text": "request",
+      "start": 37.27,
+      "end": 37.61
+    },
+    {
+      "text": "is",
+      "start": 37.61,
+      "end": 37.66
+    },
+    {
+      "text": "faster.",
+      "start": 37.73,
+      "end": 38.24
+    },
+    {
+      "text": "Save",
+      "start": 38.34,
+      "end": 38.45
+    },
+    {
+      "text": "this",
+      "start": 38.57,
+      "end": 38.68
+    },
+    {
+      "text": "for",
+      "start": 38.68,
+      "end": 38.84
+    },
+    {
+      "text": "your",
+      "start": 38.84,
+      "end": 39.06
+    },
+    {
+      "text": "interview,",
+      "start": 39.06,
+      "end": 39.56
+    },
+    {
+      "text": "and",
+      "start": 39.56,
+      "end": 39.72
+    },
+    {
+      "text": "follow",
+      "start": 39.72,
+      "end": 39.96
+    },
+    {
+      "text": "for",
+      "start": 40.06,
+      "end": 40.21
+    },
+    {
+      "text": "part",
+      "start": 40.21,
+      "end": 40.42
+    },
+    {
+      "text": "four.",
+      "start": 40.45,
+      "end": 40.88
+    }
+  ]
+}

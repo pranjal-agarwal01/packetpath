@@ -1,0 +1,16 @@
+# Reinstalled on each machine (python tools/doctor.py --fix runs npm ci from each episode's package-lock.json)
+node_modules/
+__pycache__/
+
+# Rebuilt from sources: renders, snapshots, HyperFrames' preview cache, pace.py's working file
+episodes/*/renders/
+episodes/*/snapshots/
+episodes/*/.hyperframes/
+episodes/*/assets/voice-paced.wav
+
+# Machine and editor clutter
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+*.log

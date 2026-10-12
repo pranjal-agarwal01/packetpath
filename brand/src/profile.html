@@ -1,0 +1,37 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="UTF-8" />
+<style>
+  html, body { margin: 0; background: #050505; }
+  #art { width: 1080px; height: 1080px; display: block; }
+  .edge { stroke: #f2f2f0; stroke-width: 30; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+  .edge-back { stroke: #4a4a48; stroke-width: 18; fill: none; stroke-linecap: round; }
+  .solid-y { fill: #f2f2f0; }
+  .solid-x { fill: #b9b9b7; }
+  .solid-z { fill: #d8d8d6; }
+  .solid-edge { stroke: #050505; stroke-width: 6; fill: none; stroke-linejoin: round; }
+</style>
+</head>
+<body>
+<svg id="art" viewBox="0 0 1080 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1080" height="1080" fill="#050505" />
+</svg>
+<script src="lib.js"></script>
+<script>
+  // Channel mark: the strip's wireframe stage with the packet inside, sized to fill ~60% of the
+  // circular crop. Same three-quarter view as the reel's panels.
+  var svg = document.getElementById("art");
+  var P = G.iso({ ox: 540, oy: 726, k: 1, yaw: -0.62, pitch: 0.48 });
+  var s = 420;
+  var B = G.box(P, [-s / 2, 0, -s / 2], [s, s, s]);
+  G.el("path", { d: G.seg(B.back), class: "edge-back" }, svg);
+  var pk = 158;
+  var Pk = G.box(P, [-pk / 2, 74, -pk / 2], [pk, pk, pk]);
+  G.solid(G.el("g", {}, svg), Pk);
+  G.el("path", { d: G.seg(B.front), class: "edge" }, svg);
+  // centre the drawing in the frame from its real bounds
+  window.__ready = true;
+</script>
+</body>
+</html>

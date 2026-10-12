@@ -1,0 +1,25 @@
+{
+  "script_words": 140,
+  "transcript_words": 140,
+  "match_ratio": 0.992,
+  "corrections": [
+    {
+      "heard": "SYNACK,",
+      "script": "SYN-ACK,",
+      "at": 23.22
+    },
+    {
+      "heard": "passes",
+      "script": "parses",
+      "at": 43.41
+    },
+    {
+      "heard": "O2.",
+      "script": "02.",
+      "at": 58.93
+    }
+  ],
+  "dropped_transcript_words": [],
+  "unheard_script_words": [],
+  "verdict": "ok"
+}

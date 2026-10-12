@@ -1,0 +1,19 @@
+You type google.com, and hit enter. Half a second later, the page is there. But seven things just happened.
+
+First, your browser checks if it already knows the address.
+
+If not, it asks DNS, the internet's phone book, for the IP address.
+
+Then it knocks on the server's door. That's the TCP handshake.
+
+Next, TLS locks the connection, so nobody can snoop.
+
+Now, your browser asks for the page.
+
+A server builds it, and sends it back.
+
+Finally, your browser paints it on your screen.
+
+URL, DNS, TCP, TLS, HTTP, server, render. All in under a second.
+
+Save this for your interview, and follow for part two.

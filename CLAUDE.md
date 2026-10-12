@@ -1,0 +1,167 @@
+# Packet Path: working rules
+
+Faceless system design reels for Instagram (@packetpath1210) and YouTube Shorts (Packet Path channel).
+This folder is the private repo `github.com/pranjal-agarwal01/packetpath` and is self-contained: it doesn't use the
+recipe series (`../pipeline`, `../studio`) or the Instaauto project's `.claude/skills`, and needs nothing outside
+itself except machine-level tools (ffmpeg, Node, Python, whisper.cpp). Copy a shared tool in; never move or edit
+the original. `python tools/audit_deps.py` checks the folder, and `python tools/doctor.py` checks the machine.
+`README.md` has the folder map, `CHANNEL.md` the format and brand, and `TOPICS.md` the next 300 topics in order.
+
+On the first PC this folder sits inside `Instaauto/` next to other channels. On another machine it may be cloned
+on its own, so every rule this channel needs is in this file. The Instaauto folder's rule against posting by
+browser automation is for the recipe series. For Packet Path the user set up posting through Meta Business Suite
+and YouTube Studio in the browser (2026-10-12).
+
+## What the user's words mean
+
+- **"packetpath"**: make AND schedule the next 7 episodes, one per day at 7:00 PM IST, starting the day after
+  the last scheduled day, not today. The last scheduled day is at the top of `SCHEDULE.md`; confirm it
+  in the Business Suite Planner or YouTube Studio → Content → Shorts. Take topics from `TOPICS.md` in order.
+  Don't ask anything along the way. Report once at the end with a table of dates and links.
+- **"GO"**: the same full flow for the next single episode (or the ones the user names).
+- No script or video approval is needed. Keep every quality gate below. Stop only for a real blocker
+  (out of credits, a browser not connected, a click the safety check refuses, a fact you can't verify) and say
+  exactly where you stopped.
+- **"setup"** (user, 2026-10-13): make this machine run the channel exactly like the first PC. Follow `SETUP.md`
+  step by step. Ask once before installing the doctor's list, and separately before the whisper.cpp build and its
+  488 MB model. Logins are the user's. Done when `python tools/doctor.py` says READY and
+  `python tools/verify_render.py` says PASS.
+
+## The flow for one episode
+
+Episode commands run from inside the episode folder; `hf` below means `node ../../tools/hf.mjs` (the HyperFrames CLI,
+pinned to 0.8.112).
+
+1. **Project**: copy the latest `episodes/sdNN-*` to `episodes/sdNN-<slug>`, without `renders/`, `snapshots/`,
+   `compositions/`, `src/frames/`, `src/scene.js`, `assets/takes/`, `assets/align/`, `node_modules/`, and without
+   `assets/voice.mp3`, `voice-paced.wav`, `timing.json` or `music-bed.mp3`. Keep `assets/music.mp3`, `beats.json`,
+   `tick.wav`, `whoosh.wav` and `assets/vendor/`. Rename it in `package.json` and `meta.json`, then run `npm ci` in
+   it (the lockfile pins HyperFrames 0.8.112).
+2. **Script** (`SCRIPT.md`): 8 lines, about 105–115 words.
+   - Line 1 is the hook. Score it with `python tools/ig/hookscore.py --hook "..."` and keep it at 70+ and true.
+   - Lines 2–6 are 5 steps. Line 7 is the recap, echoing a hook word if it can.
+   - Line 8 is "Save this for your interview, and follow for part N."
+   - Every claim must hold up. Use no unverified numbers; a scenario number has to read as a scenario.
+3. **Voice**: ElevenLabs connector (`creative_generate_speech`), voice Todd `g14YnDYCsy3k7XLlcKlO`,
+   model `eleven_multilingual_v2`, 1 take (about 600 credits). Poll `creative_get_flow_run_status`, then curl
+   `content_url` to `assets/takes/take-1.mp3`. Then run:
+   `python tools/voice_timing.py assets/takes/take-1.mp3` (needs "match 100%") and
+   `python tools/pace.py assets/takes/take-1.mp3`.
+4. **Panels**:
+   - Write a generator like `tools/generators/ep04.py`: a `scene.js` namespace, 6 step panels, a CONFIG
+     (FRAMES, KEYWORDS, EPISODE, 5 STAGES, `HOOK_STAGE = False`, TAGS, RECAP_WORDS), plus `write_recap` and
+     `write_close` from `tools/epkit.py`.
+   - Cue names must be JS identifiers, so a spoken "429" becomes `"r429": "429"`.
+   - Then run `python tools/build.py`, then `hf check`, which must say "Check passed".
+5. **Look before rendering**: take snapshots (`hf snapshot --describe false --no-end --at 0,<one per panel>`).
+   - Frame 0 must already be a cover: header, full strip, "THE QUESTION" tag and the hook picture. Nothing draws in.
+   - Fix text overflowing cards and overlaps.
+6. **Render**: `hf render --quality delivery --fps 30 --workers 4 --output renders/packet-path-sdNN.mp4`.
+   Expect about 42–48s, 1080×1920, about −14 LUFS (±1.5), under 10 MB. Copy it to `posts/sdNN/` together with
+   `first-frame.png`, `caption.txt` and `youtube-title.txt`.
+7. **Caption**: `python tools/ig/caption.py` must say READY, and `python tools/ig/detect.py` must say PASS.
+   - At most 5 hashtags.
+   - End with "Save it for your next interview. Part N drops tomorrow."
+   - YouTube title: "<topic> | System Design NN".
+8. **Schedule** both platforms (below), then write `posts/sdNN/POSTED.md` with the dates and links, add the row to
+   `SCHEDULE.md` and move its "Last scheduled day" line. Once a post is live, change its status to Live and add
+   the Instagram link. Tick the episode in `TOPICS.md` too. Commit and push (see Repo and machines).
+
+## Format rules (locked by the user)
+
+- About 45s (cap 90s), Todd voice with human pauses, the series 126 BPM beat (`assets/music.mp3`) under the voice.
+- Black and white wireframes, Geist / Geist Mono, a 5-stage strip, word-synced captions with underlined keywords.
+- Calm: one picture per step, at most 3 elements, revealed one at a time, no decorative motion.
+- Frame 1 is the cover. The header, strip and hook picture are on screen at t=0.
+
+## Posting: browsers and steps
+
+Use Claude in Chrome, and pick the browser by this machine's deviceId from the Machines table below (the
+"Browser 1/2" names can swap). Run `list_connected_browsers`, then `select_browser` by deviceId. If the one you need
+isn't connected, ask the user to open the extension in that Chrome profile and click Connect.
+
+- **Instagram:** the machine's Instagram profile (@packetpath1210). Never post Packet Path from a profile whose
+  Instagram is the user's personal account (pranjalagarwal618).
+- **YouTube:** the machine's YouTube profile (Packet Path channel `UC_BEMVff3QcWWTSUoh_2Anw`).
+
+**Instagram** (Meta Business Suite):
+1. Open `business.facebook.com/latest/reels_composer/?asset_id=714584051731573&business_id=1049036477372660`.
+2. "Add video" makes its file input only when clicked, and opens the system picker. So first run this with
+   javascript_tool, then click Add video, `find` "pp video file input" and use `file_upload`:
+   `tools/mbs_file_input.js`.
+3. Type the caption, then Move forward twice.
+4. Scheduling options → Schedule → set the date in the picker and the minutes spinbutton to 00 (7 PM, Asia/Calcutta)
+   → Schedule.
+5. The "published" message that appears is wrong. Check the Planner instead.
+
+There's no cover option, so frame 1 is the cover.
+
+**YouTube** (Studio):
+1. Open `studio.youtube.com/channel/UC_BEMVff3QcWWTSUoh_2Anw/videos/upload?d=ud` → file input → title (ctrl+a, type)
+   → description.
+2. Set: not made for kids → Show more → no paid promotion → AI use "No".
+3. Next ×3 → Visibility → expand Schedule → pick the day → time field: ctrl+a, "7:00 PM", Enter
+   (the zone is GMT+05:30) → Schedule.
+4. Read the shorts link from the "Video scheduled" dialog.
+
+These browsers and logins may also manage other channels' pages (Jobreach, for one). Browsers and logins can be
+shared; targets can't. Before each upload:
+- **Instagram:** check that Business Suite's "Share here" says **packetpath1210**.
+- **YouTube:** check that Studio says **Your channel: Packet Path** (channel `UC_BEMVff3QcWWTSUoh_2Anw`).
+
+If either shows another account, stop. Don't schedule while another channel's posting run is using the same
+browser: switching the active account or channel affects every tab in it.
+
+Never type passwords. If a login is needed, the user does it. If the safety check blocks a final Schedule click,
+stop and tell the user; don't work around it.
+
+## Things learned (from the first PC's runs)
+
+- **Credits:** the ElevenLabs connector has no balance lookup. A Todd take on `eleven_multilingual_v2` costs about
+  600 credits per ~110-word script, so a 7-episode batch is about 4,300. If a generation fails on quota, check the
+  workspace in the flow URL before assuming the credits are gone. Old flow or node IDs can fail with "no access to
+  this template" after the connector reconnects; make a new node instead.
+- **Business Suite** can show its UI in Hindi, and schedules up to about 29–30 days ahead.
+- **YouTube** custom thumbnails didn't take (the channel isn't phone-verified), which is another reason frame 1 is
+  the cover.
+- **Audio:** never insert pauses where the speaker didn't pause; `pace.py` only lengthens real silences. The music
+  is a constant 126 BPM beat with no build-ups, kept under the voice (bed −21 LUFS, carve 0.5).
+
+## Rules that travel with the folder
+
+- **Privacy:** never send this channel's code, footage, audio, screenshots or site captures to a hosted AI API
+  unless the user approves it in that session; snapshots always run with `--describe false`. The ElevenLabs
+  connector for voice is the approved exception.
+- **Installs:** install new tools, skills or packages only with the user's OK (saying "setup" approves the doctor's
+  list; the whisper.cpp build is asked separately).
+- Run Python as `python`, never `python3` (on Windows `python3` is the Microsoft Store stub).
+
+## Repo and machines
+
+- The repo is `https://github.com/pranjal-agarwal01/packetpath` (private), branch `main`. Keep it private: it holds a
+  reference reel that belongs to someone else.
+- `git pull --rebase` before work that changes files ("setup", "packetpath", "GO", any episode work). After a run,
+  commit and push. Commits use the machine's own git identity and never carry Claude attribution: no
+  `Co-Authored-By: Claude`, no "Generated with Claude Code". Before pushing, check
+  `git log origin/main..HEAD --format="%an %ae | %cn %ce | %s %b"` for any Claude or Anthropic trace and reword it out.
+- **One machine posts at a time.** If the pull shows another machine scheduled days, start after them.
+- Not in git (rebuilt per machine): `node_modules/` (`doctor.py --fix` runs `npm ci`), renders, snapshots,
+  HyperFrames' preview cache and `voice-paced.wav`. The posted videos in `posts/` are in git;
+  `python tools/verify_render.py` proves a machine re-renders them the same.
+
+The machines that run this channel. Chrome profile deviceIds belong to one machine, so each machine has its row;
+find yours by `python -c "import socket; print(socket.gethostname())"`. "setup" adds a new machine's row.
+
+| Machine (hostname) | Instagram / Business Suite profile (deviceId) | YouTube Studio profile (deviceId) | Added |
+|---|---|---|---|
+| `Pranjal_Agarwal` | `685b5ce6-7469-4a33-adf5-18e1e41f3474` | `88866aa0-b353-4a97-831c-2d7133382515` | 2026-10-12, the first PC (Windows) |
+
+## Machine-level, not in this folder
+
+- Programs: ffmpeg, Node 20+, Python 3.10+ with `requirements.txt`, git.
+- whisper.cpp v1.9.5 and its small.en model in `~/.cache/hyperframes/whisper` (`tools/machine.py` finds them).
+- The HyperFrames CLI itself comes from npm through `tools/hf.mjs`; the skills it pairs with are in
+  `setup/claude-skills` (`doctor.py --fix` copies missing ones into `~/.claude/skills`).
+- Accounts: the ElevenLabs custom connector (`https://api.elevenlabs.io/v1/mcp`, the account with credits) on the
+  user's claude.ai account, the Claude in Chrome extension in the posting Chrome profiles, and the Business Suite
+  and YouTube logins.

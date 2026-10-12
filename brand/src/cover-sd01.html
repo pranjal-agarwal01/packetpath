@@ -1,0 +1,62 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="UTF-8" />
+<style>
+  @font-face { font-family: "Geist"; src: url("../fonts/Geist-600.woff2") format("woff2"); font-weight: 600; }
+  @font-face { font-family: "Geist"; src: url("../fonts/Geist-500.woff2") format("woff2"); font-weight: 500; }
+  @font-face { font-family: "Geist Mono"; src: url("../fonts/GeistMono-500.woff2") format("woff2"); font-weight: 500; }
+  html, body { margin: 0; background: #050505; }
+  #art { width: 1080px; height: 1920px; display: block; }
+  .brand { font: 600 34px "Geist", sans-serif; letter-spacing: 0.22em; fill: #f2f2f0; }
+  .ep { font: 500 30px "Geist Mono", monospace; letter-spacing: 0.14em; fill: #8c8c8a; }
+  .title { font: 600 150px "Geist", sans-serif; letter-spacing: -0.035em; fill: #f2f2f0; }
+  .title-dim { font: 600 150px "Geist", sans-serif; letter-spacing: -0.035em; fill: #6e6e6c; }
+  .lbl { font: 500 30px "Geist Mono", monospace; letter-spacing: 0.06em; text-anchor: middle; fill: #9a9a98; }
+  .foot { font: 500 32px "Geist Mono", monospace; letter-spacing: 0.08em; fill: #8c8c8a; }
+  .edge { stroke: #c9c9c7; stroke-width: 3.2; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+  .edge-back { stroke: #3c3c3a; stroke-width: 2.2; fill: none; }
+  .hi .edge { stroke: #f2f2f0; stroke-width: 4; }
+  .rail { stroke: #5a5a58; stroke-width: 3; }
+  .rail-on { stroke: #f2f2f0; stroke-width: 6; stroke-linecap: round; }
+  .solid-y { fill: #f2f2f0; } .solid-x { fill: #b9b9b7; } .solid-z { fill: #d8d8d6; }
+  .solid-edge { stroke: #050505; stroke-width: 1.4; fill: none; }
+  .rule { stroke: #2a2a28; stroke-width: 2; }
+</style>
+</head>
+<body>
+<svg id="art" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1080" height="1920" fill="#050505" />
+  <!-- everything that matters sits inside the 3:4 grid crop, y 240..1680 -->
+  <text x="90" y="380" class="brand">PACKET PATH</text>
+  <text x="990" y="380" class="ep" text-anchor="end">SYSTEM DESIGN · 01</text>
+  <path d="M90 420H990" class="rule" />
+  <text x="84" y="660" class="title">Type a URL.</text>
+  <text x="84" y="820" class="title-dim">Then what?</text>
+  <g id="strip"></g>
+  <text x="90" y="1560" class="foot">7 STEPS · UNDER 1 SECOND</text>
+</svg>
+<script src="lib.js"></script>
+<script>
+  var g = document.getElementById("strip"), el = G.el;
+  var P = G.persp({ yaw: 0.13, pitch: 0.38, dist: 2300, f: 1420, cx: 540, cy: 1230 });
+  var S = 96, SP = 212, ZF = S / 2 + 30, ZB = -S / 2 - 30;
+  function sx(k) { return (k - 3) * SP; }
+  function line3(a, b, cls) {
+    var p = P(a), q = P(b);
+    el("path", { d: "M" + p[0] + " " + p[1] + "L" + q[0] + " " + q[1], class: cls }, g);
+  }
+  line3([sx(0) - 125, 0, ZB], [sx(6) + 125, 0, ZB], "rail");
+  line3([sx(0) - 125, 0, ZF], [sx(6) + 125, 0, ZF], "rail");
+  line3([sx(0) - 105, 0, ZF], [sx(0), 0, ZF], "rail-on");
+  ["URL", "DNS", "TCP", "TLS", "HTTP", "SERVER", "RENDER"].forEach(function (name, k) {
+    var B = G.box(P, [sx(k) - S / 2, 0, -S / 2], [S, S, S]);
+    G.wire(el("g", { class: k === 0 ? "hi" : "" }, g), B);
+    var lp = P([sx(k), 0, ZF + 40]);
+    el("text", { x: lp[0], y: lp[1] + 38, class: "lbl" }, g).textContent = name;
+  });
+  G.solid(el("g", {}, g), G.box(P, [sx(0) - 20, 12, -20], [40, 40, 40]));
+  document.fonts.ready.then(function () { window.__ready = true; });
+</script>
+</body>
+</html>

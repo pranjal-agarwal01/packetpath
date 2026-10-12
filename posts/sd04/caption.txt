@@ -1,0 +1,15 @@
+The server is an ocean away, but your video starts almost instantly. That's a CDN at work.
+
+You'll get asked about CDNs in system design interviews, especially for video and image apps. Here's how one works:
+
+1. The far trip. Without a CDN, every viewer pulls the video from one origin server, maybe on the other side of the world.
+2. Edge servers: copies in cities everywhere
+3. Nearby copy: you hit a nearby edge, not the origin
+4. Edge miss? It fetches from the origin once, then serves everyone nearby from its own copy.
+5. Chunks. Video's split into short segments, so playback starts early.
+
+Interview tip: mention the cache hit ratio. It's simple. The more requests the edges answer themselves, the less load lands on your origin.
+
+Save it for your next interview. Part five drops tomorrow.
+
+#systemdesign #softwareengineering #codinginterview #backend #computerscience

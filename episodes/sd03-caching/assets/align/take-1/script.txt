@@ -1,0 +1,15 @@
+Your first request took two seconds, but the second was almost instant. Why?
+
+The first time, your request goes all the way to the database. That's the slow trip.
+
+So the server keeps a copy in memory, in a cache like Redis.
+
+Next time, it checks the cache first. Found it? That's a cache hit, and it's fast.
+
+Not there? That's a cache miss. It asks the database, then saves a copy for next time.
+
+But copies get old. So each one gets a timer, called a TTL, and expires when it runs out.
+
+Cache hit, cache miss, TTL. That's why the second request is faster.
+
+Save this for your interview, and follow for part four.

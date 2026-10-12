@@ -1,0 +1,15 @@
+A million users, but your app has only one server. It won't last.
+
+So you add two more servers. But your users only know one address.
+
+Enter the load balancer. Like a restaurant host, it meets every request first, and picks a server.
+
+The simplest rule is round robin: one, two, three, and back to one.
+
+It also runs health checks. If a server dies, it stops getting traffic.
+
+Big sale tonight? Add servers behind it. Users never notice. That's horizontal scaling.
+
+Load balancer, round robin, health checks, horizontal scaling. One address, a million users.
+
+Save this for your interview, and follow for part three.

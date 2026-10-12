@@ -1,0 +1,15 @@
+Your first request took two seconds, but the second was almost instant. That's caching.
+
+It comes up in a lot of system design interviews, usually right after someone says the app is too slow. Here's the core of it:
+
+1. The slow trip: the first request goes all the way to the database
+2. Cache: the server keeps a copy in memory, in something like Redis
+3. Cache hit: the copy is there, so the answer comes straight back
+4. Cache miss: it isn't, so the server reads the database and saves a copy for next time
+5. TTL: every copy gets a time to live, then it expires so stale data doesn't stick around
+
+Interview tip: the pattern you just saw is called cache-aside. Say the name.
+
+Save it for your next interview. Part four drops tomorrow.
+
+#systemdesign #softwareengineering #codinginterview #backend #computerscience

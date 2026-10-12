@@ -1,0 +1,30 @@
+{
+  "script_words": 108,
+  "transcript_words": 113,
+  "match_ratio": 0.999,
+  "corrections": [
+    {
+      "heard": "a no SQL",
+      "script": "NoSQL",
+      "at": 2.25
+    },
+    {
+      "heard": "No SQL",
+      "script": "NoSQL",
+      "at": 15.59
+    },
+    {
+      "heard": "no SQL",
+      "script": "NoSQL",
+      "at": 22.0
+    },
+    {
+      "heard": "No SQL,",
+      "script": "NoSQL.",
+      "at": 33.12
+    }
+  ],
+  "dropped_transcript_words": [],
+  "unheard_script_words": [],
+  "verdict": "ok"
+}

@@ -1,0 +1,15 @@
+Stop picking SQL or NoSQL by habit. Here's the actual rule.
+
+SQL stores data in tables, rows and columns, with a fixed shape.
+
+Tables link to each other, so one query can join users to their orders.
+
+NoSQL is looser. A document can hold whatever fields it needs, and the shape can change.
+
+And many NoSQL databases are built to spread across lots of machines.
+
+So money and orders, where every row must add up? SQL. Huge scale with a shape that keeps changing? NoSQL.
+
+Tables and joins, or flexible documents and scale. Say why, not just which.
+
+Save this for your interview, and follow for part six.

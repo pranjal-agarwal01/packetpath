@@ -1,0 +1,15 @@
+One bot sends a thousand requests a second. Your API won't survive it.
+
+So you add a rate limiter. It caps how many requests each user gets.
+
+The classic design is a token bucket. Every user gets a bucket of tokens.
+
+Each request spends one token. Bucket empty? The request is rejected with a 429, too many requests.
+
+Tokens drip back in at a steady rate, say one every second.
+
+Since the bucket holds a few spare tokens, short bursts are fine, but the average stays capped.
+
+Bucket, tokens, refill, 429. That's how APIs stay standing.
+
+Save this for your interview, and follow for part seven.

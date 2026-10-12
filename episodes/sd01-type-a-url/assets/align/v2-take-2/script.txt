@@ -1,0 +1,19 @@
+You type google.com and hit enter. Half a second later, the page is just... there. But seven things happened in between. Can you name them?
+
+Step one: your browser reads the URL and checks its memory. Been here recently? It might already know the address.
+
+If not, it asks DNS, basically the internet's phone book. "Hey, where's google.com?" And DNS replies with a number: an IP address.
+
+Now it knocks on that server's door. That's TCP, a quick three-way handshake. Hello? Hello! Great, let's talk.
+
+But the internet is full of snoops, so TLS kicks in. The server shows its ID card, a certificate, and both sides agree on a secret key. Now everything's encrypted.
+
+Finally, your browser asks for what it actually wants: GET me the home page.
+
+A load balancer hands that to one of many servers, which builds your page, grabbing data from a cache or a database.
+
+The HTML flies back. Your browser reads it, pulls in the CSS and JavaScript, and paints every pixel.
+
+URL, DNS, TCP, TLS, HTTP, server, render. Seven steps, under a second.
+
+Save this for your next interview, and follow for part two!

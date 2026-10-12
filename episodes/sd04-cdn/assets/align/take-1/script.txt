@@ -1,0 +1,15 @@
+The server is an ocean away, but your video starts almost instantly. How?
+
+Without help, every viewer would pull the video from that one faraway server. Slow.
+
+So a CDN keeps copies on edge servers, in cities all over the world.
+
+Your request goes to a nearby edge, not the faraway origin. Short trip, fast start.
+
+Edge doesn't have it yet? It fetches it from the origin once, then keeps a copy for everyone nearby.
+
+And videos come in small chunks, so playback starts before the whole file arrives.
+
+Origin, edge, nearby copy, small chunks. That's how a CDN gets a video to you.
+
+Save this for your interview, and follow for part five.

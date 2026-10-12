@@ -1,0 +1,544 @@
+{
+  "words": [
+    {
+      "text": "Stop",
+      "start": 0.04,
+      "end": 0.56
+    },
+    {
+      "text": "picking",
+      "start": 0.57,
+      "end": 1.49
+    },
+    {
+      "text": "SQL",
+      "start": 1.63,
+      "end": 1.88
+    },
+    {
+      "text": "or",
+      "start": 2.14,
+      "end": 2.25
+    },
+    {
+      "text": "NoSQL",
+      "start": 2.25,
+      "end": 3.09
+    },
+    {
+      "text": "by",
+      "start": 3.09,
+      "end": 3.26
+    },
+    {
+      "text": "habit.",
+      "start": 3.51,
+      "end": 4.21
+    },
+    {
+      "text": "Here's",
+      "start": 4.58,
+      "end": 4.83
+    },
+    {
+      "text": "the",
+      "start": 5.07,
+      "end": 5.17
+    },
+    {
+      "text": "actual",
+      "start": 5.17,
+      "end": 5.56
+    },
+    {
+      "text": "rule.",
+      "start": 5.72,
+      "end": 6.03
+    },
+    {
+      "text": "SQL",
+      "start": 6.16,
+      "end": 6.41
+    },
+    {
+      "text": "stores",
+      "start": 6.41,
+      "end": 6.92
+    },
+    {
+      "text": "data",
+      "start": 7.0,
+      "end": 7.37
+    },
+    {
+      "text": "in",
+      "start": 7.37,
+      "end": 7.56
+    },
+    {
+      "text": "tables,",
+      "start": 7.56,
+      "end": 8.33
+    },
+    {
+      "text": "rows",
+      "start": 8.33,
+      "end": 8.88
+    },
+    {
+      "text": "and",
+      "start": 8.88,
+      "end": 9.09
+    },
+    {
+      "text": "columns,",
+      "start": 9.09,
+      "end": 9.38
+    },
+    {
+      "text": "with",
+      "start": 9.64,
+      "end": 9.89
+    },
+    {
+      "text": "a",
+      "start": 9.89,
+      "end": 10.13
+    },
+    {
+      "text": "fixed",
+      "start": 10.13,
+      "end": 10.39
+    },
+    {
+      "text": "shape.",
+      "start": 10.39,
+      "end": 11.04
+    },
+    {
+      "text": "Tables",
+      "start": 11.08,
+      "end": 11.34
+    },
+    {
+      "text": "link",
+      "start": 11.57,
+      "end": 11.66
+    },
+    {
+      "text": "to",
+      "start": 11.66,
+      "end": 11.78
+    },
+    {
+      "text": "each",
+      "start": 11.78,
+      "end": 12.03
+    },
+    {
+      "text": "other,",
+      "start": 12.03,
+      "end": 12.36
+    },
+    {
+      "text": "so",
+      "start": 12.41,
+      "end": 12.52
+    },
+    {
+      "text": "one",
+      "start": 12.52,
+      "end": 12.66
+    },
+    {
+      "text": "query",
+      "start": 12.89,
+      "end": 13.18
+    },
+    {
+      "text": "can",
+      "start": 13.24,
+      "end": 13.38
+    },
+    {
+      "text": "join",
+      "start": 13.54,
+      "end": 13.76
+    },
+    {
+      "text": "users",
+      "start": 13.76,
+      "end": 14.17
+    },
+    {
+      "text": "to",
+      "start": 14.17,
+      "end": 14.24
+    },
+    {
+      "text": "their",
+      "start": 14.5,
+      "end": 14.74
+    },
+    {
+      "text": "orders.",
+      "start": 14.74,
+      "end": 15.54
+    },
+    {
+      "text": "NoSQL",
+      "start": 15.59,
+      "end": 15.83
+    },
+    {
+      "text": "is",
+      "start": 16.07,
+      "end": 16.27
+    },
+    {
+      "text": "looser.",
+      "start": 16.27,
+      "end": 17.24
+    },
+    {
+      "text": "A",
+      "start": 17.27,
+      "end": 17.3
+    },
+    {
+      "text": "document",
+      "start": 17.3,
+      "end": 17.8
+    },
+    {
+      "text": "can",
+      "start": 17.8,
+      "end": 17.98
+    },
+    {
+      "text": "hold",
+      "start": 17.98,
+      "end": 18.23
+    },
+    {
+      "text": "whatever",
+      "start": 18.23,
+      "end": 18.73
+    },
+    {
+      "text": "fields",
+      "start": 18.73,
+      "end": 19.1
+    },
+    {
+      "text": "it",
+      "start": 19.1,
+      "end": 19.14
+    },
+    {
+      "text": "needs,",
+      "start": 19.38,
+      "end": 19.56
+    },
+    {
+      "text": "and",
+      "start": 19.61,
+      "end": 19.73
+    },
+    {
+      "text": "the",
+      "start": 19.73,
+      "end": 19.85
+    },
+    {
+      "text": "shape",
+      "start": 20.09,
+      "end": 20.19
+    },
+    {
+      "text": "can",
+      "start": 20.19,
+      "end": 20.36
+    },
+    {
+      "text": "change.",
+      "start": 20.36,
+      "end": 20.92
+    },
+    {
+      "text": "And",
+      "start": 20.92,
+      "end": 21.46
+    },
+    {
+      "text": "many",
+      "start": 21.46,
+      "end": 22.0
+    },
+    {
+      "text": "NoSQL",
+      "start": 22.0,
+      "end": 22.26
+    },
+    {
+      "text": "databases",
+      "start": 22.49,
+      "end": 23.6
+    },
+    {
+      "text": "are",
+      "start": 23.6,
+      "end": 23.73
+    },
+    {
+      "text": "built",
+      "start": 23.73,
+      "end": 23.84
+    },
+    {
+      "text": "to",
+      "start": 24.0,
+      "end": 24.04
+    },
+    {
+      "text": "spread",
+      "start": 24.11,
+      "end": 24.52
+    },
+    {
+      "text": "across",
+      "start": 24.52,
+      "end": 24.94
+    },
+    {
+      "text": "lots",
+      "start": 24.94,
+      "end": 25.22
+    },
+    {
+      "text": "of",
+      "start": 25.22,
+      "end": 25.36
+    },
+    {
+      "text": "machines.",
+      "start": 25.36,
+      "end": 26.16
+    },
+    {
+      "text": "So",
+      "start": 26.21,
+      "end": 26.36
+    },
+    {
+      "text": "money",
+      "start": 26.36,
+      "end": 26.87
+    },
+    {
+      "text": "and",
+      "start": 26.87,
+      "end": 27.17
+    },
+    {
+      "text": "orders,",
+      "start": 27.17,
+      "end": 27.93
+    },
+    {
+      "text": "where",
+      "start": 27.93,
+      "end": 28.04
+    },
+    {
+      "text": "every",
+      "start": 28.3,
+      "end": 28.61
+    },
+    {
+      "text": "row",
+      "start": 28.61,
+      "end": 28.82
+    },
+    {
+      "text": "must",
+      "start": 28.82,
+      "end": 29.1
+    },
+    {
+      "text": "add",
+      "start": 29.1,
+      "end": 29.31
+    },
+    {
+      "text": "up?",
+      "start": 29.31,
+      "end": 29.48
+    },
+    {
+      "text": "SQL.",
+      "start": 29.52,
+      "end": 30.72
+    },
+    {
+      "text": "Huge",
+      "start": 30.72,
+      "end": 30.97
+    },
+    {
+      "text": "scale",
+      "start": 31.11,
+      "end": 31.33
+    },
+    {
+      "text": "with",
+      "start": 31.33,
+      "end": 31.38
+    },
+    {
+      "text": "a",
+      "start": 31.6,
+      "end": 31.66
+    },
+    {
+      "text": "shape",
+      "start": 31.66,
+      "end": 32.04
+    },
+    {
+      "text": "that",
+      "start": 32.04,
+      "end": 32.25
+    },
+    {
+      "text": "keeps",
+      "start": 32.25,
+      "end": 32.52
+    },
+    {
+      "text": "changing?",
+      "start": 32.52,
+      "end": 33.12
+    },
+    {
+      "text": "NoSQL.",
+      "start": 33.12,
+      "end": 34.04
+    },
+    {
+      "text": "Tables",
+      "start": 34.11,
+      "end": 34.94
+    },
+    {
+      "text": "and",
+      "start": 34.94,
+      "end": 35.36
+    },
+    {
+      "text": "joins,",
+      "start": 35.36,
+      "end": 35.84
+    },
+    {
+      "text": "or",
+      "start": 36.1,
+      "end": 36.2
+    },
+    {
+      "text": "flexible",
+      "start": 36.2,
+      "end": 36.69
+    },
+    {
+      "text": "documents",
+      "start": 36.69,
+      "end": 37.22
+    },
+    {
+      "text": "and",
+      "start": 37.47,
+      "end": 37.52
+    },
+    {
+      "text": "scale.",
+      "start": 37.52,
+      "end": 38.16
+    },
+    {
+      "text": "Say",
+      "start": 38.2,
+      "end": 38.42
+    },
+    {
+      "text": "why,",
+      "start": 38.42,
+      "end": 38.82
+    },
+    {
+      "text": "not",
+      "start": 38.86,
+      "end": 39.11
+    },
+    {
+      "text": "just",
+      "start": 39.11,
+      "end": 39.45
+    },
+    {
+      "text": "which.",
+      "start": 39.45,
+      "end": 40.04
+    },
+    {
+      "text": "Save",
+      "start": 40.21,
+      "end": 40.36
+    },
+    {
+      "text": "this",
+      "start": 40.36,
+      "end": 40.46
+    },
+    {
+      "text": "for",
+      "start": 40.69,
+      "end": 40.71
+    },
+    {
+      "text": "your",
+      "start": 40.71,
+      "end": 40.91
+    },
+    {
+      "text": "interview,",
+      "start": 40.91,
+      "end": 41.4
+    },
+    {
+      "text": "and",
+      "start": 41.4,
+      "end": 41.59
+    },
+    {
+      "text": "follow",
+      "start": 41.59,
+      "end": 41.98
+    },
+    {
+      "text": "for",
+      "start": 41.98,
+      "end": 42.05
+    },
+    {
+      "text": "part",
+      "start": 42.3,
+      "end": 42.43
+    },
+    {
+      "text": "six.",
+      "start": 42.43,
+      "end": 42.84
+    }
+  ]
+}

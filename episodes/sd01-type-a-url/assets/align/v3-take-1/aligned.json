@@ -1,0 +1,539 @@
+{
+  "words": [
+    {
+      "text": "You",
+      "start": 0.1,
+      "end": 0.22
+    },
+    {
+      "text": "type",
+      "start": 0.23,
+      "end": 0.44
+    },
+    {
+      "text": "google.com,",
+      "start": 0.55,
+      "end": 1.47
+    },
+    {
+      "text": "and",
+      "start": 1.47,
+      "end": 1.7
+    },
+    {
+      "text": "hit",
+      "start": 1.7,
+      "end": 1.93
+    },
+    {
+      "text": "enter.",
+      "start": 1.93,
+      "end": 2.6
+    },
+    {
+      "text": "Half",
+      "start": 2.7,
+      "end": 2.87
+    },
+    {
+      "text": "a",
+      "start": 2.87,
+      "end": 2.94
+    },
+    {
+      "text": "second",
+      "start": 2.94,
+      "end": 3.34
+    },
+    {
+      "text": "later,",
+      "start": 3.34,
+      "end": 3.81
+    },
+    {
+      "text": "the",
+      "start": 3.81,
+      "end": 4.01
+    },
+    {
+      "text": "page",
+      "start": 4.01,
+      "end": 4.28
+    },
+    {
+      "text": "is",
+      "start": 4.28,
+      "end": 4.37
+    },
+    {
+      "text": "there.",
+      "start": 4.5,
+      "end": 4.8
+    },
+    {
+      "text": "But",
+      "start": 4.9,
+      "end": 5.0
+    },
+    {
+      "text": "seven",
+      "start": 5.03,
+      "end": 5.24
+    },
+    {
+      "text": "things",
+      "start": 5.35,
+      "end": 5.72
+    },
+    {
+      "text": "just",
+      "start": 5.72,
+      "end": 6.0
+    },
+    {
+      "text": "happened.",
+      "start": 6.0,
+      "end": 6.76
+    },
+    {
+      "text": "First,",
+      "start": 6.86,
+      "end": 7.11
+    },
+    {
+      "text": "your",
+      "start": 7.11,
+      "end": 7.2
+    },
+    {
+      "text": "browser",
+      "start": 7.31,
+      "end": 7.66
+    },
+    {
+      "text": "checks",
+      "start": 7.67,
+      "end": 8.0
+    },
+    {
+      "text": "if",
+      "start": 8.0,
+      "end": 8.01
+    },
+    {
+      "text": "it",
+      "start": 8.11,
+      "end": 8.18
+    },
+    {
+      "text": "already",
+      "start": 8.18,
+      "end": 8.47
+    },
+    {
+      "text": "knows",
+      "start": 8.52,
+      "end": 8.76
+    },
+    {
+      "text": "the",
+      "start": 8.76,
+      "end": 8.89
+    },
+    {
+      "text": "address.",
+      "start": 8.89,
+      "end": 9.44
+    },
+    {
+      "text": "If",
+      "start": 9.54,
+      "end": 9.69
+    },
+    {
+      "text": "not,",
+      "start": 9.69,
+      "end": 10.32
+    },
+    {
+      "text": "it",
+      "start": 10.32,
+      "end": 10.57
+    },
+    {
+      "text": "asks",
+      "start": 10.57,
+      "end": 11.07
+    },
+    {
+      "text": "DNS,",
+      "start": 11.07,
+      "end": 11.62
+    },
+    {
+      "text": "the",
+      "start": 11.7,
+      "end": 11.76
+    },
+    {
+      "text": "internet's",
+      "start": 12.07,
+      "end": 12.32
+    },
+    {
+      "text": "phone",
+      "start": 12.42,
+      "end": 12.76
+    },
+    {
+      "text": "book,",
+      "start": 12.76,
+      "end": 13.28
+    },
+    {
+      "text": "for",
+      "start": 13.38,
+      "end": 13.55
+    },
+    {
+      "text": "the",
+      "start": 13.6,
+      "end": 13.88
+    },
+    {
+      "text": "IP",
+      "start": 13.88,
+      "end": 14.06
+    },
+    {
+      "text": "address.",
+      "start": 14.08,
+      "end": 15.05
+    },
+    {
+      "text": "Then",
+      "start": 15.18,
+      "end": 15.35
+    },
+    {
+      "text": "it",
+      "start": 15.37,
+      "end": 15.51
+    },
+    {
+      "text": "knocks",
+      "start": 15.51,
+      "end": 15.94
+    },
+    {
+      "text": "on",
+      "start": 15.94,
+      "end": 16.08
+    },
+    {
+      "text": "the",
+      "start": 16.08,
+      "end": 16.29
+    },
+    {
+      "text": "server's",
+      "start": 16.29,
+      "end": 16.85
+    },
+    {
+      "text": "door.",
+      "start": 16.98,
+      "end": 17.3
+    },
+    {
+      "text": "That's",
+      "start": 17.5,
+      "end": 17.84
+    },
+    {
+      "text": "the",
+      "start": 17.97,
+      "end": 18.18
+    },
+    {
+      "text": "TCP",
+      "start": 18.18,
+      "end": 18.43
+    },
+    {
+      "text": "handshake.",
+      "start": 18.43,
+      "end": 19.52
+    },
+    {
+      "text": "Next,",
+      "start": 19.62,
+      "end": 19.96
+    },
+    {
+      "text": "TLS",
+      "start": 20.09,
+      "end": 20.2
+    },
+    {
+      "text": "locks",
+      "start": 20.21,
+      "end": 20.6
+    },
+    {
+      "text": "the",
+      "start": 20.6,
+      "end": 20.77
+    },
+    {
+      "text": "connection,",
+      "start": 20.87,
+      "end": 21.64
+    },
+    {
+      "text": "so",
+      "start": 21.64,
+      "end": 21.74
+    },
+    {
+      "text": "nobody",
+      "start": 22.15,
+      "end": 22.37
+    },
+    {
+      "text": "can",
+      "start": 22.37,
+      "end": 22.64
+    },
+    {
+      "text": "snoop.",
+      "start": 22.64,
+      "end": 23.4
+    },
+    {
+      "text": "Now,",
+      "start": 23.5,
+      "end": 23.64
+    },
+    {
+      "text": "your",
+      "start": 23.64,
+      "end": 23.95
+    },
+    {
+      "text": "browser",
+      "start": 23.97,
+      "end": 24.52
+    },
+    {
+      "text": "asks",
+      "start": 24.52,
+      "end": 24.84
+    },
+    {
+      "text": "for",
+      "start": 24.84,
+      "end": 25.08
+    },
+    {
+      "text": "the",
+      "start": 25.08,
+      "end": 25.32
+    },
+    {
+      "text": "page.",
+      "start": 25.32,
+      "end": 25.7
+    },
+    {
+      "text": "A",
+      "start": 25.7,
+      "end": 26.02
+    },
+    {
+      "text": "server",
+      "start": 26.02,
+      "end": 26.36
+    },
+    {
+      "text": "builds",
+      "start": 26.47,
+      "end": 26.92
+    },
+    {
+      "text": "it,",
+      "start": 26.92,
+      "end": 27.1
+    },
+    {
+      "text": "and",
+      "start": 27.1,
+      "end": 27.34
+    },
+    {
+      "text": "sends",
+      "start": 27.34,
+      "end": 27.69
+    },
+    {
+      "text": "it",
+      "start": 27.82,
+      "end": 27.89
+    },
+    {
+      "text": "back.",
+      "start": 27.89,
+      "end": 28.22
+    },
+    {
+      "text": "Finally,",
+      "start": 28.58,
+      "end": 29.07
+    },
+    {
+      "text": "your",
+      "start": 29.07,
+      "end": 29.33
+    },
+    {
+      "text": "browser",
+      "start": 29.33,
+      "end": 29.72
+    },
+    {
+      "text": "paints",
+      "start": 29.83,
+      "end": 30.19
+    },
+    {
+      "text": "it",
+      "start": 30.19,
+      "end": 30.25
+    },
+    {
+      "text": "on",
+      "start": 30.38,
+      "end": 30.45
+    },
+    {
+      "text": "your",
+      "start": 30.45,
+      "end": 30.66
+    },
+    {
+      "text": "screen.",
+      "start": 31.11,
+      "end": 31.36
+    },
+    {
+      "text": "URL,",
+      "start": 31.46,
+      "end": 32.55
+    },
+    {
+      "text": "DNS,",
+      "start": 32.55,
+      "end": 33.58
+    },
+    {
+      "text": "TCP,",
+      "start": 33.99,
+      "end": 34.85
+    },
+    {
+      "text": "TLS,",
+      "start": 34.95,
+      "end": 35.57
+    },
+    {
+      "text": "HTTP,",
+      "start": 35.58,
+      "end": 36.31
+    },
+    {
+      "text": "server,",
+      "start": 36.31,
+      "end": 36.955
+    },
+    {
+      "text": "render.",
+      "start": 36.955,
+      "end": 37.6
+    },
+    {
+      "text": "All",
+      "start": 37.6,
+      "end": 38.245
+    },
+    {
+      "text": "in",
+      "start": 38.245,
+      "end": 38.89
+    },
+    {
+      "text": "under",
+      "start": 38.89,
+      "end": 39.535
+    },
+    {
+      "text": "a",
+      "start": 39.535,
+      "end": 40.18
+    },
+    {
+      "text": "second.",
+      "start": 40.18,
+      "end": 41.79
+    },
+    {
+      "text": "Save",
+      "start": 41.94,
+      "end": 42.11
+    },
+    {
+      "text": "this",
+      "start": 42.16,
+      "end": 42.44
+    },
+    {
+      "text": "for",
+      "start": 42.44,
+      "end": 42.66
+    },
+    {
+      "text": "your",
+      "start": 42.66,
+      "end": 42.96
+    },
+    {
+      "text": "interview,",
+      "start": 42.96,
+      "end": 43.61
+    },
+    {
+      "text": "and",
+      "start": 43.74,
+      "end": 43.81
+    },
+    {
+      "text": "follow",
+      "start": 43.81,
+      "end": 44.04
+    },
+    {
+      "text": "for",
+      "start": 44.1,
+      "end": 44.16
+    },
+    {
+      "text": "part",
+      "start": 44.47,
+      "end": 44.48
+    },
+    {
+      "text": "two.",
+      "start": 44.48,
+      "end": 44.72
+    }
+  ]
+}

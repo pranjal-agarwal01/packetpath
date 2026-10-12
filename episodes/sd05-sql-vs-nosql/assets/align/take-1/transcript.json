@@ -1,0 +1,680 @@
+[
+  {
+    "text": "Stop",
+    "start": 0.04,
+    "end": 0.56,
+    "id": "w0"
+  },
+  {
+    "text": "picking",
+    "start": 0.57,
+    "end": 1.49,
+    "id": "w1"
+  },
+  {
+    "text": "SQL",
+    "start": 1.63,
+    "end": 1.88,
+    "id": "w2"
+  },
+  {
+    "text": "or",
+    "start": 2.14,
+    "end": 2.25,
+    "id": "w3"
+  },
+  {
+    "text": "a",
+    "start": 2.25,
+    "end": 2.39,
+    "id": "w4"
+  },
+  {
+    "text": "no",
+    "start": 2.39,
+    "end": 2.67,
+    "id": "w5"
+  },
+  {
+    "text": "SQL",
+    "start": 2.67,
+    "end": 3.09,
+    "id": "w6"
+  },
+  {
+    "text": "by",
+    "start": 3.09,
+    "end": 3.26,
+    "id": "w7"
+  },
+  {
+    "text": "habit.",
+    "start": 3.51,
+    "end": 4.21,
+    "id": "w8"
+  },
+  {
+    "text": "Here's",
+    "start": 4.58,
+    "end": 4.83,
+    "id": "w9"
+  },
+  {
+    "text": "the",
+    "start": 5.07,
+    "end": 5.17,
+    "id": "w10"
+  },
+  {
+    "text": "actual",
+    "start": 5.17,
+    "end": 5.56,
+    "id": "w11"
+  },
+  {
+    "text": "rule.",
+    "start": 5.72,
+    "end": 6.03,
+    "id": "w12"
+  },
+  {
+    "text": "SQL",
+    "start": 6.16,
+    "end": 6.41,
+    "id": "w13"
+  },
+  {
+    "text": "stores",
+    "start": 6.41,
+    "end": 6.92,
+    "id": "w14"
+  },
+  {
+    "text": "data",
+    "start": 7,
+    "end": 7.37,
+    "id": "w15"
+  },
+  {
+    "text": "in",
+    "start": 7.37,
+    "end": 7.56,
+    "id": "w16"
+  },
+  {
+    "text": "tables,",
+    "start": 7.56,
+    "end": 8.33,
+    "id": "w17"
+  },
+  {
+    "text": "rows,",
+    "start": 8.33,
+    "end": 8.88,
+    "id": "w18"
+  },
+  {
+    "text": "and",
+    "start": 8.88,
+    "end": 9.09,
+    "id": "w19"
+  },
+  {
+    "text": "columns",
+    "start": 9.09,
+    "end": 9.38,
+    "id": "w20"
+  },
+  {
+    "text": "with",
+    "start": 9.64,
+    "end": 9.89,
+    "id": "w21"
+  },
+  {
+    "text": "a",
+    "start": 9.89,
+    "end": 10.13,
+    "id": "w22"
+  },
+  {
+    "text": "fixed",
+    "start": 10.13,
+    "end": 10.39,
+    "id": "w23"
+  },
+  {
+    "text": "shape.",
+    "start": 10.39,
+    "end": 11.04,
+    "id": "w24"
+  },
+  {
+    "text": "Tables",
+    "start": 11.08,
+    "end": 11.34,
+    "id": "w25"
+  },
+  {
+    "text": "link",
+    "start": 11.57,
+    "end": 11.66,
+    "id": "w26"
+  },
+  {
+    "text": "to",
+    "start": 11.66,
+    "end": 11.78,
+    "id": "w27"
+  },
+  {
+    "text": "each",
+    "start": 11.78,
+    "end": 12.03,
+    "id": "w28"
+  },
+  {
+    "text": "other,",
+    "start": 12.03,
+    "end": 12.36,
+    "id": "w29"
+  },
+  {
+    "text": "so",
+    "start": 12.41,
+    "end": 12.52,
+    "id": "w30"
+  },
+  {
+    "text": "one",
+    "start": 12.52,
+    "end": 12.66,
+    "id": "w31"
+  },
+  {
+    "text": "query",
+    "start": 12.89,
+    "end": 13.18,
+    "id": "w32"
+  },
+  {
+    "text": "can",
+    "start": 13.24,
+    "end": 13.38,
+    "id": "w33"
+  },
+  {
+    "text": "join",
+    "start": 13.54,
+    "end": 13.76,
+    "id": "w34"
+  },
+  {
+    "text": "users",
+    "start": 13.76,
+    "end": 14.17,
+    "id": "w35"
+  },
+  {
+    "text": "to",
+    "start": 14.17,
+    "end": 14.24,
+    "id": "w36"
+  },
+  {
+    "text": "their",
+    "start": 14.5,
+    "end": 14.74,
+    "id": "w37"
+  },
+  {
+    "text": "orders.",
+    "start": 14.74,
+    "end": 15.54,
+    "id": "w38"
+  },
+  {
+    "text": "No",
+    "start": 15.59,
+    "end": 15.75,
+    "id": "w39"
+  },
+  {
+    "text": "SQL",
+    "start": 15.75,
+    "end": 15.83,
+    "id": "w40"
+  },
+  {
+    "text": "is",
+    "start": 16.07,
+    "end": 16.27,
+    "id": "w41"
+  },
+  {
+    "text": "looser.",
+    "start": 16.27,
+    "end": 17.24,
+    "id": "w42"
+  },
+  {
+    "text": "A",
+    "start": 17.27,
+    "end": 17.3,
+    "id": "w43"
+  },
+  {
+    "text": "document",
+    "start": 17.3,
+    "end": 17.8,
+    "id": "w44"
+  },
+  {
+    "text": "can",
+    "start": 17.8,
+    "end": 17.98,
+    "id": "w45"
+  },
+  {
+    "text": "hold",
+    "start": 17.98,
+    "end": 18.23,
+    "id": "w46"
+  },
+  {
+    "text": "whatever",
+    "start": 18.23,
+    "end": 18.73,
+    "id": "w47"
+  },
+  {
+    "text": "fields",
+    "start": 18.73,
+    "end": 19.1,
+    "id": "w48"
+  },
+  {
+    "text": "it",
+    "start": 19.1,
+    "end": 19.14,
+    "id": "w49"
+  },
+  {
+    "text": "needs",
+    "start": 19.38,
+    "end": 19.56,
+    "id": "w50"
+  },
+  {
+    "text": "and",
+    "start": 19.61,
+    "end": 19.73,
+    "id": "w51"
+  },
+  {
+    "text": "the",
+    "start": 19.73,
+    "end": 19.85,
+    "id": "w52"
+  },
+  {
+    "text": "shape",
+    "start": 20.09,
+    "end": 20.19,
+    "id": "w53"
+  },
+  {
+    "text": "can",
+    "start": 20.19,
+    "end": 20.36,
+    "id": "w54"
+  },
+  {
+    "text": "change.",
+    "start": 20.36,
+    "end": 20.92,
+    "id": "w55"
+  },
+  {
+    "text": "And",
+    "start": 20.92,
+    "end": 21.46,
+    "id": "w56"
+  },
+  {
+    "text": "many",
+    "start": 21.46,
+    "end": 22,
+    "id": "w57"
+  },
+  {
+    "text": "no",
+    "start": 22,
+    "end": 22.05,
+    "id": "w58"
+  },
+  {
+    "text": "SQL",
+    "start": 22.11,
+    "end": 22.26,
+    "id": "w59"
+  },
+  {
+    "text": "databases",
+    "start": 22.49,
+    "end": 23.6,
+    "id": "w60"
+  },
+  {
+    "text": "are",
+    "start": 23.6,
+    "end": 23.73,
+    "id": "w61"
+  },
+  {
+    "text": "built",
+    "start": 23.73,
+    "end": 23.84,
+    "id": "w62"
+  },
+  {
+    "text": "to",
+    "start": 24,
+    "end": 24.04,
+    "id": "w63"
+  },
+  {
+    "text": "spread",
+    "start": 24.11,
+    "end": 24.52,
+    "id": "w64"
+  },
+  {
+    "text": "across",
+    "start": 24.52,
+    "end": 24.94,
+    "id": "w65"
+  },
+  {
+    "text": "lots",
+    "start": 24.94,
+    "end": 25.22,
+    "id": "w66"
+  },
+  {
+    "text": "of",
+    "start": 25.22,
+    "end": 25.36,
+    "id": "w67"
+  },
+  {
+    "text": "machines.",
+    "start": 25.36,
+    "end": 26.16,
+    "id": "w68"
+  },
+  {
+    "text": "So",
+    "start": 26.21,
+    "end": 26.36,
+    "id": "w69"
+  },
+  {
+    "text": "money",
+    "start": 26.36,
+    "end": 26.87,
+    "id": "w70"
+  },
+  {
+    "text": "and",
+    "start": 26.87,
+    "end": 27.17,
+    "id": "w71"
+  },
+  {
+    "text": "orders,",
+    "start": 27.17,
+    "end": 27.93,
+    "id": "w72"
+  },
+  {
+    "text": "where",
+    "start": 27.93,
+    "end": 28.04,
+    "id": "w73"
+  },
+  {
+    "text": "every",
+    "start": 28.3,
+    "end": 28.61,
+    "id": "w74"
+  },
+  {
+    "text": "row",
+    "start": 28.61,
+    "end": 28.82,
+    "id": "w75"
+  },
+  {
+    "text": "must",
+    "start": 28.82,
+    "end": 29.1,
+    "id": "w76"
+  },
+  {
+    "text": "add",
+    "start": 29.1,
+    "end": 29.31,
+    "id": "w77"
+  },
+  {
+    "text": "up,",
+    "start": 29.31,
+    "end": 29.48,
+    "id": "w78"
+  },
+  {
+    "text": "SQL,",
+    "start": 29.52,
+    "end": 30.72,
+    "id": "w79"
+  },
+  {
+    "text": "huge",
+    "start": 30.72,
+    "end": 30.97,
+    "id": "w80"
+  },
+  {
+    "text": "scale",
+    "start": 31.11,
+    "end": 31.33,
+    "id": "w81"
+  },
+  {
+    "text": "with",
+    "start": 31.33,
+    "end": 31.38,
+    "id": "w82"
+  },
+  {
+    "text": "a",
+    "start": 31.6,
+    "end": 31.66,
+    "id": "w83"
+  },
+  {
+    "text": "shape",
+    "start": 31.66,
+    "end": 32.04,
+    "id": "w84"
+  },
+  {
+    "text": "that",
+    "start": 32.04,
+    "end": 32.25,
+    "id": "w85"
+  },
+  {
+    "text": "keeps",
+    "start": 32.25,
+    "end": 32.52,
+    "id": "w86"
+  },
+  {
+    "text": "changing.",
+    "start": 32.52,
+    "end": 33.12,
+    "id": "w87"
+  },
+  {
+    "text": "No",
+    "start": 33.12,
+    "end": 33.96,
+    "id": "w88"
+  },
+  {
+    "text": "SQL,",
+    "start": 33.96,
+    "end": 34.04,
+    "id": "w89"
+  },
+  {
+    "text": "tables",
+    "start": 34.11,
+    "end": 34.94,
+    "id": "w90"
+  },
+  {
+    "text": "and",
+    "start": 34.94,
+    "end": 35.36,
+    "id": "w91"
+  },
+  {
+    "text": "joins",
+    "start": 35.36,
+    "end": 35.84,
+    "id": "w92"
+  },
+  {
+    "text": "or",
+    "start": 36.1,
+    "end": 36.2,
+    "id": "w93"
+  },
+  {
+    "text": "flexible",
+    "start": 36.2,
+    "end": 36.69,
+    "id": "w94"
+  },
+  {
+    "text": "documents",
+    "start": 36.69,
+    "end": 37.22,
+    "id": "w95"
+  },
+  {
+    "text": "and",
+    "start": 37.47,
+    "end": 37.52,
+    "id": "w96"
+  },
+  {
+    "text": "scale.",
+    "start": 37.52,
+    "end": 38.16,
+    "id": "w97"
+  },
+  {
+    "text": "Say",
+    "start": 38.2,
+    "end": 38.42,
+    "id": "w98"
+  },
+  {
+    "text": "why,",
+    "start": 38.42,
+    "end": 38.82,
+    "id": "w99"
+  },
+  {
+    "text": "not",
+    "start": 38.86,
+    "end": 39.11,
+    "id": "w100"
+  },
+  {
+    "text": "just",
+    "start": 39.11,
+    "end": 39.45,
+    "id": "w101"
+  },
+  {
+    "text": "which.",
+    "start": 39.45,
+    "end": 40.04,
+    "id": "w102"
+  },
+  {
+    "text": "Save",
+    "start": 40.21,
+    "end": 40.36,
+    "id": "w103"
+  },
+  {
+    "text": "this",
+    "start": 40.36,
+    "end": 40.46,
+    "id": "w104"
+  },
+  {
+    "text": "for",
+    "start": 40.69,
+    "end": 40.71,
+    "id": "w105"
+  },
+  {
+    "text": "your",
+    "start": 40.71,
+    "end": 40.91,
+    "id": "w106"
+  },
+  {
+    "text": "interview",
+    "start": 40.91,
+    "end": 41.4,
+    "id": "w107"
+  },
+  {
+    "text": "and",
+    "start": 41.4,
+    "end": 41.59,
+    "id": "w108"
+  },
+  {
+    "text": "follow",
+    "start": 41.59,
+    "end": 41.98,
+    "id": "w109"
+  },
+  {
+    "text": "for",
+    "start": 41.98,
+    "end": 42.05,
+    "id": "w110"
+  },
+  {
+    "text": "part",
+    "start": 42.3,
+    "end": 42.43,
+    "id": "w111"
+  },
+  {
+    "text": "six.",
+    "start": 42.43,
+    "end": 42.84,
+    "id": "w112"
+  }
+]

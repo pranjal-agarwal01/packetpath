@@ -1,0 +1,16 @@
+Postgres or MongoDB? Stop picking by habit. In a system design interview, you'll need a reason.
+
+SQL: tables with rows and columns, a fixed schema, and joins that link users to their orders in one query.
+
+NoSQL (think document stores like MongoDB): each record holds the fields it needs, the shape can change, and many NoSQL databases spread data across lots of machines.
+
+Here's the rule of thumb I'd use:
+1. Money, payments, orders, anything where every row must add up: SQL
+2. Huge scale with a shape that keeps changing: NoSQL
+3. Then say why. "I need strong transactions" beats "I like Postgres"
+
+Don't treat it as a war. Plenty of real systems use both, say Postgres for payments and Redis for sessions.
+
+Save it for your next interview. Part six drops tomorrow.
+
+#systemdesign #softwareengineering #codinginterview #databases #computerscience
