@@ -135,6 +135,12 @@ stop and tell the user; don't work around it.
   was reliable; date and time still go through the picker and the time field. If Schedule is clicked before
   processing starts, the dialog says "Video published", but the video is scheduled: hover its Visibility cell in
   Content → Shorts to confirm the date and time.
+- **Business Suite** (2026-10-22): Chrome's auto-translate flips the composer between Hindi and English mid-run,
+  so match buttons in both ("आगे बढ़ें" / "Move forward", "शेड्यूल करें" / "Schedule"). The Planner can hang on a
+  spinner; Content → Scheduled (`/latest/posts/scheduled_posts`) lists each reel with its date and time and is the
+  better check. Typing a caption often "times out" yet finishes: read the caption box's length before retyping, or
+  it doubles. The hour, minute and AM/PM spinbuttons take typed "09"/"07", "00", "A"/"P". Wait for "No copyright
+  issues found" before Schedule; on some uploads that check is still running at the Share step.
 - **Busy machine** (2026-10-22): while four renders ran, Chrome couldn't take screenshots or clicks. Post after
   rendering, not during it.
 - **Strip labels**: keep each stage name to about 6 letters; the cubes sit about 136 px apart and longer neighbours

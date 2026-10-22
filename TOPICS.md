@@ -50,30 +50,30 @@ systems, so each concept builds on the ones before.
 | 004 | Thu 15 Oct 2026 | Concept | How a CDN gets a video to you |  |
 | 005 | Fri 16 Oct 2026 | This vs that | SQL vs NoSQL |  |
 | 006 | Sat 17 Oct 2026 | Concept | Rate limiting: the token bucket |  |
-| 007 | Fri 23 Oct 2026, 9 AM | This vs that | Sharding vs replication | Made 2026-10-22 (posts/sd07); YouTube scheduled, Instagram to do |
-| 008 | Fri 23 Oct 2026, 7 PM | Concept | Message queues: why apps don't wait | Made 2026-10-22 (posts/sd08); YouTube scheduled, Instagram to do |
-| 009 | Sat 24 Oct 2026, 9 AM | Concept | Consistent hashing | Made 2026-10-22 (posts/sd09); YouTube scheduled, Instagram to do |
-| 010 | Sat 24 Oct 2026, 7 PM | Real app | How WhatsApp delivers a message | WhatsApp's public engineering talks; keep it high level; Made 2026-10-22 (posts/sd10); YouTube scheduled, Instagram to do |
-| 011 | Sun 25 Oct 2026, 9 AM | Design | Design a URL shortener | Made 2026-10-22 (posts/sd11); YouTube scheduled, Instagram to do |
-| 012 | Sun 25 Oct 2026, 7 PM | Real app | How a UPI payment moves money | NPCI's public UPI documentation; Made 2026-10-22 (posts/sd12); YouTube scheduled, Instagram to do |
+| 007 | Fri 23 Oct 2026, 9 AM | This vs that | Sharding vs replication | Made 2026-10-22 (posts/sd07); scheduled on Instagram and YouTube |
+| 008 | Fri 23 Oct 2026, 7 PM | Concept | Message queues: why apps don't wait | Made 2026-10-22 (posts/sd08); scheduled on Instagram and YouTube |
+| 009 | Sat 24 Oct 2026, 9 AM | Concept | Consistent hashing | Made 2026-10-22 (posts/sd09); scheduled on Instagram and YouTube |
+| 010 | Sat 24 Oct 2026, 7 PM | Real app | How WhatsApp delivers a message | WhatsApp's public engineering talks; keep it high level; Made 2026-10-22 (posts/sd10); scheduled on Instagram and YouTube |
+| 011 | Sun 25 Oct 2026, 9 AM | Design | Design a URL shortener | Made 2026-10-22 (posts/sd11); scheduled on Instagram and YouTube |
+| 012 | Sun 25 Oct 2026, 7 PM | Real app | How a UPI payment moves money | NPCI's public UPI documentation; Made 2026-10-22 (posts/sd12); scheduled on Instagram and YouTube |
 
 ## The first weekend: episodes 13-14
 
 | # | Target date | Type | Topic | Check facts against |
 |---|---|---|---|---|
-| 013 | Mon 26 Oct 2026, 9 AM | Quiz / recap | Quiz: put the 7 steps of loading a page in order | Made 2026-10-22 (posts/sd13); YouTube scheduled, Instagram to do; made as 5 steps (DNS, TCP, TLS, HTTP, render) |
-| 014 | Mon 26 Oct 2026, 7 PM | Interview skills | How to structure a 45-minute system design interview | Made 2026-10-22 (posts/sd14); YouTube scheduled, Instagram to do |
+| 013 | Mon 26 Oct 2026, 9 AM | Quiz / recap | Quiz: put the 7 steps of loading a page in order | Made 2026-10-22 (posts/sd13); scheduled on Instagram and YouTube; made as 5 steps (DNS, TCP, TLS, HTTP, render) |
+| 014 | Mon 26 Oct 2026, 7 PM | Interview skills | How to structure a 45-minute system design interview | Made 2026-10-22 (posts/sd14); scheduled on Instagram and YouTube |
 
 ## Weeks 1-6: episodes 15-56
 
 | # | Target date | Type | Topic | Check facts against |
 |---|---|---|---|---|
-| 015 | Tue 27 Oct 2026, 9 AM | Concept | How DNS finds an address: resolver, root, TLD, authoritative | Made 2026-10-22 (posts/sd15); YouTube scheduled, Instagram to do |
-| 016 | Tue 27 Oct 2026, 7 PM | This vs that | TCP vs UDP | Made 2026-10-22 (posts/sd16); YouTube scheduled, Instagram to do |
-| 017 | Wed 28 Oct 2026, 9 AM | Design | Design a rate limiter, part 1: where it sits and what it counts | Made 2026-10-22 (posts/sd17); YouTube and Instagram to do |
-| 018 | Wed 28 Oct 2026, 7 PM | Real app | How Netflix gets a show to your TV | Netflix Open Connect (openconnect.netflix.com); Made 2026-10-22 (posts/sd18); YouTube and Instagram to do |
-| 019 | Thu 29 Oct 2026, 9 AM | When it fails | Pattern: Cascading failure: one slow service takes down the rest | Made 2026-10-22 (posts/sd19); YouTube and Instagram to do |
-| 020 | Thu 29 Oct 2026, 7 PM | Quiz / recap | Quiz: browser cache, CDN or server, who answers first? | Made 2026-10-22 (posts/sd20); YouTube and Instagram to do |
+| 015 | Tue 27 Oct 2026, 9 AM | Concept | How DNS finds an address: resolver, root, TLD, authoritative | Made 2026-10-22 (posts/sd15); scheduled on Instagram and YouTube |
+| 016 | Tue 27 Oct 2026, 7 PM | This vs that | TCP vs UDP | Made 2026-10-22 (posts/sd16); scheduled on Instagram and YouTube |
+| 017 | Wed 28 Oct 2026, 9 AM | Design | Design a rate limiter, part 1: where it sits and what it counts | Made 2026-10-22 (posts/sd17); Instagram scheduled, YouTube to do |
+| 018 | Wed 28 Oct 2026, 7 PM | Real app | How Netflix gets a show to your TV | Netflix Open Connect (openconnect.netflix.com); Made 2026-10-22 (posts/sd18); Instagram scheduled, YouTube to do |
+| 019 | Thu 29 Oct 2026, 9 AM | When it fails | Pattern: Cascading failure: one slow service takes down the rest | Made 2026-10-22 (posts/sd19); Instagram scheduled, YouTube to do |
+| 020 | Thu 29 Oct 2026, 7 PM | Quiz / recap | Quiz: browser cache, CDN or server, who answers first? | Made 2026-10-22 (posts/sd20); Instagram scheduled, YouTube to do |
 | 021 | Fri 30 Oct 2026, 9 AM | Interview skills | The clarifying questions to ask in the first 5 minutes |  |
 | 022 | Fri 30 Oct 2026, 7 PM | Concept | IP addresses and ports: how data finds the right app |  |
 | 023 | Sat 31 Oct 2026, 9 AM | This vs that | HTTP/1.1 vs HTTP/2 vs HTTP/3 |  |
