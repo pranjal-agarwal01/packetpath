@@ -14,10 +14,11 @@ and YouTube Studio in the browser (2026-10-12).
 
 ## What the user's words mean
 
-- **"packetpath"**: make AND schedule the next 7 episodes, one per day at 7:00 PM IST, starting the day after
-  the last scheduled day, not today. The last scheduled day is at the top of `SCHEDULE.md`; confirm it
-  in the Business Suite Planner or YouTube Studio → Content → Shorts. Take topics from `TOPICS.md` in order.
-  Don't ask anything along the way. Report once at the end with a table of dates and links.
+- **"packetpath"**: make AND schedule the next 7 days of episodes, two a day at **9:00 AM and 7:00 PM IST**
+  (user, 2026-10-22; before that it was one a day at 7 PM), so 14 episodes per batch. Start the day after the
+  last scheduled day, not today (if that day has already passed, start tomorrow). The last scheduled day is at the
+  top of `SCHEDULE.md`; confirm it in the Business Suite Planner or YouTube Studio → Content → Shorts. Take topics
+  from `TOPICS.md` in order. Don't ask anything along the way. Report once at the end with a table of dates and links.
 - **"GO"**: the same full flow for the next single episode (or the ones the user names).
 - No script or video approval is needed. Keep every quality gate below. Stop only for a real blocker
   (out of credits, a browser not connected, a click the safety check refuses, a fact you can't verify) and say
@@ -61,7 +62,8 @@ pinned to 0.8.112).
    `first-frame.png`, `caption.txt` and `youtube-title.txt`.
 7. **Caption**: `python tools/ig/caption.py` must say READY, and `python tools/ig/detect.py` must say PASS.
    - At most 5 hashtags.
-   - End with "Save it for your next interview. Part N drops tomorrow."
+   - End with "Save it for your next interview. Part N drops tonight." on a 9 AM post, and
+     "... Part N drops tomorrow." on a 7 PM post.
    - YouTube title: "<topic> | System Design NN".
 8. **Schedule** both platforms (below), then write `posts/sdNN/POSTED.md` with the dates and links, add the row to
    `SCHEDULE.md` and move its "Last scheduled day" line. Once a post is live, change its status to Live and add
@@ -90,8 +92,8 @@ isn't connected, ask the user to open the extension in that Chrome profile and c
    javascript_tool, then click Add video, `find` "pp video file input" and use `file_upload`:
    `tools/mbs_file_input.js`.
 3. Type the caption, then Move forward twice.
-4. Scheduling options → Schedule → set the date in the picker and the minutes spinbutton to 00 (7 PM, Asia/Calcutta)
-   → Schedule.
+4. Scheduling options → Schedule → set the date in the picker, the time to the slot (9:00 AM or 7:00 PM,
+   Asia/Calcutta; minutes spinbutton 00) → Schedule.
 5. The "published" message that appears is wrong. Check the Planner instead.
 
 There's no cover option, so frame 1 is the cover.
@@ -100,8 +102,8 @@ There's no cover option, so frame 1 is the cover.
 1. Open `studio.youtube.com/channel/UC_BEMVff3QcWWTSUoh_2Anw/videos/upload?d=ud` → file input → title (ctrl+a, type)
    → description.
 2. Set: not made for kids → Show more → no paid promotion → AI use "No".
-3. Next ×3 → Visibility → expand Schedule → pick the day → time field: ctrl+a, "7:00 PM", Enter
-   (the zone is GMT+05:30) → Schedule.
+3. Next ×3 → Visibility → expand Schedule → pick the day → time field: ctrl+a, the slot ("9:00 AM" or "7:00 PM"),
+   Enter (the zone is GMT+05:30) → Schedule.
 4. Read the shorts link from the "Video scheduled" dialog.
 
 These browsers and logins may also manage other channels' pages (Jobreach, for one). Browsers and logins can be
@@ -118,12 +120,26 @@ stop and tell the user; don't work around it.
 ## Things learned (from the first PC's runs)
 
 - **Credits:** the ElevenLabs connector has no balance lookup. A Todd take on `eleven_multilingual_v2` costs about
-  600 credits per ~110-word script, so a 7-episode batch is about 4,300. If a generation fails on quota, check the
+  600 credits per ~110-word script, so a 14-episode batch (7 days at two a day) is about 8,500. If a generation fails on quota, check the
   workspace in the flow URL before assuming the credits are gone. Old flow or node IDs can fail with "no access to
   this template" after the connector reconnects; make a new node instead.
 - **Business Suite** can show its UI in Hindi, and schedules up to about 29–30 days ahead.
 - **YouTube** custom thumbnails didn't take (the channel isn't phone-verified), which is another reason frame 1 is
   the cover.
+- **YouTube daily upload limit** (2026-10-22): the unverified channel stopped at 10 uploads in a day ("Daily upload
+  limit reached ... after a one-time verification or wait 24 hours"). A 14-episode batch needs two days of uploads
+  unless the user verifies the channel; upload the earliest slots first.
+- **YouTube Studio form** (2026-10-22): typing long text could time out half-done and double the title. Setting the
+  title and description with `document.execCommand('insertText')` on the two `#textbox` fields, and clicking the
+  radios by name (`VIDEO_MADE_FOR_KIDS_NOT_MFK`, `VIDEO_PAID_PRODUCT_PLACEMENT_NO`, `VIDEO_HAS_ALTERED_CONTENT_NO`)
+  was reliable; date and time still go through the picker and the time field. If Schedule is clicked before
+  processing starts, the dialog says "Video published", but the video is scheduled: hover its Visibility cell in
+  Content → Shorts to confirm the date and time.
+- **Busy machine** (2026-10-22): while four renders ran, Chrome couldn't take screenshots or clicks. Post after
+  rendering, not during it.
+- **Strip labels**: keep each stage name to about 6 letters; the cubes sit about 136 px apart and longer neighbours
+  collide (put the full name in the step tag). Clamp early cues with `Math.max(0.05, ...)` so no tween starts before
+  a panel's time 0.
 - **Audio:** never insert pauses where the speaker didn't pause; `pace.py` only lengthens real silences. The music
   is a constant 126 BPM beat with no build-ups, kept under the voice (bed −21 LUFS, carve 0.5).
 

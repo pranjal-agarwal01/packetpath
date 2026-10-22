@@ -1,0 +1,15 @@
+Your Netflix show doesn't stream from Amazon's cloud. It's in a box near you.
+
+Netflix runs its own delivery network, Open Connect, with servers inside internet providers.
+
+In quiet, off-peak hours, those servers fill up with shows people are likely to watch.
+
+You press play. Your app first asks Netflix's control servers, which do run on Amazon's cloud.
+
+They pick the best nearby box with your show, and send back where to stream from.
+
+The video streams from that box, and quality shifts up or down with your connection.
+
+Fill off-peak, ask the cloud, stream from nearby. It was already close to you.
+
+Save this for your interview, and follow for part nineteen.

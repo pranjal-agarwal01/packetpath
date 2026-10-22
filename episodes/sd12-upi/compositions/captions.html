@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+  <head><meta charset="UTF-8"></head>
+  <body>
+    <template>
+      <style>
+        @font-face { font-family: "Geist"; src: url("fonts/Geist-400.woff2") format("woff2"); font-weight: 400; }
+@font-face { font-family: "Geist"; src: url("fonts/Geist-500.woff2") format("woff2"); font-weight: 500; }
+@font-face { font-family: "Geist"; src: url("fonts/Geist-600.woff2") format("woff2"); font-weight: 600; }
+@font-face { font-family: "Geist"; src: url("fonts/Geist-700.woff2") format("woff2"); font-weight: 700; }
+@font-face { font-family: "Geist Mono"; src: url("fonts/GeistMono-400.woff2") format("woff2"); font-weight: 400; }
+@font-face { font-family: "Geist Mono"; src: url("fonts/GeistMono-500.woff2") format("woff2"); font-weight: 500; }
+@font-face { font-family: "Geist Mono"; src: url("fonts/GeistMono-600.woff2") format("woff2"); font-weight: 600; }
+
+        #root { position: absolute; inset: 0; font-family: "Geist", sans-serif; }
+        #cap-layer { position: absolute; inset: 0; }
+        .cap-group { position: absolute; left: 60px; right: 60px; top: 244px; text-align: center;
+          font: 500 54px/1.2 "Geist", sans-serif; letter-spacing: -0.012em; color: #8c8c8a; }
+        .cap-w { display: inline-block; position: relative; margin: 0 0.12em; will-change: transform, opacity, filter; }
+        .cap-w.k { color: #f2f2f0; font-weight: 600; }
+        .cap-u { position: absolute; left: 0; right: 0; bottom: -2px; height: 4px; background: #f2f2f0; border-radius: 2px; }
+      </style>
+
+      <div id="root" data-composition-id="captions" data-width="1080" data-height="1920"><div id="cap-layer"></div></div>
+
+      <script>
+        var CAPS = {"total": 46.62, "groups": [[{"w": "Your", "s": 0.2, "e": 0.469, "k": false}, {"w": "UPI", "s": 0.469, "e": 0.894, "k": true}, {"w": "app", "s": 0.894, "e": 1.115, "k": false}, {"w": "never", "s": 1.115, "e": 1.432, "k": true}, {"w": "touches", "s": 1.744, "e": 2.178, "k": false}, {"w": "your", "s": 2.178, "e": 2.459, "k": false}, {"w": "money.", "s": 2.459, "e": 2.79, "k": true}], [{"w": "Here's", "s": 3.388, "e": 3.673, "k": false}, {"w": "who", "s": 3.673, "e": 3.871, "k": false}, {"w": "does.", "s": 3.871, "e": 4.113, "k": false}], [{"w": "You", "s": 4.763, "e": 5.009, "k": false}, {"w": "pay", "s": 5.009, "e": 5.256, "k": false}, {"w": "a", "s": 5.256, "e": 5.393, "k": false}, {"w": "UPI", "s": 5.393, "e": 5.869, "k": false}, {"w": "ID.", "s": 5.869, "e": 6.214, "k": false}], [{"w": "Your", "s": 7.007, "e": 7.266, "k": false}, {"w": "app", "s": 7.266, "e": 7.477, "k": false}, {"w": "sends", "s": 7.477, "e": 7.783, "k": false}, {"w": "the", "s": 7.783, "e": 7.995, "k": false}, {"w": "request,", "s": 7.995, "e": 8.396, "k": true}], [{"w": "through", "s": 8.605, "e": 9.095, "k": false}, {"w": "its", "s": 9.095, "e": 9.354, "k": false}, {"w": "bank,", "s": 9.71, "e": 9.993, "k": true}, {"w": "to", "s": 9.993, "e": 10.172, "k": false}, {"w": "NPCI,", "s": 10.172, "e": 10.743, "k": true}, {"w": "which", "s": 11.282, "e": 11.608, "k": false}, {"w": "runs", "s": 11.608, "e": 11.884, "k": false}, {"w": "UPI.", "s": 11.884, "e": 12.321, "k": false}], [{"w": "NPCI", "s": 13.08, "e": 13.788, "k": true}, {"w": "finds", "s": 13.788, "e": 14.203, "k": false}, {"w": "which", "s": 14.203, "e": 14.618, "k": false}, {"w": "bank", "s": 14.618, "e": 14.968, "k": true}, {"w": "account", "s": 14.968, "e": 15.511, "k": true}, {"w": "that", "s": 15.511, "e": 15.862, "k": false}, {"w": "UPI", "s": 15.862, "e": 16.416, "k": true}, {"w": "ID", "s": 16.416, "e": 16.818, "k": false}, {"w": "points", "s": 16.818, "e": 17.297, "k": false}, {"w": "to.", "s": 17.297, "e": 17.52, "k": false}], [{"w": "Your", "s": 18.17, "e": 18.38, "k": false}, {"w": "PIN", "s": 18.38, "e": 18.713, "k": true}, {"w": "goes", "s": 18.713, "e": 18.923, "k": false}, {"w": "to", "s": 18.923, "e": 19.057, "k": false}, {"w": "your", "s": 19.149, "e": 19.339, "k": false}, {"w": "own", "s": 19.339, "e": 19.495, "k": false}, {"w": "bank,", "s": 19.495, "e": 19.686, "k": true}, {"w": "encrypted.", "s": 20.031, "e": 20.597, "k": true}], [{"w": "Your", "s": 21.475, "e": 21.681, "k": false}, {"w": "bank", "s": 21.681, "e": 21.887, "k": true}, {"w": "checks", "s": 21.887, "e": 22.169, "k": false}, {"w": "it", "s": 22.169, "e": 22.3, "k": false}, {"w": "and", "s": 22.801, "e": 22.984, "k": false}, {"w": "debits", "s": 22.984, "e": 23.289, "k": true}, {"w": "you.", "s": 23.289, "e": 23.472, "k": false}], [{"w": "Then", "s": 24.122, "e": 24.248, "k": false}, {"w": "NPCI", "s": 24.44, "e": 25.009, "k": true}, {"w": "tells", "s": 25.009, "e": 25.343, "k": false}, {"w": "the", "s": 25.343, "e": 25.574, "k": false}, {"w": "receiver's", "s": 25.574, "e": 26.112, "k": false}, {"w": "bank", "s": 26.112, "e": 26.395, "k": false}, {"w": "to", "s": 26.395, "e": 26.574, "k": false}, {"w": "credit", "s": 26.574, "e": 26.959, "k": true}, {"w": "them,", "s": 27.144, "e": 27.517, "k": false}], [{"w": "and", "s": 27.718, "e": 27.879, "k": false}, {"w": "both", "s": 28.263, "e": 28.515, "k": false}, {"w": "of", "s": 28.515, "e": 28.676, "k": false}, {"w": "you", "s": 28.676, "e": 28.882, "k": false}, {"w": "get", "s": 28.882, "e": 29.088, "k": false}, {"w": "a", "s": 29.088, "e": 29.203, "k": false}, {"w": "confirmation.", "s": 29.203, "e": 29.822, "k": true}], [{"w": "Behind", "s": 30.584, "e": 30.881, "k": false}, {"w": "the", "s": 30.881, "e": 31.06, "k": false}, {"w": "scenes,", "s": 31.06, "e": 31.357, "k": false}], [{"w": "the", "s": 31.357, "e": 31.535, "k": false}, {"w": "banks", "s": 31.535, "e": 31.793, "k": true}, {"w": "settle", "s": 31.793, "e": 32.091, "k": true}, {"w": "the", "s": 32.091, "e": 32.269, "k": false}, {"w": "totals", "s": 32.269, "e": 32.566, "k": false}, {"w": "with", "s": 32.566, "e": 32.784, "k": false}, {"w": "each", "s": 32.784, "e": 33.003, "k": false}, {"w": "other", "s": 33.003, "e": 33.26, "k": false}, {"w": "later,", "s": 33.687, "e": 33.935, "k": true}, {"w": "in", "s": 33.935, "e": 34.069, "k": false}, {"w": "batches.", "s": 34.069, "e": 34.393, "k": true}], [{"w": "Request,", "s": 35.043, "e": 35.529, "k": true}, {"w": "look", "s": 35.803, "e": 36.038, "k": true}, {"w": "up,", "s": 36.038, "e": 36.187, "k": false}, {"w": "debit,", "s": 36.766, "e": 37.228, "k": true}, {"w": "credit.", "s": 37.76, "e": 38.131, "k": true}], [{"w": "The", "s": 38.841, "e": 39.054, "k": false}, {"w": "banks", "s": 39.054, "e": 39.361, "k": false}, {"w": "move", "s": 39.361, "e": 39.621, "k": false}, {"w": "the", "s": 39.621, "e": 39.834, "k": false}, {"w": "money;", "s": 40.232, "e": 40.316, "k": false}, {"w": "your", "s": 40.508, "e": 40.631, "k": false}, {"w": "app", "s": 40.711, "e": 40.891, "k": false}, {"w": "just", "s": 40.891, "e": 41.11, "k": false}, {"w": "carries", "s": 41.11, "e": 41.449, "k": true}, {"w": "the", "s": 41.449, "e": 41.629, "k": false}, {"w": "message.", "s": 41.629, "e": 41.968, "k": false}], [{"w": "Save", "s": 42.618, "e": 42.837, "k": true}, {"w": "this", "s": 42.837, "e": 43.057, "k": false}, {"w": "for", "s": 43.057, "e": 43.236, "k": false}, {"w": "your", "s": 43.236, "e": 43.455, "k": false}, {"w": "interview,", "s": 43.455, "e": 43.874, "k": false}, {"w": "and", "s": 44.074, "e": 44.252, "k": false}, {"w": "follow", "s": 44.252, "e": 44.548, "k": true}, {"w": "for", "s": 44.548, "e": 44.726, "k": false}, {"w": "part", "s": 44.726, "e": 44.943, "k": true}, {"w": "thirteen.", "s": 44.943, "e": 45.318, "k": true}]]};
+        (function () {
+          var root = document.getElementById("cap-layer");
+          var tl = gsap.timeline({ paused: true });
+          var groups = CAPS.groups, gate = 0;
+          groups.forEach(function (grp, gi) {
+            var box = document.createElement("div");
+            box.className = "cap-group";
+            box.id = "cap-" + gi;
+            root.appendChild(box);
+            grp.forEach(function (w, wi) {
+              var span = document.createElement("span");
+              span.className = "cap-w" + (w.k ? " k" : "");
+              span.textContent = w.w;
+              box.appendChild(span);
+              if (wi < grp.length - 1) box.appendChild(document.createTextNode(" "));
+              var t = Math.max(0, w.s - 0.05, gate);
+              tl.fromTo(span, { opacity: 0, y: 6 },
+                { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, t);
+              if (w.k) {
+                var u = document.createElement("span");
+                u.className = "cap-u";
+                span.appendChild(u);
+                tl.fromTo(u, { scaleX: 0, transformOrigin: "0% 50%" },
+                  { scaleX: 1, duration: 0.32, ease: "power3.out" }, t + 0.08);
+              }
+            });
+            var next = groups[gi + 1];
+            if (next) {
+              var out = Math.max(grp[grp.length - 1].e + 0.02, next[0].s - 0.26);
+              tl.fromTo(box, { opacity: 1, filter: "blur(0px)" },
+                { opacity: 0, filter: "blur(8px)", duration: 0.16, ease: "power2.in", immediateRender: false }, out);
+              gate = out + 0.17;
+            }
+          });
+          window.__timelines["captions"] = tl;
+        })();
+      </script>
+    </template>
+  </body>
+</html>

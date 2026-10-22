@@ -1,0 +1,15 @@
+You get forty-five minutes in a system design interview. Don't waste the first five.
+
+Minutes one to five: clarify. Who uses it, what must it do, and how big does it get?
+
+Then a quick estimate: requests per second and storage. Round numbers are fine.
+
+Next, ten minutes on the big picture: clients, servers, database, cache, as boxes and arrows.
+
+Now go deep on the one or two parts the interviewer cares about. That's most of your time.
+
+Keep the last five minutes for bottlenecks, trade-offs, and what you'd build next.
+
+Clarify, estimate, design, deep dive, wrap up. Forty-five minutes, no wasted ones.
+
+Save this for your interview, and follow for part fifteen.

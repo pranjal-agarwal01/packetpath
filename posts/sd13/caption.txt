@@ -1,0 +1,13 @@
+Quiz: 5 steps load a web page. Did you get the order right?
+
+1. DNS: you can't connect until you've found the server's IP address.
+2. TCP: three quick messages (SYN, SYN-ACK, ACK) open the connection.
+3. TLS: keys agreed. Everything after is encrypted.
+4. HTTP: only now does your browser ask for the page.
+5. Render: the HTML comes back and your browser turns it into the page you actually see.
+
+Sounds simple. It isn't always. If the DNS answer's cached, you skip step 1, and HTTP/3 runs on QUIC over UDP, which folds the TCP and TLS handshakes into one. Both are worth a mention in an interview.
+
+Save it for your next interview. Part fourteen drops tonight.
+
+#systemdesign #softwareengineering #codinginterview #networking #webdev

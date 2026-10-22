@@ -1,0 +1,15 @@
+{
+  "script_words": 113,
+  "transcript_words": 113,
+  "match_ratio": 0.997,
+  "corrections": [
+    {
+      "heard": "cash,",
+      "script": "cache,",
+      "at": 26.79
+    }
+  ],
+  "dropped_transcript_words": [],
+  "unheard_script_words": [],
+  "verdict": "ok"
+}

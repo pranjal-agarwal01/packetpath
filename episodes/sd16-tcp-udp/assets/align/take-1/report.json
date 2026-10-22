@@ -1,0 +1,15 @@
+{
+  "script_words": 112,
+  "transcript_words": 111,
+  "match_ratio": 1.0,
+  "corrections": [
+    {
+      "heard": "webpage,",
+      "script": "web page,",
+      "at": 31.36
+    }
+  ],
+  "dropped_transcript_words": [],
+  "unheard_script_words": [],
+  "verdict": "ok"
+}

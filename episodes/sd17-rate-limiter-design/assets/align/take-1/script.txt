@@ -1,0 +1,15 @@
+Design a rate limiter. Don't touch the algorithm until you know where it sits.
+
+Not on the client. Anyone can edit client code, so the limit lives on your side.
+
+Put it in front of your servers, often in the API gateway, so every request passes it.
+
+Next, what does it count? Requests per user, per API key, or per IP.
+
+Logged-in users by ID, anonymous ones by IP. The counting itself? The token bucket from part six.
+
+Over the limit? Send a 429, with a Retry-After header saying when to come back.
+
+Server side, at the gateway, counted per user, answered with a 429.
+
+Save this for your interview, and follow for part eighteen.

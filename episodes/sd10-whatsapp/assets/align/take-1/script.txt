@@ -1,0 +1,15 @@
+Your WhatsApp message never goes straight to your friend. Here's the route instead.
+
+First, your phone encrypts it, so only your friend's phone can read it. Not even WhatsApp can.
+
+It goes up the connection your app keeps open to WhatsApp's servers. One grey tick: sent.
+
+Is your friend's phone offline? The server holds the encrypted message and waits.
+
+When their phone reconnects, the server passes it down. Two grey ticks: delivered.
+
+They open the chat, their phone sends a read receipt back, and the ticks turn blue.
+
+Encrypt, send, hold, deliver. And once it's delivered, the server deletes its copy.
+
+Save this for your interview, and follow for part eleven.

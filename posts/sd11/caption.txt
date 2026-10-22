@@ -1,0 +1,17 @@
+Don't overthink the URL shortener. 7 characters in base 62 cover 62^7, about 3.5 trillion links.
+
+1. A long link comes in. You hand back a short code.
+2. The code's just a counter, written in base 62: 0-9, a-z, A-Z. So counter 200,000,000,000 becomes "3wj9CjC", 7 characters.
+3. Store code and long URL as 1 row in a key-value store.
+4. Someone opens the short link? Look it up. Redirect.
+5. Links get opened far more often than they're made, so you put a cache in front of the store, and popular links rarely touch the database.
+
+That's the whole design.
+
+2 things I'd add in the interview:
+- A counter makes codes guessable. If that matters, use random codes and check for collisions.
+- A 301 lets browsers cache the redirect. A 302 sends every click through you, so you can count them.
+
+Save it for your next interview. Part twelve drops tonight.
+
+#systemdesign #softwareengineering #codinginterview #backend #urlshortener

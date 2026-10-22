@@ -1,0 +1,17 @@
+Your WhatsApp message never goes straight to your friend's phone. Here's the route it takes instead.
+
+(Simplified, from WhatsApp's own help pages and privacy policy.)
+
+1. Your phone encrypts it end to end. Only your friend's phone can read it, not even WhatsApp.
+2. It goes up to WhatsApp's servers. 1 grey tick: sent.
+3. Friend offline? The server holds the encrypted message, for up to 30 days per the privacy policy.
+4. Their phone reconnects and the message comes down. 2 grey ticks: delivered.
+5. They open the chat, a read receipt comes back, and the ticks turn blue (unless they've switched read receipts off).
+
+Once it's delivered, WhatsApp says the message is deleted from its servers.
+
+Interview tip: you'll want this for "design a chat app". A live connection per device, store-and-forward for anyone offline, and acks that drive the ticks.
+
+Save it for your next interview. Part eleven drops tomorrow.
+
+#systemdesign #softwareengineering #codinginterview #whatsapp #backend

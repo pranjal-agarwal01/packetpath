@@ -1,0 +1,15 @@
+{
+  "script_words": 106,
+  "transcript_words": 105,
+  "match_ratio": 0.972,
+  "corrections": [
+    {
+      "heard": "3.5",
+      "script": "three point five",
+      "at": 4.13
+    }
+  ],
+  "dropped_transcript_words": [],
+  "unheard_script_words": [],
+  "verdict": "ok"
+}

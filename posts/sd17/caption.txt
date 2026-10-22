@@ -1,0 +1,13 @@
+Design a rate limiter, part 1. Before you pick an algorithm, decide where it sits and what it counts.
+
+1. Not on the client. Anyone can edit client code, so the limit lives on your side.
+2. In front of your servers, often in the API gateway or a reverse proxy, so every request passes it.
+3. Count per user, per API key, or per IP.
+4. Logged-in users by ID, anonymous traffic by IP. Lots of people can share 1 IP behind an office or mobile network, so I'd prefer IDs when you have them.
+5. Over the limit? Return 429 Too Many Requests, with a Retry-After header saying when to come back.
+
+The counting itself? That's the token bucket from part six.
+
+Save it for your next interview. Part eighteen drops tonight.
+
+#systemdesign #softwareengineering #codinginterview #api #backend

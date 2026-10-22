@@ -1,0 +1,15 @@
+Your UPI app never touches your money. Here's who does.
+
+You pay a UPI ID. Your app sends the request, through its bank, to NPCI, which runs UPI.
+
+NPCI finds which bank account that UPI ID points to.
+
+Your PIN goes to your own bank, encrypted. Your bank checks it and debits you.
+
+Then NPCI tells the receiver's bank to credit them, and both of you get a confirmation.
+
+Behind the scenes, the banks settle the totals with each other later, in batches.
+
+Request, look up, debit, credit. The banks move the money; your app just carries the message.
+
+Save this for your interview, and follow for part thirteen.

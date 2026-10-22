@@ -1,0 +1,15 @@
+Your database can't keep up. Two fixes, and you'll probably need both.
+
+Fix one is replication: copy the same data onto several machines.
+
+Reads spread across the copies, and if one machine dies, another takes over.
+
+But every copy still holds everything, and writes usually still land on one primary.
+
+Fix two is sharding: split the data instead. Users A to M on one machine, N to Z on another.
+
+Now each machine holds less, and writes spread out too. Big systems do both: split the data, then copy each piece.
+
+Copy for reads and safety. Split for size and writes. Usually, you need both.
+
+Save this for your interview, and follow for part eight.

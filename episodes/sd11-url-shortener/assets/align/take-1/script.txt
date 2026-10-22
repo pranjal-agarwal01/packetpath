@@ -1,0 +1,15 @@
+Don't overthink the URL shortener. Seven characters cover three point five trillion links.
+
+A long link comes in, and the service hands back a short code.
+
+The code is just a counter, written in base sixty-two: digits, lowercase and uppercase letters.
+
+Save the code and the long link as one row in a key-value store.
+
+Someone opens the short link? Look up the code and redirect them to the long one.
+
+Links get opened far more often than they're made, so put a cache in front.
+
+Counter, base sixty-two, store, redirect. Seven characters, trillions of links.
+
+Save this for your interview, and follow for part twelve.

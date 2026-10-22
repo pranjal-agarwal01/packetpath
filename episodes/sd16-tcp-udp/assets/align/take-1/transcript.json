@@ -1,0 +1,668 @@
+[
+  {
+    "text": "TCP",
+    "start": 0.07,
+    "end": 0.27,
+    "id": "w0"
+  },
+  {
+    "text": "never",
+    "start": 0.32,
+    "end": 0.76,
+    "id": "w1"
+  },
+  {
+    "text": "skips",
+    "start": 0.76,
+    "end": 1.23,
+    "id": "w2"
+  },
+  {
+    "text": "a",
+    "start": 1.23,
+    "end": 1.32,
+    "id": "w3"
+  },
+  {
+    "text": "lost",
+    "start": 1.32,
+    "end": 1.62,
+    "id": "w4"
+  },
+  {
+    "text": "packet.",
+    "start": 1.7,
+    "end": 2.6,
+    "id": "w5"
+  },
+  {
+    "text": "That's",
+    "start": 2.67,
+    "end": 2.92,
+    "id": "w6"
+  },
+  {
+    "text": "why",
+    "start": 2.95,
+    "end": 3.13,
+    "id": "w7"
+  },
+  {
+    "text": "your",
+    "start": 3.13,
+    "end": 3.37,
+    "id": "w8"
+  },
+  {
+    "text": "video",
+    "start": 3.37,
+    "end": 3.66,
+    "id": "w9"
+  },
+  {
+    "text": "call",
+    "start": 3.66,
+    "end": 3.91,
+    "id": "w10"
+  },
+  {
+    "text": "usually",
+    "start": 3.91,
+    "end": 4.22,
+    "id": "w11"
+  },
+  {
+    "text": "avoids",
+    "start": 4.31,
+    "end": 4.63,
+    "id": "w12"
+  },
+  {
+    "text": "it.",
+    "start": 4.79,
+    "end": 4.99,
+    "id": "w13"
+  },
+  {
+    "text": "TCP",
+    "start": 5.07,
+    "end": 5.25,
+    "id": "w14"
+  },
+  {
+    "text": "opens",
+    "start": 5.32,
+    "end": 5.71,
+    "id": "w15"
+  },
+  {
+    "text": "a",
+    "start": 5.71,
+    "end": 5.8,
+    "id": "w16"
+  },
+  {
+    "text": "connection",
+    "start": 5.8,
+    "end": 6.62,
+    "id": "w17"
+  },
+  {
+    "text": "first,",
+    "start": 6.7,
+    "end": 7.16,
+    "id": "w18"
+  },
+  {
+    "text": "then",
+    "start": 7.23,
+    "end": 7.48,
+    "id": "w19"
+  },
+  {
+    "text": "numbers",
+    "start": 7.48,
+    "end": 8.03,
+    "id": "w20"
+  },
+  {
+    "text": "every",
+    "start": 8.03,
+    "end": 8.4,
+    "id": "w21"
+  },
+  {
+    "text": "packet",
+    "start": 8.44,
+    "end": 8.9,
+    "id": "w22"
+  },
+  {
+    "text": "it",
+    "start": 8.9,
+    "end": 9.06,
+    "id": "w23"
+  },
+  {
+    "text": "sends.",
+    "start": 9.06,
+    "end": 9.71,
+    "id": "w24"
+  },
+  {
+    "text": "Packets",
+    "start": 9.79,
+    "end": 10.17,
+    "id": "w25"
+  },
+  {
+    "text": "arrive",
+    "start": 10.23,
+    "end": 10.67,
+    "id": "w26"
+  },
+  {
+    "text": "out",
+    "start": 10.67,
+    "end": 10.89,
+    "id": "w27"
+  },
+  {
+    "text": "of",
+    "start": 10.89,
+    "end": 11.03,
+    "id": "w28"
+  },
+  {
+    "text": "order?",
+    "start": 11.03,
+    "end": 11.62,
+    "id": "w29"
+  },
+  {
+    "text": "The",
+    "start": 11.71,
+    "end": 11.84,
+    "id": "w30"
+  },
+  {
+    "text": "receiver",
+    "start": 11.84,
+    "end": 12.38,
+    "id": "w31"
+  },
+  {
+    "text": "puts",
+    "start": 12.38,
+    "end": 12.65,
+    "id": "w32"
+  },
+  {
+    "text": "them",
+    "start": 12.65,
+    "end": 12.88,
+    "id": "w33"
+  },
+  {
+    "text": "back",
+    "start": 12.92,
+    "end": 13.19,
+    "id": "w34"
+  },
+  {
+    "text": "in",
+    "start": 13.19,
+    "end": 13.26,
+    "id": "w35"
+  },
+  {
+    "text": "line.",
+    "start": 13.35,
+    "end": 13.69,
+    "id": "w36"
+  },
+  {
+    "text": "One",
+    "start": 13.89,
+    "end": 14.14,
+    "id": "w37"
+  },
+  {
+    "text": "goes",
+    "start": 14.17,
+    "end": 14.6,
+    "id": "w38"
+  },
+  {
+    "text": "missing,",
+    "start": 14.6,
+    "end": 15.62,
+    "id": "w39"
+  },
+  {
+    "text": "it's",
+    "start": 15.62,
+    "end": 16.13,
+    "id": "w40"
+  },
+  {
+    "text": "sent",
+    "start": 16.51,
+    "end": 16.63,
+    "id": "w41"
+  },
+  {
+    "text": "again,",
+    "start": 16.67,
+    "end": 17.32,
+    "id": "w42"
+  },
+  {
+    "text": "and",
+    "start": 17.39,
+    "end": 17.54,
+    "id": "w43"
+  },
+  {
+    "text": "everything",
+    "start": 17.54,
+    "end": 18.28,
+    "id": "w44"
+  },
+  {
+    "text": "behind",
+    "start": 18.28,
+    "end": 18.72,
+    "id": "w45"
+  },
+  {
+    "text": "it",
+    "start": 18.72,
+    "end": 18.86,
+    "id": "w46"
+  },
+  {
+    "text": "waits.",
+    "start": 18.86,
+    "end": 19.35,
+    "id": "w47"
+  },
+  {
+    "text": "UDP",
+    "start": 19.55,
+    "end": 19.8,
+    "id": "w48"
+  },
+  {
+    "text": "skips",
+    "start": 19.8,
+    "end": 20.33,
+    "id": "w49"
+  },
+  {
+    "text": "all",
+    "start": 20.33,
+    "end": 20.65,
+    "id": "w50"
+  },
+  {
+    "text": "of",
+    "start": 20.65,
+    "end": 20.86,
+    "id": "w51"
+  },
+  {
+    "text": "that.",
+    "start": 20.86,
+    "end": 21.51,
+    "id": "w52"
+  },
+  {
+    "text": "No",
+    "start": 21.73,
+    "end": 21.77,
+    "id": "w53"
+  },
+  {
+    "text": "connection,",
+    "start": 21.8,
+    "end": 22.61,
+    "id": "w54"
+  },
+  {
+    "text": "no",
+    "start": 22.61,
+    "end": 22.74,
+    "id": "w55"
+  },
+  {
+    "text": "numbers,",
+    "start": 22.74,
+    "end": 23.28,
+    "id": "w56"
+  },
+  {
+    "text": "no",
+    "start": 23.37,
+    "end": 23.48,
+    "id": "w57"
+  },
+  {
+    "text": "resend.",
+    "start": 23.48,
+    "end": 24.16,
+    "id": "w58"
+  },
+  {
+    "text": "It",
+    "start": 24.23,
+    "end": 24.35,
+    "id": "w59"
+  },
+  {
+    "text": "just",
+    "start": 24.35,
+    "end": 24.71,
+    "id": "w60"
+  },
+  {
+    "text": "fires",
+    "start": 24.75,
+    "end": 25.19,
+    "id": "w61"
+  },
+  {
+    "text": "packets.",
+    "start": 25.19,
+    "end": 26.16,
+    "id": "w62"
+  },
+  {
+    "text": "On",
+    "start": 26.23,
+    "end": 26.27,
+    "id": "w63"
+  },
+  {
+    "text": "a",
+    "start": 26.3,
+    "end": 26.35,
+    "id": "w64"
+  },
+  {
+    "text": "live",
+    "start": 26.35,
+    "end": 26.61,
+    "id": "w65"
+  },
+  {
+    "text": "call,",
+    "start": 26.67,
+    "end": 27.04,
+    "id": "w66"
+  },
+  {
+    "text": "a",
+    "start": 27.04,
+    "end": 27.09,
+    "id": "w67"
+  },
+  {
+    "text": "late",
+    "start": 27.1,
+    "end": 27.37,
+    "id": "w68"
+  },
+  {
+    "text": "packet",
+    "start": 27.37,
+    "end": 27.77,
+    "id": "w69"
+  },
+  {
+    "text": "is",
+    "start": 27.77,
+    "end": 27.9,
+    "id": "w70"
+  },
+  {
+    "text": "useless",
+    "start": 27.9,
+    "end": 28.19,
+    "id": "w71"
+  },
+  {
+    "text": "anyway,",
+    "start": 28.19,
+    "end": 28.87,
+    "id": "w72"
+  },
+  {
+    "text": "so",
+    "start": 28.87,
+    "end": 29.05,
+    "id": "w73"
+  },
+  {
+    "text": "UDP",
+    "start": 29.12,
+    "end": 29.48,
+    "id": "w74"
+  },
+  {
+    "text": "wins.",
+    "start": 29.48,
+    "end": 30.42,
+    "id": "w75"
+  },
+  {
+    "text": "For",
+    "start": 30.51,
+    "end": 30.69,
+    "id": "w76"
+  },
+  {
+    "text": "a",
+    "start": 30.69,
+    "end": 30.79,
+    "id": "w77"
+  },
+  {
+    "text": "file",
+    "start": 30.79,
+    "end": 31.11,
+    "id": "w78"
+  },
+  {
+    "text": "or",
+    "start": 31.11,
+    "end": 31.28,
+    "id": "w79"
+  },
+  {
+    "text": "a",
+    "start": 31.28,
+    "end": 31.35,
+    "id": "w80"
+  },
+  {
+    "text": "webpage,",
+    "start": 31.36,
+    "end": 32.06,
+    "id": "w81"
+  },
+  {
+    "text": "every",
+    "start": 32.15,
+    "end": 32.47,
+    "id": "w82"
+  },
+  {
+    "text": "byte",
+    "start": 32.74,
+    "end": 32.77,
+    "id": "w83"
+  },
+  {
+    "text": "matters.",
+    "start": 33.13,
+    "end": 33.67,
+    "id": "w84"
+  },
+  {
+    "text": "TCP,",
+    "start": 33.75,
+    "end": 34.92,
+    "id": "w85"
+  },
+  {
+    "text": "ordered",
+    "start": 34.96,
+    "end": 35.48,
+    "id": "w86"
+  },
+  {
+    "text": "and",
+    "start": 35.48,
+    "end": 35.7,
+    "id": "w87"
+  },
+  {
+    "text": "reliable,",
+    "start": 35.7,
+    "end": 36.44,
+    "id": "w88"
+  },
+  {
+    "text": "or",
+    "start": 36.53,
+    "end": 36.62,
+    "id": "w89"
+  },
+  {
+    "text": "fast",
+    "start": 36.62,
+    "end": 36.92,
+    "id": "w90"
+  },
+  {
+    "text": "and",
+    "start": 36.92,
+    "end": 37.15,
+    "id": "w91"
+  },
+  {
+    "text": "forgetful.",
+    "start": 37.2,
+    "end": 38.12,
+    "id": "w92"
+  },
+  {
+    "text": "Pick",
+    "start": 38.19,
+    "end": 38.39,
+    "id": "w93"
+  },
+  {
+    "text": "by",
+    "start": 38.43,
+    "end": 38.54,
+    "id": "w94"
+  },
+  {
+    "text": "what",
+    "start": 38.54,
+    "end": 38.82,
+    "id": "w95"
+  },
+  {
+    "text": "a",
+    "start": 38.82,
+    "end": 38.89,
+    "id": "w96"
+  },
+  {
+    "text": "late",
+    "start": 38.89,
+    "end": 39.14,
+    "id": "w97"
+  },
+  {
+    "text": "packet",
+    "start": 39.16,
+    "end": 39.6,
+    "id": "w98"
+  },
+  {
+    "text": "costs",
+    "start": 39.6,
+    "end": 39.95,
+    "id": "w99"
+  },
+  {
+    "text": "you.",
+    "start": 39.95,
+    "end": 40.19,
+    "id": "w100"
+  },
+  {
+    "text": "Save",
+    "start": 40.49,
+    "end": 40.63,
+    "id": "w101"
+  },
+  {
+    "text": "this",
+    "start": 40.63,
+    "end": 40.84,
+    "id": "w102"
+  },
+  {
+    "text": "for",
+    "start": 40.84,
+    "end": 40.98,
+    "id": "w103"
+  },
+  {
+    "text": "your",
+    "start": 41.02,
+    "end": 41.21,
+    "id": "w104"
+  },
+  {
+    "text": "interview",
+    "start": 41.21,
+    "end": 41.66,
+    "id": "w105"
+  },
+  {
+    "text": "and",
+    "start": 41.71,
+    "end": 41.88,
+    "id": "w106"
+  },
+  {
+    "text": "follow",
+    "start": 41.88,
+    "end": 42.24,
+    "id": "w107"
+  },
+  {
+    "text": "for",
+    "start": 42.24,
+    "end": 42.42,
+    "id": "w108"
+  },
+  {
+    "text": "part",
+    "start": 42.42,
+    "end": 42.47,
+    "id": "w109"
+  },
+  {
+    "text": "17.",
+    "start": 43.02,
+    "end": 43.22,
+    "id": "w110"
+  }
+]

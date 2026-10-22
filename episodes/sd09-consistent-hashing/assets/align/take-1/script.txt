@@ -1,0 +1,15 @@
+Add one server, and eighty percent of your cache keys move. Unless you use a ring.
+
+The simple way picks a server with the key's hash, mod the number of servers.
+
+Go from four servers to five, and four in five keys move. The cache goes cold.
+
+Consistent hashing puts the servers on a ring instead, and every key on the same ring.
+
+Each key walks clockwise to the first server it meets. That's its home.
+
+Add a fifth server, and only the keys in its slice move. The rest stay put.
+
+Ring, clockwise, small moves. That's how big caches grow without going cold.
+
+Save this for your interview, and follow for part ten.

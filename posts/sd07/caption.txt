@@ -1,0 +1,16 @@
+Your database can't keep up. There are 2 classic fixes, and you'll probably end up using both.
+
+Replication: you copy the same data onto several machines.
+1. Reads spread across the copies.
+2. One machine dies? A copy takes over.
+3. But every copy still holds everything, and in the usual setup every write still hits one primary.
+
+Sharding: you split the data instead.
+4. Users A to M on one machine, N to Z on another (or split by a hash of the key).
+5. Each machine holds less, and writes spread out too.
+
+Interview tip: name both, and say why. I'd put it like this: replicate for reads and uptime, shard for size and writes. Then mention the catch. A query that crosses shards gets a lot harder.
+
+Save it for your next interview. Part eight drops tonight.
+
+#systemdesign #softwareengineering #codinginterview #databases #backend

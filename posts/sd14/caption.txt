@@ -1,0 +1,13 @@
+You get 45 minutes in a system design interview. Here's 1 plan that works. It's the one I'd use:
+
+1. Minutes 0-5: clarify. Who uses it? What must it do? How big does it get?
+2. Minutes 5-10: estimate. Requests per second and storage, in round numbers, because nobody expects exact maths on a whiteboard.
+3. Minutes 10-20: the big picture, with clients, servers, a database and a cache drawn as boxes and arrows.
+4. Minutes 20-40: go deep. Pick the 1 or 2 parts your interviewer cares about.
+5. Minutes 40-45: wrap up with bottlenecks, trade-offs, and what you'd build next.
+
+It's a guide, not a rule. Got 60 minutes? Stretch the deep dive. And if the interviewer steers you somewhere, follow them, because they're telling you exactly what they want to hear about.
+
+Save it for your next interview. Part fifteen drops tomorrow.
+
+#systemdesign #codinginterview #softwareengineering #techinterview #careers

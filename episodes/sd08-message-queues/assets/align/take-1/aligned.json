@@ -1,0 +1,554 @@
+{
+  "words": [
+    {
+      "text": "Your",
+      "start": 0.04,
+      "end": 0.2
+    },
+    {
+      "text": "app",
+      "start": 0.3,
+      "end": 0.44
+    },
+    {
+      "text": "replies",
+      "start": 0.54,
+      "end": 0.97
+    },
+    {
+      "text": "before",
+      "start": 1.06,
+      "end": 1.42
+    },
+    {
+      "text": "the",
+      "start": 1.42,
+      "end": 1.63
+    },
+    {
+      "text": "work",
+      "start": 1.63,
+      "end": 1.91
+    },
+    {
+      "text": "is",
+      "start": 1.91,
+      "end": 2.05
+    },
+    {
+      "text": "even",
+      "start": 2.05,
+      "end": 2.3
+    },
+    {
+      "text": "done.",
+      "start": 2.32,
+      "end": 2.73
+    },
+    {
+      "text": "Here's",
+      "start": 2.92,
+      "end": 3.28
+    },
+    {
+      "text": "the",
+      "start": 3.28,
+      "end": 3.48
+    },
+    {
+      "text": "trick.",
+      "start": 3.48,
+      "end": 3.98
+    },
+    {
+      "text": "You",
+      "start": 4.08,
+      "end": 4.32
+    },
+    {
+      "text": "tap",
+      "start": 4.34,
+      "end": 4.64
+    },
+    {
+      "text": "Order.",
+      "start": 4.64,
+      "end": 5.46
+    },
+    {
+      "text": "The",
+      "start": 5.5,
+      "end": 5.64
+    },
+    {
+      "text": "app",
+      "start": 5.64,
+      "end": 5.82
+    },
+    {
+      "text": "drops",
+      "start": 5.82,
+      "end": 6.06
+    },
+    {
+      "text": "a",
+      "start": 6.06,
+      "end": 6.19
+    },
+    {
+      "text": "ticket",
+      "start": 6.19,
+      "end": 6.56
+    },
+    {
+      "text": "on",
+      "start": 6.56,
+      "end": 6.68
+    },
+    {
+      "text": "a",
+      "start": 6.68,
+      "end": 6.74
+    },
+    {
+      "text": "queue",
+      "start": 6.74,
+      "end": 7.04
+    },
+    {
+      "text": "and",
+      "start": 7.08,
+      "end": 7.33
+    },
+    {
+      "text": "replies",
+      "start": 7.34,
+      "end": 7.82
+    },
+    {
+      "text": "right",
+      "start": 7.82,
+      "end": 8.43
+    },
+    {
+      "text": "away.",
+      "start": 8.43,
+      "end": 8.9
+    },
+    {
+      "text": "Workers",
+      "start": 9.08,
+      "end": 9.49
+    },
+    {
+      "text": "take",
+      "start": 9.58,
+      "end": 9.81
+    },
+    {
+      "text": "tickets",
+      "start": 9.81,
+      "end": 10.3
+    },
+    {
+      "text": "off",
+      "start": 10.3,
+      "end": 10.51
+    },
+    {
+      "text": "the",
+      "start": 10.51,
+      "end": 10.72
+    },
+    {
+      "text": "queue",
+      "start": 10.72,
+      "end": 11.07
+    },
+    {
+      "text": "one",
+      "start": 11.07,
+      "end": 11.28
+    },
+    {
+      "text": "by",
+      "start": 11.28,
+      "end": 11.34
+    },
+    {
+      "text": "one:",
+      "start": 11.37,
+      "end": 11.84
+    },
+    {
+      "text": "send",
+      "start": 11.92,
+      "end": 12.23
+    },
+    {
+      "text": "the",
+      "start": 12.23,
+      "end": 12.48
+    },
+    {
+      "text": "email,",
+      "start": 12.61,
+      "end": 13.12
+    },
+    {
+      "text": "update",
+      "start": 13.12,
+      "end": 13.63
+    },
+    {
+      "text": "the",
+      "start": 13.67,
+      "end": 13.9
+    },
+    {
+      "text": "stock.",
+      "start": 13.9,
+      "end": 14.6
+    },
+    {
+      "text": "A",
+      "start": 14.64,
+      "end": 14.67
+    },
+    {
+      "text": "thousand",
+      "start": 14.68,
+      "end": 15.2
+    },
+    {
+      "text": "orders",
+      "start": 15.33,
+      "end": 15.81
+    },
+    {
+      "text": "at",
+      "start": 15.81,
+      "end": 15.97
+    },
+    {
+      "text": "once?",
+      "start": 15.97,
+      "end": 16.56
+    },
+    {
+      "text": "They",
+      "start": 16.6,
+      "end": 16.87
+    },
+    {
+      "text": "wait",
+      "start": 16.87,
+      "end": 17.16
+    },
+    {
+      "text": "in",
+      "start": 17.29,
+      "end": 17.33
+    },
+    {
+      "text": "line.",
+      "start": 17.33,
+      "end": 17.9
+    },
+    {
+      "text": "The",
+      "start": 17.94,
+      "end": 18.11
+    },
+    {
+      "text": "workers",
+      "start": 18.18,
+      "end": 18.5
+    },
+    {
+      "text": "keep",
+      "start": 18.63,
+      "end": 18.88
+    },
+    {
+      "text": "their",
+      "start": 18.88,
+      "end": 19.23
+    },
+    {
+      "text": "pace.",
+      "start": 19.23,
+      "end": 19.74
+    },
+    {
+      "text": "A",
+      "start": 19.78,
+      "end": 19.81
+    },
+    {
+      "text": "worker",
+      "start": 19.81,
+      "end": 20.19
+    },
+    {
+      "text": "crashes",
+      "start": 20.28,
+      "end": 20.71
+    },
+    {
+      "text": "mid-job?",
+      "start": 20.71,
+      "end": 21.44
+    },
+    {
+      "text": "The",
+      "start": 21.48,
+      "end": 21.64
+    },
+    {
+      "text": "ticket",
+      "start": 21.64,
+      "end": 22.04
+    },
+    {
+      "text": "isn't",
+      "start": 22.17,
+      "end": 22.38
+    },
+    {
+      "text": "removed",
+      "start": 22.38,
+      "end": 22.86
+    },
+    {
+      "text": "until",
+      "start": 22.86,
+      "end": 23.19
+    },
+    {
+      "text": "the",
+      "start": 23.2,
+      "end": 23.4
+    },
+    {
+      "text": "job's",
+      "start": 23.4,
+      "end": 23.73
+    },
+    {
+      "text": "done,",
+      "start": 23.73,
+      "end": 24.08
+    },
+    {
+      "text": "so",
+      "start": 24.12,
+      "end": 24.26
+    },
+    {
+      "text": "another",
+      "start": 24.26,
+      "end": 24.9
+    },
+    {
+      "text": "worker",
+      "start": 24.9,
+      "end": 25.44
+    },
+    {
+      "text": "retries",
+      "start": 25.44,
+      "end": 26.07
+    },
+    {
+      "text": "it.",
+      "start": 26.07,
+      "end": 26.28
+    },
+    {
+      "text": "And",
+      "start": 26.32,
+      "end": 26.49
+    },
+    {
+      "text": "the",
+      "start": 26.56,
+      "end": 26.72
+    },
+    {
+      "text": "app",
+      "start": 26.72,
+      "end": 26.88
+    },
+    {
+      "text": "never",
+      "start": 27.01,
+      "end": 27.26
+    },
+    {
+      "text": "calls",
+      "start": 27.34,
+      "end": 27.7
+    },
+    {
+      "text": "the",
+      "start": 27.7,
+      "end": 27.91
+    },
+    {
+      "text": "workers",
+      "start": 27.92,
+      "end": 28.45
+    },
+    {
+      "text": "directly,",
+      "start": 28.45,
+      "end": 29.1
+    },
+    {
+      "text": "so",
+      "start": 29.14,
+      "end": 29.28
+    },
+    {
+      "text": "each",
+      "start": 29.28,
+      "end": 29.65
+    },
+    {
+      "text": "side",
+      "start": 29.65,
+      "end": 30.02
+    },
+    {
+      "text": "scales",
+      "start": 30.02,
+      "end": 30.57
+    },
+    {
+      "text": "on",
+      "start": 30.57,
+      "end": 30.75
+    },
+    {
+      "text": "its",
+      "start": 30.75,
+      "end": 31.03
+    },
+    {
+      "text": "own.",
+      "start": 31.03,
+      "end": 31.44
+    },
+    {
+      "text": "Ticket,",
+      "start": 31.66,
+      "end": 32.47
+    },
+    {
+      "text": "worker,",
+      "start": 32.47,
+      "end": 33.32
+    },
+    {
+      "text": "retry.",
+      "start": 33.32,
+      "end": 33.98
+    },
+    {
+      "text": "Your",
+      "start": 34.24,
+      "end": 34.4
+    },
+    {
+      "text": "app",
+      "start": 34.5,
+      "end": 34.64
+    },
+    {
+      "text": "replies",
+      "start": 34.65,
+      "end": 35.11
+    },
+    {
+      "text": "first,",
+      "start": 35.11,
+      "end": 35.43
+    },
+    {
+      "text": "and",
+      "start": 35.43,
+      "end": 35.62
+    },
+    {
+      "text": "the",
+      "start": 35.62,
+      "end": 35.78
+    },
+    {
+      "text": "work",
+      "start": 35.82,
+      "end": 36.07
+    },
+    {
+      "text": "catches",
+      "start": 36.07,
+      "end": 36.51
+    },
+    {
+      "text": "up.",
+      "start": 36.52,
+      "end": 36.85
+    },
+    {
+      "text": "Save",
+      "start": 36.94,
+      "end": 37.11
+    },
+    {
+      "text": "this",
+      "start": 37.18,
+      "end": 37.32
+    },
+    {
+      "text": "for",
+      "start": 37.32,
+      "end": 37.47
+    },
+    {
+      "text": "your",
+      "start": 37.47,
+      "end": 37.68
+    },
+    {
+      "text": "interview,",
+      "start": 37.68,
+      "end": 38.16
+    },
+    {
+      "text": "and",
+      "start": 38.16,
+      "end": 38.37
+    },
+    {
+      "text": "follow",
+      "start": 38.37,
+      "end": 38.83
+    },
+    {
+      "text": "for",
+      "start": 38.83,
+      "end": 39.05
+    },
+    {
+      "text": "part",
+      "start": 39.05,
+      "end": 39.21
+    },
+    {
+      "text": "nine.",
+      "start": 39.3,
+      "end": 39.9
+    }
+  ]
+}

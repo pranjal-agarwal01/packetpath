@@ -1,0 +1,674 @@
+[
+  {
+    "text": "Your",
+    "start": 0.12,
+    "end": 0.27,
+    "id": "w0"
+  },
+  {
+    "text": "database",
+    "start": 0.27,
+    "end": 0.62,
+    "id": "w1"
+  },
+  {
+    "text": "can't",
+    "start": 0.81,
+    "end": 1.15,
+    "id": "w2"
+  },
+  {
+    "text": "keep",
+    "start": 1.15,
+    "end": 1.42,
+    "id": "w3"
+  },
+  {
+    "text": "up.",
+    "start": 1.42,
+    "end": 1.8,
+    "id": "w4"
+  },
+  {
+    "text": "Two",
+    "start": 1.92,
+    "end": 2.02,
+    "id": "w5"
+  },
+  {
+    "text": "fixes,",
+    "start": 2.05,
+    "end": 2.64,
+    "id": "w6"
+  },
+  {
+    "text": "and",
+    "start": 2.64,
+    "end": 2.81,
+    "id": "w7"
+  },
+  {
+    "text": "you'll",
+    "start": 2.89,
+    "end": 3.22,
+    "id": "w8"
+  },
+  {
+    "text": "probably",
+    "start": 3.65,
+    "end": 3.76,
+    "id": "w9"
+  },
+  {
+    "text": "need",
+    "start": 3.78,
+    "end": 4.05,
+    "id": "w10"
+  },
+  {
+    "text": "both.",
+    "start": 4.05,
+    "end": 4.54,
+    "id": "w11"
+  },
+  {
+    "text": "Fix",
+    "start": 4.66,
+    "end": 4.76,
+    "id": "w12"
+  },
+  {
+    "text": "one",
+    "start": 4.8,
+    "end": 5,
+    "id": "w13"
+  },
+  {
+    "text": "is",
+    "start": 5.02,
+    "end": 5.16,
+    "id": "w14"
+  },
+  {
+    "text": "replication.",
+    "start": 5.16,
+    "end": 6.06,
+    "id": "w15"
+  },
+  {
+    "text": "Copy",
+    "start": 6.42,
+    "end": 6.56,
+    "id": "w16"
+  },
+  {
+    "text": "the",
+    "start": 6.56,
+    "end": 6.75,
+    "id": "w17"
+  },
+  {
+    "text": "same",
+    "start": 6.75,
+    "end": 6.92,
+    "id": "w18"
+  },
+  {
+    "text": "data",
+    "start": 7.08,
+    "end": 7.27,
+    "id": "w19"
+  },
+  {
+    "text": "onto",
+    "start": 7.3,
+    "end": 7.54,
+    "id": "w20"
+  },
+  {
+    "text": "several",
+    "start": 7.54,
+    "end": 7.8,
+    "id": "w21"
+  },
+  {
+    "text": "machines.",
+    "start": 8.15,
+    "end": 8.78,
+    "id": "w22"
+  },
+  {
+    "text": "Reads",
+    "start": 8.9,
+    "end": 9.09,
+    "id": "w23"
+  },
+  {
+    "text": "spread",
+    "start": 9.09,
+    "end": 9.4,
+    "id": "w24"
+  },
+  {
+    "text": "across",
+    "start": 9.56,
+    "end": 9.79,
+    "id": "w25"
+  },
+  {
+    "text": "the",
+    "start": 9.87,
+    "end": 10.03,
+    "id": "w26"
+  },
+  {
+    "text": "copies,",
+    "start": 10.08,
+    "end": 10.44,
+    "id": "w27"
+  },
+  {
+    "text": "and",
+    "start": 10.56,
+    "end": 10.64,
+    "id": "w28"
+  },
+  {
+    "text": "if",
+    "start": 10.64,
+    "end": 10.77,
+    "id": "w29"
+  },
+  {
+    "text": "one",
+    "start": 10.77,
+    "end": 10.97,
+    "id": "w30"
+  },
+  {
+    "text": "machine",
+    "start": 10.97,
+    "end": 11.38,
+    "id": "w31"
+  },
+  {
+    "text": "dies,",
+    "start": 11.44,
+    "end": 11.86,
+    "id": "w32"
+  },
+  {
+    "text": "another",
+    "start": 12.29,
+    "end": 12.46,
+    "id": "w33"
+  },
+  {
+    "text": "takes",
+    "start": 12.46,
+    "end": 12.87,
+    "id": "w34"
+  },
+  {
+    "text": "over.",
+    "start": 12.87,
+    "end": 13.38,
+    "id": "w35"
+  },
+  {
+    "text": "But",
+    "start": 13.6,
+    "end": 13.69,
+    "id": "w36"
+  },
+  {
+    "text": "every",
+    "start": 13.69,
+    "end": 14.05,
+    "id": "w37"
+  },
+  {
+    "text": "copy",
+    "start": 14.05,
+    "end": 14.34,
+    "id": "w38"
+  },
+  {
+    "text": "still",
+    "start": 14.34,
+    "end": 14.7,
+    "id": "w39"
+  },
+  {
+    "text": "holds",
+    "start": 14.7,
+    "end": 14.98,
+    "id": "w40"
+  },
+  {
+    "text": "everything,",
+    "start": 15.33,
+    "end": 15.82,
+    "id": "w41"
+  },
+  {
+    "text": "and",
+    "start": 15.94,
+    "end": 16.04,
+    "id": "w42"
+  },
+  {
+    "text": "writes",
+    "start": 16.04,
+    "end": 16.43,
+    "id": "w43"
+  },
+  {
+    "text": "usually",
+    "start": 16.65,
+    "end": 17.02,
+    "id": "w44"
+  },
+  {
+    "text": "still",
+    "start": 17.02,
+    "end": 17.32,
+    "id": "w45"
+  },
+  {
+    "text": "land",
+    "start": 17.67,
+    "end": 17.7,
+    "id": "w46"
+  },
+  {
+    "text": "on",
+    "start": 17.7,
+    "end": 17.85,
+    "id": "w47"
+  },
+  {
+    "text": "one",
+    "start": 17.85,
+    "end": 18.07,
+    "id": "w48"
+  },
+  {
+    "text": "primary.",
+    "start": 18.07,
+    "end": 18.76,
+    "id": "w49"
+  },
+  {
+    "text": "Fix",
+    "start": 19,
+    "end": 19.2,
+    "id": "w50"
+  },
+  {
+    "text": "two",
+    "start": 19.2,
+    "end": 19.49,
+    "id": "w51"
+  },
+  {
+    "text": "is",
+    "start": 19.53,
+    "end": 19.73,
+    "id": "w52"
+  },
+  {
+    "text": "sharding.",
+    "start": 19.73,
+    "end": 20.92,
+    "id": "w53"
+  },
+  {
+    "text": "Split",
+    "start": 21.04,
+    "end": 21.34,
+    "id": "w54"
+  },
+  {
+    "text": "the",
+    "start": 21.34,
+    "end": 21.54,
+    "id": "w55"
+  },
+  {
+    "text": "data",
+    "start": 21.76,
+    "end": 21.93,
+    "id": "w56"
+  },
+  {
+    "text": "instead.",
+    "start": 21.93,
+    "end": 22.8,
+    "id": "w57"
+  },
+  {
+    "text": "Users",
+    "start": 22.92,
+    "end": 23.37,
+    "id": "w58"
+  },
+  {
+    "text": "A",
+    "start": 23.37,
+    "end": 23.46,
+    "id": "w59"
+  },
+  {
+    "text": "to",
+    "start": 23.64,
+    "end": 23.7,
+    "id": "w60"
+  },
+  {
+    "text": "Mon",
+    "start": 23.7,
+    "end": 24.03,
+    "id": "w61"
+  },
+  {
+    "text": "one",
+    "start": 24.03,
+    "end": 24.22,
+    "id": "w62"
+  },
+  {
+    "text": "machine,",
+    "start": 24.65,
+    "end": 25.39,
+    "id": "w63"
+  },
+  {
+    "text": "Nto",
+    "start": 25.39,
+    "end": 25.69,
+    "id": "w64"
+  },
+  {
+    "text": "Zon",
+    "start": 25.69,
+    "end": 25.99,
+    "id": "w65"
+  },
+  {
+    "text": "another.",
+    "start": 25.99,
+    "end": 27,
+    "id": "w66"
+  },
+  {
+    "text": "Now",
+    "start": 27.12,
+    "end": 27.26,
+    "id": "w67"
+  },
+  {
+    "text": "each",
+    "start": 27.26,
+    "end": 27.61,
+    "id": "w68"
+  },
+  {
+    "text": "machine",
+    "start": 27.61,
+    "end": 28.22,
+    "id": "w69"
+  },
+  {
+    "text": "holds",
+    "start": 28.22,
+    "end": 28.5,
+    "id": "w70"
+  },
+  {
+    "text": "less,",
+    "start": 28.85,
+    "end": 29.11,
+    "id": "w71"
+  },
+  {
+    "text": "and",
+    "start": 29.21,
+    "end": 29.43,
+    "id": "w72"
+  },
+  {
+    "text": "writes",
+    "start": 29.43,
+    "end": 29.95,
+    "id": "w73"
+  },
+  {
+    "text": "spread",
+    "start": 30.11,
+    "end": 30.49,
+    "id": "w74"
+  },
+  {
+    "text": "out",
+    "start": 30.5,
+    "end": 30.76,
+    "id": "w75"
+  },
+  {
+    "text": "too.",
+    "start": 30.76,
+    "end": 31.3,
+    "id": "w76"
+  },
+  {
+    "text": "Big",
+    "start": 31.46,
+    "end": 31.62,
+    "id": "w77"
+  },
+  {
+    "text": "systems",
+    "start": 31.62,
+    "end": 32.27,
+    "id": "w78"
+  },
+  {
+    "text": "do",
+    "start": 32.27,
+    "end": 32.43,
+    "id": "w79"
+  },
+  {
+    "text": "both.",
+    "start": 32.44,
+    "end": 32.85,
+    "id": "w80"
+  },
+  {
+    "text": "Split",
+    "start": 33.24,
+    "end": 33.58,
+    "id": "w81"
+  },
+  {
+    "text": "the",
+    "start": 33.58,
+    "end": 33.74,
+    "id": "w82"
+  },
+  {
+    "text": "data,",
+    "start": 33.89,
+    "end": 34.44,
+    "id": "w83"
+  },
+  {
+    "text": "then",
+    "start": 34.44,
+    "end": 34.62,
+    "id": "w84"
+  },
+  {
+    "text": "copy",
+    "start": 34.97,
+    "end": 35.2,
+    "id": "w85"
+  },
+  {
+    "text": "each",
+    "start": 35.2,
+    "end": 35.58,
+    "id": "w86"
+  },
+  {
+    "text": "piece.",
+    "start": 35.58,
+    "end": 36.36,
+    "id": "w87"
+  },
+  {
+    "text": "Copy",
+    "start": 36.48,
+    "end": 36.68,
+    "id": "w88"
+  },
+  {
+    "text": "for",
+    "start": 36.68,
+    "end": 36.92,
+    "id": "w89"
+  },
+  {
+    "text": "reads",
+    "start": 36.92,
+    "end": 37.3,
+    "id": "w90"
+  },
+  {
+    "text": "and",
+    "start": 37.3,
+    "end": 37.55,
+    "id": "w91"
+  },
+  {
+    "text": "safety.",
+    "start": 37.55,
+    "end": 38.28,
+    "id": "w92"
+  },
+  {
+    "text": "Split",
+    "start": 38.4,
+    "end": 38.88,
+    "id": "w93"
+  },
+  {
+    "text": "for",
+    "start": 38.88,
+    "end": 39.22,
+    "id": "w94"
+  },
+  {
+    "text": "size,",
+    "start": 39.24,
+    "end": 39.79,
+    "id": "w95"
+  },
+  {
+    "text": "and",
+    "start": 40.13,
+    "end": 40.32,
+    "id": "w96"
+  },
+  {
+    "text": "writes.",
+    "start": 40.32,
+    "end": 41.42,
+    "id": "w97"
+  },
+  {
+    "text": "Usually",
+    "start": 41.54,
+    "end": 42,
+    "id": "w98"
+  },
+  {
+    "text": "you",
+    "start": 42,
+    "end": 42.08,
+    "id": "w99"
+  },
+  {
+    "text": "need",
+    "start": 42.25,
+    "end": 42.58,
+    "id": "w100"
+  },
+  {
+    "text": "both.",
+    "start": 42.58,
+    "end": 42.94,
+    "id": "w101"
+  },
+  {
+    "text": "Save",
+    "start": 43.3,
+    "end": 43.4,
+    "id": "w102"
+  },
+  {
+    "text": "this",
+    "start": 43.4,
+    "end": 43.62,
+    "id": "w103"
+  },
+  {
+    "text": "for",
+    "start": 43.62,
+    "end": 43.79,
+    "id": "w104"
+  },
+  {
+    "text": "your",
+    "start": 43.79,
+    "end": 43.84,
+    "id": "w105"
+  },
+  {
+    "text": "interview,",
+    "start": 44.01,
+    "end": 44.6,
+    "id": "w106"
+  },
+  {
+    "text": "and",
+    "start": 44.68,
+    "end": 44.69,
+    "id": "w107"
+  },
+  {
+    "text": "follow",
+    "start": 45.03,
+    "end": 45.09,
+    "id": "w108"
+  },
+  {
+    "text": "for",
+    "start": 45.09,
+    "end": 45.24,
+    "id": "w109"
+  },
+  {
+    "text": "part",
+    "start": 45.24,
+    "end": 45.44,
+    "id": "w110"
+  },
+  {
+    "text": "eight.",
+    "start": 45.44,
+    "end": 45.77,
+    "id": "w111"
+  }
+]

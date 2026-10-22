@@ -1,0 +1,15 @@
+TCP never skips a lost packet. That's why your video call usually avoids it.
+
+TCP opens a connection first, then numbers every packet it sends.
+
+Packets arrive out of order? The receiver puts them back in line.
+
+One goes missing? It's sent again, and everything behind it waits.
+
+UDP skips all of that. No connection, no numbers, no resend. It just fires packets.
+
+On a live call, a late packet is useless anyway, so UDP wins. For a file or a web page, every byte matters: TCP.
+
+Ordered and reliable, or fast and forgetful. Pick by what a late packet costs you.
+
+Save this for your interview, and follow for part seventeen.

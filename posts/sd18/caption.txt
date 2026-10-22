@@ -1,0 +1,15 @@
+Your Netflix show doesn't stream from Amazon's cloud. It comes from a Netflix server close to you.
+
+(Simplified, from Netflix's public Open Connect material.)
+
+1. Netflix runs its own delivery network, Open Connect, with servers inside internet providers and at internet exchange points.
+2. In off-peak hours those servers fill up with the shows people are likely to watch.
+3. You press play, and your app first talks to Netflix's control servers, which run on AWS.
+4. They pick the best nearby server that has your show and send back where to stream from.
+5. The video streams from that server, and the quality shifts up or down with your connection.
+
+Interview tip: split the control plane (small and smart, in the cloud) from the data plane (the heavy video traffic, as close to users as you can get).
+
+Save it for your next interview. Part nineteen drops tomorrow.
+
+#systemdesign #netflix #softwareengineering #cdn #codinginterview

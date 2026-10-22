@@ -1,0 +1,15 @@
+Your app replies before the work is even done. Here's the trick.
+
+You tap Order. The app drops a ticket on a queue and replies right away.
+
+Workers take tickets off the queue one by one: send the email, update the stock.
+
+A thousand orders at once? They wait in line. The workers keep their pace.
+
+A worker crashes mid-job? The ticket isn't removed until the job's done, so another worker retries it.
+
+And the app never calls the workers directly, so each side scales on its own.
+
+Ticket, worker, retry. Your app replies first, and the work catches up.
+
+Save this for your interview, and follow for part nine.

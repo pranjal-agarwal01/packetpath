@@ -1,0 +1,579 @@
+{
+  "words": [
+    {
+      "text": "Design",
+      "start": 0.08,
+      "end": 0.46
+    },
+    {
+      "text": "a",
+      "start": 0.46,
+      "end": 0.53
+    },
+    {
+      "text": "rate",
+      "start": 0.53,
+      "end": 0.83
+    },
+    {
+      "text": "limiter.",
+      "start": 0.83,
+      "end": 1.62
+    },
+    {
+      "text": "Don't",
+      "start": 1.7,
+      "end": 1.94
+    },
+    {
+      "text": "touch",
+      "start": 1.94,
+      "end": 2.26
+    },
+    {
+      "text": "the",
+      "start": 2.26,
+      "end": 2.45
+    },
+    {
+      "text": "algorithm",
+      "start": 2.45,
+      "end": 2.7
+    },
+    {
+      "text": "until",
+      "start": 3.28,
+      "end": 3.3
+    },
+    {
+      "text": "you",
+      "start": 3.3,
+      "end": 3.42
+    },
+    {
+      "text": "know",
+      "start": 3.42,
+      "end": 3.57
+    },
+    {
+      "text": "where",
+      "start": 3.69,
+      "end": 4.06
+    },
+    {
+      "text": "it",
+      "start": 4.11,
+      "end": 4.25
+    },
+    {
+      "text": "sits.",
+      "start": 4.25,
+      "end": 4.64
+    },
+    {
+      "text": "Not",
+      "start": 4.72,
+      "end": 4.92
+    },
+    {
+      "text": "on",
+      "start": 4.92,
+      "end": 5.11
+    },
+    {
+      "text": "the",
+      "start": 5.11,
+      "end": 5.39
+    },
+    {
+      "text": "client.",
+      "start": 5.39,
+      "end": 6.26
+    },
+    {
+      "text": "Anyone",
+      "start": 6.34,
+      "end": 6.72
+    },
+    {
+      "text": "can",
+      "start": 6.72,
+      "end": 6.92
+    },
+    {
+      "text": "edit",
+      "start": 6.97,
+      "end": 7.24
+    },
+    {
+      "text": "client",
+      "start": 7.24,
+      "end": 7.36
+    },
+    {
+      "text": "code,",
+      "start": 7.92,
+      "end": 8.06
+    },
+    {
+      "text": "so",
+      "start": 8.14,
+      "end": 8.19
+    },
+    {
+      "text": "the",
+      "start": 8.19,
+      "end": 8.39
+    },
+    {
+      "text": "limit",
+      "start": 8.39,
+      "end": 8.72
+    },
+    {
+      "text": "lives",
+      "start": 8.77,
+      "end": 9.04
+    },
+    {
+      "text": "on",
+      "start": 9.06,
+      "end": 9.14
+    },
+    {
+      "text": "your",
+      "start": 9.2,
+      "end": 9.24
+    },
+    {
+      "text": "side.",
+      "start": 9.72,
+      "end": 10.0
+    },
+    {
+      "text": "Put",
+      "start": 10.08,
+      "end": 10.18
+    },
+    {
+      "text": "it",
+      "start": 10.18,
+      "end": 10.3
+    },
+    {
+      "text": "in",
+      "start": 10.3,
+      "end": 10.42
+    },
+    {
+      "text": "front",
+      "start": 10.42,
+      "end": 10.66
+    },
+    {
+      "text": "of",
+      "start": 10.71,
+      "end": 10.83
+    },
+    {
+      "text": "your",
+      "start": 10.83,
+      "end": 11.05
+    },
+    {
+      "text": "servers,",
+      "start": 11.05,
+      "end": 11.62
+    },
+    {
+      "text": "often",
+      "start": 11.66,
+      "end": 11.93
+    },
+    {
+      "text": "in",
+      "start": 11.93,
+      "end": 11.95
+    },
+    {
+      "text": "the",
+      "start": 12.07,
+      "end": 12.23
+    },
+    {
+      "text": "API",
+      "start": 12.23,
+      "end": 12.41
+    },
+    {
+      "text": "gateway,",
+      "start": 12.41,
+      "end": 12.88
+    },
+    {
+      "text": "so",
+      "start": 12.96,
+      "end": 13.06
+    },
+    {
+      "text": "every",
+      "start": 13.06,
+      "end": 13.52
+    },
+    {
+      "text": "request",
+      "start": 13.52,
+      "end": 13.93
+    },
+    {
+      "text": "passes",
+      "start": 14.54,
+      "end": 14.73
+    },
+    {
+      "text": "it.",
+      "start": 14.73,
+      "end": 15.19
+    },
+    {
+      "text": "Next,",
+      "start": 15.3,
+      "end": 15.7
+    },
+    {
+      "text": "what",
+      "start": 15.7,
+      "end": 16.02
+    },
+    {
+      "text": "does",
+      "start": 16.02,
+      "end": 16.27
+    },
+    {
+      "text": "it",
+      "start": 16.33,
+      "end": 16.39
+    },
+    {
+      "text": "count?",
+      "start": 16.87,
+      "end": 17.16
+    },
+    {
+      "text": "Requests",
+      "start": 17.24,
+      "end": 17.82
+    },
+    {
+      "text": "per",
+      "start": 17.82,
+      "end": 18.07
+    },
+    {
+      "text": "user,",
+      "start": 18.07,
+      "end": 18.57
+    },
+    {
+      "text": "per",
+      "start": 18.82,
+      "end": 18.94
+    },
+    {
+      "text": "API",
+      "start": 18.94,
+      "end": 19.27
+    },
+    {
+      "text": "key,",
+      "start": 19.27,
+      "end": 19.84
+    },
+    {
+      "text": "or",
+      "start": 19.88,
+      "end": 20.07
+    },
+    {
+      "text": "per",
+      "start": 20.07,
+      "end": 20.42
+    },
+    {
+      "text": "IP.",
+      "start": 20.42,
+      "end": 20.97
+    },
+    {
+      "text": "Logged-in",
+      "start": 21.12,
+      "end": 21.76
+    },
+    {
+      "text": "users",
+      "start": 21.76,
+      "end": 22.09
+    },
+    {
+      "text": "by",
+      "start": 22.18,
+      "end": 22.23
+    },
+    {
+      "text": "ID,",
+      "start": 22.35,
+      "end": 22.76
+    },
+    {
+      "text": "anonymous",
+      "start": 22.76,
+      "end": 23.27
+    },
+    {
+      "text": "ones",
+      "start": 23.28,
+      "end": 23.48
+    },
+    {
+      "text": "by",
+      "start": 23.53,
+      "end": 23.88
+    },
+    {
+      "text": "IP.",
+      "start": 23.88,
+      "end": 24.62
+    },
+    {
+      "text": "The",
+      "start": 24.7,
+      "end": 24.84
+    },
+    {
+      "text": "counting",
+      "start": 24.84,
+      "end": 25.44
+    },
+    {
+      "text": "itself?",
+      "start": 25.44,
+      "end": 26.04
+    },
+    {
+      "text": "The",
+      "start": 26.27,
+      "end": 26.28
+    },
+    {
+      "text": "token",
+      "start": 26.28,
+      "end": 26.57
+    },
+    {
+      "text": "bucket",
+      "start": 26.69,
+      "end": 27.06
+    },
+    {
+      "text": "from",
+      "start": 27.11,
+      "end": 27.41
+    },
+    {
+      "text": "part",
+      "start": 27.41,
+      "end": 27.71
+    },
+    {
+      "text": "six.",
+      "start": 27.71,
+      "end": 28.2
+    },
+    {
+      "text": "Over",
+      "start": 28.28,
+      "end": 28.59
+    },
+    {
+      "text": "the",
+      "start": 28.59,
+      "end": 28.86
+    },
+    {
+      "text": "limit?",
+      "start": 28.91,
+      "end": 29.67
+    },
+    {
+      "text": "Send",
+      "start": 29.76,
+      "end": 30.06
+    },
+    {
+      "text": "a",
+      "start": 30.06,
+      "end": 30.15
+    },
+    {
+      "text": "429,",
+      "start": 30.15,
+      "end": 30.73
+    },
+    {
+      "text": "with",
+      "start": 30.73,
+      "end": 31.035
+    },
+    {
+      "text": "a",
+      "start": 31.035,
+      "end": 31.34
+    },
+    {
+      "text": "Retry-After",
+      "start": 31.34,
+      "end": 31.89
+    },
+    {
+      "text": "header",
+      "start": 31.89,
+      "end": 32.28
+    },
+    {
+      "text": "saying",
+      "start": 32.28,
+      "end": 32.66
+    },
+    {
+      "text": "when",
+      "start": 32.74,
+      "end": 33.02
+    },
+    {
+      "text": "to",
+      "start": 33.02,
+      "end": 33.2
+    },
+    {
+      "text": "come",
+      "start": 33.2,
+      "end": 33.56
+    },
+    {
+      "text": "back.",
+      "start": 33.56,
+      "end": 34.13
+    },
+    {
+      "text": "Server",
+      "start": 34.3,
+      "end": 34.77
+    },
+    {
+      "text": "side,",
+      "start": 34.77,
+      "end": 35.27
+    },
+    {
+      "text": "at",
+      "start": 35.31,
+      "end": 35.39
+    },
+    {
+      "text": "the",
+      "start": 35.55,
+      "end": 35.7
+    },
+    {
+      "text": "gateway,",
+      "start": 35.88,
+      "end": 36.64
+    },
+    {
+      "text": "counted",
+      "start": 36.64,
+      "end": 37.62
+    },
+    {
+      "text": "per",
+      "start": 37.62,
+      "end": 38.03
+    },
+    {
+      "text": "user,",
+      "start": 38.03,
+      "end": 38.64
+    },
+    {
+      "text": "answered",
+      "start": 38.72,
+      "end": 39.42
+    },
+    {
+      "text": "with",
+      "start": 39.42,
+      "end": 39.69
+    },
+    {
+      "text": "a",
+      "start": 39.78,
+      "end": 39.82
+    },
+    {
+      "text": "429.",
+      "start": 40.3,
+      "end": 41.07
+    },
+    {
+      "text": "Save",
+      "start": 41.16,
+      "end": 41.29
+    },
+    {
+      "text": "this",
+      "start": 41.29,
+      "end": 41.5
+    },
+    {
+      "text": "for",
+      "start": 41.5,
+      "end": 41.66
+    },
+    {
+      "text": "your",
+      "start": 41.66,
+      "end": 41.87
+    },
+    {
+      "text": "interview,",
+      "start": 41.87,
+      "end": 42.14
+    },
+    {
+      "text": "and",
+      "start": 42.36,
+      "end": 42.56
+    },
+    {
+      "text": "follow",
+      "start": 42.74,
+      "end": 42.99
+    },
+    {
+      "text": "for",
+      "start": 42.99,
+      "end": 43.17
+    },
+    {
+      "text": "part",
+      "start": 43.18,
+      "end": 43.48
+    },
+    {
+      "text": "eighteen.",
+      "start": 43.48,
+      "end": 44.12
+    }
+  ]
+}

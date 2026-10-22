@@ -1,0 +1,15 @@
+One service gets five seconds slower, and your whole system can fail.
+
+Service A calls B. Then B starts taking five seconds per answer, not fifty milliseconds.
+
+A's requests pile up waiting, until A runs out of threads and connections.
+
+Now A is slow too, so whatever calls A piles up. The failure climbs.
+
+Fix one: a timeout. If B doesn't answer fast, A gives up and moves on.
+
+Fix two: a circuit breaker. After enough failures, stop calling B for a while and fail fast.
+
+Slow, pile up, spread. Timeouts and breakers keep one slow service from sinking the rest.
+
+Save this for your interview, and follow for part twenty.

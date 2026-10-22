@@ -1,0 +1,18 @@
+TCP never skips a lost packet. That's exactly why your video call usually avoids it.
+
+TCP:
+1. Opens a connection first, then numbers everything it sends.
+2. Out of order? It puts packets back in line.
+3. Lost one? It's resent, and everything behind the gap sits and waits until it arrives.
+
+UDP:
+4. No connection. No numbering. No resend.
+5. Lose a packet and it's gone, but nothing waits for it.
+
+On a live call a late packet's useless. UDP wins. For a file or a web page, every single byte matters, so you'd pick TCP.
+
+Interview tip: HTTP/3 runs on QUIC, which is built on UDP and adds its own reliability on top. My favourite answer in interviews? "UDP, plus exactly the reliability you need."
+
+Save it for your next interview. Part seventeen drops tomorrow.
+
+#systemdesign #networking #softwareengineering #codinginterview #computerscience

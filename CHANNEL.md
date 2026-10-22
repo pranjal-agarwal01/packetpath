@@ -71,8 +71,9 @@ The full list of 300, with the weekly rotation, is in TOPICS.md.
 11 Design a URL shortener
 12 How a UPI payment moves money
 
-Cadence: DAILY (confirmed by the user 2026-10-12; the live bio says "New everyday!").
-Post time: 7:00 PM IST every day, Instagram and YouTube (user, 2026-10-12). Revisit with Insights'
+Cadence: TWICE A DAY from 23 Oct 2026 (user, 2026-10-22); daily before that (user, 2026-10-12; the live
+bio says "New everyday!").
+Post times: 9:00 AM and 7:00 PM IST every day, Instagram and YouTube (user, 2026-10-22; 7:00 PM only before). Revisit with Insights'
 most-active times and YouTube's "When your viewers are on YouTube" once there's enough data.
 Budget ~1,200 voice credits per episode; the series beat is reused, so no music credits. ~1,200 voice credits per episode (two takes).
 

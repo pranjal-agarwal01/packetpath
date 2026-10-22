@@ -1,0 +1,668 @@
+[
+  {
+    "text": "Your",
+    "start": 0.09,
+    "end": 0.21,
+    "id": "w0"
+  },
+  {
+    "text": "WhatsApp",
+    "start": 0.21,
+    "end": 0.58,
+    "id": "w1"
+  },
+  {
+    "text": "message",
+    "start": 0.66,
+    "end": 0.99,
+    "id": "w2"
+  },
+  {
+    "text": "never",
+    "start": 1.04,
+    "end": 1.26,
+    "id": "w3"
+  },
+  {
+    "text": "goes",
+    "start": 1.26,
+    "end": 1.49,
+    "id": "w4"
+  },
+  {
+    "text": "straight",
+    "start": 1.5,
+    "end": 1.74,
+    "id": "w5"
+  },
+  {
+    "text": "to",
+    "start": 1.79,
+    "end": 1.84,
+    "id": "w6"
+  },
+  {
+    "text": "your",
+    "start": 1.87,
+    "end": 2.01,
+    "id": "w7"
+  },
+  {
+    "text": "friend.",
+    "start": 2.03,
+    "end": 2.54,
+    "id": "w8"
+  },
+  {
+    "text": "Here's",
+    "start": 2.69,
+    "end": 2.94,
+    "id": "w9"
+  },
+  {
+    "text": "the",
+    "start": 2.94,
+    "end": 3.11,
+    "id": "w10"
+  },
+  {
+    "text": "route",
+    "start": 3.11,
+    "end": 3.39,
+    "id": "w11"
+  },
+  {
+    "text": "instead.",
+    "start": 3.46,
+    "end": 4.02,
+    "id": "w12"
+  },
+  {
+    "text": "First,",
+    "start": 4.11,
+    "end": 4.38,
+    "id": "w13"
+  },
+  {
+    "text": "your",
+    "start": 4.49,
+    "end": 4.6,
+    "id": "w14"
+  },
+  {
+    "text": "phone",
+    "start": 4.68,
+    "end": 4.94,
+    "id": "w15"
+  },
+  {
+    "text": "encrypts",
+    "start": 4.94,
+    "end": 5.4,
+    "id": "w16"
+  },
+  {
+    "text": "it,",
+    "start": 5.4,
+    "end": 5.56,
+    "id": "w17"
+  },
+  {
+    "text": "so",
+    "start": 5.65,
+    "end": 5.67,
+    "id": "w18"
+  },
+  {
+    "text": "only",
+    "start": 5.67,
+    "end": 5.9,
+    "id": "w19"
+  },
+  {
+    "text": "your",
+    "start": 5.9,
+    "end": 6.13,
+    "id": "w20"
+  },
+  {
+    "text": "friend's",
+    "start": 6.13,
+    "end": 6.56,
+    "id": "w21"
+  },
+  {
+    "text": "phone",
+    "start": 6.6,
+    "end": 6.87,
+    "id": "w22"
+  },
+  {
+    "text": "can",
+    "start": 6.87,
+    "end": 7.04,
+    "id": "w23"
+  },
+  {
+    "text": "read",
+    "start": 7.04,
+    "end": 7.27,
+    "id": "w24"
+  },
+  {
+    "text": "it.",
+    "start": 7.27,
+    "end": 7.56,
+    "id": "w25"
+  },
+  {
+    "text": "Not",
+    "start": 7.69,
+    "end": 7.81,
+    "id": "w26"
+  },
+  {
+    "text": "even",
+    "start": 7.81,
+    "end": 8.09,
+    "id": "w27"
+  },
+  {
+    "text": "WhatsApp",
+    "start": 8.09,
+    "end": 8.65,
+    "id": "w28"
+  },
+  {
+    "text": "can.",
+    "start": 8.65,
+    "end": 9.08,
+    "id": "w29"
+  },
+  {
+    "text": "It",
+    "start": 9.08,
+    "end": 9.17,
+    "id": "w30"
+  },
+  {
+    "text": "goes",
+    "start": 9.17,
+    "end": 9.36,
+    "id": "w31"
+  },
+  {
+    "text": "up",
+    "start": 9.36,
+    "end": 9.44,
+    "id": "w32"
+  },
+  {
+    "text": "the",
+    "start": 9.55,
+    "end": 9.59,
+    "id": "w33"
+  },
+  {
+    "text": "connection",
+    "start": 9.59,
+    "end": 10.07,
+    "id": "w34"
+  },
+  {
+    "text": "your",
+    "start": 10.12,
+    "end": 10.28,
+    "id": "w35"
+  },
+  {
+    "text": "app",
+    "start": 10.28,
+    "end": 10.43,
+    "id": "w36"
+  },
+  {
+    "text": "keeps",
+    "start": 10.44,
+    "end": 10.64,
+    "id": "w37"
+  },
+  {
+    "text": "open",
+    "start": 10.7,
+    "end": 10.92,
+    "id": "w38"
+  },
+  {
+    "text": "to",
+    "start": 11.03,
+    "end": 11.06,
+    "id": "w39"
+  },
+  {
+    "text": "WhatsApp's",
+    "start": 11.06,
+    "end": 11.69,
+    "id": "w40"
+  },
+  {
+    "text": "servers.",
+    "start": 11.69,
+    "end": 12.36,
+    "id": "w41"
+  },
+  {
+    "text": "One",
+    "start": 12.45,
+    "end": 12.61,
+    "id": "w42"
+  },
+  {
+    "text": "gray",
+    "start": 12.62,
+    "end": 12.94,
+    "id": "w43"
+  },
+  {
+    "text": "tick,",
+    "start": 13.02,
+    "end": 13.52,
+    "id": "w44"
+  },
+  {
+    "text": "sent.",
+    "start": 13.52,
+    "end": 14.1,
+    "id": "w45"
+  },
+  {
+    "text": "Is",
+    "start": 14.1,
+    "end": 14.605,
+    "id": "w46"
+  },
+  {
+    "text": "your",
+    "start": 14.605,
+    "end": 15.11,
+    "id": "w47"
+  },
+  {
+    "text": "friend's",
+    "start": 15.11,
+    "end": 15.61,
+    "id": "w48"
+  },
+  {
+    "text": "phone",
+    "start": 15.68,
+    "end": 16.23,
+    "id": "w49"
+  },
+  {
+    "text": "offline?",
+    "start": 16.23,
+    "end": 17.33,
+    "id": "w50"
+  },
+  {
+    "text": "The",
+    "start": 17.45,
+    "end": 17.53,
+    "id": "w51"
+  },
+  {
+    "text": "server",
+    "start": 17.53,
+    "end": 17.88,
+    "id": "w52"
+  },
+  {
+    "text": "holds",
+    "start": 17.88,
+    "end": 18.15,
+    "id": "w53"
+  },
+  {
+    "text": "the",
+    "start": 18.22,
+    "end": 18.34,
+    "id": "w54"
+  },
+  {
+    "text": "encrypted",
+    "start": 18.34,
+    "end": 18.86,
+    "id": "w55"
+  },
+  {
+    "text": "message",
+    "start": 18.86,
+    "end": 19.28,
+    "id": "w56"
+  },
+  {
+    "text": "and",
+    "start": 19.28,
+    "end": 19.36,
+    "id": "w57"
+  },
+  {
+    "text": "waits.",
+    "start": 19.41,
+    "end": 19.96,
+    "id": "w58"
+  },
+  {
+    "text": "When",
+    "start": 20.05,
+    "end": 20.14,
+    "id": "w59"
+  },
+  {
+    "text": "their",
+    "start": 20.14,
+    "end": 20.32,
+    "id": "w60"
+  },
+  {
+    "text": "phone",
+    "start": 20.43,
+    "end": 20.54,
+    "id": "w61"
+  },
+  {
+    "text": "reconnects,",
+    "start": 20.62,
+    "end": 21.14,
+    "id": "w62"
+  },
+  {
+    "text": "the",
+    "start": 21.14,
+    "end": 21.35,
+    "id": "w63"
+  },
+  {
+    "text": "server",
+    "start": 21.35,
+    "end": 21.77,
+    "id": "w64"
+  },
+  {
+    "text": "passes",
+    "start": 21.77,
+    "end": 22.17,
+    "id": "w65"
+  },
+  {
+    "text": "it",
+    "start": 22.19,
+    "end": 22.29,
+    "id": "w66"
+  },
+  {
+    "text": "down.",
+    "start": 22.61,
+    "end": 22.84,
+    "id": "w67"
+  },
+  {
+    "text": "Two",
+    "start": 22.93,
+    "end": 23.08,
+    "id": "w68"
+  },
+  {
+    "text": "gray",
+    "start": 23.09,
+    "end": 23.42,
+    "id": "w69"
+  },
+  {
+    "text": "ticks,",
+    "start": 23.42,
+    "end": 24,
+    "id": "w70"
+  },
+  {
+    "text": "delivered.",
+    "start": 24,
+    "end": 25.03,
+    "id": "w71"
+  },
+  {
+    "text": "They",
+    "start": 25.13,
+    "end": 25.27,
+    "id": "w72"
+  },
+  {
+    "text": "open",
+    "start": 25.28,
+    "end": 25.52,
+    "id": "w73"
+  },
+  {
+    "text": "the",
+    "start": 25.52,
+    "end": 25.63,
+    "id": "w74"
+  },
+  {
+    "text": "chat,",
+    "start": 25.7,
+    "end": 26.08,
+    "id": "w75"
+  },
+  {
+    "text": "their",
+    "start": 26.08,
+    "end": 26.34,
+    "id": "w76"
+  },
+  {
+    "text": "phone",
+    "start": 26.34,
+    "end": 26.6,
+    "id": "w77"
+  },
+  {
+    "text": "sends",
+    "start": 26.6,
+    "end": 26.87,
+    "id": "w78"
+  },
+  {
+    "text": "a",
+    "start": 26.87,
+    "end": 26.94,
+    "id": "w79"
+  },
+  {
+    "text": "read",
+    "start": 26.94,
+    "end": 27.19,
+    "id": "w80"
+  },
+  {
+    "text": "receipt",
+    "start": 27.19,
+    "end": 27.37,
+    "id": "w81"
+  },
+  {
+    "text": "back,",
+    "start": 27.8,
+    "end": 27.92,
+    "id": "w82"
+  },
+  {
+    "text": "and",
+    "start": 28.01,
+    "end": 28.13,
+    "id": "w83"
+  },
+  {
+    "text": "the",
+    "start": 28.14,
+    "end": 28.28,
+    "id": "w84"
+  },
+  {
+    "text": "ticks",
+    "start": 28.39,
+    "end": 28.7,
+    "id": "w85"
+  },
+  {
+    "text": "turn",
+    "start": 28.78,
+    "end": 29.02,
+    "id": "w86"
+  },
+  {
+    "text": "blue.",
+    "start": 29.02,
+    "end": 29.48,
+    "id": "w87"
+  },
+  {
+    "text": "Encrypt,",
+    "start": 29.65,
+    "end": 30.43,
+    "id": "w88"
+  },
+  {
+    "text": "send,",
+    "start": 30.43,
+    "end": 31.01,
+    "id": "w89"
+  },
+  {
+    "text": "hold,",
+    "start": 31.01,
+    "end": 31.56,
+    "id": "w90"
+  },
+  {
+    "text": "deliver.",
+    "start": 31.63,
+    "end": 32.6,
+    "id": "w91"
+  },
+  {
+    "text": "And",
+    "start": 32.69,
+    "end": 32.73,
+    "id": "w92"
+  },
+  {
+    "text": "once",
+    "start": 32.73,
+    "end": 32.9,
+    "id": "w93"
+  },
+  {
+    "text": "it's",
+    "start": 32.9,
+    "end": 33.06,
+    "id": "w94"
+  },
+  {
+    "text": "delivered,",
+    "start": 33.07,
+    "end": 33.55,
+    "id": "w95"
+  },
+  {
+    "text": "the",
+    "start": 33.56,
+    "end": 33.74,
+    "id": "w96"
+  },
+  {
+    "text": "server",
+    "start": 33.74,
+    "end": 34.09,
+    "id": "w97"
+  },
+  {
+    "text": "deletes",
+    "start": 34.1,
+    "end": 34.52,
+    "id": "w98"
+  },
+  {
+    "text": "its",
+    "start": 34.52,
+    "end": 34.7,
+    "id": "w99"
+  },
+  {
+    "text": "copy.",
+    "start": 34.7,
+    "end": 35.14,
+    "id": "w100"
+  },
+  {
+    "text": "Save",
+    "start": 35.25,
+    "end": 35.37,
+    "id": "w101"
+  },
+  {
+    "text": "this",
+    "start": 35.38,
+    "end": 35.52,
+    "id": "w102"
+  },
+  {
+    "text": "for",
+    "start": 35.63,
+    "end": 35.75,
+    "id": "w103"
+  },
+  {
+    "text": "your",
+    "start": 35.82,
+    "end": 35.94,
+    "id": "w104"
+  },
+  {
+    "text": "interview",
+    "start": 36.02,
+    "end": 36.48,
+    "id": "w105"
+  },
+  {
+    "text": "and",
+    "start": 36.48,
+    "end": 36.66,
+    "id": "w106"
+  },
+  {
+    "text": "follow",
+    "start": 36.66,
+    "end": 37.05,
+    "id": "w107"
+  },
+  {
+    "text": "for",
+    "start": 37.05,
+    "end": 37.17,
+    "id": "w108"
+  },
+  {
+    "text": "part",
+    "start": 37.21,
+    "end": 37.47,
+    "id": "w109"
+  },
+  {
+    "text": "11.",
+    "start": 37.86,
+    "end": 38.12,
+    "id": "w110"
+  }
+]

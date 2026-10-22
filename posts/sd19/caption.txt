@@ -1,0 +1,13 @@
+One service gets five seconds slower, and your whole system can go down without a single crash. That's a cascading failure.
+
+1. Service A calls B. B starts taking 5 seconds per answer instead of 50 ms (example numbers).
+2. A's requests pile up waiting, until A runs out of threads and connections.
+3. Now A is slow too, so whatever calls A piles up. The failure climbs.
+4. Fix one: timeouts. If B doesn't answer fast, A gives up and moves on.
+5. Fix two: a circuit breaker. After enough failures, stop calling B for a while and fail fast.
+
+Interview tip: if there's time, add retries with backoff and a cap. Blind retries pile even more load onto the service that's already struggling.
+
+Save it for your next interview. Part twenty drops tonight.
+
+#systemdesign #softwareengineering #sre #distributedsystems #codinginterview

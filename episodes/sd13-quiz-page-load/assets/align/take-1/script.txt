@@ -1,0 +1,15 @@
+Five steps load a web page. Order them before I do. No peeking.
+
+One: DNS. The browser can't connect until it finds the server's IP address.
+
+Two: TCP. The browser and server shake hands in three quick messages to open a connection.
+
+Three: TLS. The two sides agree on keys, so everything after is encrypted.
+
+Four: HTTP. Only now does the browser send its request: get me the page.
+
+Five: render. The HTML comes back, and the browser turns it into pixels on your screen.
+
+DNS, TCP, TLS, HTTP, render. Did you get all five in order?
+
+Save this for your interview, and follow for part fourteen.

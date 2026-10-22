@@ -1,0 +1,13 @@
+Your app says "order placed" before the work's even done. That's a message queue at work.
+
+1. You tap Order. The app drops a message on a queue and replies right away.
+2. Workers take messages off the queue one at a time: send the email, update the stock.
+3. 1,000 orders at once? They wait in line. The workers don't get flooded.
+4. A worker crashes mid-job? The message isn't removed until the job's done, so another worker retries it.
+5. The app never calls the workers directly, so you can scale each side on its own.
+
+Interview tip: that retry means a job can run twice. Say "at-least-once delivery", then say you'd make every job safe to repeat (idempotent). Nobody wants 2 emails, or 2 refunds.
+
+Save it for your next interview. Part nine drops tomorrow.
+
+#systemdesign #softwareengineering #codinginterview #backend #distributedsystems

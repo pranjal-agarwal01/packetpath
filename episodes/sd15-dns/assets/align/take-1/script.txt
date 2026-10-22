@@ -1,0 +1,15 @@
+Your laptop doesn't know where google.com lives. Four servers find it.
+
+First, your laptop asks a resolver, usually run by your internet provider.
+
+If the resolver hasn't cached it, it starts at a root server: who handles dot com?
+
+The root points it to the dot com servers, the top-level domain.
+
+Those point to Google's own name servers, the authoritative ones. They hold the real address.
+
+The resolver hands the IP address back to your laptop and caches it, so next time it skips the trip.
+
+Resolver, root, top-level, authoritative. Nobody knows everything; each one knows who's next.
+
+Save this for your interview, and follow for part sixteen.

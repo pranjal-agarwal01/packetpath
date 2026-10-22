@@ -1,0 +1,13 @@
+Your laptop doesn't know where google.com lives. On a cold lookup, four servers find it:
+
+1. Resolver: your laptop asks a recursive resolver, usually your internet provider's (or a public one like 1.1.1.1 or 8.8.8.8).
+2. Root: if the resolver has nothing cached, it asks a root server, "who handles .com?"
+3. TLD: the root points to the .com servers, the top-level domain.
+4. Authoritative: those point to Google's own name servers, which hold the real record.
+5. Cache: the resolver hands the IP back and caches it for the record's TTL, so next time it skips the trip.
+
+Interview tip: none of these servers knows everything. Each one only knows who to ask next, and that's how DNS scales to the whole internet.
+
+Save it for your next interview. Part sixteen drops tonight.
+
+#systemdesign #networking #dns #softwareengineering #codinginterview

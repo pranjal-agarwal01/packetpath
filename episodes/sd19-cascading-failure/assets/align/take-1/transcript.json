@@ -1,0 +1,650 @@
+[
+  {
+    "text": "One",
+    "start": 0.01,
+    "end": 0.19,
+    "id": "w0"
+  },
+  {
+    "text": "service",
+    "start": 0.19,
+    "end": 0.59,
+    "id": "w1"
+  },
+  {
+    "text": "gets",
+    "start": 0.65,
+    "end": 0.83,
+    "id": "w2"
+  },
+  {
+    "text": "five",
+    "start": 0.95,
+    "end": 1.17,
+    "id": "w3"
+  },
+  {
+    "text": "seconds",
+    "start": 1.21,
+    "end": 1.63,
+    "id": "w4"
+  },
+  {
+    "text": "slower",
+    "start": 1.63,
+    "end": 1.83,
+    "id": "w5"
+  },
+  {
+    "text": "and",
+    "start": 2.05,
+    "end": 2.24,
+    "id": "w6"
+  },
+  {
+    "text": "your",
+    "start": 2.24,
+    "end": 2.51,
+    "id": "w7"
+  },
+  {
+    "text": "whole",
+    "start": 2.51,
+    "end": 2.85,
+    "id": "w8"
+  },
+  {
+    "text": "system",
+    "start": 2.85,
+    "end": 3.26,
+    "id": "w9"
+  },
+  {
+    "text": "can",
+    "start": 3.26,
+    "end": 3.46,
+    "id": "w10"
+  },
+  {
+    "text": "fail.",
+    "start": 3.46,
+    "end": 3.87,
+    "id": "w11"
+  },
+  {
+    "text": "Service",
+    "start": 3.97,
+    "end": 5.09,
+    "id": "w12"
+  },
+  {
+    "text": "A",
+    "start": 5.09,
+    "end": 5.25,
+    "id": "w13"
+  },
+  {
+    "text": "calls",
+    "start": 5.25,
+    "end": 6.06,
+    "id": "w14"
+  },
+  {
+    "text": "B.",
+    "start": 6.06,
+    "end": 6.24,
+    "id": "w15"
+  },
+  {
+    "text": "Then",
+    "start": 6.25,
+    "end": 6.55,
+    "id": "w16"
+  },
+  {
+    "text": "Bstarts",
+    "start": 6.56,
+    "end": 7.07,
+    "id": "w17"
+  },
+  {
+    "text": "taking",
+    "start": 7.19,
+    "end": 7.59,
+    "id": "w18"
+  },
+  {
+    "text": "five",
+    "start": 7.61,
+    "end": 7.92,
+    "id": "w19"
+  },
+  {
+    "text": "seconds",
+    "start": 7.92,
+    "end": 8.48,
+    "id": "w20"
+  },
+  {
+    "text": "per",
+    "start": 8.48,
+    "end": 8.72,
+    "id": "w21"
+  },
+  {
+    "text": "answer,",
+    "start": 8.72,
+    "end": 9.22,
+    "id": "w22"
+  },
+  {
+    "text": "not",
+    "start": 9.23,
+    "end": 9.4,
+    "id": "w23"
+  },
+  {
+    "text": "50",
+    "start": 9.4,
+    "end": 9.76,
+    "id": "w24"
+  },
+  {
+    "text": "milliseconds.",
+    "start": 9.76,
+    "end": 10.72,
+    "id": "w25"
+  },
+  {
+    "text": "A's",
+    "start": 10.72,
+    "end": 11.81,
+    "id": "w26"
+  },
+  {
+    "text": "requests",
+    "start": 11.81,
+    "end": 11.96,
+    "id": "w27"
+  },
+  {
+    "text": "pile",
+    "start": 11.96,
+    "end": 12.39,
+    "id": "w28"
+  },
+  {
+    "text": "up",
+    "start": 12.45,
+    "end": 12.63,
+    "id": "w29"
+  },
+  {
+    "text": "waiting",
+    "start": 12.75,
+    "end": 13.48,
+    "id": "w30"
+  },
+  {
+    "text": "until",
+    "start": 13.49,
+    "end": 13.83,
+    "id": "w31"
+  },
+  {
+    "text": "A",
+    "start": 13.83,
+    "end": 13.9,
+    "id": "w32"
+  },
+  {
+    "text": "runs",
+    "start": 13.9,
+    "end": 14.18,
+    "id": "w33"
+  },
+  {
+    "text": "out",
+    "start": 14.18,
+    "end": 14.31,
+    "id": "w34"
+  },
+  {
+    "text": "of",
+    "start": 14.43,
+    "end": 14.53,
+    "id": "w35"
+  },
+  {
+    "text": "threads",
+    "start": 14.53,
+    "end": 15.01,
+    "id": "w36"
+  },
+  {
+    "text": "and",
+    "start": 15.05,
+    "end": 15.24,
+    "id": "w37"
+  },
+  {
+    "text": "connections.",
+    "start": 15.24,
+    "end": 16.27,
+    "id": "w38"
+  },
+  {
+    "text": "Now",
+    "start": 16.29,
+    "end": 16.7,
+    "id": "w39"
+  },
+  {
+    "text": "A",
+    "start": 16.7,
+    "end": 16.84,
+    "id": "w40"
+  },
+  {
+    "text": "is",
+    "start": 16.84,
+    "end": 17.11,
+    "id": "w41"
+  },
+  {
+    "text": "slow",
+    "start": 17.23,
+    "end": 17.68,
+    "id": "w42"
+  },
+  {
+    "text": "too,",
+    "start": 17.68,
+    "end": 18.22,
+    "id": "w43"
+  },
+  {
+    "text": "so",
+    "start": 18.22,
+    "end": 18.34,
+    "id": "w44"
+  },
+  {
+    "text": "whatever",
+    "start": 18.34,
+    "end": 18.73,
+    "id": "w45"
+  },
+  {
+    "text": "calls",
+    "start": 18.73,
+    "end": 19,
+    "id": "w46"
+  },
+  {
+    "text": "A",
+    "start": 19,
+    "end": 19.14,
+    "id": "w47"
+  },
+  {
+    "text": "piles",
+    "start": 19.14,
+    "end": 19.6,
+    "id": "w48"
+  },
+  {
+    "text": "up.",
+    "start": 19.85,
+    "end": 20.58,
+    "id": "w49"
+  },
+  {
+    "text": "The",
+    "start": 20.59,
+    "end": 20.79,
+    "id": "w50"
+  },
+  {
+    "text": "failure",
+    "start": 20.81,
+    "end": 21.41,
+    "id": "w51"
+  },
+  {
+    "text": "climbs.",
+    "start": 21.53,
+    "end": 22.2,
+    "id": "w52"
+  },
+  {
+    "text": "Fix",
+    "start": 22.21,
+    "end": 22.51,
+    "id": "w53"
+  },
+  {
+    "text": "one,",
+    "start": 22.51,
+    "end": 23.03,
+    "id": "w54"
+  },
+  {
+    "text": "a",
+    "start": 23.03,
+    "end": 23.15,
+    "id": "w55"
+  },
+  {
+    "text": "timeout.",
+    "start": 23.15,
+    "end": 24.03,
+    "id": "w56"
+  },
+  {
+    "text": "If",
+    "start": 24.22,
+    "end": 24.34,
+    "id": "w57"
+  },
+  {
+    "text": "Bdoesn't",
+    "start": 24.34,
+    "end": 24.91,
+    "id": "w58"
+  },
+  {
+    "text": "answer",
+    "start": 24.91,
+    "end": 25.34,
+    "id": "w59"
+  },
+  {
+    "text": "fast,",
+    "start": 25.34,
+    "end": 25.8,
+    "id": "w60"
+  },
+  {
+    "text": "A",
+    "start": 25.8,
+    "end": 25.89,
+    "id": "w61"
+  },
+  {
+    "text": "gives",
+    "start": 25.89,
+    "end": 26.34,
+    "id": "w62"
+  },
+  {
+    "text": "up",
+    "start": 26.34,
+    "end": 26.47,
+    "id": "w63"
+  },
+  {
+    "text": "and",
+    "start": 26.56,
+    "end": 26.77,
+    "id": "w64"
+  },
+  {
+    "text": "moves",
+    "start": 26.78,
+    "end": 27.22,
+    "id": "w65"
+  },
+  {
+    "text": "on.",
+    "start": 27.3,
+    "end": 27.54,
+    "id": "w66"
+  },
+  {
+    "text": "Fix",
+    "start": 27.73,
+    "end": 27.93,
+    "id": "w67"
+  },
+  {
+    "text": "two,",
+    "start": 28.01,
+    "end": 28.46,
+    "id": "w68"
+  },
+  {
+    "text": "a",
+    "start": 28.5,
+    "end": 28.55,
+    "id": "w69"
+  },
+  {
+    "text": "circuit",
+    "start": 28.67,
+    "end": 29.25,
+    "id": "w70"
+  },
+  {
+    "text": "breaker.",
+    "start": 29.25,
+    "end": 30.23,
+    "id": "w71"
+  },
+  {
+    "text": "After",
+    "start": 30.25,
+    "end": 30.45,
+    "id": "w72"
+  },
+  {
+    "text": "enough",
+    "start": 30.53,
+    "end": 30.8,
+    "id": "w73"
+  },
+  {
+    "text": "failures,",
+    "start": 30.81,
+    "end": 31.36,
+    "id": "w74"
+  },
+  {
+    "text": "stop",
+    "start": 31.36,
+    "end": 31.74,
+    "id": "w75"
+  },
+  {
+    "text": "calling",
+    "start": 31.74,
+    "end": 32.41,
+    "id": "w76"
+  },
+  {
+    "text": "Bfor",
+    "start": 32.41,
+    "end": 32.81,
+    "id": "w77"
+  },
+  {
+    "text": "a",
+    "start": 32.81,
+    "end": 32.91,
+    "id": "w78"
+  },
+  {
+    "text": "while",
+    "start": 32.91,
+    "end": 33.42,
+    "id": "w79"
+  },
+  {
+    "text": "and",
+    "start": 33.43,
+    "end": 33.63,
+    "id": "w80"
+  },
+  {
+    "text": "fail",
+    "start": 33.71,
+    "end": 34.1,
+    "id": "w81"
+  },
+  {
+    "text": "fast.",
+    "start": 34.1,
+    "end": 34.8,
+    "id": "w82"
+  },
+  {
+    "text": "Slow,",
+    "start": 34.81,
+    "end": 35.52,
+    "id": "w83"
+  },
+  {
+    "text": "pile",
+    "start": 35.52,
+    "end": 35.97,
+    "id": "w84"
+  },
+  {
+    "text": "up,",
+    "start": 36,
+    "end": 36.48,
+    "id": "w85"
+  },
+  {
+    "text": "spread.",
+    "start": 36.48,
+    "end": 37.59,
+    "id": "w86"
+  },
+  {
+    "text": "Timeouts",
+    "start": 37.61,
+    "end": 38.03,
+    "id": "w87"
+  },
+  {
+    "text": "and",
+    "start": 38.03,
+    "end": 38.19,
+    "id": "w88"
+  },
+  {
+    "text": "breakers",
+    "start": 38.19,
+    "end": 38.66,
+    "id": "w89"
+  },
+  {
+    "text": "keep",
+    "start": 38.66,
+    "end": 38.95,
+    "id": "w90"
+  },
+  {
+    "text": "one",
+    "start": 38.97,
+    "end": 39.13,
+    "id": "w91"
+  },
+  {
+    "text": "slow",
+    "start": 39.17,
+    "end": 39.41,
+    "id": "w92"
+  },
+  {
+    "text": "service",
+    "start": 39.41,
+    "end": 39.88,
+    "id": "w93"
+  },
+  {
+    "text": "from",
+    "start": 39.89,
+    "end": 40.19,
+    "id": "w94"
+  },
+  {
+    "text": "sinking",
+    "start": 40.2,
+    "end": 40.71,
+    "id": "w95"
+  },
+  {
+    "text": "the",
+    "start": 40.83,
+    "end": 40.99,
+    "id": "w96"
+  },
+  {
+    "text": "rest.",
+    "start": 40.99,
+    "end": 41.56,
+    "id": "w97"
+  },
+  {
+    "text": "Save",
+    "start": 41.57,
+    "end": 41.77,
+    "id": "w98"
+  },
+  {
+    "text": "this",
+    "start": 41.83,
+    "end": 42.1,
+    "id": "w99"
+  },
+  {
+    "text": "for",
+    "start": 42.1,
+    "end": 42.3,
+    "id": "w100"
+  },
+  {
+    "text": "your",
+    "start": 42.3,
+    "end": 42.57,
+    "id": "w101"
+  },
+  {
+    "text": "interview",
+    "start": 42.57,
+    "end": 43.2,
+    "id": "w102"
+  },
+  {
+    "text": "and",
+    "start": 43.2,
+    "end": 43.38,
+    "id": "w103"
+  },
+  {
+    "text": "follow",
+    "start": 43.38,
+    "end": 43.74,
+    "id": "w104"
+  },
+  {
+    "text": "for",
+    "start": 43.74,
+    "end": 43.83,
+    "id": "w105"
+  },
+  {
+    "text": "part",
+    "start": 43.92,
+    "end": 44.16,
+    "id": "w106"
+  },
+  {
+    "text": "20.",
+    "start": 44.16,
+    "end": 44.74,
+    "id": "w107"
+  }
+]

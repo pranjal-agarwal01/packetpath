@@ -1,0 +1,111 @@
+<!doctype html>
+<html>
+  <head><meta charset="UTF-8" /></head>
+  <body>
+    <template>
+      <style>
+        @font-face { font-family: "Geist"; src: url("fonts/Geist-400.woff2") format("woff2"); font-weight: 400; }
+@font-face { font-family: "Geist"; src: url("fonts/Geist-500.woff2") format("woff2"); font-weight: 500; }
+@font-face { font-family: "Geist"; src: url("fonts/Geist-600.woff2") format("woff2"); font-weight: 600; }
+@font-face { font-family: "Geist"; src: url("fonts/Geist-700.woff2") format("woff2"); font-weight: 700; }
+@font-face { font-family: "Geist Mono"; src: url("fonts/GeistMono-400.woff2") format("woff2"); font-weight: 400; }
+@font-face { font-family: "Geist Mono"; src: url("fonts/GeistMono-500.woff2") format("woff2"); font-weight: 500; }
+@font-face { font-family: "Geist Mono"; src: url("fonts/GeistMono-600.woff2") format("woff2"); font-weight: 600; }
+
+        .pw { position: absolute; inset: 0; will-change: opacity, filter; }
+.pw svg { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; overflow: visible; }
+.edge { stroke: #9a9a98; stroke-width: 2.4; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+.edge-back { stroke: #3c3c3a; stroke-width: 1.8; fill: none; }
+.hi .edge { stroke: #f2f2f0; stroke-width: 3; }
+.hi .edge-back { stroke: #6a6a68; }
+.face { fill: #0b0b0b; stroke: none; }
+.solid { stroke: none; }
+.solid-y { fill: #f2f2f0; }
+.solid-x { fill: #b9b9b7; }
+.solid-z { fill: #d8d8d6; }
+.solid-edge { stroke: #050505; stroke-width: 1.2; fill: none; }
+.ln { stroke: #8c8c8a; stroke-width: 2.4; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+.ln-dim { stroke: #3c3c3a; stroke-width: 2; fill: none; stroke-linecap: round; }
+.ln-fg { stroke: #f2f2f0; stroke-width: 3; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+.dash { stroke: #8c8c8a; stroke-width: 2.4; stroke-dasharray: 2 10; stroke-linecap: round; fill: none; }
+.card { fill: #0b0b0b; stroke: #8c8c8a; stroke-width: 2.4; }
+.card-fg { fill: #0b0b0b; stroke: #f2f2f0; stroke-width: 2.6; }
+.fg { fill: #f2f2f0; }
+.bgfill { fill: #050505; }
+.mono { font: 400 30px "Geist Mono", monospace; fill: #8c8c8a; letter-spacing: 0.02em; }
+.mono-fg { font: 500 30px "Geist Mono", monospace; fill: #f2f2f0; letter-spacing: 0.02em; }
+.lab { font: 500 28px "Geist Mono", monospace; fill: #8c8c8a; letter-spacing: 0.1em; }
+.lab-fg { font: 500 28px "Geist Mono", monospace; fill: #f2f2f0; letter-spacing: 0.1em; }
+.pill { fill: #f2f2f0; }
+.pill-o { fill: #050505; stroke: #f2f2f0; stroke-width: 2.4; }
+.pill-t { font: 500 28px "Geist Mono", monospace; fill: #050505; letter-spacing: 0.04em; }
+.pill-ot { font: 500 28px "Geist Mono", monospace; fill: #f2f2f0; letter-spacing: 0.04em; }
+.sans { font-family: "Geist", sans-serif; fill: #f2f2f0; }
+.mid { text-anchor: middle; }
+.end { text-anchor: end; }
+.usr { fill: #f2f2f0; }
+.dead .edge { stroke: #6e6e6c; stroke-dasharray: 7 9; }
+.dead .edge-back { stroke: #2a2a28; stroke-dasharray: 5 9; }
+.ping { fill: none; stroke: #f2f2f0; stroke-width: 3; }
+.chk-c { fill: #f2f2f0; }
+.chk-m { stroke: #050505; stroke-width: 3.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+.x-c { fill: #050505; stroke: #8c8c8a; stroke-width: 2.4; }
+.x-m { stroke: #f2f2f0; stroke-width: 3.4; fill: none; stroke-linecap: round; }
+.dotf { fill: #8c8c8a; }
+.txtl { stroke: #5e5e5c; stroke-width: 6; stroke-linecap: round; fill: none; }
+.cyl { fill: #0b0b0b; stroke: #9a9a98; stroke-width: 2.4; }
+.cyl-top { fill: #0b0b0b; stroke: #9a9a98; stroke-width: 2.4; }
+.cyl-band { fill: none; stroke: #4a4a48; stroke-width: 2; }
+.bar-t { stroke: #2a2a28; stroke-width: 18; stroke-linecap: round; fill: none; }
+.bar-f { stroke: #f2f2f0; stroke-width: 18; stroke-linecap: round; fill: none; }
+.ring { fill: none; stroke: #f2f2f0; stroke-width: 4; }
+.ring-t { fill: none; stroke: #2a2a28; stroke-width: 4; }
+.bkt { fill: #0b0b0b; stroke: #c9c9c7; stroke-width: 3; stroke-linejoin: round; }
+.bkt-rim { stroke: #f2f2f0; stroke-width: 4; stroke-linecap: round; fill: none; }
+.tok { fill: #f2f2f0; }
+.tok-in { fill: none; stroke: #050505; stroke-width: 3; }
+.usr-h { fill: none; stroke: #f2f2f0; stroke-width: 3; }
+.usr-b { fill: none; stroke: #f2f2f0; stroke-width: 3; stroke-linecap: round; }
+.trk { fill: #0b0b0b; stroke: #3c3c3a; stroke-width: 2; }
+.seg-past { fill: #5e5e5c; }
+.seg-on { fill: #f2f2f0; }
+.seg-hl { fill: none; stroke: #f2f2f0; stroke-width: 3; stroke-dasharray: 7 7; }
+.tk { stroke: #5e5e5c; stroke-width: 2; }
+.tk-t { font: 500 24px "Geist Mono", monospace; fill: #8c8c8a; }
+.clock { font: 600 150px "Geist Mono", monospace; fill: #f2f2f0; text-anchor: middle; letter-spacing: 0.02em; }
+.bx-t { font: 500 26px "Geist Mono", monospace; fill: #f2f2f0; letter-spacing: 0.08em; text-anchor: middle; }
+.focus { fill: none; stroke: #f2f2f0; stroke-width: 3; stroke-dasharray: 8 8; }
+
+        #root { position: absolute; inset: 0; }
+      </style>
+      <div id="root" data-composition-id="f04-design" data-width="1080" data-height="1920">
+        <div id="f04-design-pw" class="pw"><svg id="f04-design-svg" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg"></svg></div>
+      </div>
+      <script>
+        var G = (function () { var NS = "http://www.w3.org/2000/svg"; function el(tag, attrs, parent) { var n = document.createElementNS(NS, tag); for (var k in attrs) n.setAttribute(k, attrs[k]); if (parent) parent.appendChild(n); return n; } function persp(o) { var cy = Math.cos(o.yaw), sy = Math.sin(o.yaw), cp = Math.cos(o.pitch), sp = Math.sin(o.pitch); return function (p) { var x = p[0] * cy + p[2] * sy, z = -p[0] * sy + p[2] * cy, y = p[1]; var y2 = y * cp - z * sp, z2 = y * sp + z * cp; var s = o.f / (o.dist - z2); return [o.cx + x * s, o.cy - y2 * s, -z2]; }; } function iso(o) { var yaw = o.yaw == null ? -0.6 : o.yaw, pitch = o.pitch == null ? 0.5 : o.pitch; var cy = Math.cos(yaw), sy = Math.sin(yaw), cp = Math.cos(pitch), sp = Math.sin(pitch); return function (p) { var x = p[0] * cy + p[2] * sy, z = -p[0] * sy + p[2] * cy, y = p[1]; var y2 = y * cp - z * sp, z2 = y * sp + z * cp; return [o.ox + x * o.k, o.oy - y2 * o.k, -z2]; }; } function box(project, at, size) { var V = []; for (var i = 0; i < 2; i++) for (var j = 0; j < 2; j++) for (var k = 0; k < 2; k++) V.push(project([at[0] + i * size[0], at[1] + j * size[1], at[2] + k * size[2]])); var far = 0; for (var n = 1; n < 8; n++) if (V[n][2] > V[far][2]) far = n; var front = [], back = []; for (var a = 0; a < 8; a++) for (var b = a + 1; b < 8; b++) { var d = a ^ b; if (d !== 1 && d !== 2 && d !== 4) continue; (a === far || b === far ? back : front).push([V[a], V[b]]); } var faces = []; [[4, "x"], [2, "y"], [1, "z"]].forEach(function (ax) { [0, 1].forEach(function (side) { var idx = []; for (var q = 0; q < 8; q++) if (((q & ax[0]) ? 1 : 0) === side) idx.push(q); if (idx.indexOf(far) !== -1) return; var o = idx.slice().sort(function (p, r) { return p - r; }); var ring = [o[0], o[1], o[3], o[2]]; faces.push({ axis: ax[1], side: side, pts: ring.map(function (q) { return V[q]; }) }); }); }); return { v: V, front: front, back: back, faces: faces }; } function seg(edges) { return edges.map(function (e) { return "M" + e[0][0].toFixed(1) + " " + e[0][1].toFixed(1) + "L" + e[1][0].toFixed(1) + " " + e[1][1].toFixed(1); }).join(""); } function poly(pts) { return "M" + pts.map(function (p) { return p[0].toFixed(1) + " " + p[1].toFixed(1); }).join("L") + "Z"; } function wire(g, B, o) { o = o || {}; el("path", { d: seg(B.back), class: "edge-back" }, g); if (o.fill) B.faces.forEach(function (f) { el("path", { d: poly(f.pts), class: "face face-" + f.axis }, g); }); el("path", { d: seg(B.front), class: "edge" }, g); return g; } function solid(g, B) { B.faces.forEach(function (f) { el("path", { d: poly(f.pts), class: "solid solid-" + f.axis }, g); }); el("path", { d: seg(B.front), class: "solid-edge" }, g); return g; } function rnd(i) { var x = Math.sin(i * 127.1 + 311.7) * 43758.5453; return x - Math.floor(x); } function pill(parent, x, y, text, o) { o = o || {}; var size = o.size || 28, track = o.track == null ? 0.04 : o.track; var w = text.length * size * (0.6 + track) + 2 * (o.pad || 16), h = o.h || 48; var x0 = o.align === "mid" ? x - w / 2 : o.align === "end" ? x - w : x; var g = el("g", {}, parent); el("rect", { x: x0, y: y - h / 2, width: w, height: h, rx: 7, class: o.outline ? "pill-o" : "pill" }, g); var t = el("text", { x: x0 + (o.pad || 16), y: y + size * 0.36, class: o.outline ? "pill-ot" : "pill-t" }, g); if (o.size) t.setAttribute("style", "font-size:" + size + "px"); t.textContent = text; g.w = w; return g; } function draw(tl, node, at, dur, ease) { var len = node.getTotalLength(); tl.fromTo(node, { attr: { "stroke-dasharray": len + " " + len, "stroke-dashoffset": len } }, { attr: { "stroke-dashoffset": 0 }, duration: dur || 0.5, ease: ease || "power2.inOut" }, at); return len; } function seam(tl, wrap, cues, kind) { if (!cues.first) tl.fromTo(wrap, { opacity: 0, filter: "blur(6px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.45, ease: "power2.out" }, 0.02); if (!cues.last) tl.fromTo(wrap, { opacity: 1, filter: "blur(0px)" }, { opacity: 0, filter: "blur(6px)", duration: 0.3, ease: "power2.in", immediateRender: false }, cues.out - 0.32); } function punches() {} function bubble(parent, x, y, text, o) { o = o || {}; var size = o.size || 30, w = text.length * size * 0.6 + 40, h = size + 30; var x0 = o.align === "end" ? x - w : o.align === "mid" ? x - w / 2 : x; var g = el("g", {}, parent); var tx = o.tail === "right" ? x0 + w - 34 : o.tail === "mid" ? x0 + w / 2 - 8 : x0 + 26; el("path", { d: "M" + tx + " " + (y + h / 2 - 2) + "l8 18l10 -18z", class: o.outline ? "pill-o" : "pill" }, g); el("rect", { x: x0, y: y - h / 2, width: w, height: h, rx: h / 2, class: o.outline ? "pill-o" : "pill" }, g); var t = el("text", { x: x0 + 20, y: y + size * 0.36, class: o.outline ? "pill-ot" : "pill-t" }, g); t.setAttribute("style", "font-size:" + size + "px"); t.textContent = text; return g; } function arrowHead(parent, x, y, ang, cls) { var a = 16, s = 0.5; var d = "M" + (x - a * Math.cos(ang - s)).toFixed(1) + " " + (y - a * Math.sin(ang - s)).toFixed(1) + "L" + x.toFixed(1) + " " + y.toFixed(1) + "L" + (x - a * Math.cos(ang + s)).toFixed(1) + " " + (y - a * Math.sin(ang + s)).toFixed(1); return el("path", { d: d, class: cls || "ln-fg" }, parent); } return { el: el, persp: persp, iso: iso, box: box, wire: wire, solid: solid, seg: seg, poly: poly, rnd: rnd, pill: pill, draw: draw, seam: seam, arrowHead: arrowHead, punches: punches, bubble: bubble }; })();
+        var IP = (function () { var el = G.el; var X0 = 160, X1 = 920, H = 26; var SEG = [[0, 5], [5, 10], [10, 20], [20, 40], [40, 45]]; function mx(m) { return X0 + (X1 - X0) * m / 45; } function bar(parent, y, cur, o) { o = o || {}; var g = el("g", {}, parent); if (!o.bare) { el("text", { x: X0, y: y - 24, class: "lab" }, g).textContent = "ONE PLAN THAT WORKS"; el("text", { x: X1, y: y - 24, class: "lab end" }, g).textContent = "45 MIN"; } el("rect", { x: X0, y: y, width: X1 - X0, height: H, rx: 6, class: "trk" }, g); SEG.forEach(function (s, i) { if (i < cur) el("rect", { x: mx(s[0]) + 3, y: y + 3, width: mx(s[1]) - mx(s[0]) - 6, height: H - 6, rx: 3, class: "seg-past" }, g); }); [0, 5, 10, 20, 40, 45].forEach(function (m) { el("path", { d: "M" + mx(m).toFixed(1) + " " + (y - 6) + "V" + (y + H + 6), class: "tk" }, g); el("text", { x: mx(m).toFixed(1), y: y + H + 40, class: "tk-t mid" }, g).textContent = m; }); if (cur >= 0) { var s = SEG[cur]; g.on = el("rect", { x: mx(s[0]) + 3, y: y + 3, width: 0, height: H - 6, rx: 3, class: "seg-on" }, g); g.w = mx(s[1]) - mx(s[0]) - 6; } return g; } function fill(tl, b, t) { tl.fromTo(b.on, { attr: { width: 0 } }, { attr: { width: b.w }, duration: 0.6, ease: "power2.inOut", immediateRender: false }, t); } function outline(parent, y, k) { var s = SEG[k]; return el("rect", { x: mx(s[0]) - 4, y: y - 8, width: mx(s[1]) - mx(s[0]) + 8, height: H + 16, rx: 8, class: "seg-hl" }, parent); } function card(parent, cx, cy, w, label) { var g = el("g", {}, parent); el("rect", { x: cx - w / 2, y: cy - 37, width: w, height: 74, rx: 10, class: "card-fg" }, g); el("text", { x: cx, y: cy + 10, class: "bx-t" }, g).textContent = label; g.box = [cx - w / 2, cy - 37, w, 74]; return g; } function arrow(parent, a, b) { var g = el("g", {}, parent); g.line = el("path", { d: "M" + a[0] + " " + a[1] + "L" + b[0] + " " + b[1], class: "ln-fg" }, g); g.head = G.arrowHead(g, b[0], b[1], Math.atan2(b[1] - a[1], b[0] - a[0])); return g; } var BOX = { client: [230, 1290, 170, "CLIENT"], server: [490, 1290, 170, "SERVER"], db: [800, 1235, 210, "DATABASE"], cache: [800, 1365, 170, "CACHE"] }; function design(parent) { var g = el("g", {}, parent), lines = el("g", {}, g), b = {}; Object.keys(BOX).forEach(function (k) { var v = BOX[k]; b[k] = card(g, v[0], v[1], v[2], v[3]); }); b.a1 = arrow(lines, [318, 1290], [400, 1290]); b.a2 = arrow(lines, [578, 1272], [690, 1245]); b.a3 = arrow(lines, [578, 1308], [710, 1355]); g.b = b; return g; } function focus(parent, k) { var v = BOX[k]; return el("rect", { x: v[0] - v[2] / 2 - 14, y: v[1] - 51, width: v[2] + 28, height: 102, rx: 16, class: "focus" }, parent); } function pop(tl, node, t) { tl.fromTo(node, { opacity: 0, y: 10 }, { opacity: 1, y: 0, duration: 0.35, ease: "power3.out" }, t); } function pulse(tl, node, t, s) { s = s || 1.1; tl.fromTo(node, { scale: 1, transformOrigin: "50% 50%" }, { scale: s, duration: 0.15, ease: "power2.out", immediateRender: false }, t); tl.fromTo(node, { scale: s, transformOrigin: "50% 50%" }, { scale: 1, duration: 0.3, ease: "power2.out", immediateRender: false }, t + 0.15); } return { bar: bar, fill: fill, outline: outline, card: card, arrow: arrow, design: design, focus: focus, pop: pop, pulse: pulse, BOX: BOX }; })();
+        var CUES = {"in": 0.0, "out": 8.775, "dur": 8.875, "xf": 0.1, "last": false, "first": false, "ten": 0.881, "ten_e": 1.105, "clients": 3.075, "clients_e": 3.663, "servers": 3.957, "servers_e": 4.578, "database": 4.9, "database_e": 5.53, "cache": 5.839, "cache_e": 6.296, "boxes": 6.845, "boxes_e": 7.17, "arrows": 7.395, "arrows_e": 7.77, "line_end": 7.77};
+        (function () {
+          // Minutes 10-20: the big picture as boxes and arrows.
+          var C = CUES, el = G.el;
+          var svg = document.getElementById("f04-design-svg");
+          var tl = gsap.timeline({ paused: true });
+
+          var b = IP.bar(svg, 1080, 2);
+          IP.fill(tl, b, C.ten - 0.15);
+          var d = IP.design(svg), B = d.b;
+          [[B.client, C.clients], [B.server, C.servers], [B.db, C.database], [B.cache, C.cache]].forEach(function (p) {
+            IP.pop(tl, p[0], p[1] - 0.12);
+          });
+          [B.a1, B.a2, B.a3].forEach(function (a, i) {
+            tl.fromTo(a.head, { opacity: 0 }, { opacity: 1, duration: 0.1 }, C.boxes + 0.25 + i * 0.15);
+            G.draw(tl, a.line, C.boxes - 0.05 + i * 0.15, 0.35);
+          });
+
+          G.seam(tl, document.getElementById("f04-design-pw"), C);
+          window.__timelines["f04-design"] = tl;
+        })();
+      </script>
+    </template>
+  </body>
+</html>

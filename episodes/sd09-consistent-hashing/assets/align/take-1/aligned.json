@@ -1,0 +1,574 @@
+{
+  "words": [
+    {
+      "text": "Add",
+      "start": 0.03,
+      "end": 0.4
+    },
+    {
+      "text": "one",
+      "start": 0.4,
+      "end": 0.77
+    },
+    {
+      "text": "server,",
+      "start": 0.8,
+      "end": 0.95
+    },
+    {
+      "text": "and",
+      "start": 1.64,
+      "end": 1.79
+    },
+    {
+      "text": "eighty",
+      "start": 1.96,
+      "end": 2.302
+    },
+    {
+      "text": "percent",
+      "start": 2.302,
+      "end": 2.7
+    },
+    {
+      "text": "of",
+      "start": 2.7,
+      "end": 2.92
+    },
+    {
+      "text": "your",
+      "start": 2.92,
+      "end": 3.36
+    },
+    {
+      "text": "cache",
+      "start": 3.36,
+      "end": 3.79
+    },
+    {
+      "text": "keys",
+      "start": 4.1,
+      "end": 4.38
+    },
+    {
+      "text": "move.",
+      "start": 4.38,
+      "end": 4.95
+    },
+    {
+      "text": "Unless",
+      "start": 4.95,
+      "end": 5.26
+    },
+    {
+      "text": "you",
+      "start": 5.26,
+      "end": 5.43
+    },
+    {
+      "text": "use",
+      "start": 5.43,
+      "end": 5.6
+    },
+    {
+      "text": "a",
+      "start": 5.6,
+      "end": 5.65
+    },
+    {
+      "text": "ring.",
+      "start": 5.65,
+      "end": 5.87
+    },
+    {
+      "text": "The",
+      "start": 5.87,
+      "end": 7.37
+    },
+    {
+      "text": "simple",
+      "start": 7.37,
+      "end": 7.6
+    },
+    {
+      "text": "way",
+      "start": 7.6,
+      "end": 8.29
+    },
+    {
+      "text": "picks",
+      "start": 8.5,
+      "end": 8.75
+    },
+    {
+      "text": "a",
+      "start": 8.76,
+      "end": 8.81
+    },
+    {
+      "text": "server",
+      "start": 8.98,
+      "end": 9.15
+    },
+    {
+      "text": "with",
+      "start": 9.3,
+      "end": 9.54
+    },
+    {
+      "text": "the",
+      "start": 9.64,
+      "end": 9.83
+    },
+    {
+      "text": "key's",
+      "start": 9.83,
+      "end": 10.19
+    },
+    {
+      "text": "hash,",
+      "start": 10.2,
+      "end": 10.62
+    },
+    {
+      "text": "mod",
+      "start": 10.65,
+      "end": 10.91
+    },
+    {
+      "text": "the",
+      "start": 10.91,
+      "end": 11.19
+    },
+    {
+      "text": "number",
+      "start": 11.19,
+      "end": 11.57
+    },
+    {
+      "text": "of",
+      "start": 11.78,
+      "end": 11.98
+    },
+    {
+      "text": "servers.",
+      "start": 12.26,
+      "end": 13.0
+    },
+    {
+      "text": "Go",
+      "start": 13.03,
+      "end": 13.17
+    },
+    {
+      "text": "from",
+      "start": 13.18,
+      "end": 13.55
+    },
+    {
+      "text": "four",
+      "start": 13.55,
+      "end": 13.92
+    },
+    {
+      "text": "servers",
+      "start": 13.92,
+      "end": 13.95
+    },
+    {
+      "text": "to",
+      "start": 14.64,
+      "end": 14.75
+    },
+    {
+      "text": "five,",
+      "start": 14.75,
+      "end": 15.14
+    },
+    {
+      "text": "and",
+      "start": 15.14,
+      "end": 15.38
+    },
+    {
+      "text": "four",
+      "start": 15.39,
+      "end": 15.72
+    },
+    {
+      "text": "in",
+      "start": 15.72,
+      "end": 15.87
+    },
+    {
+      "text": "five",
+      "start": 15.87,
+      "end": 16.19
+    },
+    {
+      "text": "keys",
+      "start": 16.26,
+      "end": 16.53
+    },
+    {
+      "text": "move.",
+      "start": 16.53,
+      "end": 16.99
+    },
+    {
+      "text": "The",
+      "start": 16.99,
+      "end": 17.71
+    },
+    {
+      "text": "cache",
+      "start": 17.71,
+      "end": 18.43
+    },
+    {
+      "text": "goes",
+      "start": 18.43,
+      "end": 18.79
+    },
+    {
+      "text": "cold.",
+      "start": 18.79,
+      "end": 19.35
+    },
+    {
+      "text": "Consistent",
+      "start": 19.35,
+      "end": 20.87
+    },
+    {
+      "text": "hashing",
+      "start": 20.87,
+      "end": 21.3
+    },
+    {
+      "text": "puts",
+      "start": 21.3,
+      "end": 21.61
+    },
+    {
+      "text": "the",
+      "start": 21.66,
+      "end": 21.79
+    },
+    {
+      "text": "servers",
+      "start": 22.48,
+      "end": 22.6
+    },
+    {
+      "text": "on",
+      "start": 22.6,
+      "end": 22.62
+    },
+    {
+      "text": "a",
+      "start": 22.8,
+      "end": 22.88
+    },
+    {
+      "text": "ring",
+      "start": 22.88,
+      "end": 23.22
+    },
+    {
+      "text": "instead,",
+      "start": 23.25,
+      "end": 23.96
+    },
+    {
+      "text": "and",
+      "start": 23.99,
+      "end": 24.26
+    },
+    {
+      "text": "every",
+      "start": 24.26,
+      "end": 24.73
+    },
+    {
+      "text": "key",
+      "start": 24.77,
+      "end": 24.91
+    },
+    {
+      "text": "on",
+      "start": 25.13,
+      "end": 25.27
+    },
+    {
+      "text": "the",
+      "start": 25.27,
+      "end": 25.6
+    },
+    {
+      "text": "same",
+      "start": 25.6,
+      "end": 25.97
+    },
+    {
+      "text": "ring.",
+      "start": 25.97,
+      "end": 26.72
+    },
+    {
+      "text": "Each",
+      "start": 26.75,
+      "end": 27.01
+    },
+    {
+      "text": "key",
+      "start": 27.01,
+      "end": 27.23
+    },
+    {
+      "text": "walks",
+      "start": 27.23,
+      "end": 27.6
+    },
+    {
+      "text": "clockwise",
+      "start": 27.6,
+      "end": 28.21
+    },
+    {
+      "text": "to",
+      "start": 28.36,
+      "end": 28.4
+    },
+    {
+      "text": "the",
+      "start": 28.4,
+      "end": 28.51
+    },
+    {
+      "text": "first",
+      "start": 28.68,
+      "end": 28.92
+    },
+    {
+      "text": "server",
+      "start": 29.02,
+      "end": 29.43
+    },
+    {
+      "text": "it",
+      "start": 29.43,
+      "end": 29.57
+    },
+    {
+      "text": "meets.",
+      "start": 29.57,
+      "end": 30.0
+    },
+    {
+      "text": "That's",
+      "start": 30.03,
+      "end": 30.57
+    },
+    {
+      "text": "its",
+      "start": 30.57,
+      "end": 30.87
+    },
+    {
+      "text": "home.",
+      "start": 30.87,
+      "end": 31.56
+    },
+    {
+      "text": "Add",
+      "start": 31.59,
+      "end": 31.84
+    },
+    {
+      "text": "a",
+      "start": 31.84,
+      "end": 31.93
+    },
+    {
+      "text": "fifth",
+      "start": 31.93,
+      "end": 32.39
+    },
+    {
+      "text": "server,",
+      "start": 32.39,
+      "end": 32.51
+    },
+    {
+      "text": "and",
+      "start": 32.51,
+      "end": 33.2
+    },
+    {
+      "text": "only",
+      "start": 33.2,
+      "end": 33.37
+    },
+    {
+      "text": "the",
+      "start": 33.52,
+      "end": 33.66
+    },
+    {
+      "text": "keys",
+      "start": 33.66,
+      "end": 33.94
+    },
+    {
+      "text": "in",
+      "start": 33.96,
+      "end": 34.12
+    },
+    {
+      "text": "its",
+      "start": 34.13,
+      "end": 34.39
+    },
+    {
+      "text": "slice",
+      "start": 34.39,
+      "end": 34.74
+    },
+    {
+      "text": "move.",
+      "start": 34.82,
+      "end": 35.33
+    },
+    {
+      "text": "The",
+      "start": 35.47,
+      "end": 35.78
+    },
+    {
+      "text": "rest",
+      "start": 35.78,
+      "end": 36.21
+    },
+    {
+      "text": "stay",
+      "start": 36.24,
+      "end": 36.39
+    },
+    {
+      "text": "put.",
+      "start": 37.04,
+      "end": 37.23
+    },
+    {
+      "text": "Ring,",
+      "start": 37.43,
+      "end": 38.1
+    },
+    {
+      "text": "clockwise,",
+      "start": 38.1,
+      "end": 39.4
+    },
+    {
+      "text": "small",
+      "start": 39.4,
+      "end": 39.78
+    },
+    {
+      "text": "moves.",
+      "start": 39.79,
+      "end": 40.44
+    },
+    {
+      "text": "That's",
+      "start": 40.44,
+      "end": 40.817
+    },
+    {
+      "text": "how",
+      "start": 40.817,
+      "end": 41.193
+    },
+    {
+      "text": "big",
+      "start": 41.193,
+      "end": 41.57
+    },
+    {
+      "text": "caches",
+      "start": 41.57,
+      "end": 41.96
+    },
+    {
+      "text": "grow",
+      "start": 41.96,
+      "end": 42.3
+    },
+    {
+      "text": "without",
+      "start": 42.3,
+      "end": 42.49
+    },
+    {
+      "text": "going",
+      "start": 43.18,
+      "end": 43.32
+    },
+    {
+      "text": "cold.",
+      "start": 43.32,
+      "end": 43.92
+    },
+    {
+      "text": "Save",
+      "start": 43.92,
+      "end": 44.455
+    },
+    {
+      "text": "this",
+      "start": 44.455,
+      "end": 44.99
+    },
+    {
+      "text": "for",
+      "start": 44.99,
+      "end": 45.16
+    },
+    {
+      "text": "your",
+      "start": 45.17,
+      "end": 45.61
+    },
+    {
+      "text": "interview,",
+      "start": 45.61,
+      "end": 45.91
+    },
+    {
+      "text": "and",
+      "start": 46.6,
+      "end": 46.74
+    },
+    {
+      "text": "follow",
+      "start": 46.74,
+      "end": 47.03
+    },
+    {
+      "text": "for",
+      "start": 47.03,
+      "end": 47.15
+    },
+    {
+      "text": "part",
+      "start": 47.26,
+      "end": 47.34
+    },
+    {
+      "text": "ten.",
+      "start": 47.36,
+      "end": 47.83
+    }
+  ]
+}

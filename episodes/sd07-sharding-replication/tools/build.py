@@ -1,0 +1,239 @@
+"""Generate the HyperFrames compositions from the narration timing.
+
+    python tools/build.py
+
+Reads assets/timing.json (tools/voice_timing.py) and the templates in src/, and writes
+index.html plus compositions/*.html with every cue resolved to the spoken word it lands on.
+Re-run it after changing the take or the script; nothing in compositions/ is edited by hand.
+"""
+import json
+import re
+import subprocess
+from pathlib import Path
+
+PROJECT = Path(__file__).resolve().parent.parent
+SRC = PROJECT / "src"
+OUT = PROJECT / "compositions"
+
+VO_OFFSET = 0.2   # voice starts this long after frame 0 (frame 1 is the cover, already fully drawn)
+LEAD = 0.28       # a frame's panel arrives this long before its line is spoken
+XF = 0.1          # slot overlap; panels blur out just before the next blurs in
+TAIL = 1.3        # hold after the last word
+MUSIC_LUFS = -21  # constant beat under the voice (normalised to -16); the user asked for a clear voice
+CARVE_STRENGTH = "0.5"  # v1 0.8 buried the bed; v2 0.45 competed with the voice
+CARVE = PROJECT.parents[1] / "tools/vendor/hyperframes-audio/carve.mjs"  # packetpath/tools/vendor (hyperframes-audio)
+
+# One frame per script line: composition id, template, spoken words the motion lands on (in the
+# order they are spoken), and derived cues (name -> (base cue, offset)) for beats near a word.
+FRAMES = [
+    ("f01-hook", "01-hook.html", {"database": "database", "cant": "can't", "fixes": "fixes", "both": "both"}, {}),
+    ("f02-replicate", "02-replicate.html", {"replication": "replication", "copy": "copy", "same": "same",
+                                            "machines": "machines"}, {}),
+    ("f03-reads", "03-reads.html", {"reads": "reads", "spread": "spread", "copies": "copies", "dies": "dies",
+                                    "another": "another", "over": "over"}, {}),
+    ("f04-limit", "04-limit.html", {"every": "every", "everything": "everything", "writes": "writes",
+                                    "primary": "primary"}, {}),
+    ("f05-shard", "05-shard.html", {"sharding": "sharding", "split": "split", "users": "users", "m": "m", "z": "z",
+                                    "another": "another"}, {}),
+    ("f06-both", "06-both.html", {"less": "less", "writes": "writes", "spread": "spread", "both": "both",
+                                  "copy": "copy", "piece": "piece"}, {}),
+    ("f07-recap", "07-recap.html", {"copy": "copy", "split": "split", "both": "both"}, {}),
+    ("f08-close", "08-close.html", {"save": "save", "interview": "interview", "follow": "follow", "eight": "eight"}, {}),
+]
+
+# Words shown white and underlined in the captions, per line.
+KEYWORDS = [
+    {"database", "can't", "fixes", "both"},
+    {"replication", "copy", "same", "data"},
+    {"reads", "spread", "copies", "dies", "another"},
+    {"everything", "writes", "primary"},
+    {"sharding", "split", "users"},
+    {"less", "writes", "spread", "both", "copy"},
+    {"copy", "reads", "safety", "split", "size", "writes", "both"},
+    {"save", "follow", "part", "eight"},
+]
+
+EPISODE = "07"
+STAGES = ["COPY", "READS", "LIMIT", "SHARD", "BOTH"]
+HOOK_STAGE = False  # the hook asks the question; stage 1 starts with frame 2
+# Step tag per frame (the recap and close share one).
+TAGS = ["THE QUESTION"] + ["STEP 0%d · %s" % (k + 1, s) for k, s in enumerate(STAGES)] + ["THE WHOLE IDEA"] * 2
+RECAP_WORDS = [("copy", 0), ("split", 3)]  # spoken name -> stage
+
+
+def load_beats():
+    """Beat times of the music bed (assets/beats.json, a list of seconds), if there is one."""
+    f = PROJECT / "assets" / "beats.json"
+    return json.loads(f.read_text(encoding="utf-8")) if f.exists() else []
+
+
+def snap(t, beats, reach=0.18):
+    """Move a panel change onto the nearest music beat when one is close enough."""
+    near = min(beats, key=lambda b: abs(b - t), default=None)
+    return round(near, 3) if near is not None and abs(near - t) <= reach else t
+
+
+def norm(word):
+    return re.sub(r"^[^\w]+|[^\w]+$", "", word.lower().replace("’", "'"))
+
+
+def find(words, spec, after=0.0):
+    for w in words:
+        if norm(w["w"]) == spec and w["s"] >= after - 1e-6:
+            return w
+    raise SystemExit(f"cue word '{spec}' not found in: {' '.join(w['w'] for w in words)}")
+
+
+def caption_groups(line_words, keys, max_chars=60):
+    """Split a spoken line into on-screen groups: sentences, long ones halved at a comma or colon."""
+    sentences, cur = [], []
+    for w in line_words:
+        cur.append(w)
+        if re.search(r"[.?!]$", w["w"]):
+            sentences.append(cur)
+            cur = []
+    if cur:
+        sentences.append(cur)
+    groups = []
+    for s in sentences:
+        text = " ".join(w["w"] for w in s)
+        if len(text) <= max_chars:
+            groups.append(s)
+            continue
+        mid, best, pos = len(text) / 2, None, 0
+        for i, w in enumerate(s[:-1]):
+            pos += len(w["w"]) + 1
+            if re.search(r"[,:]$", w["w"]) and (best is None or abs(pos - mid) < abs(best[1] - mid)):
+                best = (i, pos)
+        cut = best[0] + 1 if best else len(s) // 2
+        groups += [s[:cut], s[cut:]]
+    return [[{"w": w["w"], "s": w["s"], "e": w["e"], "k": norm(w["w"]) in keys} for w in g] for g in groups]
+
+
+def render(template, values):
+    text = (SRC / template).with_suffix(".tpl").read_text(encoding="utf-8")
+    for key, value in values.items():
+        text = text.replace(key, value)
+    leftover = re.findall(r"/\*__\w+__\*/|__[A-Z]+__", text)
+    if leftover:
+        raise SystemExit(f"{template}: unfilled placeholders {sorted(set(leftover))}")
+    return text
+
+
+def main():
+    timing = json.loads((PROJECT / "assets" / "timing.json").read_text(encoding="utf-8"))
+    lines = timing["lines"]
+    if len(lines) != len(FRAMES):
+        raise SystemExit(f"{len(lines)} script lines but {len(FRAMES)} frames")
+    for line in lines:
+        for w in line["words"]:
+            w["s"] = round(w["s"] + VO_OFFSET, 3)
+            w["e"] = round(w["e"] + VO_OFFSET, 3)
+        line["start"], line["end"] = line["words"][0]["s"], line["words"][-1]["e"]
+
+    total = round(lines[-1]["end"] + TAIL, 2)
+    beats = load_beats()
+    starts = [0.0] + [snap(round(line["start"] - LEAD, 3), beats) for line in lines[1:]]
+    ends = starts[1:] + [total]
+
+    css = (SRC / "base.css").read_text(encoding="utf-8")
+    lib = " ".join(l.strip() for l in (SRC / "lib.js").read_text(encoding="utf-8").splitlines()
+                   if l.strip() and not l.strip().startswith("//"))
+    panel = (SRC / "panel.css").read_text(encoding="utf-8")
+    scene = " ".join(l.strip() for l in (SRC / "scene.js").read_text(encoding="utf-8").splitlines()
+                     if l.strip() and not l.strip().startswith("//"))
+    OUT.mkdir(exist_ok=True)
+    (OUT / "frames").mkdir(exist_ok=True)
+
+    # Panels: one sub-composition per frame, cues in frame-local seconds.
+    hosts = []
+    for i, ((cid, template, specs, derived), line, start, end) in enumerate(zip(FRAMES, lines, starts, ends)):
+        last = i == len(FRAMES) - 1
+        slot = round(end - start + (0 if last else XF), 3)
+        cues, after = {"in": 0.0, "out": round(end - start, 3), "dur": slot, "xf": XF, "last": last, "first": i == 0}, 0.0
+        for name, spec in specs.items():
+            w = find(line["words"], spec, after)
+            cues[name] = round(w["s"] - start, 3)
+            cues[name + "_e"] = round(w["e"] - start, 3)
+            after = w["s"] + 0.001
+        for name, (base, off) in derived.items():
+            cues[name] = round(cues[base] + off, 3)
+            cues[name + "_e"] = round(cues.get(base + "_e", cues[base]) + off, 3)
+        cues["line_end"] = round(line["end"] - start, 3)
+        (OUT / "frames" / template).write_text(render(f"frames/{template}", {
+            "/*__CSS__*/": css, "/*__PANEL__*/": panel, "/*__LIB__*/": lib, "/*__SCENE__*/": scene,
+            "/*__CUES__*/": "var CUES = " + json.dumps(cues) + ";", "__ID__": cid,
+        }), encoding="utf-8")
+        hosts.append(
+            f'      <div id="{cid}" data-composition-id="{cid}" data-composition-src="compositions/frames/{template}" '
+            f'data-start="{start}" data-duration="{slot}" data-track-index="{2 + i % 2}" data-track-kind="graphics" '
+            f'data-width="1080" data-height="1920"></div>')
+
+    # Chrome: header, progress, stage strip, panel frame and step tag (global time).
+    # Stage 1 lights during the hook (on "server"); each later frame lights the next stage and the
+    # one before it gets its check. The recap relights the stages it names.
+    recap, r_after, recap_times = lines[6]["words"], 0.0, []
+    for spec, _ in RECAP_WORDS:
+        w = find(recap, spec, r_after)
+        recap_times.append(w["s"])
+        r_after = w["s"] + 0.001
+    n = len(STAGES)
+    chrome_cues = {
+        "total": total,
+        "frames": starts,
+        "stageOn": starts[1:n + 1] if not HOOK_STAGE else [round(lines[0]["end"] - 1.0, 3)] + starts[1:n],
+        "check": starts[2:n + 2] if not HOOK_STAGE else starts[1:n + 1],
+        "recap": recap_times,
+        "recapIdx": [k for _, k in RECAP_WORDS],
+        "follow": find(lines[-1]["words"], "follow")["s"],
+        "stages": STAGES,
+        "tags": TAGS,
+        "episode": EPISODE,
+    }
+    (OUT / "chrome.html").write_text(render("chrome.html", {
+        "/*__CSS__*/": css, "/*__LIB__*/": lib, "/*__CUES__*/": "var CUES = " + json.dumps(chrome_cues) + ";",
+    }), encoding="utf-8")
+
+    # Captions: every group on one track.
+    groups = []
+    for line, keys in zip(lines, KEYWORDS):
+        groups += caption_groups(line["words"], keys)
+    (OUT / "captions.html").write_text(render("captions.html", {
+        "/*__CSS__*/": css, "/*__CUES__*/": "var CAPS = " + json.dumps({"total": total, "groups": groups}) + ";",
+    }), encoding="utf-8")
+
+    ticks = "\n".join(
+        f'      <audio id="tick-{k + 1}" src="assets/tick.wav" data-start="{t}" data-duration="0.2" '
+        f'data-track-index="6" data-volume="0.55"></audio>'
+        for k, t in enumerate(chrome_cues["check"]))
+    ticks += "\n" + "\n".join(
+        f'      <audio id="whoosh-{k + 1}" src="assets/whoosh.wav" data-start="{max(0, t - 0.16):.3f}" '
+        f'data-duration="0.45" data-track-index="8" data-volume="0.5"></audio>'
+        for k, t in enumerate(starts[1:]))
+    # Music bed (optional): trimmed to the film, levelled, faded, then carved under the voice.
+    music, bed = PROJECT / "assets" / "music.mp3", ""
+    if music.exists():
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(music), "-af",
+                        f"atrim=0:{total},loudnorm=I={MUSIC_LUFS}:TP=-2:LRA=11,"
+                        f"afade=t=in:d=0.12,afade=t=out:st={total - 1.6:.2f}:d=1.6",
+                        "-ar", "44100", "-c:a", "libmp3lame", "-b:a", "192k",
+                        str(PROJECT / "assets" / "music-bed.mp3")], check=True)
+        bed = (f'      <audio id="bed" src="assets/music-bed.mp3" data-start="0" data-duration="{total}" '
+               f'data-track-index="7" data-volume="1"></audio>')
+
+    (PROJECT / "index.html").write_text(render("index.html", {
+        "__TOTAL__": str(total), "__VO__": str(VO_OFFSET), "__VODUR__": str(round(timing["duration"], 3)),
+        "/*__CSS__*/": css, "<!--__HOSTS__-->": "\n".join(hosts), "<!--__TICKS__-->": ticks,
+        "<!--__BED__-->": bed,
+    }), encoding="utf-8")
+    if bed:
+        subprocess.run(["node", str(CARVE), "--comp", "index.html", "--bed", "bed", "--voice", "vo", "--strength", CARVE_STRENGTH],
+                       cwd=PROJECT, check=True)
+
+    print(f"built {len(FRAMES)} frames, {len(groups)} caption groups, total {total}s")
+    for (cid, _, _, _), s, e in zip(FRAMES, starts, ends):
+        print(f"  {cid:12} {s:6.2f} - {e:6.2f}  ({e - s:4.2f}s)")
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,13 @@
+Add a 5th server to a 4-server cache and, with hash mod N, 80% of your keys move. Here's the fix.
+
+1. The simple way: server = hash(key) % number of servers.
+2. Go from 4 servers to 5 and 4 in 5 keys land somewhere new. Your cache goes cold.
+3. Consistent hashing puts the servers and the keys on the same ring.
+4. Each key walks clockwise to the first server it meets.
+5. Add a server and only the keys in its slice of the ring move. The rest stay put.
+
+Interview tip: if you've got 30 seconds left, mention virtual nodes. Each server takes many spots on the ring, so the slices even out and no one server gets a huge share. Amazon's Dynamo paper and Cassandra both use the idea.
+
+Save it for your next interview. Part ten drops tonight.
+
+#systemdesign #softwareengineering #codinginterview #distributedsystems #caching

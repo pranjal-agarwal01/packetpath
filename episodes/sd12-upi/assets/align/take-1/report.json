@@ -1,0 +1,15 @@
+{
+  "script_words": 109,
+  "transcript_words": 108,
+  "match_ratio": 1.0,
+  "corrections": [
+    {
+      "heard": "lookup,",
+      "script": "look up,",
+      "at": 35.43
+    }
+  ],
+  "dropped_transcript_words": [],
+  "unheard_script_words": [],
+  "verdict": "ok"
+}

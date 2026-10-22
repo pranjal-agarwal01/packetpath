@@ -1,0 +1,534 @@
+{
+  "words": [
+    {
+      "text": "Don't",
+      "start": 0.08,
+      "end": 0.26
+    },
+    {
+      "text": "overthink",
+      "start": 0.42,
+      "end": 1.14
+    },
+    {
+      "text": "the",
+      "start": 1.14,
+      "end": 1.37
+    },
+    {
+      "text": "URL",
+      "start": 1.38,
+      "end": 1.61
+    },
+    {
+      "text": "shortener.",
+      "start": 1.61,
+      "end": 2.64
+    },
+    {
+      "text": "Seven",
+      "start": 2.72,
+      "end": 2.91
+    },
+    {
+      "text": "characters",
+      "start": 3.05,
+      "end": 3.76
+    },
+    {
+      "text": "cover",
+      "start": 3.76,
+      "end": 4.13
+    },
+    {
+      "text": "three",
+      "start": 4.13,
+      "end": 4.341
+    },
+    {
+      "text": "point",
+      "start": 4.341,
+      "end": 4.551
+    },
+    {
+      "text": "five",
+      "start": 4.551,
+      "end": 4.72
+    },
+    {
+      "text": "trillion",
+      "start": 5.29,
+      "end": 5.39
+    },
+    {
+      "text": "links.",
+      "start": 5.42,
+      "end": 6.03
+    },
+    {
+      "text": "A",
+      "start": 6.03,
+      "end": 6.12
+    },
+    {
+      "text": "long",
+      "start": 6.12,
+      "end": 6.31
+    },
+    {
+      "text": "link",
+      "start": 6.46,
+      "end": 6.8
+    },
+    {
+      "text": "comes",
+      "start": 6.8,
+      "end": 7.23
+    },
+    {
+      "text": "in,",
+      "start": 7.23,
+      "end": 7.44
+    },
+    {
+      "text": "and",
+      "start": 7.52,
+      "end": 7.66
+    },
+    {
+      "text": "the",
+      "start": 7.66,
+      "end": 7.88
+    },
+    {
+      "text": "service",
+      "start": 7.88,
+      "end": 8.35
+    },
+    {
+      "text": "hands",
+      "start": 8.44,
+      "end": 8.79
+    },
+    {
+      "text": "back",
+      "start": 8.79,
+      "end": 9.08
+    },
+    {
+      "text": "a",
+      "start": 9.08,
+      "end": 9.14
+    },
+    {
+      "text": "short",
+      "start": 9.16,
+      "end": 9.44
+    },
+    {
+      "text": "code.",
+      "start": 9.44,
+      "end": 10.12
+    },
+    {
+      "text": "The",
+      "start": 10.2,
+      "end": 10.33
+    },
+    {
+      "text": "code",
+      "start": 10.33,
+      "end": 10.61
+    },
+    {
+      "text": "is",
+      "start": 10.61,
+      "end": 10.75
+    },
+    {
+      "text": "just",
+      "start": 10.75,
+      "end": 11.0
+    },
+    {
+      "text": "a",
+      "start": 11.0,
+      "end": 11.12
+    },
+    {
+      "text": "counter,",
+      "start": 11.12,
+      "end": 11.75
+    },
+    {
+      "text": "written",
+      "start": 11.75,
+      "end": 12.12
+    },
+    {
+      "text": "in",
+      "start": 12.4,
+      "end": 12.58
+    },
+    {
+      "text": "base",
+      "start": 12.87,
+      "end": 12.94
+    },
+    {
+      "text": "sixty-two:",
+      "start": 12.94,
+      "end": 13.78
+    },
+    {
+      "text": "digits,",
+      "start": 13.86,
+      "end": 14.42
+    },
+    {
+      "text": "lowercase",
+      "start": 14.53,
+      "end": 15.57
+    },
+    {
+      "text": "and",
+      "start": 15.57,
+      "end": 15.78
+    },
+    {
+      "text": "uppercase",
+      "start": 15.81,
+      "end": 16.69
+    },
+    {
+      "text": "letters.",
+      "start": 16.69,
+      "end": 17.54
+    },
+    {
+      "text": "Save",
+      "start": 17.76,
+      "end": 18.15
+    },
+    {
+      "text": "the",
+      "start": 18.15,
+      "end": 18.51
+    },
+    {
+      "text": "code",
+      "start": 18.51,
+      "end": 19.0
+    },
+    {
+      "text": "and",
+      "start": 19.0,
+      "end": 19.22
+    },
+    {
+      "text": "the",
+      "start": 19.22,
+      "end": 19.44
+    },
+    {
+      "text": "long",
+      "start": 19.44,
+      "end": 19.68
+    },
+    {
+      "text": "link",
+      "start": 19.71,
+      "end": 19.9
+    },
+    {
+      "text": "as",
+      "start": 20.12,
+      "end": 20.21
+    },
+    {
+      "text": "one",
+      "start": 20.21,
+      "end": 20.47
+    },
+    {
+      "text": "row",
+      "start": 20.47,
+      "end": 20.68
+    },
+    {
+      "text": "in",
+      "start": 20.79,
+      "end": 20.9
+    },
+    {
+      "text": "a",
+      "start": 20.9,
+      "end": 20.95
+    },
+    {
+      "text": "key-value",
+      "start": 21.04,
+      "end": 21.68
+    },
+    {
+      "text": "store.",
+      "start": 21.68,
+      "end": 22.46
+    },
+    {
+      "text": "Someone",
+      "start": 22.46,
+      "end": 23.6
+    },
+    {
+      "text": "opens",
+      "start": 23.6,
+      "end": 23.79
+    },
+    {
+      "text": "the",
+      "start": 23.94,
+      "end": 24.16
+    },
+    {
+      "text": "short",
+      "start": 24.27,
+      "end": 24.82
+    },
+    {
+      "text": "link?",
+      "start": 24.82,
+      "end": 25.52
+    },
+    {
+      "text": "Look",
+      "start": 25.64,
+      "end": 25.77
+    },
+    {
+      "text": "up",
+      "start": 25.77,
+      "end": 25.83
+    },
+    {
+      "text": "the",
+      "start": 25.98,
+      "end": 26.03
+    },
+    {
+      "text": "code",
+      "start": 26.03,
+      "end": 26.2
+    },
+    {
+      "text": "and",
+      "start": 26.31,
+      "end": 26.4
+    },
+    {
+      "text": "redirect",
+      "start": 26.4,
+      "end": 26.83
+    },
+    {
+      "text": "them",
+      "start": 26.83,
+      "end": 27.04
+    },
+    {
+      "text": "to",
+      "start": 27.04,
+      "end": 27.14
+    },
+    {
+      "text": "the",
+      "start": 27.14,
+      "end": 27.3
+    },
+    {
+      "text": "long",
+      "start": 27.3,
+      "end": 27.51
+    },
+    {
+      "text": "one.",
+      "start": 27.51,
+      "end": 27.83
+    },
+    {
+      "text": "Links",
+      "start": 27.96,
+      "end": 28.15
+    },
+    {
+      "text": "get",
+      "start": 28.3,
+      "end": 28.46
+    },
+    {
+      "text": "opened",
+      "start": 28.46,
+      "end": 28.9
+    },
+    {
+      "text": "far",
+      "start": 28.9,
+      "end": 29.12
+    },
+    {
+      "text": "more",
+      "start": 29.12,
+      "end": 29.41
+    },
+    {
+      "text": "often",
+      "start": 29.41,
+      "end": 29.8
+    },
+    {
+      "text": "than",
+      "start": 29.88,
+      "end": 30.01
+    },
+    {
+      "text": "they're",
+      "start": 30.01,
+      "end": 30.38
+    },
+    {
+      "text": "made,",
+      "start": 30.38,
+      "end": 30.71
+    },
+    {
+      "text": "so",
+      "start": 30.8,
+      "end": 30.96
+    },
+    {
+      "text": "put",
+      "start": 30.96,
+      "end": 31.32
+    },
+    {
+      "text": "a",
+      "start": 31.32,
+      "end": 31.43
+    },
+    {
+      "text": "cache",
+      "start": 31.43,
+      "end": 31.8
+    },
+    {
+      "text": "in",
+      "start": 32.0,
+      "end": 32.28
+    },
+    {
+      "text": "front.",
+      "start": 32.56,
+      "end": 33.28
+    },
+    {
+      "text": "Counter,",
+      "start": 33.36,
+      "end": 34.33
+    },
+    {
+      "text": "base",
+      "start": 34.33,
+      "end": 34.8
+    },
+    {
+      "text": "sixty-two,",
+      "start": 34.8,
+      "end": 35.76
+    },
+    {
+      "text": "store,",
+      "start": 36.04,
+      "end": 36.64
+    },
+    {
+      "text": "redirect.",
+      "start": 36.64,
+      "end": 37.88
+    },
+    {
+      "text": "Seven",
+      "start": 37.96,
+      "end": 38.15
+    },
+    {
+      "text": "characters,",
+      "start": 38.29,
+      "end": 39.03
+    },
+    {
+      "text": "trillions",
+      "start": 39.03,
+      "end": 39.64
+    },
+    {
+      "text": "of",
+      "start": 39.64,
+      "end": 39.72
+    },
+    {
+      "text": "links.",
+      "start": 39.77,
+      "end": 40.34
+    },
+    {
+      "text": "Save",
+      "start": 40.34,
+      "end": 40.81
+    },
+    {
+      "text": "this",
+      "start": 40.81,
+      "end": 41.28
+    },
+    {
+      "text": "for",
+      "start": 41.28,
+      "end": 41.44
+    },
+    {
+      "text": "your",
+      "start": 41.44,
+      "end": 41.84
+    },
+    {
+      "text": "interview,",
+      "start": 41.84,
+      "end": 42.74
+    },
+    {
+      "text": "and",
+      "start": 42.74,
+      "end": 42.9
+    },
+    {
+      "text": "follow",
+      "start": 42.9,
+      "end": 43.2
+    },
+    {
+      "text": "for",
+      "start": 43.22,
+      "end": 43.29
+    },
+    {
+      "text": "part",
+      "start": 43.4,
+      "end": 43.61
+    },
+    {
+      "text": "twelve.",
+      "start": 43.85,
+      "end": 44.12
+    }
+  ]
+}

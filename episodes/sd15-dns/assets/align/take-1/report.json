@@ -1,0 +1,20 @@
+{
+  "script_words": 108,
+  "transcript_words": 106,
+  "match_ratio": 0.991,
+  "corrections": [
+    {
+      "heard": "handles.com?",
+      "script": "handles dot com?",
+      "at": 12.64
+    },
+    {
+      "heard": "the.com",
+      "script": "the dot com",
+      "at": 15.06
+    }
+  ],
+  "dropped_transcript_words": [],
+  "unheard_script_words": [],
+  "verdict": "ok"
+}
