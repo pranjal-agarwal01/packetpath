@@ -1,0 +1,15 @@
+Your Google search doesn't search the live web. It searches Google's index, which was built long before you typed.
+
+(Simplified, from Google Search Central's guide to how Search works.)
+
+1. Find: Google discovers pages by following links from pages it already knows, and from sitemaps that site owners submit.
+2. Crawl: Googlebot downloads each page and renders it, running its JavaScript the way a browser would.
+3. Index: Google works out what the page is about and stores it in the index, a huge database.
+4. Copies of the same page are grouped, and one is picked as the canonical version to show in results.
+5. Rank: when you search, the matching pages are ordered by relevance, using signals like your language and location.
+
+Find, crawl, index, rank. Most of the work happens before you even type.
+
+Save it for your next interview. Part twenty-six drops tonight.
+
+#systemdesign #google #seo #softwareengineering #webdev

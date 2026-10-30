@@ -1,0 +1,15 @@
+Only one IP, yet your browser, Spotify and WhatsApp each get their own data.
+
+The IP address finds your device, like the street address of a building.
+
+The port finds the app inside it, like a flat number. Websites listen on port 443.
+
+Your side needs a port too, so your computer picks a temporary one for each connection.
+
+Now each connection is four numbers: your IP and port, and the server's IP and port.
+
+When a reply arrives, your computer reads the port and hands the data to that app.
+
+IP finds the building. The port finds the flat. Every reply finds its app.
+
+Save this for your interview, and follow for part twenty-three.

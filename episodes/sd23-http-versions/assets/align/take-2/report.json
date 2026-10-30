@@ -1,0 +1,20 @@
+{
+  "script_words": 116,
+  "transcript_words": 116,
+  "match_ratio": 0.999,
+  "corrections": [
+    {
+      "heard": "QUICK",
+      "script": "QUIC,",
+      "at": 26.35
+    },
+    {
+      "heard": "WiFi",
+      "script": "Wi-Fi",
+      "at": 33.14
+    }
+  ],
+  "dropped_transcript_words": [],
+  "unheard_script_words": [],
+  "verdict": "ok"
+}

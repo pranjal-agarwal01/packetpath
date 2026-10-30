@@ -1,0 +1,15 @@
+On October 4, 2021, Facebook, Instagram and WhatsApp went dark for hours. It wasn't a hack. It was one maintenance command.
+
+(From Meta's engineering postmortem, "More details about the October 4 outage".)
+
+1. During routine maintenance, a command went out to check the capacity of Meta's backbone network.
+2. Instead, it took down every link in that backbone. The audit tool that's meant to stop bad commands had a bug, and it let this one through.
+3. Cut off from the data centers, Meta's DNS servers withdrew their BGP routes. They're built to do exactly that.
+4. With no routes, nobody could look up Facebook's addresses. If you opened the app, it couldn't find the servers, even though they were running.
+5. The internal tools were down too, so engineers had to go to the data centers in person.
+
+The lesson I take from it: test your safety checks as carefully as your code. They're code too.
+
+Save it for your next interview. Part twenty-seven drops tomorrow.
+
+#systemdesign #sre #outage #devops #softwareengineering

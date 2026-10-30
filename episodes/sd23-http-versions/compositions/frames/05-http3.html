@@ -1,0 +1,132 @@
+<!doctype html>
+<html>
+  <head><meta charset="UTF-8" /></head>
+  <body>
+    <template>
+      <style>
+        @font-face { font-family: "Geist"; src: url("fonts/Geist-400.woff2") format("woff2"); font-weight: 400; }
+@font-face { font-family: "Geist"; src: url("fonts/Geist-500.woff2") format("woff2"); font-weight: 500; }
+@font-face { font-family: "Geist"; src: url("fonts/Geist-600.woff2") format("woff2"); font-weight: 600; }
+@font-face { font-family: "Geist"; src: url("fonts/Geist-700.woff2") format("woff2"); font-weight: 700; }
+@font-face { font-family: "Geist Mono"; src: url("fonts/GeistMono-400.woff2") format("woff2"); font-weight: 400; }
+@font-face { font-family: "Geist Mono"; src: url("fonts/GeistMono-500.woff2") format("woff2"); font-weight: 500; }
+@font-face { font-family: "Geist Mono"; src: url("fonts/GeistMono-600.woff2") format("woff2"); font-weight: 600; }
+
+        .pw { position: absolute; inset: 0; will-change: opacity, filter; }
+.pw svg { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; overflow: visible; }
+.edge { stroke: #9a9a98; stroke-width: 2.4; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+.edge-back { stroke: #3c3c3a; stroke-width: 1.8; fill: none; }
+.hi .edge { stroke: #f2f2f0; stroke-width: 3; }
+.hi .edge-back { stroke: #6a6a68; }
+.face { fill: #0b0b0b; stroke: none; }
+.solid { stroke: none; }
+.solid-y { fill: #f2f2f0; }
+.solid-x { fill: #b9b9b7; }
+.solid-z { fill: #d8d8d6; }
+.solid-edge { stroke: #050505; stroke-width: 1.2; fill: none; }
+.ln { stroke: #8c8c8a; stroke-width: 2.4; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+.ln-dim { stroke: #3c3c3a; stroke-width: 2; fill: none; stroke-linecap: round; }
+.ln-fg { stroke: #f2f2f0; stroke-width: 3; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+.dash { stroke: #8c8c8a; stroke-width: 2.4; stroke-dasharray: 2 10; stroke-linecap: round; fill: none; }
+.card { fill: #0b0b0b; stroke: #8c8c8a; stroke-width: 2.4; }
+.card-fg { fill: #0b0b0b; stroke: #f2f2f0; stroke-width: 2.6; }
+.fg { fill: #f2f2f0; }
+.bgfill { fill: #050505; }
+.mono { font: 400 30px "Geist Mono", monospace; fill: #8c8c8a; letter-spacing: 0.02em; }
+.mono-fg { font: 500 30px "Geist Mono", monospace; fill: #f2f2f0; letter-spacing: 0.02em; }
+.lab { font: 500 28px "Geist Mono", monospace; fill: #8c8c8a; letter-spacing: 0.1em; }
+.lab-fg { font: 500 28px "Geist Mono", monospace; fill: #f2f2f0; letter-spacing: 0.1em; }
+.pill { fill: #f2f2f0; }
+.pill-o { fill: #050505; stroke: #f2f2f0; stroke-width: 2.4; }
+.pill-t { font: 500 28px "Geist Mono", monospace; fill: #050505; letter-spacing: 0.04em; }
+.pill-ot { font: 500 28px "Geist Mono", monospace; fill: #f2f2f0; letter-spacing: 0.04em; }
+.sans { font-family: "Geist", sans-serif; fill: #f2f2f0; }
+.mid { text-anchor: middle; }
+.end { text-anchor: end; }
+.usr { fill: #f2f2f0; }
+.dead .edge { stroke: #6e6e6c; stroke-dasharray: 7 9; }
+.dead .edge-back { stroke: #2a2a28; stroke-dasharray: 5 9; }
+.ping { fill: none; stroke: #f2f2f0; stroke-width: 3; }
+.chk-c { fill: #f2f2f0; }
+.chk-m { stroke: #050505; stroke-width: 3.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+.x-c { fill: #050505; stroke: #8c8c8a; stroke-width: 2.4; }
+.x-m { stroke: #f2f2f0; stroke-width: 3.4; fill: none; stroke-linecap: round; }
+.dotf { fill: #8c8c8a; }
+.txtl { stroke: #5e5e5c; stroke-width: 6; stroke-linecap: round; fill: none; }
+.cyl { fill: #0b0b0b; stroke: #9a9a98; stroke-width: 2.4; }
+.cyl-top { fill: #0b0b0b; stroke: #9a9a98; stroke-width: 2.4; }
+.cyl-band { fill: none; stroke: #4a4a48; stroke-width: 2; }
+.bar-t { stroke: #2a2a28; stroke-width: 18; stroke-linecap: round; fill: none; }
+.bar-f { stroke: #f2f2f0; stroke-width: 18; stroke-linecap: round; fill: none; }
+.ring { fill: none; stroke: #f2f2f0; stroke-width: 4; }
+.ring-t { fill: none; stroke: #2a2a28; stroke-width: 4; }
+.bkt { fill: #0b0b0b; stroke: #c9c9c7; stroke-width: 3; stroke-linejoin: round; }
+.bkt-rim { stroke: #f2f2f0; stroke-width: 4; stroke-linecap: round; fill: none; }
+.tok { fill: #f2f2f0; }
+.tok-in { fill: none; stroke: #050505; stroke-width: 3; }
+.usr-h { fill: none; stroke: #f2f2f0; stroke-width: 3; }
+.usr-b { fill: none; stroke: #f2f2f0; stroke-width: 3; stroke-linecap: round; }
+.q-c { fill: #050505; stroke: #f2f2f0; stroke-width: 2.6; }
+.q-t { font: 600 32px "Geist Mono", monospace; fill: #f2f2f0; text-anchor: middle; }
+.doc { fill: #f2f2f0; stroke: none; }
+.doc-l { stroke: #050505; stroke-width: 2.6; stroke-linecap: round; fill: none; }
+.sp { fill: #f2f2f0; }
+.sp-t { font: 600 22px "Geist Mono", monospace; fill: #050505; text-anchor: middle; }
+.sp-w { fill: #050505; stroke: #8c8c8a; stroke-width: 2.4; stroke-dasharray: 5 5; }
+.sp-wt { font: 600 22px "Geist Mono", monospace; fill: #8c8c8a; text-anchor: middle; }
+.pipe { fill: none; stroke: #8c8c8a; stroke-width: 2.4; }
+.lane { stroke: #2e2e2c; stroke-width: 2; stroke-dasharray: 6 8; fill: none; }
+.bar-s { stroke: #5e5e5c; stroke-width: 18; stroke-linecap: round; fill: none; }
+.bar-l { font: 600 26px "Geist Mono", monospace; fill: #8c8c8a; text-anchor: middle; }
+
+        #root { position: absolute; inset: 0; }
+      </style>
+      <div id="root" data-composition-id="f05-http3" data-width="1080" data-height="1920">
+        <div id="f05-http3-pw" class="pw"><svg id="f05-http3-svg" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg"></svg></div>
+      </div>
+      <script>
+        var G = (function () { var NS = "http://www.w3.org/2000/svg"; function el(tag, attrs, parent) { var n = document.createElementNS(NS, tag); for (var k in attrs) n.setAttribute(k, attrs[k]); if (parent) parent.appendChild(n); return n; } function persp(o) { var cy = Math.cos(o.yaw), sy = Math.sin(o.yaw), cp = Math.cos(o.pitch), sp = Math.sin(o.pitch); return function (p) { var x = p[0] * cy + p[2] * sy, z = -p[0] * sy + p[2] * cy, y = p[1]; var y2 = y * cp - z * sp, z2 = y * sp + z * cp; var s = o.f / (o.dist - z2); return [o.cx + x * s, o.cy - y2 * s, -z2]; }; } function iso(o) { var yaw = o.yaw == null ? -0.6 : o.yaw, pitch = o.pitch == null ? 0.5 : o.pitch; var cy = Math.cos(yaw), sy = Math.sin(yaw), cp = Math.cos(pitch), sp = Math.sin(pitch); return function (p) { var x = p[0] * cy + p[2] * sy, z = -p[0] * sy + p[2] * cy, y = p[1]; var y2 = y * cp - z * sp, z2 = y * sp + z * cp; return [o.ox + x * o.k, o.oy - y2 * o.k, -z2]; }; } function box(project, at, size) { var V = []; for (var i = 0; i < 2; i++) for (var j = 0; j < 2; j++) for (var k = 0; k < 2; k++) V.push(project([at[0] + i * size[0], at[1] + j * size[1], at[2] + k * size[2]])); var far = 0; for (var n = 1; n < 8; n++) if (V[n][2] > V[far][2]) far = n; var front = [], back = []; for (var a = 0; a < 8; a++) for (var b = a + 1; b < 8; b++) { var d = a ^ b; if (d !== 1 && d !== 2 && d !== 4) continue; (a === far || b === far ? back : front).push([V[a], V[b]]); } var faces = []; [[4, "x"], [2, "y"], [1, "z"]].forEach(function (ax) { [0, 1].forEach(function (side) { var idx = []; for (var q = 0; q < 8; q++) if (((q & ax[0]) ? 1 : 0) === side) idx.push(q); if (idx.indexOf(far) !== -1) return; var o = idx.slice().sort(function (p, r) { return p - r; }); var ring = [o[0], o[1], o[3], o[2]]; faces.push({ axis: ax[1], side: side, pts: ring.map(function (q) { return V[q]; }) }); }); }); return { v: V, front: front, back: back, faces: faces }; } function seg(edges) { return edges.map(function (e) { return "M" + e[0][0].toFixed(1) + " " + e[0][1].toFixed(1) + "L" + e[1][0].toFixed(1) + " " + e[1][1].toFixed(1); }).join(""); } function poly(pts) { return "M" + pts.map(function (p) { return p[0].toFixed(1) + " " + p[1].toFixed(1); }).join("L") + "Z"; } function wire(g, B, o) { o = o || {}; el("path", { d: seg(B.back), class: "edge-back" }, g); if (o.fill) B.faces.forEach(function (f) { el("path", { d: poly(f.pts), class: "face face-" + f.axis }, g); }); el("path", { d: seg(B.front), class: "edge" }, g); return g; } function solid(g, B) { B.faces.forEach(function (f) { el("path", { d: poly(f.pts), class: "solid solid-" + f.axis }, g); }); el("path", { d: seg(B.front), class: "solid-edge" }, g); return g; } function rnd(i) { var x = Math.sin(i * 127.1 + 311.7) * 43758.5453; return x - Math.floor(x); } function pill(parent, x, y, text, o) { o = o || {}; var size = o.size || 28, track = o.track == null ? 0.04 : o.track; var w = text.length * size * (0.6 + track) + 2 * (o.pad || 16), h = o.h || 48; var x0 = o.align === "mid" ? x - w / 2 : o.align === "end" ? x - w : x; var g = el("g", {}, parent); el("rect", { x: x0, y: y - h / 2, width: w, height: h, rx: 7, class: o.outline ? "pill-o" : "pill" }, g); var t = el("text", { x: x0 + (o.pad || 16), y: y + size * 0.36, class: o.outline ? "pill-ot" : "pill-t" }, g); if (o.size) t.setAttribute("style", "font-size:" + size + "px"); t.textContent = text; g.w = w; return g; } function draw(tl, node, at, dur, ease) { var len = node.getTotalLength(); tl.fromTo(node, { attr: { "stroke-dasharray": len + " " + len, "stroke-dashoffset": len } }, { attr: { "stroke-dashoffset": 0 }, duration: dur || 0.5, ease: ease || "power2.inOut" }, at); return len; } function seam(tl, wrap, cues, kind) { if (!cues.first) tl.fromTo(wrap, { opacity: 0, filter: "blur(6px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.45, ease: "power2.out" }, 0.02); if (!cues.last) tl.fromTo(wrap, { opacity: 1, filter: "blur(0px)" }, { opacity: 0, filter: "blur(6px)", duration: 0.3, ease: "power2.in", immediateRender: false }, cues.out - 0.32); } function punches() {} function bubble(parent, x, y, text, o) { o = o || {}; var size = o.size || 30, w = text.length * size * 0.6 + 40, h = size + 30; var x0 = o.align === "end" ? x - w : o.align === "mid" ? x - w / 2 : x; var g = el("g", {}, parent); var tx = o.tail === "right" ? x0 + w - 34 : o.tail === "mid" ? x0 + w / 2 - 8 : x0 + 26; el("path", { d: "M" + tx + " " + (y + h / 2 - 2) + "l8 18l10 -18z", class: o.outline ? "pill-o" : "pill" }, g); el("rect", { x: x0, y: y - h / 2, width: w, height: h, rx: h / 2, class: o.outline ? "pill-o" : "pill" }, g); var t = el("text", { x: x0 + 20, y: y + size * 0.36, class: o.outline ? "pill-ot" : "pill-t" }, g); t.setAttribute("style", "font-size:" + size + "px"); t.textContent = text; return g; } function arrowHead(parent, x, y, ang, cls) { var a = 16, s = 0.5; var d = "M" + (x - a * Math.cos(ang - s)).toFixed(1) + " " + (y - a * Math.sin(ang - s)).toFixed(1) + "L" + x.toFixed(1) + " " + y.toFixed(1) + "L" + (x - a * Math.cos(ang + s)).toFixed(1) + " " + (y - a * Math.sin(ang + s)).toFixed(1); return el("path", { d: d, class: cls || "ln-fg" }, parent); } return { el: el, persp: persp, iso: iso, box: box, wire: wire, solid: solid, seg: seg, poly: poly, rnd: rnd, pill: pill, draw: draw, seam: seam, arrowHead: arrowHead, punches: punches, bubble: bubble }; })();
+        var HV = (function () { var el = G.el; var Y = 1300, BX = 200, SX = 880, X0 = 305, X1 = 795, LAB = 1441; var V = 230, XA = X0 + 24, XB = X1 - 24, D = (XB - XA) / V; function browser(parent) { var g = el("g", {}, parent), w = 190, h = 190; el("rect", { x: BX - w / 2, y: Y - h / 2, width: w, height: h, rx: 14, class: "card-fg" }, g); el("path", { d: "M" + (BX - w / 2) + " " + (Y - h / 2 + 36) + "H" + (BX + w / 2), class: "ln" }, g); [0, 1, 2].forEach(function (k) { el("circle", { cx: BX - w / 2 + 24 + k * 20, cy: Y - h / 2 + 18, r: 5, class: "dotf" }, g); }); el("text", { x: BX, y: LAB, class: "lab-fg mid" }, g).textContent = "BROWSER"; return g; } function server(parent) { var g = el("g", {}, parent), s = 110; G.wire(g, G.box(G.iso({ ox: SX, oy: Y + s * 0.45, k: 1 }), [-s / 2, 0, -s / 2], [s, s, s]), { fill: true }); el("text", { x: SX, y: LAB, class: "lab-fg mid" }, g).textContent = "SERVER"; return g; } function phone(parent, x, y) { var g = el("g", {}, parent); el("rect", { x: x - 55, y: y - 95, width: 110, height: 190, rx: 18, class: "card-fg" }, g); el("path", { d: "M" + (x - 16) + " " + (y - 74) + "H" + (x + 16), class: "ln" }, g); el("path", { d: "M" + (x - 22) + " " + (y + 76) + "H" + (x + 22), class: "ln" }, g); el("text", { x: x, y: LAB, class: "lab-fg mid" }, g).textContent = "PHONE"; return g; } function edge(y) { return y >= 1260 ? X1 : X1 + (1260 - y) * 1.43; } function line(parent, y, cls) { return el("path", { d: "M" + X0 + " " + y + "H" + edge(y), class: cls || "ln" }, parent); } function pipe(parent, h) { return el("rect", { x: X0, y: Y - h / 2, width: X1 - X0, height: h, rx: Math.min(h / 2, 26), class: "pipe" }, parent); } function lane(parent, y) { return el("path", { d: "M" + XA + " " + y + "H" + XB, class: "lane" }, parent); } function tag(parent, y, text, x) { return G.pill(parent, x || (X0 + X1) / 2, y, text, { align: "mid", size: 26, h: 42, outline: true }); } function say(parent, text, y, size) { return G.pill(parent, 540, y || 1062, text, { align: "mid", size: size || 30, h: size ? 52 : 54 }); } function spkt(parent, letter) { var g = el("g", { opacity: 0 }, parent), on = el("g", {}, g), off = el("g", { opacity: 0 }, g); el("rect", { x: -18, y: -18, width: 36, height: 36, rx: 6, class: "sp" }, on); el("text", { x: 0, y: 8, class: "sp-t", "data-layout-allow-overlap": "" }, on).textContent = letter; el("rect", { x: -17, y: -17, width: 34, height: 34, rx: 6, class: "sp-w" }, off); el("text", { x: 0, y: 8, class: "sp-wt", "data-layout-allow-overlap": "" }, off).textContent = letter; g.on = on; g.off = off; return g; } function cube(parent) { var g = el("g", { opacity: 0 }, parent); G.solid(g, G.box(G.iso({ ox: 0, oy: 10, k: 1 }), [-10, 0, -10], [20, 20, 20])); return g; } function cross(parent, x, y) { var g = el("g", { transform: "translate(" + x + " " + y + ")" }, parent), i = el("g", {}, g); el("circle", { r: 18, class: "x-c" }, i); el("path", { d: "M-7 -7L7 7M7 -7L-7 7", class: "x-m" }, i); return i; } function ramp(t, a, b) { if (t <= a) return 0; if (t <= b) return Math.min(1, (t - a) / 0.2); return Math.max(0, Math.min(1, (b - a) / 0.2) - (t - b) / 0.2); } function clock(tl, dur, paint) { var S = { t: 0 }; paint(0); tl.fromTo(S, { t: 0 }, { t: dur, duration: dur, ease: "none", immediateRender: false, onUpdate: function () { paint(S.t); } }, 0); } function place(P, t, xs, xe) { var L = Math.abs(xe - xs), dir = xe > xs ? 1 : -1; P.forEach(function (p) { var run = t - p.e; if (p.pause) run -= Math.max(0, Math.min(t, p.pause[1]) - p.pause[0]); var d = run * V; var a = t < p.e ? 0 : Math.max(0, Math.min(1, d / 16, (L - d) / 16)); if (p.gone) a *= 1 - ramp(t, p.gone[0], p.gone[1]); if (p.n.off) { var w = p.pause && p.wait ? ramp(t, p.pause[0] + 0.05, p.pause[1]) : 0; p.n.on.setAttribute("opacity", (1 - w).toFixed(3)); p.n.off.setAttribute("opacity", w.toFixed(3)); } p.n.setAttribute("transform", "translate(" + (xs + dir * d).toFixed(1) + " " + p.y + ")"); p.n.setAttribute("opacity", a.toFixed(3)); }); } function flow(tl, dur, P, xs, xe) { clock(tl, dur, function (t) { place(P, t, xs == null ? XA : xs, xe == null ? XB : xe); }); } function trips(tl, parent, dur, list, d) { var P = list.map(function (q) { return { n: cube(parent), y: q[0], e: q[1] }; }); clock(tl, dur, function (t) { P.forEach(function (p) { var u = (t - p.e) / d, xs = X0 + 16, xe = edge(p.y) - 16, f; if (u <= 0 || u >= 2) { p.n.setAttribute("opacity", 0); return; } f = u <= 1 ? u : 2 - u; f = f * f * (3 - 2 * f); p.n.setAttribute("transform", "translate(" + (xs + (xe - xs) * f).toFixed(1) + " " + p.y + ")"); p.n.setAttribute("opacity", Math.min(1, u * 8, (2 - u) * 8).toFixed(3)); }); }); } function row(parent, y, label, flowing) { var g = el("g", {}, parent), XS = 610, A = 380, B = 930; g.lab = G.pill(g, 120, y, label, { size: 30, h: 54 }); ["A", "B", "C"].forEach(function (s, k) { var by = y + (k - 1) * 50, on = flowing.indexOf(s) >= 0; el("text", { x: 336, y: by + 9, class: "bar-l" }, g).textContent = s; el("path", { d: "M" + A + " " + by + "H" + B, class: "bar-t" }, g); el("path", { d: "M" + A + " " + by + "H" + (on ? B : XS), class: on ? "bar-f" : "bar-s" }, g); }); g.x = cross(g, XS + 34, y); return g; } function pop(tl, node, t) { tl.fromTo(node, { opacity: 0, y: 10 }, { opacity: 1, y: 0, duration: 0.35, ease: "power3.out" }, t); } function popX(tl, node, t) { tl.fromTo(node, { opacity: 0, scale: 0.3, transformOrigin: "50% 50%" }, { opacity: 1, scale: 1, duration: 0.35, ease: "back.out(2)" }, t); } function pulse(tl, node, t, s) { s = s || 1.1; tl.fromTo(node, { scale: 1, transformOrigin: "50% 50%" }, { scale: s, duration: 0.15, ease: "power2.out", immediateRender: false }, t); tl.fromTo(node, { scale: s, transformOrigin: "50% 50%" }, { scale: 1, duration: 0.3, ease: "power2.out", immediateRender: false }, t + 0.15); } return { Y: Y, X0: X0, X1: X1, XA: XA, XB: XB, V: V, D: D, browser: browser, server: server, phone: phone, edge: edge, line: line, pipe: pipe, lane: lane, tag: tag, say: say, spkt: spkt, cube: cube, cross: cross, clock: clock, place: place, flow: flow, trips: trips, row: row, pop: pop, popX: popX, pulse: pulse }; })();
+        var CUES = {"in": 0.0, "out": 5.712, "dur": 5.812, "xf": 0.1, "last": false, "first": false, "runs": 0.763, "runs_e": 1.155, "quic": 1.405, "quic_e": 2.196, "udp": 2.658, "udp_e": 3.073, "each": 3.073, "each_e": 3.336, "stream": 3.58, "stream_e": 3.92, "recovers": 3.92, "recovers_e": 4.351, "loss": 4.6, "loss_e": 4.849, "own": 5.212, "own_e": 5.416, "line_end": 5.416};
+        (function () {
+          // HTTP/3 runs on QUIC over UDP: three lanes in one connection; B loses a packet and only B waits.
+          var C = CUES, el = G.el;
+          var svg = document.getElementById("f05-http3-svg");
+          var tl = gsap.timeline({ paused: true });
+
+          var lines = el("g", {}, svg), top = el("g", {}, svg), pk = el("g", {}, svg), fx = el("g", {}, svg);
+          HV.browser(top);
+          HV.server(top);
+          HV.pipe(lines, 172);
+          var LY = [HV.Y - 54, HV.Y, HV.Y + 54];
+          LY.forEach(function (y) { HV.lane(lines, y); });
+          var q = HV.tag(svg, 1172, "QUIC · UDP");
+          HV.pop(tl, q, Math.max(0.05, C.quic - 0.1));
+          HV.pulse(tl, q, C.udp - 0.05, 1.1);
+          // each lane is its own stream; lane B loses the packet at x = 610 on "each" and holds until "loss",
+          // while A and C keep flowing; then the gap is filled and B carries on (x = 610 keeps the two held
+          // B packets clear of the entry fade)
+          var t1 = C.each - 0.05, t2 = C.loss + 0.1, xl = 610, gap = 0.55, P = [];
+          [0, 1, 2].forEach(function (j) {
+            var eL = t1 - (xl - HV.XA) / HV.V + (j - 1) * gap / 3;
+            for (var k = Math.ceil((-HV.D - eL) / gap); eL + k * gap < C.dur; k++) {
+              var p = { n: HV.spkt(pk, "ABC"[j]), e: eL + k * gap, y: LY[j] };
+              if (j === 1 && k === 0) { p.pause = [t1, t2]; p.gone = [t1, t2]; }
+              else if (j === 1 && k > 0 && p.e < t1) { p.pause = [t1, t2]; p.wait = true; }
+              else if (j === 1 && k > 0) { p.e += t2 - t1; }
+              P.push(p);
+            }
+          });
+          HV.flow(tl, C.dur, P);
+          var x = HV.cross(fx, xl, LY[1]);
+          HV.popX(tl, x, t1 + 0.05);
+          tl.fromTo(x, { opacity: 1 }, { opacity: 0, duration: 0.2, immediateRender: false }, t2);
+          HV.pop(tl, HV.say(svg, "EACH STREAM ON ITS OWN"), C.stream - 0.1);
+
+          G.seam(tl, document.getElementById("f05-http3-pw"), C);
+          window.__timelines["f05-http3"] = tl;
+        })();
+      </script>
+    </template>
+  </body>
+</html>

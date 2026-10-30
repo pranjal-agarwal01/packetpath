@@ -1,0 +1,579 @@
+{
+  "words": [
+    {
+      "text": "Only",
+      "start": 0.04,
+      "end": 0.61
+    },
+    {
+      "text": "one",
+      "start": 0.61,
+      "end": 1.06
+    },
+    {
+      "text": "IP,",
+      "start": 1.06,
+      "end": 1.84
+    },
+    {
+      "text": "yet",
+      "start": 1.88,
+      "end": 2.04
+    },
+    {
+      "text": "your",
+      "start": 2.04,
+      "end": 2.31
+    },
+    {
+      "text": "browser,",
+      "start": 2.31,
+      "end": 2.9
+    },
+    {
+      "text": "Spotify",
+      "start": 2.9,
+      "end": 3.69
+    },
+    {
+      "text": "and",
+      "start": 3.69,
+      "end": 3.83
+    },
+    {
+      "text": "WhatsApp",
+      "start": 3.97,
+      "end": 4.29
+    },
+    {
+      "text": "each",
+      "start": 4.36,
+      "end": 4.74
+    },
+    {
+      "text": "get",
+      "start": 4.74,
+      "end": 4.97
+    },
+    {
+      "text": "their",
+      "start": 5.09,
+      "end": 5.54
+    },
+    {
+      "text": "own",
+      "start": 5.59,
+      "end": 5.61
+    },
+    {
+      "text": "data.",
+      "start": 6.17,
+      "end": 6.68
+    },
+    {
+      "text": "The",
+      "start": 6.72,
+      "end": 7.0
+    },
+    {
+      "text": "IP",
+      "start": 7.0,
+      "end": 7.21
+    },
+    {
+      "text": "address",
+      "start": 7.21,
+      "end": 7.9
+    },
+    {
+      "text": "finds",
+      "start": 7.9,
+      "end": 8.53
+    },
+    {
+      "text": "your",
+      "start": 8.53,
+      "end": 8.94
+    },
+    {
+      "text": "device,",
+      "start": 8.94,
+      "end": 9.64
+    },
+    {
+      "text": "like",
+      "start": 9.68,
+      "end": 9.88
+    },
+    {
+      "text": "the",
+      "start": 9.88,
+      "end": 10.06
+    },
+    {
+      "text": "street",
+      "start": 10.06,
+      "end": 10.29
+    },
+    {
+      "text": "address",
+      "start": 10.41,
+      "end": 10.84
+    },
+    {
+      "text": "of",
+      "start": 10.84,
+      "end": 10.87
+    },
+    {
+      "text": "a",
+      "start": 10.87,
+      "end": 11.49
+    },
+    {
+      "text": "building.",
+      "start": 11.49,
+      "end": 11.63
+    },
+    {
+      "text": "The",
+      "start": 11.76,
+      "end": 11.94
+    },
+    {
+      "text": "port",
+      "start": 11.94,
+      "end": 12.24
+    },
+    {
+      "text": "finds",
+      "start": 12.24,
+      "end": 12.61
+    },
+    {
+      "text": "the",
+      "start": 12.61,
+      "end": 12.79
+    },
+    {
+      "text": "app",
+      "start": 12.82,
+      "end": 12.95
+    },
+    {
+      "text": "inside",
+      "start": 13.14,
+      "end": 13.43
+    },
+    {
+      "text": "it,",
+      "start": 13.57,
+      "end": 13.71
+    },
+    {
+      "text": "like",
+      "start": 13.85,
+      "end": 14.08
+    },
+    {
+      "text": "a",
+      "start": 14.08,
+      "end": 14.14
+    },
+    {
+      "text": "flat",
+      "start": 14.14,
+      "end": 14.4
+    },
+    {
+      "text": "number.",
+      "start": 14.4,
+      "end": 15.0
+    },
+    {
+      "text": "Websites",
+      "start": 15.0,
+      "end": 16.24
+    },
+    {
+      "text": "listen",
+      "start": 16.24,
+      "end": 16.85
+    },
+    {
+      "text": "on",
+      "start": 16.97,
+      "end": 17.15
+    },
+    {
+      "text": "port",
+      "start": 17.23,
+      "end": 17.43
+    },
+    {
+      "text": "443.",
+      "start": 18.05,
+      "end": 19.44
+    },
+    {
+      "text": "Your",
+      "start": 19.48,
+      "end": 19.74
+    },
+    {
+      "text": "side",
+      "start": 19.74,
+      "end": 20.04
+    },
+    {
+      "text": "needs",
+      "start": 20.04,
+      "end": 20.39
+    },
+    {
+      "text": "a",
+      "start": 20.48,
+      "end": 20.49
+    },
+    {
+      "text": "port",
+      "start": 20.49,
+      "end": 20.67
+    },
+    {
+      "text": "too,",
+      "start": 20.85,
+      "end": 21.04
+    },
+    {
+      "text": "so",
+      "start": 21.08,
+      "end": 21.15
+    },
+    {
+      "text": "your",
+      "start": 21.15,
+      "end": 21.37
+    },
+    {
+      "text": "computer",
+      "start": 21.37,
+      "end": 21.69
+    },
+    {
+      "text": "picks",
+      "start": 21.81,
+      "end": 22.11
+    },
+    {
+      "text": "a",
+      "start": 22.12,
+      "end": 22.17
+    },
+    {
+      "text": "temporary",
+      "start": 22.17,
+      "end": 22.33
+    },
+    {
+      "text": "one",
+      "start": 22.33,
+      "end": 22.89
+    },
+    {
+      "text": "for",
+      "start": 22.89,
+      "end": 23.03
+    },
+    {
+      "text": "each",
+      "start": 23.17,
+      "end": 23.28
+    },
+    {
+      "text": "connection.",
+      "start": 23.28,
+      "end": 24.05
+    },
+    {
+      "text": "Now",
+      "start": 24.16,
+      "end": 24.31
+    },
+    {
+      "text": "each",
+      "start": 24.31,
+      "end": 24.57
+    },
+    {
+      "text": "connection",
+      "start": 24.57,
+      "end": 25.17
+    },
+    {
+      "text": "is",
+      "start": 25.23,
+      "end": 25.34
+    },
+    {
+      "text": "four",
+      "start": 25.34,
+      "end": 25.97
+    },
+    {
+      "text": "numbers:",
+      "start": 25.97,
+      "end": 26.1
+    },
+    {
+      "text": "your",
+      "start": 26.28,
+      "end": 26.63
+    },
+    {
+      "text": "IP",
+      "start": 26.63,
+      "end": 26.82
+    },
+    {
+      "text": "and",
+      "start": 26.82,
+      "end": 27.11
+    },
+    {
+      "text": "port,",
+      "start": 27.11,
+      "end": 27.52
+    },
+    {
+      "text": "and",
+      "start": 27.71,
+      "end": 27.98
+    },
+    {
+      "text": "the",
+      "start": 28.09,
+      "end": 28.23
+    },
+    {
+      "text": "server's",
+      "start": 28.37,
+      "end": 29.05
+    },
+    {
+      "text": "IP",
+      "start": 29.05,
+      "end": 29.24
+    },
+    {
+      "text": "and",
+      "start": 29.24,
+      "end": 29.52
+    },
+    {
+      "text": "port.",
+      "start": 29.61,
+      "end": 30.32
+    },
+    {
+      "text": "When",
+      "start": 30.36,
+      "end": 30.57
+    },
+    {
+      "text": "a",
+      "start": 30.57,
+      "end": 30.63
+    },
+    {
+      "text": "reply",
+      "start": 30.63,
+      "end": 30.94
+    },
+    {
+      "text": "arrives,",
+      "start": 30.94,
+      "end": 31.52
+    },
+    {
+      "text": "your",
+      "start": 31.52,
+      "end": 31.55
+    },
+    {
+      "text": "computer",
+      "start": 32.17,
+      "end": 32.18
+    },
+    {
+      "text": "reads",
+      "start": 32.18,
+      "end": 32.57
+    },
+    {
+      "text": "the",
+      "start": 32.57,
+      "end": 32.77
+    },
+    {
+      "text": "port",
+      "start": 32.82,
+      "end": 33.12
+    },
+    {
+      "text": "and",
+      "start": 33.16,
+      "end": 33.35
+    },
+    {
+      "text": "hands",
+      "start": 33.35,
+      "end": 33.74
+    },
+    {
+      "text": "the",
+      "start": 33.74,
+      "end": 33.97
+    },
+    {
+      "text": "data",
+      "start": 33.97,
+      "end": 34.28
+    },
+    {
+      "text": "to",
+      "start": 34.28,
+      "end": 34.34
+    },
+    {
+      "text": "that",
+      "start": 34.54,
+      "end": 34.64
+    },
+    {
+      "text": "app.",
+      "start": 34.97,
+      "end": 35.11
+    },
+    {
+      "text": "IP",
+      "start": 35.28,
+      "end": 35.45
+    },
+    {
+      "text": "finds",
+      "start": 35.45,
+      "end": 35.89
+    },
+    {
+      "text": "the",
+      "start": 36.01,
+      "end": 36.31
+    },
+    {
+      "text": "building.",
+      "start": 36.31,
+      "end": 37.4
+    },
+    {
+      "text": "The",
+      "start": 37.4,
+      "end": 37.69
+    },
+    {
+      "text": "port",
+      "start": 37.74,
+      "end": 38.11
+    },
+    {
+      "text": "finds",
+      "start": 38.12,
+      "end": 38.63
+    },
+    {
+      "text": "the",
+      "start": 38.63,
+      "end": 38.94
+    },
+    {
+      "text": "flat.",
+      "start": 38.94,
+      "end": 39.68
+    },
+    {
+      "text": "Every",
+      "start": 39.72,
+      "end": 40.08
+    },
+    {
+      "text": "reply",
+      "start": 40.08,
+      "end": 40.48
+    },
+    {
+      "text": "finds",
+      "start": 40.48,
+      "end": 40.88
+    },
+    {
+      "text": "its",
+      "start": 40.88,
+      "end": 40.91
+    },
+    {
+      "text": "app.",
+      "start": 41.12,
+      "end": 41.64
+    },
+    {
+      "text": "Save",
+      "start": 41.68,
+      "end": 41.84
+    },
+    {
+      "text": "this",
+      "start": 41.84,
+      "end": 42.04
+    },
+    {
+      "text": "for",
+      "start": 42.04,
+      "end": 42.19
+    },
+    {
+      "text": "your",
+      "start": 42.19,
+      "end": 42.29
+    },
+    {
+      "text": "interview,",
+      "start": 42.41,
+      "end": 42.84
+    },
+    {
+      "text": "and",
+      "start": 42.84,
+      "end": 42.87
+    },
+    {
+      "text": "follow",
+      "start": 42.87,
+      "end": 43.49
+    },
+    {
+      "text": "for",
+      "start": 43.49,
+      "end": 43.63
+    },
+    {
+      "text": "part",
+      "start": 43.77,
+      "end": 43.92
+    },
+    {
+      "text": "twenty-three.",
+      "start": 43.92,
+      "end": 44.52
+    }
+  ]
+}

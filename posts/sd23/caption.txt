@@ -1,0 +1,13 @@
+One lost packet can stall your whole page on HTTP/2. On HTTP/3, it only stalls one stream.
+
+1. HTTP/1.1 handles one request at a time per connection, so your browser opens several connections side by side (often up to 6 per site).
+2. HTTP/2 puts every request on one connection, as streams that take turns.
+3. But that connection's TCP, and TCP won't hand over bytes out of order. Lose one packet and every stream waits for the resend.
+4. HTTP/3 runs on QUIC, over UDP, so each stream recovers from loss on its own.
+5. QUIC also connects in fewer round trips, and your connection can survive your phone moving from Wi-Fi to mobile data.
+
+Several connections, then one, then independent streams. If you're asked why HTTP/3 exists, that's your answer: a lost packet doesn't hold up everything else.
+
+Save it for your next interview. Part twenty-four drops tonight.
+
+#systemdesign #webdev #networking #http #softwareengineering

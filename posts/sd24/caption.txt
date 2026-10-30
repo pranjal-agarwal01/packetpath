@@ -1,0 +1,13 @@
+Design a rate limiter, part 2. It works fine on one server. Add a second, and your users can get double the limit.
+
+1. Each server counts on its own, and only sees the requests that land on it.
+2. With a limit of 100 a minute (an example), a user can get 100 through each server. That's 200.
+3. The fix: one shared counter in a fast in-memory store, like Redis.
+4. Every request adds one to the user's key (user ID plus the current minute) in a single atomic step, so two servers can't both slip one past the limit.
+5. If the store goes down, you'll need a plan: fail open (let traffic through) or fail closed (block it).
+
+Interview tip: I'd name my choice and the reason. A login endpoint might fail closed while a public feed fails open.
+
+Save it for your next interview. Part twenty-five drops tomorrow.
+
+#systemdesign #softwareengineering #codinginterview #redis #backend

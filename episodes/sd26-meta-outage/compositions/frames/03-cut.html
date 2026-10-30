@@ -1,0 +1,129 @@
+<!doctype html>
+<html>
+  <head><meta charset="UTF-8" /></head>
+  <body>
+    <template>
+      <style>
+        @font-face { font-family: "Geist"; src: url("fonts/Geist-400.woff2") format("woff2"); font-weight: 400; }
+@font-face { font-family: "Geist"; src: url("fonts/Geist-500.woff2") format("woff2"); font-weight: 500; }
+@font-face { font-family: "Geist"; src: url("fonts/Geist-600.woff2") format("woff2"); font-weight: 600; }
+@font-face { font-family: "Geist"; src: url("fonts/Geist-700.woff2") format("woff2"); font-weight: 700; }
+@font-face { font-family: "Geist Mono"; src: url("fonts/GeistMono-400.woff2") format("woff2"); font-weight: 400; }
+@font-face { font-family: "Geist Mono"; src: url("fonts/GeistMono-500.woff2") format("woff2"); font-weight: 500; }
+@font-face { font-family: "Geist Mono"; src: url("fonts/GeistMono-600.woff2") format("woff2"); font-weight: 600; }
+
+        .pw { position: absolute; inset: 0; will-change: opacity, filter; }
+.pw svg { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; overflow: visible; }
+.edge { stroke: #9a9a98; stroke-width: 2.4; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+.edge-back { stroke: #3c3c3a; stroke-width: 1.8; fill: none; }
+.hi .edge { stroke: #f2f2f0; stroke-width: 3; }
+.hi .edge-back { stroke: #6a6a68; }
+.face { fill: #0b0b0b; stroke: none; }
+.solid { stroke: none; }
+.solid-y { fill: #f2f2f0; }
+.solid-x { fill: #b9b9b7; }
+.solid-z { fill: #d8d8d6; }
+.solid-edge { stroke: #050505; stroke-width: 1.2; fill: none; }
+.ln { stroke: #8c8c8a; stroke-width: 2.4; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+.ln-dim { stroke: #3c3c3a; stroke-width: 2; fill: none; stroke-linecap: round; }
+.ln-fg { stroke: #f2f2f0; stroke-width: 3; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+.dash { stroke: #8c8c8a; stroke-width: 2.4; stroke-dasharray: 2 10; stroke-linecap: round; fill: none; }
+.card { fill: #0b0b0b; stroke: #8c8c8a; stroke-width: 2.4; }
+.card-fg { fill: #0b0b0b; stroke: #f2f2f0; stroke-width: 2.6; }
+.fg { fill: #f2f2f0; }
+.bgfill { fill: #050505; }
+.mono { font: 400 30px "Geist Mono", monospace; fill: #8c8c8a; letter-spacing: 0.02em; }
+.mono-fg { font: 500 30px "Geist Mono", monospace; fill: #f2f2f0; letter-spacing: 0.02em; }
+.lab { font: 500 28px "Geist Mono", monospace; fill: #8c8c8a; letter-spacing: 0.1em; }
+.lab-fg { font: 500 28px "Geist Mono", monospace; fill: #f2f2f0; letter-spacing: 0.1em; }
+.pill { fill: #f2f2f0; }
+.pill-o { fill: #050505; stroke: #f2f2f0; stroke-width: 2.4; }
+.pill-t { font: 500 28px "Geist Mono", monospace; fill: #050505; letter-spacing: 0.04em; }
+.pill-ot { font: 500 28px "Geist Mono", monospace; fill: #f2f2f0; letter-spacing: 0.04em; }
+.sans { font-family: "Geist", sans-serif; fill: #f2f2f0; }
+.mid { text-anchor: middle; }
+.end { text-anchor: end; }
+.usr { fill: #f2f2f0; }
+.dead .edge { stroke: #6e6e6c; stroke-dasharray: 7 9; }
+.dead .edge-back { stroke: #2a2a28; stroke-dasharray: 5 9; }
+.ping { fill: none; stroke: #f2f2f0; stroke-width: 3; }
+.chk-c { fill: #f2f2f0; }
+.chk-m { stroke: #050505; stroke-width: 3.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+.x-c { fill: #050505; stroke: #8c8c8a; stroke-width: 2.4; }
+.x-m { stroke: #f2f2f0; stroke-width: 3.4; fill: none; stroke-linecap: round; }
+.dotf { fill: #8c8c8a; }
+.txtl { stroke: #5e5e5c; stroke-width: 6; stroke-linecap: round; fill: none; }
+.cyl { fill: #0b0b0b; stroke: #9a9a98; stroke-width: 2.4; }
+.cyl-top { fill: #0b0b0b; stroke: #9a9a98; stroke-width: 2.4; }
+.cyl-band { fill: none; stroke: #4a4a48; stroke-width: 2; }
+.bar-t { stroke: #2a2a28; stroke-width: 18; stroke-linecap: round; fill: none; }
+.bar-f { stroke: #f2f2f0; stroke-width: 18; stroke-linecap: round; fill: none; }
+.ring { fill: none; stroke: #f2f2f0; stroke-width: 4; }
+.ring-t { fill: none; stroke: #2a2a28; stroke-width: 4; }
+.bkt { fill: #0b0b0b; stroke: #c9c9c7; stroke-width: 3; stroke-linejoin: round; }
+.bkt-rim { stroke: #f2f2f0; stroke-width: 4; stroke-linecap: round; fill: none; }
+.tok { fill: #f2f2f0; }
+.tok-in { fill: none; stroke: #050505; stroke-width: 3; }
+.usr-h { fill: none; stroke: #f2f2f0; stroke-width: 3; }
+.usr-b { fill: none; stroke: #f2f2f0; stroke-width: 3; stroke-linecap: round; }
+.q-c { fill: #050505; stroke: #f2f2f0; stroke-width: 2.6; }
+.q-t { font: 600 32px "Geist Mono", monospace; fill: #f2f2f0; text-anchor: middle; }
+.doc { fill: #f2f2f0; stroke: none; }
+.doc-l { stroke: #050505; stroke-width: 2.6; stroke-linecap: round; fill: none; }
+.tile { fill: #0b0b0b; stroke: #8c8c8a; stroke-width: 2.6; stroke-dasharray: 10 9; }
+.tile-t { font: 600 32px "Geist Mono", monospace; fill: #d8d8d6; text-anchor: middle; letter-spacing: 0.02em; }
+.off-t { font: 500 22px "Geist Mono", monospace; fill: #8c8c8a; letter-spacing: 0.12em; }
+.off-d { fill: none; stroke: #8c8c8a; stroke-width: 2.4; }
+.cut-l { stroke: #6e6e6c; stroke-width: 2.4; stroke-dasharray: 7 9; stroke-linecap: round; fill: none; }
+.cmd { font: 500 36px "Geist Mono", monospace; fill: #f2f2f0; letter-spacing: 0.01em; }
+.cmd-p { font: 500 36px "Geist Mono", monospace; fill: #8c8c8a; }
+.note { font: 500 22px "Geist Mono", monospace; fill: #8c8c8a; letter-spacing: 0.08em; }
+.shield { fill: #0b0b0b; stroke: #f2f2f0; stroke-width: 3; stroke-linejoin: round; }
+.shield-m { stroke: #f2f2f0; stroke-width: 4; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+.crack { stroke: #f2f2f0; stroke-width: 3.4; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+.cloud { fill: #0b0b0b; stroke: #f2f2f0; stroke-width: 3; stroke-linejoin: round; }
+.wall { stroke: #8c8c8a; stroke-width: 4; stroke-dasharray: 16 12; stroke-linecap: round; fill: none; }
+.led { fill: #f2f2f0; }
+.sm { font-size: 24px; }
+
+        #root { position: absolute; inset: 0; }
+      </style>
+      <div id="root" data-composition-id="f03-cut" data-width="1080" data-height="1920">
+        <div id="f03-cut-pw" class="pw"><svg id="f03-cut-svg" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg"></svg></div>
+      </div>
+      <script>
+        var G = (function () { var NS = "http://www.w3.org/2000/svg"; function el(tag, attrs, parent) { var n = document.createElementNS(NS, tag); for (var k in attrs) n.setAttribute(k, attrs[k]); if (parent) parent.appendChild(n); return n; } function persp(o) { var cy = Math.cos(o.yaw), sy = Math.sin(o.yaw), cp = Math.cos(o.pitch), sp = Math.sin(o.pitch); return function (p) { var x = p[0] * cy + p[2] * sy, z = -p[0] * sy + p[2] * cy, y = p[1]; var y2 = y * cp - z * sp, z2 = y * sp + z * cp; var s = o.f / (o.dist - z2); return [o.cx + x * s, o.cy - y2 * s, -z2]; }; } function iso(o) { var yaw = o.yaw == null ? -0.6 : o.yaw, pitch = o.pitch == null ? 0.5 : o.pitch; var cy = Math.cos(yaw), sy = Math.sin(yaw), cp = Math.cos(pitch), sp = Math.sin(pitch); return function (p) { var x = p[0] * cy + p[2] * sy, z = -p[0] * sy + p[2] * cy, y = p[1]; var y2 = y * cp - z * sp, z2 = y * sp + z * cp; return [o.ox + x * o.k, o.oy - y2 * o.k, -z2]; }; } function box(project, at, size) { var V = []; for (var i = 0; i < 2; i++) for (var j = 0; j < 2; j++) for (var k = 0; k < 2; k++) V.push(project([at[0] + i * size[0], at[1] + j * size[1], at[2] + k * size[2]])); var far = 0; for (var n = 1; n < 8; n++) if (V[n][2] > V[far][2]) far = n; var front = [], back = []; for (var a = 0; a < 8; a++) for (var b = a + 1; b < 8; b++) { var d = a ^ b; if (d !== 1 && d !== 2 && d !== 4) continue; (a === far || b === far ? back : front).push([V[a], V[b]]); } var faces = []; [[4, "x"], [2, "y"], [1, "z"]].forEach(function (ax) { [0, 1].forEach(function (side) { var idx = []; for (var q = 0; q < 8; q++) if (((q & ax[0]) ? 1 : 0) === side) idx.push(q); if (idx.indexOf(far) !== -1) return; var o = idx.slice().sort(function (p, r) { return p - r; }); var ring = [o[0], o[1], o[3], o[2]]; faces.push({ axis: ax[1], side: side, pts: ring.map(function (q) { return V[q]; }) }); }); }); return { v: V, front: front, back: back, faces: faces }; } function seg(edges) { return edges.map(function (e) { return "M" + e[0][0].toFixed(1) + " " + e[0][1].toFixed(1) + "L" + e[1][0].toFixed(1) + " " + e[1][1].toFixed(1); }).join(""); } function poly(pts) { return "M" + pts.map(function (p) { return p[0].toFixed(1) + " " + p[1].toFixed(1); }).join("L") + "Z"; } function wire(g, B, o) { o = o || {}; el("path", { d: seg(B.back), class: "edge-back" }, g); if (o.fill) B.faces.forEach(function (f) { el("path", { d: poly(f.pts), class: "face face-" + f.axis }, g); }); el("path", { d: seg(B.front), class: "edge" }, g); return g; } function solid(g, B) { B.faces.forEach(function (f) { el("path", { d: poly(f.pts), class: "solid solid-" + f.axis }, g); }); el("path", { d: seg(B.front), class: "solid-edge" }, g); return g; } function rnd(i) { var x = Math.sin(i * 127.1 + 311.7) * 43758.5453; return x - Math.floor(x); } function pill(parent, x, y, text, o) { o = o || {}; var size = o.size || 28, track = o.track == null ? 0.04 : o.track; var w = text.length * size * (0.6 + track) + 2 * (o.pad || 16), h = o.h || 48; var x0 = o.align === "mid" ? x - w / 2 : o.align === "end" ? x - w : x; var g = el("g", {}, parent); el("rect", { x: x0, y: y - h / 2, width: w, height: h, rx: 7, class: o.outline ? "pill-o" : "pill" }, g); var t = el("text", { x: x0 + (o.pad || 16), y: y + size * 0.36, class: o.outline ? "pill-ot" : "pill-t" }, g); if (o.size) t.setAttribute("style", "font-size:" + size + "px"); t.textContent = text; g.w = w; return g; } function draw(tl, node, at, dur, ease) { var len = node.getTotalLength(); tl.fromTo(node, { attr: { "stroke-dasharray": len + " " + len, "stroke-dashoffset": len } }, { attr: { "stroke-dashoffset": 0 }, duration: dur || 0.5, ease: ease || "power2.inOut" }, at); return len; } function seam(tl, wrap, cues, kind) { if (!cues.first) tl.fromTo(wrap, { opacity: 0, filter: "blur(6px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.45, ease: "power2.out" }, 0.02); if (!cues.last) tl.fromTo(wrap, { opacity: 1, filter: "blur(0px)" }, { opacity: 0, filter: "blur(6px)", duration: 0.3, ease: "power2.in", immediateRender: false }, cues.out - 0.32); } function punches() {} function bubble(parent, x, y, text, o) { o = o || {}; var size = o.size || 30, w = text.length * size * 0.6 + 40, h = size + 30; var x0 = o.align === "end" ? x - w : o.align === "mid" ? x - w / 2 : x; var g = el("g", {}, parent); var tx = o.tail === "right" ? x0 + w - 34 : o.tail === "mid" ? x0 + w / 2 - 8 : x0 + 26; el("path", { d: "M" + tx + " " + (y + h / 2 - 2) + "l8 18l10 -18z", class: o.outline ? "pill-o" : "pill" }, g); el("rect", { x: x0, y: y - h / 2, width: w, height: h, rx: h / 2, class: o.outline ? "pill-o" : "pill" }, g); var t = el("text", { x: x0 + 20, y: y + size * 0.36, class: o.outline ? "pill-ot" : "pill-t" }, g); t.setAttribute("style", "font-size:" + size + "px"); t.textContent = text; return g; } function arrowHead(parent, x, y, ang, cls) { var a = 16, s = 0.5; var d = "M" + (x - a * Math.cos(ang - s)).toFixed(1) + " " + (y - a * Math.sin(ang - s)).toFixed(1) + "L" + x.toFixed(1) + " " + y.toFixed(1) + "L" + (x - a * Math.cos(ang + s)).toFixed(1) + " " + (y - a * Math.sin(ang + s)).toFixed(1); return el("path", { d: d, class: cls || "ln-fg" }, parent); } return { el: el, persp: persp, iso: iso, box: box, wire: wire, solid: solid, seg: seg, poly: poly, rnd: rnd, pill: pill, draw: draw, seam: seam, arrowHead: arrowHead, punches: punches, bubble: bubble }; })();
+        var MO = (function () { var el = G.el; var TRI = [[290, 1455], [790, 1455], [540, 1325]], TS = 70; var LINKS = [[0, 2], [2, 1], [0, 1]]; function seg(parent, a, b, cls) { return el("path", { d: "M" + a[0] + " " + a[1] + "L" + b[0] + " " + b[1], class: cls || "ln" }, parent); } function dc(parent, x, y, s, label, cls) { var g = el("g", {}, parent), B = G.box(G.iso({ ox: x, oy: y, k: 1 }), [-s / 2, 0, -s / 2], [s, s, s]); G.wire(el("g", {}, g), B, { fill: true }); var hi = el("g", { class: "hi", opacity: 0 }, g); G.wire(hi, B, { fill: true }); if (label) { g.lab = el("text", { x: x, y: y + s * 0.33 + 44, class: cls || "lab-fg mid" }, g); g.lab.textContent = label; } g.hi = hi; return g; } function centre(p) { return [p[0], p[1] - Math.round(TS * 0.44)]; } function backbone(parent, lit) { var g = el("g", {}, parent), lines = el("g", {}, g), top = el("g", {}, g); var links = LINKS.map(function (p) { var a = centre(TRI[p[0]]), b = centre(TRI[p[1]]), l = el("g", {}, lines); l.base = seg(l, a, b, "ln"); l.on = seg(l, a, b, "ln-fg"); l.on.setAttribute("opacity", lit ? 1 : 0); var dx = b[0] - a[0], dy = b[1] - a[1], n = Math.sqrt(dx * dx + dy * dy), q = 24 / n; var m0 = [a[0] + dx * (0.5 - q), a[1] + dy * (0.5 - q)], m1 = [a[0] + dx * (0.5 + q), a[1] + dy * (0.5 + q)]; l.dead = el("path", { d: "M" + a[0] + " " + a[1] + "L" + m0[0].toFixed(1) + " " + m0[1].toFixed(1) + "M" + m1[0].toFixed(1) + " " + m1[1].toFixed(1) + "L" + b[0] + " " + b[1], class: "cut-l", opacity: 0 }, l); return l; }); var cubes = TRI.map(function (p) { return dc(top, p[0], p[1], TS); }); var lab = el("text", { x: 540, y: 1396, class: lit ? "lab-fg mid" : "lab mid" }, g); lab.textContent = "BACKBONE"; return { g: g, links: links, cubes: cubes, lab: lab }; } function tile(parent, cx, cy, name) { var g = el("g", {}, parent), w = 240, h = 150; el("rect", { x: cx - w / 2, y: cy - h / 2, width: w, height: h, rx: 16, class: "tile" }, g); el("text", { x: cx, y: cy - 10, class: "tile-t" }, g).textContent = name; el("circle", { cx: cx - 63, cy: cy + 27, r: 6, class: "off-d" }, g); el("text", { x: cx - 44, y: cy + 35, class: "off-t" }, g).textContent = "OFFLINE"; return g; } function term(parent, x0, y0, w, h, cmd, note) { var g = el("g", {}, parent); el("rect", { x: x0, y: y0, width: w, height: h, rx: 14, class: "card-fg" }, g); el("path", { d: "M" + x0 + " " + (y0 + 34) + "H" + (x0 + w), class: "ln" }, g); [0, 1, 2].forEach(function (k) { el("circle", { cx: x0 + 24 + k * 20, cy: y0 + 17, r: 5, class: "dotf" }, g); }); if (note) el("text", { x: x0 + w - 22, y: y0 + 25, class: "note end" }, g).textContent = note; el("text", { x: x0 + 30, y: y0 + h - 26, class: "cmd-p" }, g).textContent = ">"; el("text", { x: x0 + 76, y: y0 + h - 26, class: "cmd" }, g).textContent = cmd; return g; } function shield(parent, x, y) { var g = el("g", {}, parent); el("path", { d: "M" + x + " " + (y - 54) + "L" + (x + 44) + " " + (y - 38) + "V" + (y + 2) + "Q" + (x + 44) + " " + (y + 40) + " " + x + " " + (y + 56) + "Q" + (x - 44) + " " + (y + 40) + " " + (x - 44) + " " + (y + 2) + "V" + (y - 38) + "Z", class: "shield" }, g); g.tick = el("path", { d: "M" + (x - 17) + " " + (y + 1) + "L" + (x - 5) + " " + (y + 14) + "L" + (x + 19) + " " + (y - 13), class: "shield-m" }, g); g.crack = el("path", { d: "M" + (x + 5) + " " + (y - 50) + "L" + (x - 9) + " " + (y - 22) + "L" + (x + 9) + " " + (y + 2) + "L" + (x - 7) + " " + (y + 28) + "L" + (x + 3) + " " + (y + 52), class: "crack" }, g); return g; } function cloud(parent, cx, cy, cls) { var d = "M" + (cx - 95) + " " + (cy + 35) + "H" + (cx + 95) + "A40 40 0 0 0 " + (cx + 62) + " " + (cy - 18) + "A54 54 0 0 0 " + (cx - 30) + " " + (cy - 36) + "A46 46 0 0 0 " + (cx - 95) + " " + (cy + 35) + "Z"; return el("path", { d: d, class: cls || "cloud" }, parent); } function phone(parent, x, y) { var g = el("g", {}, parent); el("rect", { x: x - 48, y: y - 78, width: 96, height: 156, rx: 16, class: "card-fg" }, g); el("path", { d: "M" + (x - 16) + " " + (y + 60) + "H" + (x + 16), class: "ln" }, g); return g; } function bubble(parent, x, y, text, size) { size = size || 30; var w = text.length * size * 0.64 + 44, h = size + 30, g = el("g", {}, parent); el("path", { d: "M" + (x + 26) + " " + (y + h / 2 - 2) + "l8 18l10 -18z", class: "pill" }, g); el("rect", { x: x, y: y - h / 2, width: w, height: h, rx: h / 2, class: "pill" }, g); var t = el("text", { x: x + 22, y: y + size * 0.36, class: "pill-t" }, g); t.setAttribute("style", "font-size:" + size + "px"); t.textContent = text; return g; } function rack(parent, x0, y0) { var g = el("g", {}, parent); for (var k = 0; k < 3; k++) { var y = y0 + k * 70; el("rect", { x: x0, y: y, width: 220, height: 56, rx: 8, class: "card" }, g); el("circle", { cx: x0 + 30, cy: y + 28, r: 8, class: "led" }, g); el("path", { d: "M" + (x0 + 150) + " " + (y + 21) + "H" + (x0 + 194) + "M" + (x0 + 150) + " " + (y + 35) + "H" + (x0 + 194), class: "ln-dim" }, g); } return g; } function laptop(parent, x, y) { var g = el("g", {}, parent); el("rect", { x: x - 75, y: y - 52, width: 150, height: 96, rx: 8, class: "card-fg" }, g); el("path", { d: "M" + (x - 98) + " " + (y + 56) + "H" + (x + 98) + "L" + (x + 84) + " " + (y + 44) + "H" + (x - 84) + "Z", class: "card-fg" }, g); return g; } function person(parent, x, y) { var g = el("g", {}, parent); el("circle", { cx: x, cy: y - 46, r: 24, class: "usr-h" }, g); el("path", { d: "M" + (x - 46) + " " + (y + 58) + "V" + (y + 34) + "Q" + (x - 46) + " " + (y - 8) + " " + x + " " + (y - 8) + "Q" + (x + 46) + " " + (y - 8) + " " + (x + 46) + " " + (y + 34) + "V" + (y + 58), class: "usr-b" }, g); return g; } function cross(parent, x, y, r) { r = r || 18; var a = Math.round(r * 0.4), g = el("g", { transform: "translate(" + x + " " + y + ")" }, parent), i = el("g", {}, g); el("circle", { r: r, class: "x-c" }, i); el("path", { d: "M" + (-a) + " " + (-a) + "L" + a + " " + a + "M" + a + " " + (-a) + "L" + (-a) + " " + a, class: "x-m" }, i); return i; } function pop(tl, node, t) { tl.fromTo(node, { opacity: 0, y: 10 }, { opacity: 1, y: 0, duration: 0.35, ease: "power3.out" }, t); } function popIn(tl, node, t) { tl.fromTo(node, { opacity: 0, scale: 0.4, transformOrigin: "50% 50%" }, { opacity: 1, scale: 1, duration: 0.35, ease: "back.out(2)" }, t); } function fade(tl, node, t, a, b, d) { tl.fromTo(node, { opacity: a }, { opacity: b, duration: d || 0.3, ease: "power2.out", immediateRender: false }, t); } function punch(tl, node, t, s) { s = s || 1.08; tl.fromTo(node, { scale: 1, transformOrigin: "50% 50%" }, { scale: s, duration: 0.15, ease: "power2.out", immediateRender: false }, t); tl.fromTo(node, { scale: s, transformOrigin: "50% 50%" }, { scale: 1, duration: 0.3, ease: "power2.out", immediateRender: false }, t + 0.15); } return { el: el, seg: seg, dc: dc, backbone: backbone, tile: tile, term: term, shield: shield, cloud: cloud, phone: phone, bubble: bubble, rack: rack, laptop: laptop, person: person, cross: cross, pop: pop, popIn: popIn, fade: fade, punch: punch }; })();
+        var CUES = {"in": 0.0, "out": 6.151, "dur": 6.251, "xf": 0.1, "last": false, "first": false, "cut": 1.294, "cut_e": 1.681, "every": 1.904, "every_e": 2.223, "link": 2.223, "link_e": 2.493, "backbone": 2.935, "backbone_e": 3.401, "tool": 4.065, "tool_e": 4.328, "stop": 4.804, "stop_e": 5.066, "had": 5.233, "had_e": 5.448, "bug": 5.567, "bug_e": 5.781, "line_end": 5.781};
+        (function () {
+          // Instead it cuts every link in the backbone; the audit tool meant to stop it had a bug.
+          var C = CUES, el = G.el;
+          var svg = document.getElementById("f03-cut-svg");
+          var tl = gsap.timeline({ paused: true });
+
+          var bb = MO.backbone(svg, true);
+          // every link breaks, one per spoken word: "cut", "every", "link"
+          [C.cut, C.every, C.link].forEach(function (t, k) {
+            var l = bb.links[k];
+            tl.fromTo([l.base, l.on], { opacity: 1 }, { opacity: 0, duration: 0.25, immediateRender: false }, t - 0.06);
+            MO.fade(tl, l.dead, t - 0.06, 0, 1, 0.25);
+          });
+          // with every link gone, the backbone's name goes grey too
+          tl.fromTo(bb.lab, { fill: "#f2f2f0" }, { fill: "#8c8c8a", duration: 0.3, immediateRender: false }, C.link + 0.15);
+          var tool = el("g", {}, svg);
+          var sh = MO.shield(tool, 370, 1114);
+          el("text", { x: 446, y: 1094, class: "lab-fg" }, tool).textContent = "AUDIT TOOL";
+          el("text", { x: 446, y: 1136, class: "lab sm" }, tool).textContent = "MEANT TO STOP IT";
+          MO.pop(tl, tool, C.tool - 0.15);
+          var bug = G.pill(svg, 666, 1084, "BUG", { size: 28, h: 46 });
+          MO.popIn(tl, bug, C.had - 0.1);
+          MO.fade(tl, sh.tick, C.bug - 0.12, 1, 0, 0.2);
+          G.draw(tl, sh.crack, C.bug - 0.12, 0.3);
+
+          G.seam(tl, document.getElementById("f03-cut-pw"), C);
+          window.__timelines["f03-cut"] = tl;
+        })();
+      </script>
+    </template>
+  </body>
+</html>

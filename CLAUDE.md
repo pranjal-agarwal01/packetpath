@@ -96,7 +96,7 @@ isn't connected, ask the user to open the extension in that Chrome profile and c
    Asia/Calcutta; minutes spinbutton 00) → Schedule.
 5. The "published" message that appears is wrong. Check the Planner instead.
 
-There's no cover option, so frame 1 is the cover.
+Frame 1 is the cover. (Since late October the composer has an optional thumbnail picker; leave it at the default.)
 
 **YouTube** (Studio):
 1. Open `studio.youtube.com/channel/UC_BEMVff3QcWWTSUoh_2Anw/videos/upload?d=ud` → file input → title (ctrl+a, type)
@@ -148,6 +148,30 @@ stop and tell the user; don't work around it.
   a panel's time 0.
 - **Audio:** never insert pauses where the speaker didn't pause; `pace.py` only lengthens real silences. The music
   is a constant 126 BPM beat with no build-ups, kept under the voice (bed −21 LUFS, carve 0.5).
+- **Voice slips** (2026-10-30): "match 100%" can hide a real mispronunciation, because script-align "corrects" what
+  whisper heard. Read `assets/align/take-1/report.json` → `corrections`. When the heard word is a different real
+  word, transcribe that line again with the large model; if it agrees, the voice really said it. Seen so far:
+  "Read-heavy" → "red-heavy" (a homograph: write "mostly reads"), "like count" → "light count", "UDP" → "UCDP"
+  (voice it from "U.D.P."). Re-record only that line (about 80 credits) and splice it in with
+  `tools/splice_lines.py`, then re-run `voice_timing.py` and `pace.py` on the new take. Never pipe `voice_timing.py`
+  into `head`: the broken pipe kills it before it writes `timing.json`.
+- **Reserved cue names** (2026-10-30): `build.py` gives every panel the cues `in`, `out`, `dur`, `xf`, `first`,
+  `last` and `line_end`, and `G.seam` uses `out`/`first`/`last` to fade the panel. A FRAMES cue with one of those
+  names (say `"out": "out"`) overwrites it and the panel vanishes early. Name it `outof` or similar.
+- **YouTube channel switch** (2026-10-30): if Studio says "you don't have permission", another channel (Jobreach) is
+  active in that browser. Open `youtube.com/channel_switcher`. There are two channels called Packet Path: pick
+  **@packetpath1210** (the one with subscribers), which is `UC_BEMVff3QcWWTSUoh_2Anw`, never @PacketPath-b6l. Then
+  reload the Studio URL with the channel ID and confirm "Your channel: Packet Path".
+- **Business Suite without screenshots** (2026-10-30): its tab sometimes stops answering screenshots ("renderer may
+  be frozen") while scripts still run. The composer can be driven without them: click "Move forward" with
+  `javascript_tool` (find the `[role=button]` whose text is "Move forward"/"आगे बढ़ें"), click the "Schedule" option
+  the same way, open the date input (placeholder `dd-mm-yyyy`) and click the day by its aria-label (for example
+  "Saturday, October 31, 2026"; the format follows the UI language), then click the three spinbuttons by `find` ref
+  and type. Read the scheduled date and time back from Content → Scheduled before moving on. The composer now also
+  has an optional thumbnail picker; leaving it at the default keeps frame 1 as the cover.
+- **Credits ran out** (2026-10-30): the workspace showed a quota of 34,426 with 388 left after six takes, and the
+  other eight generations failed (failed takes aren't charged). A full batch needs about 9,000 credits, so check
+  with the user before a batch if the month's credits may be low.
 
 ## Rules that travel with the folder
 

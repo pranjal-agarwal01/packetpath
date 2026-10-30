@@ -1,0 +1,13 @@
+Your browser, Spotify and WhatsApp share one IP address. So how does each reply find the right app? Ports.
+
+1. The IP address finds your device, like a building's street address.
+2. The port finds the app on your device, like a flat number. Websites listen on port 443 (HTTPS).
+3. Your side needs a port too, so your computer picks a temporary one for each connection.
+4. That's why every connection is four numbers: your IP and port, and the server's IP and port.
+5. When a reply arrives, your computer reads the port number on it and hands the data to whichever app owns that port, which is why your music never ends up in your browser.
+
+IP finds the building. The port finds the flat. (If you're behind a home router, there's one more step called NAT. It'll get its own episode.)
+
+Save it for your next interview. Part twenty-three drops tomorrow.
+
+#systemdesign #networking #softwareengineering #computerscience #codinginterview

@@ -1,0 +1,114 @@
+<!doctype html>
+<html>
+  <head><meta charset="UTF-8" /></head>
+  <body>
+    <template>
+      <style>
+        @font-face { font-family: "Geist"; src: url("fonts/Geist-400.woff2") format("woff2"); font-weight: 400; }
+@font-face { font-family: "Geist"; src: url("fonts/Geist-500.woff2") format("woff2"); font-weight: 500; }
+@font-face { font-family: "Geist"; src: url("fonts/Geist-600.woff2") format("woff2"); font-weight: 600; }
+@font-face { font-family: "Geist"; src: url("fonts/Geist-700.woff2") format("woff2"); font-weight: 700; }
+@font-face { font-family: "Geist Mono"; src: url("fonts/GeistMono-400.woff2") format("woff2"); font-weight: 400; }
+@font-face { font-family: "Geist Mono"; src: url("fonts/GeistMono-500.woff2") format("woff2"); font-weight: 500; }
+@font-face { font-family: "Geist Mono"; src: url("fonts/GeistMono-600.woff2") format("woff2"); font-weight: 600; }
+
+        .pw { position: absolute; inset: 0; will-change: opacity, filter; }
+.pw svg { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; overflow: visible; }
+.edge { stroke: #9a9a98; stroke-width: 2.4; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+.edge-back { stroke: #3c3c3a; stroke-width: 1.8; fill: none; }
+.hi .edge { stroke: #f2f2f0; stroke-width: 3; }
+.hi .edge-back { stroke: #6a6a68; }
+.face { fill: #0b0b0b; stroke: none; }
+.solid { stroke: none; }
+.solid-y { fill: #f2f2f0; }
+.solid-x { fill: #b9b9b7; }
+.solid-z { fill: #d8d8d6; }
+.solid-edge { stroke: #050505; stroke-width: 1.2; fill: none; }
+.ln { stroke: #8c8c8a; stroke-width: 2.4; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+.ln-dim { stroke: #3c3c3a; stroke-width: 2; fill: none; stroke-linecap: round; }
+.ln-fg { stroke: #f2f2f0; stroke-width: 3; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+.dash { stroke: #8c8c8a; stroke-width: 2.4; stroke-dasharray: 2 10; stroke-linecap: round; fill: none; }
+.card { fill: #0b0b0b; stroke: #8c8c8a; stroke-width: 2.4; }
+.card-fg { fill: #0b0b0b; stroke: #f2f2f0; stroke-width: 2.6; }
+.fg { fill: #f2f2f0; }
+.bgfill { fill: #050505; }
+.mono { font: 400 30px "Geist Mono", monospace; fill: #8c8c8a; letter-spacing: 0.02em; }
+.mono-fg { font: 500 30px "Geist Mono", monospace; fill: #f2f2f0; letter-spacing: 0.02em; }
+.lab { font: 500 28px "Geist Mono", monospace; fill: #8c8c8a; letter-spacing: 0.1em; }
+.lab-fg { font: 500 28px "Geist Mono", monospace; fill: #f2f2f0; letter-spacing: 0.1em; }
+.pill { fill: #f2f2f0; }
+.pill-o { fill: #050505; stroke: #f2f2f0; stroke-width: 2.4; }
+.pill-t { font: 500 28px "Geist Mono", monospace; fill: #050505; letter-spacing: 0.04em; }
+.pill-ot { font: 500 28px "Geist Mono", monospace; fill: #f2f2f0; letter-spacing: 0.04em; }
+.sans { font-family: "Geist", sans-serif; fill: #f2f2f0; }
+.mid { text-anchor: middle; }
+.end { text-anchor: end; }
+.usr { fill: #f2f2f0; }
+.dead .edge { stroke: #6e6e6c; stroke-dasharray: 7 9; }
+.dead .edge-back { stroke: #2a2a28; stroke-dasharray: 5 9; }
+.ping { fill: none; stroke: #f2f2f0; stroke-width: 3; }
+.chk-c { fill: #f2f2f0; }
+.chk-m { stroke: #050505; stroke-width: 3.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+.x-c { fill: #050505; stroke: #8c8c8a; stroke-width: 2.4; }
+.x-m { stroke: #f2f2f0; stroke-width: 3.4; fill: none; stroke-linecap: round; }
+.dotf { fill: #8c8c8a; }
+.txtl { stroke: #5e5e5c; stroke-width: 6; stroke-linecap: round; fill: none; }
+.cyl { fill: #0b0b0b; stroke: #9a9a98; stroke-width: 2.4; }
+.cyl-top { fill: #0b0b0b; stroke: #9a9a98; stroke-width: 2.4; }
+.cyl-band { fill: none; stroke: #4a4a48; stroke-width: 2; }
+.bar-t { stroke: #2a2a28; stroke-width: 18; stroke-linecap: round; fill: none; }
+.bar-f { stroke: #f2f2f0; stroke-width: 18; stroke-linecap: round; fill: none; }
+.ring { fill: none; stroke: #f2f2f0; stroke-width: 4; }
+.ring-t { fill: none; stroke: #2a2a28; stroke-width: 4; }
+.bkt { fill: #0b0b0b; stroke: #c9c9c7; stroke-width: 3; stroke-linejoin: round; }
+.bkt-rim { stroke: #f2f2f0; stroke-width: 4; stroke-linecap: round; fill: none; }
+.tok { fill: #f2f2f0; }
+.tok-in { fill: none; stroke: #050505; stroke-width: 3; }
+.usr-h { fill: none; stroke: #f2f2f0; stroke-width: 3; }
+.usr-b { fill: none; stroke: #f2f2f0; stroke-width: 3; stroke-linecap: round; }
+.q-c { fill: #050505; stroke: #f2f2f0; stroke-width: 2.6; }
+.q-t { font: 600 32px "Geist Mono", monospace; fill: #f2f2f0; text-anchor: middle; }
+.doc { fill: #f2f2f0; stroke: none; }
+.doc-l { stroke: #050505; stroke-width: 2.6; stroke-linecap: round; fill: none; }
+.cnt { font: 600 34px "Geist Mono", monospace; fill: #f2f2f0; letter-spacing: 0.02em; text-anchor: middle; }
+.kv-k { font: 500 22px "Geist Mono", monospace; fill: #c9c9c7; letter-spacing: 0.02em; text-anchor: middle; }
+.kv-v { font: 600 46px "Geist Mono", monospace; fill: #f2f2f0; text-anchor: middle; }
+.exn { font: 500 22px "Geist Mono", monospace; fill: #8c8c8a; letter-spacing: 0.08em; }
+.st { fill: #0b0b0b; stroke: #b9b9b7; stroke-width: 2.6; }
+.st-dead { fill: #0b0b0b; stroke: #6e6e6c; stroke-width: 2.6; stroke-dasharray: 10 9; }
+
+        #root { position: absolute; inset: 0; }
+      </style>
+      <div id="root" data-composition-id="f02-local" data-width="1080" data-height="1920">
+        <div id="f02-local-pw" class="pw"><svg id="f02-local-svg" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg"></svg></div>
+      </div>
+      <script>
+        var G = (function () { var NS = "http://www.w3.org/2000/svg"; function el(tag, attrs, parent) { var n = document.createElementNS(NS, tag); for (var k in attrs) n.setAttribute(k, attrs[k]); if (parent) parent.appendChild(n); return n; } function persp(o) { var cy = Math.cos(o.yaw), sy = Math.sin(o.yaw), cp = Math.cos(o.pitch), sp = Math.sin(o.pitch); return function (p) { var x = p[0] * cy + p[2] * sy, z = -p[0] * sy + p[2] * cy, y = p[1]; var y2 = y * cp - z * sp, z2 = y * sp + z * cp; var s = o.f / (o.dist - z2); return [o.cx + x * s, o.cy - y2 * s, -z2]; }; } function iso(o) { var yaw = o.yaw == null ? -0.6 : o.yaw, pitch = o.pitch == null ? 0.5 : o.pitch; var cy = Math.cos(yaw), sy = Math.sin(yaw), cp = Math.cos(pitch), sp = Math.sin(pitch); return function (p) { var x = p[0] * cy + p[2] * sy, z = -p[0] * sy + p[2] * cy, y = p[1]; var y2 = y * cp - z * sp, z2 = y * sp + z * cp; return [o.ox + x * o.k, o.oy - y2 * o.k, -z2]; }; } function box(project, at, size) { var V = []; for (var i = 0; i < 2; i++) for (var j = 0; j < 2; j++) for (var k = 0; k < 2; k++) V.push(project([at[0] + i * size[0], at[1] + j * size[1], at[2] + k * size[2]])); var far = 0; for (var n = 1; n < 8; n++) if (V[n][2] > V[far][2]) far = n; var front = [], back = []; for (var a = 0; a < 8; a++) for (var b = a + 1; b < 8; b++) { var d = a ^ b; if (d !== 1 && d !== 2 && d !== 4) continue; (a === far || b === far ? back : front).push([V[a], V[b]]); } var faces = []; [[4, "x"], [2, "y"], [1, "z"]].forEach(function (ax) { [0, 1].forEach(function (side) { var idx = []; for (var q = 0; q < 8; q++) if (((q & ax[0]) ? 1 : 0) === side) idx.push(q); if (idx.indexOf(far) !== -1) return; var o = idx.slice().sort(function (p, r) { return p - r; }); var ring = [o[0], o[1], o[3], o[2]]; faces.push({ axis: ax[1], side: side, pts: ring.map(function (q) { return V[q]; }) }); }); }); return { v: V, front: front, back: back, faces: faces }; } function seg(edges) { return edges.map(function (e) { return "M" + e[0][0].toFixed(1) + " " + e[0][1].toFixed(1) + "L" + e[1][0].toFixed(1) + " " + e[1][1].toFixed(1); }).join(""); } function poly(pts) { return "M" + pts.map(function (p) { return p[0].toFixed(1) + " " + p[1].toFixed(1); }).join("L") + "Z"; } function wire(g, B, o) { o = o || {}; el("path", { d: seg(B.back), class: "edge-back" }, g); if (o.fill) B.faces.forEach(function (f) { el("path", { d: poly(f.pts), class: "face face-" + f.axis }, g); }); el("path", { d: seg(B.front), class: "edge" }, g); return g; } function solid(g, B) { B.faces.forEach(function (f) { el("path", { d: poly(f.pts), class: "solid solid-" + f.axis }, g); }); el("path", { d: seg(B.front), class: "solid-edge" }, g); return g; } function rnd(i) { var x = Math.sin(i * 127.1 + 311.7) * 43758.5453; return x - Math.floor(x); } function pill(parent, x, y, text, o) { o = o || {}; var size = o.size || 28, track = o.track == null ? 0.04 : o.track; var w = text.length * size * (0.6 + track) + 2 * (o.pad || 16), h = o.h || 48; var x0 = o.align === "mid" ? x - w / 2 : o.align === "end" ? x - w : x; var g = el("g", {}, parent); el("rect", { x: x0, y: y - h / 2, width: w, height: h, rx: 7, class: o.outline ? "pill-o" : "pill" }, g); var t = el("text", { x: x0 + (o.pad || 16), y: y + size * 0.36, class: o.outline ? "pill-ot" : "pill-t" }, g); if (o.size) t.setAttribute("style", "font-size:" + size + "px"); t.textContent = text; g.w = w; return g; } function draw(tl, node, at, dur, ease) { var len = node.getTotalLength(); tl.fromTo(node, { attr: { "stroke-dasharray": len + " " + len, "stroke-dashoffset": len } }, { attr: { "stroke-dashoffset": 0 }, duration: dur || 0.5, ease: ease || "power2.inOut" }, at); return len; } function seam(tl, wrap, cues, kind) { if (!cues.first) tl.fromTo(wrap, { opacity: 0, filter: "blur(6px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.45, ease: "power2.out" }, 0.02); if (!cues.last) tl.fromTo(wrap, { opacity: 1, filter: "blur(0px)" }, { opacity: 0, filter: "blur(6px)", duration: 0.3, ease: "power2.in", immediateRender: false }, cues.out - 0.32); } function punches() {} function bubble(parent, x, y, text, o) { o = o || {}; var size = o.size || 30, w = text.length * size * 0.6 + 40, h = size + 30; var x0 = o.align === "end" ? x - w : o.align === "mid" ? x - w / 2 : x; var g = el("g", {}, parent); var tx = o.tail === "right" ? x0 + w - 34 : o.tail === "mid" ? x0 + w / 2 - 8 : x0 + 26; el("path", { d: "M" + tx + " " + (y + h / 2 - 2) + "l8 18l10 -18z", class: o.outline ? "pill-o" : "pill" }, g); el("rect", { x: x0, y: y - h / 2, width: w, height: h, rx: h / 2, class: o.outline ? "pill-o" : "pill" }, g); var t = el("text", { x: x0 + 20, y: y + size * 0.36, class: o.outline ? "pill-ot" : "pill-t" }, g); t.setAttribute("style", "font-size:" + size + "px"); t.textContent = text; return g; } function arrowHead(parent, x, y, ang, cls) { var a = 16, s = 0.5; var d = "M" + (x - a * Math.cos(ang - s)).toFixed(1) + " " + (y - a * Math.sin(ang - s)).toFixed(1) + "L" + x.toFixed(1) + " " + y.toFixed(1) + "L" + (x - a * Math.cos(ang + s)).toFixed(1) + " " + (y - a * Math.sin(ang + s)).toFixed(1); return el("path", { d: d, class: cls || "ln-fg" }, parent); } return { el: el, persp: persp, iso: iso, box: box, wire: wire, solid: solid, seg: seg, poly: poly, rnd: rnd, pill: pill, draw: draw, seam: seam, arrowHead: arrowHead, punches: punches, bubble: bubble }; })();
+        var RS = (function () { var el = G.el; var CLI = [180, 1250], SX = 470, SY = [1150, 1350], S = 64; var CX = 800, CW = 240, CH = 72; var ST = { t: 1127, b: 1347, rx: 140, ry: 26 }, STY = 1250; function seg(parent, a, b, cls) { return el("path", { d: "M" + a[0] + " " + a[1] + "L" + b[0] + " " + b[1], class: cls || "ln" }, parent); } function cube(parent, x, yc) { var g = el("g", {}, parent); G.wire(g, G.box(G.iso({ ox: x, oy: yc + 0.44 * S, k: 1 }), [-S / 2, 0, -S / 2], [S, S, S]), { fill: true }); return g; } function phone(parent) { var g = el("g", {}, parent), x = CLI[0], y = CLI[1]; el("rect", { x: x - 48, y: y - 78, width: 96, height: 156, rx: 16, class: "card-fg" }, g); el("path", { d: "M" + (x - 16) + " " + (y + 60) + "H" + (x + 16), class: "ln" }, g); el("text", { x: x, y: y + 120, class: "lab-fg mid" }, g).textContent = "CLIENT"; return g; } function cliOut() { return [CLI[0] + 54, CLI[1]]; } function cliGo(k) { return [CLI[0] + 68, CLI[1] + (k ? 7 : -7)]; } function srvIn(k) { return [SX - 46, SY[k] + 4]; } function card(parent, x, y, texts) { var g = el("g", {}, parent); el("rect", { x: x - CW / 2, y: y - CH / 2, width: CW, height: CH, rx: 12, class: "card-fg" }, g); g.t = texts.map(function (s, i) { var t = el("text", { x: x, y: y + 12, class: "cnt", opacity: i ? 0 : 1, "data-layout-allow-overlap": "" }, g); t.textContent = s; return t; }); return g; } function cyl(parent, cls) { var g = el("g", {}, parent), x = CX, t = ST.t, b = ST.b, rx = ST.rx, ry = ST.ry; el("path", { d: "M" + (x - rx) + " " + t + "V" + b + "A" + rx + " " + ry + " 0 0 0 " + (x + rx) + " " + b + "V" + t, class: cls }, g); el("ellipse", { cx: x, cy: t, rx: rx, ry: ry, class: cls }, g); return g; } function store(parent, label, dead) { var g = el("g", {}, parent); g.ok = cyl(g, "st"); if (dead) { g.dead = cyl(g, "st-dead"); g.dead.setAttribute("opacity", 0); } g.label = el("text", { x: CX, y: ST.b + ST.ry + 47, class: "lab-fg mid" }, g); g.label.textContent = label; return g; } function kv(parent, key, vals) { var g = el("g", {}, parent), y = STY - 7, w = 236, h = 112; el("rect", { x: CX - w / 2, y: y - h / 2, width: w, height: h, rx: 12, class: "card-fg" }, g); g.key = el("text", { x: CX, y: y - 18, class: "kv-k" }, g); g.key.textContent = key; el("path", { d: "M" + (CX - 96) + " " + (y - 2) + "H" + (CX + 96), class: "ln-dim" }, g); g.t = vals.map(function (s, i) { var t = el("text", { x: CX, y: y + 42, class: "kv-v", opacity: i ? 0 : 1, "data-layout-allow-overlap": "" }, g); t.textContent = s; return t; }); return g; } function note(parent, x, y, anchor) { var t = el("text", { x: x, y: y, class: "exn " + (anchor || "") }, parent); t.textContent = "(EXAMPLE)"; return t; } function net(top, lines, mode, texts) { var n = { cw: el("g", {}, lines), sw: el("g", {}, lines) }; [0, 1].forEach(function (k) { seg(n.cw, cliOut(), srvIn(k)); }); n.cli = phone(top); n.srv = [0, 1].map(function (k) { return cube(top, SX, SY[k]); }); if (mode === "cards") n.cards = [0, 1].map(function (k) { seg(n.sw, [SX + 50, SY[k]], [CX - CW / 2, SY[k]]); return card(top, CX, SY[k], texts); }); if (mode === "store") [0, 1].forEach(function (k) { seg(n.sw, [SX + 50, SY[k]], [CX - CW / 2, STY]); }); return n; } function packet(parent) { var g = el("g", { opacity: 0 }, parent); G.solid(g, G.box(G.iso({ ox: 0, oy: 10, k: 1 }), [-10, 0, -10], [20, 20, 20])); return g; } function travel(tl, parent, start, legs, t) { var p = packet(parent), at = t, from = start; tl.fromTo(p, { x: from[0], y: from[1], opacity: 0 }, { opacity: 1, duration: 0.06, immediateRender: false }, at); legs.forEach(function (leg) { tl.fromTo(p, { x: from[0], y: from[1] }, { x: leg[0][0], y: leg[0][1], duration: leg[1], ease: "power1.inOut", immediateRender: false }, at); at += leg[1]; from = leg[0]; }); tl.fromTo(p, { opacity: 1 }, { opacity: 0, duration: 0.08, immediateRender: false }, at - 0.04); return at; } function plus(tl, parent, k, t, d) { var A = [SX + 50, SY[k]], B = [CX - CW / 2, STY]; function p(s) { return [A[0] + s * (B[0] - A[0]), A[1] + s * (B[1] - A[1])]; } var a = p(0.2), b = p(0.76); var g = el("g", { opacity: 0 }, parent); G.pill(g, 0, 0, "+1", { align: "mid", size: 24, h: 36 }); tl.fromTo(g, { x: a[0], y: a[1], opacity: 0 }, { opacity: 1, duration: 0.08, immediateRender: false }, t); tl.fromTo(g, { x: a[0], y: a[1] }, { x: b[0], y: b[1], duration: d, ease: "power1.inOut", immediateRender: false }, t); tl.fromTo(g, { opacity: 1 }, { opacity: 0, duration: 0.12, immediateRender: false }, t + d - 0.08); return t + d; } function cross(parent, x, y) { var g = el("g", { transform: "translate(" + x + " " + y + ")" }, parent), i = el("g", { opacity: 0 }, g); el("circle", { r: 18, class: "x-c" }, i); el("path", { d: "M-7 -7L7 7M7 -7L-7 7", class: "x-m" }, i); return i; } function pop(tl, node, t) { tl.fromTo(node, { opacity: 0, y: 10 }, { opacity: 1, y: 0, duration: 0.35, ease: "power3.out" }, t); } function pulse(tl, node, t, s) { s = s || 1.1; tl.fromTo(node, { scale: 1, transformOrigin: "50% 50%" }, { scale: s, duration: 0.15, ease: "power2.out", immediateRender: false }, t); tl.fromTo(node, { scale: s, transformOrigin: "50% 50%" }, { scale: 1, duration: 0.3, ease: "power2.out", immediateRender: false }, t + 0.15); } function tick(tl, c, i, t, quiet) { tl.fromTo(c.t[i], { opacity: 1 }, { opacity: 0, duration: 0.12, immediateRender: false }, t); tl.fromTo(c.t[i + 1], { opacity: 0 }, { opacity: 1, duration: 0.12, immediateRender: false }, t); if (!quiet) pulse(tl, c, t, 1.06); } function die(tl, s, t) { tl.fromTo(s.ok, { opacity: 1 }, { opacity: 0, duration: 0.35, immediateRender: false }, t); tl.fromTo(s.dead, { opacity: 0 }, { opacity: 1, duration: 0.35, immediateRender: false }, t); tl.fromTo(s.label, { opacity: 1 }, { opacity: 0.45, duration: 0.35, immediateRender: false }, t); } return { seg: seg, cube: cube, phone: phone, cliOut: cliOut, cliGo: cliGo, srvIn: srvIn, card: card, store: store, kv: kv, note: note, net: net, travel: travel, plus: plus, cross: cross, pop: pop, pulse: pulse, tick: tick, die: die, CLI: CLI, SX: SX, SY: SY, CX: CX, CW: CW, ST: ST, STY: STY }; })();
+        var CUES = {"in": 0.0, "out": 4.76, "dur": 4.86, "xf": 0.1, "last": false, "first": false, "each": 0.325, "each_e": 0.583, "own": 1.45, "own_e": 1.661, "count": 1.661, "count_e": 1.966, "only": 2.315, "only_e": 2.572, "requests": 3.041, "requests_e": 3.486, "land": 3.744, "land_e": 4.002, "line_end": 4.33};
+        (function () {
+          // Each server keeps its own count and only sees the requests that land on it.
+          var C = CUES, el = G.el;
+          var svg = document.getElementById("f02-local-svg");
+          var tl = gsap.timeline({ paused: true });
+
+          var lines = el("g", {}, svg), top = el("g", {}, svg), req = el("g", {}, svg);
+          var n = RS.net(top, lines, "cards", ["0 / 100", "1 / 100", "2 / 100", "3 / 100"]);
+          RS.note(svg, RS.CX + RS.CW / 2, 1418, "end");
+          // requests land on one server, then the other; each card counts only its own
+          var t0 = Math.max(0.2, C.each - 0.1), gap = Math.max(0.4, (C.land - t0) / 6), d = 0.5;
+          for (var i = 0; i < 6; i++) {
+            var at = t0 + i * gap;
+            RS.travel(tl, req, RS.cliGo(i % 2), [[RS.srvIn(i % 2), d]], at);
+            RS.tick(tl, n.cards[i % 2], Math.floor(i / 2), at + d);
+          }
+          var share = G.pill(svg, 540, 1478, "EACH SEES ONLY ITS SHARE", { align: "mid", size: 28 });
+          RS.pop(tl, share, C.only - 0.1);
+
+          G.seam(tl, document.getElementById("f02-local-pw"), C);
+          window.__timelines["f02-local"] = tl;
+        })();
+      </script>
+    </template>
+  </body>
+</html>

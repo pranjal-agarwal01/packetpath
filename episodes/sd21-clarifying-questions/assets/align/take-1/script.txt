@@ -1,0 +1,15 @@
+Don't draw a single box until you've asked these five questions.
+
+One: who uses it, and how many? A hundred users and a hundred million need different designs.
+
+Two: what must it do? Agree on three core features, and what's out of scope.
+
+Three: more reads or more writes? Read-heavy systems lean on caches and replicas.
+
+Four: how fast must it answer, and how much downtime is okay?
+
+Five: can data be a little stale? A like count can lag. A bank balance can't.
+
+Users, scope, reads and writes, speed, freshness. Now draw the first box.
+
+Save this for your interview, and follow for part twenty-two.

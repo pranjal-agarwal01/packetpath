@@ -1,0 +1,15 @@
+Not a hack. One command took down your Facebook, Instagram and WhatsApp for hours.
+
+October 4th, 2021. During routine maintenance, a command went out to check backbone capacity.
+
+Instead, it cut every link in that backbone. The tool meant to stop it had a bug.
+
+Cut off from the data centers, Facebook's DNS servers, by design, stopped announcing their routes.
+
+Now nobody could look up Facebook's addresses. The servers were running, just unreachable.
+
+Their own tools were down too, so engineers had to go to the data centers in person.
+
+One command, a buggy check, and DNS went dark. Test your safety checks too.
+
+Save this for your interview, and follow for part twenty-seven.

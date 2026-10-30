@@ -1,0 +1,539 @@
+{
+  "words": [
+    {
+      "text": "Don't",
+      "start": 0.08,
+      "end": 0.4
+    },
+    {
+      "text": "draw",
+      "start": 0.4,
+      "end": 0.71
+    },
+    {
+      "text": "a",
+      "start": 0.71,
+      "end": 0.79
+    },
+    {
+      "text": "single",
+      "start": 0.93,
+      "end": 1.28
+    },
+    {
+      "text": "box",
+      "start": 1.28,
+      "end": 1.5
+    },
+    {
+      "text": "until",
+      "start": 1.57,
+      "end": 1.71
+    },
+    {
+      "text": "you've",
+      "start": 1.71,
+      "end": 1.91
+    },
+    {
+      "text": "asked",
+      "start": 1.91,
+      "end": 2.18
+    },
+    {
+      "text": "these",
+      "start": 2.26,
+      "end": 2.42
+    },
+    {
+      "text": "five",
+      "start": 2.5,
+      "end": 2.65
+    },
+    {
+      "text": "questions.",
+      "start": 2.74,
+      "end": 3.82
+    },
+    {
+      "text": "One:",
+      "start": 3.91,
+      "end": 4.47
+    },
+    {
+      "text": "who",
+      "start": 4.47,
+      "end": 4.86
+    },
+    {
+      "text": "uses",
+      "start": 4.86,
+      "end": 5.24
+    },
+    {
+      "text": "it,",
+      "start": 5.39,
+      "end": 5.65
+    },
+    {
+      "text": "and",
+      "start": 5.65,
+      "end": 6.0
+    },
+    {
+      "text": "how",
+      "start": 6.09,
+      "end": 6.43
+    },
+    {
+      "text": "many?",
+      "start": 6.43,
+      "end": 7.13
+    },
+    {
+      "text": "A",
+      "start": 7.13,
+      "end": 7.49
+    },
+    {
+      "text": "hundred",
+      "start": 7.49,
+      "end": 7.83
+    },
+    {
+      "text": "users",
+      "start": 7.83,
+      "end": 8.1
+    },
+    {
+      "text": "and",
+      "start": 8.1,
+      "end": 8.17
+    },
+    {
+      "text": "a",
+      "start": 8.17,
+      "end": 8.33
+    },
+    {
+      "text": "hundred",
+      "start": 8.33,
+      "end": 8.69
+    },
+    {
+      "text": "million",
+      "start": 8.69,
+      "end": 9.12
+    },
+    {
+      "text": "need",
+      "start": 9.12,
+      "end": 9.37
+    },
+    {
+      "text": "different",
+      "start": 9.37,
+      "end": 9.94
+    },
+    {
+      "text": "designs.",
+      "start": 9.94,
+      "end": 10.59
+    },
+    {
+      "text": "Two:",
+      "start": 10.69,
+      "end": 11.16
+    },
+    {
+      "text": "what",
+      "start": 11.17,
+      "end": 11.63
+    },
+    {
+      "text": "must",
+      "start": 11.63,
+      "end": 12.02
+    },
+    {
+      "text": "it",
+      "start": 12.1,
+      "end": 12.32
+    },
+    {
+      "text": "do?",
+      "start": 12.32,
+      "end": 12.92
+    },
+    {
+      "text": "Agree",
+      "start": 13.01,
+      "end": 13.3
+    },
+    {
+      "text": "on",
+      "start": 13.3,
+      "end": 13.45
+    },
+    {
+      "text": "three",
+      "start": 13.45,
+      "end": 13.63
+    },
+    {
+      "text": "core",
+      "start": 13.85,
+      "end": 14.11
+    },
+    {
+      "text": "features,",
+      "start": 14.16,
+      "end": 14.8
+    },
+    {
+      "text": "and",
+      "start": 14.8,
+      "end": 15.02
+    },
+    {
+      "text": "what's",
+      "start": 15.09,
+      "end": 15.51
+    },
+    {
+      "text": "out",
+      "start": 15.51,
+      "end": 15.75
+    },
+    {
+      "text": "of",
+      "start": 15.75,
+      "end": 15.87
+    },
+    {
+      "text": "scope.",
+      "start": 15.91,
+      "end": 16.51
+    },
+    {
+      "text": "Three:",
+      "start": 16.64,
+      "end": 17.66
+    },
+    {
+      "text": "more",
+      "start": 17.66,
+      "end": 17.98
+    },
+    {
+      "text": "reads",
+      "start": 18.04,
+      "end": 18.45
+    },
+    {
+      "text": "or",
+      "start": 18.45,
+      "end": 18.62
+    },
+    {
+      "text": "more",
+      "start": 18.62,
+      "end": 18.97
+    },
+    {
+      "text": "writes?",
+      "start": 18.97,
+      "end": 19.8
+    },
+    {
+      "text": "Mostly",
+      "start": 19.88,
+      "end": 20.5
+    },
+    {
+      "text": "reads?",
+      "start": 20.5,
+      "end": 21.43
+    },
+    {
+      "text": "Lean",
+      "start": 21.53,
+      "end": 21.75
+    },
+    {
+      "text": "on",
+      "start": 21.81,
+      "end": 21.95
+    },
+    {
+      "text": "caches",
+      "start": 21.95,
+      "end": 22.46
+    },
+    {
+      "text": "and",
+      "start": 22.46,
+      "end": 22.71
+    },
+    {
+      "text": "replicas.",
+      "start": 22.71,
+      "end": 23.62
+    },
+    {
+      "text": "Four:",
+      "start": 23.77,
+      "end": 24.17
+    },
+    {
+      "text": "how",
+      "start": 24.17,
+      "end": 24.39
+    },
+    {
+      "text": "fast",
+      "start": 24.61,
+      "end": 24.75
+    },
+    {
+      "text": "must",
+      "start": 24.75,
+      "end": 25.08
+    },
+    {
+      "text": "it",
+      "start": 25.08,
+      "end": 25.19
+    },
+    {
+      "text": "answer,",
+      "start": 25.25,
+      "end": 25.78
+    },
+    {
+      "text": "and",
+      "start": 25.85,
+      "end": 25.99
+    },
+    {
+      "text": "how",
+      "start": 25.99,
+      "end": 26.09
+    },
+    {
+      "text": "much",
+      "start": 26.18,
+      "end": 26.43
+    },
+    {
+      "text": "downtime",
+      "start": 26.43,
+      "end": 26.93
+    },
+    {
+      "text": "is",
+      "start": 26.93,
+      "end": 26.99
+    },
+    {
+      "text": "okay?",
+      "start": 27.12,
+      "end": 27.52
+    },
+    {
+      "text": "Five:",
+      "start": 28.69,
+      "end": 29.13
+    },
+    {
+      "text": "can",
+      "start": 29.14,
+      "end": 29.31
+    },
+    {
+      "text": "data",
+      "start": 29.53,
+      "end": 29.77
+    },
+    {
+      "text": "be",
+      "start": 29.77,
+      "end": 29.95
+    },
+    {
+      "text": "a",
+      "start": 29.95,
+      "end": 30.02
+    },
+    {
+      "text": "little",
+      "start": 30.08,
+      "end": 30.58
+    },
+    {
+      "text": "stale?",
+      "start": 30.58,
+      "end": 31.25
+    },
+    {
+      "text": "Likes",
+      "start": 31.41,
+      "end": 31.73
+    },
+    {
+      "text": "on",
+      "start": 31.73,
+      "end": 31.88
+    },
+    {
+      "text": "a",
+      "start": 31.89,
+      "end": 31.97
+    },
+    {
+      "text": "post",
+      "start": 31.97,
+      "end": 32.3
+    },
+    {
+      "text": "can",
+      "start": 32.3,
+      "end": 32.51
+    },
+    {
+      "text": "lag.",
+      "start": 32.56,
+      "end": 33.08
+    },
+    {
+      "text": "A",
+      "start": 33.08,
+      "end": 33.17
+    },
+    {
+      "text": "bank",
+      "start": 33.17,
+      "end": 33.49
+    },
+    {
+      "text": "balance",
+      "start": 33.49,
+      "end": 34.07
+    },
+    {
+      "text": "can't.",
+      "start": 34.07,
+      "end": 34.75
+    },
+    {
+      "text": "Users,",
+      "start": 34.85,
+      "end": 35.42
+    },
+    {
+      "text": "scope,",
+      "start": 35.42,
+      "end": 36.08
+    },
+    {
+      "text": "reads",
+      "start": 36.08,
+      "end": 36.54
+    },
+    {
+      "text": "and",
+      "start": 36.55,
+      "end": 36.82
+    },
+    {
+      "text": "writes,",
+      "start": 36.82,
+      "end": 37.59
+    },
+    {
+      "text": "speed,",
+      "start": 37.59,
+      "end": 38.07
+    },
+    {
+      "text": "freshness.",
+      "start": 38.66,
+      "end": 39.43
+    },
+    {
+      "text": "Now",
+      "start": 39.52,
+      "end": 39.66
+    },
+    {
+      "text": "draw",
+      "start": 39.73,
+      "end": 39.97
+    },
+    {
+      "text": "the",
+      "start": 39.98,
+      "end": 40.15
+    },
+    {
+      "text": "first",
+      "start": 40.37,
+      "end": 40.6
+    },
+    {
+      "text": "box.",
+      "start": 40.6,
+      "end": 41.07
+    },
+    {
+      "text": "Save",
+      "start": 41.16,
+      "end": 41.29
+    },
+    {
+      "text": "this",
+      "start": 41.45,
+      "end": 41.52
+    },
+    {
+      "text": "for",
+      "start": 41.52,
+      "end": 41.65
+    },
+    {
+      "text": "your",
+      "start": 41.67,
+      "end": 41.85
+    },
+    {
+      "text": "interview,",
+      "start": 42.01,
+      "end": 42.4
+    },
+    {
+      "text": "and",
+      "start": 42.4,
+      "end": 42.58
+    },
+    {
+      "text": "follow",
+      "start": 42.65,
+      "end": 43.12
+    },
+    {
+      "text": "for",
+      "start": 43.12,
+      "end": 43.26
+    },
+    {
+      "text": "part",
+      "start": 43.36,
+      "end": 43.68
+    },
+    {
+      "text": "twenty-two.",
+      "start": 43.68,
+      "end": 44.39
+    }
+  ]
+}

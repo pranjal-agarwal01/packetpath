@@ -1,0 +1,13 @@
+Don't draw a single box in your system design interview until you've asked these five questions. Not one.
+
+1. Who uses it, and how many? 100 users and 100 million users need very different designs.
+2. What must it do? Agree on 3 core features with your interviewer, and say what's out of scope.
+3. More reads or more writes? If it's read-heavy, you'll lean on caches and read replicas.
+4. How fast must it answer, and how much downtime is okay? That's your latency and availability.
+5. Can data be a little stale? Likes on a post can lag. Your bank balance can't.
+
+I write the answers in a corner of the whiteboard. Then every box I draw after that has a reason I can point to when the interviewer asks why I drew it.
+
+Save it for your next interview. Part twenty-two drops tonight.
+
+#systemdesign #codinginterview #softwareengineering #techinterview #backend

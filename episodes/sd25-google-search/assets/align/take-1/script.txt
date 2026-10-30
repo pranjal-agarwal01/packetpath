@@ -1,0 +1,15 @@
+Your Google search doesn't search the web. It searches Google's index.
+
+First, Google finds pages, by following links from pages it knows, and from sitemaps sites send in.
+
+Then Googlebot crawls them: it downloads each page and runs it, like a browser would.
+
+Next, indexing. Google works out what each page is about, and stores it in a giant database.
+
+Copies of the same page are grouped, and one is picked to show in results.
+
+When you search, Google ranks the matching pages, using signals like your language and location.
+
+Find, crawl, index, rank. Most of the work happens before you even type.
+
+Save this for your interview, and follow for part twenty-six.

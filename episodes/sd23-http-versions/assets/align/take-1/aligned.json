@@ -1,0 +1,584 @@
+{
+  "words": [
+    {
+      "text": "One",
+      "start": 0.02,
+      "end": 0.17
+    },
+    {
+      "text": "lost",
+      "start": 0.17,
+      "end": 0.39
+    },
+    {
+      "text": "packet",
+      "start": 0.39,
+      "end": 0.7
+    },
+    {
+      "text": "can",
+      "start": 0.76,
+      "end": 0.89
+    },
+    {
+      "text": "stall",
+      "start": 0.93,
+      "end": 1.21
+    },
+    {
+      "text": "your",
+      "start": 1.21,
+      "end": 1.39
+    },
+    {
+      "text": "whole",
+      "start": 1.49,
+      "end": 1.73
+    },
+    {
+      "text": "page",
+      "start": 1.73,
+      "end": 2.0
+    },
+    {
+      "text": "on",
+      "start": 2.0,
+      "end": 2.33
+    },
+    {
+      "text": "HTTP",
+      "start": 2.36,
+      "end": 2.99
+    },
+    {
+      "text": "2.",
+      "start": 2.99,
+      "end": 3.49
+    },
+    {
+      "text": "Not",
+      "start": 3.86,
+      "end": 4.26
+    },
+    {
+      "text": "on",
+      "start": 4.38,
+      "end": 4.62
+    },
+    {
+      "text": "HTTP",
+      "start": 4.62,
+      "end": 5.23
+    },
+    {
+      "text": "3.",
+      "start": 5.33,
+      "end": 6.16
+    },
+    {
+      "text": "HTTP",
+      "start": 6.22,
+      "end": 6.62
+    },
+    {
+      "text": "1.1",
+      "start": 6.73,
+      "end": 7.96
+    },
+    {
+      "text": "handles",
+      "start": 7.96,
+      "end": 8.46
+    },
+    {
+      "text": "one",
+      "start": 8.46,
+      "end": 8.61
+    },
+    {
+      "text": "request",
+      "start": 8.68,
+      "end": 9.17
+    },
+    {
+      "text": "at",
+      "start": 9.17,
+      "end": 9.29
+    },
+    {
+      "text": "a",
+      "start": 9.3,
+      "end": 9.32
+    },
+    {
+      "text": "time",
+      "start": 9.4,
+      "end": 9.6
+    },
+    {
+      "text": "per",
+      "start": 9.6,
+      "end": 9.66
+    },
+    {
+      "text": "connection,",
+      "start": 10.07,
+      "end": 10.4
+    },
+    {
+      "text": "so",
+      "start": 10.42,
+      "end": 10.52
+    },
+    {
+      "text": "browsers",
+      "start": 10.52,
+      "end": 11.03
+    },
+    {
+      "text": "open",
+      "start": 11.03,
+      "end": 11.2
+    },
+    {
+      "text": "several",
+      "start": 11.28,
+      "end": 11.73
+    },
+    {
+      "text": "connections",
+      "start": 11.73,
+      "end": 12.43
+    },
+    {
+      "text": "at",
+      "start": 12.43,
+      "end": 12.48
+    },
+    {
+      "text": "once.",
+      "start": 12.59,
+      "end": 13.04
+    },
+    {
+      "text": "HTTP",
+      "start": 13.06,
+      "end": 13.39
+    },
+    {
+      "text": "2",
+      "start": 13.39,
+      "end": 13.65
+    },
+    {
+      "text": "sends",
+      "start": 13.65,
+      "end": 14.08
+    },
+    {
+      "text": "every",
+      "start": 14.17,
+      "end": 14.43
+    },
+    {
+      "text": "request",
+      "start": 14.53,
+      "end": 15.11
+    },
+    {
+      "text": "over",
+      "start": 15.23,
+      "end": 15.45
+    },
+    {
+      "text": "one",
+      "start": 15.52,
+      "end": 15.68
+    },
+    {
+      "text": "connection,",
+      "start": 15.68,
+      "end": 16.42
+    },
+    {
+      "text": "as",
+      "start": 16.44,
+      "end": 16.56
+    },
+    {
+      "text": "separate",
+      "start": 16.56,
+      "end": 17.12
+    },
+    {
+      "text": "streams",
+      "start": 17.18,
+      "end": 17.66
+    },
+    {
+      "text": "that",
+      "start": 17.66,
+      "end": 17.95
+    },
+    {
+      "text": "take",
+      "start": 17.95,
+      "end": 18.24
+    },
+    {
+      "text": "turns.",
+      "start": 18.24,
+      "end": 18.64
+    },
+    {
+      "text": "But",
+      "start": 18.66,
+      "end": 18.92
+    },
+    {
+      "text": "that",
+      "start": 18.92,
+      "end": 19.3
+    },
+    {
+      "text": "connection",
+      "start": 19.3,
+      "end": 20.25
+    },
+    {
+      "text": "is",
+      "start": 20.32,
+      "end": 20.44
+    },
+    {
+      "text": "TCP.",
+      "start": 20.44,
+      "end": 21.04
+    },
+    {
+      "text": "If",
+      "start": 21.06,
+      "end": 21.17
+    },
+    {
+      "text": "one",
+      "start": 21.17,
+      "end": 21.36
+    },
+    {
+      "text": "packet",
+      "start": 21.36,
+      "end": 21.74
+    },
+    {
+      "text": "goes",
+      "start": 21.8,
+      "end": 22.01
+    },
+    {
+      "text": "missing,",
+      "start": 22.01,
+      "end": 22.48
+    },
+    {
+      "text": "every",
+      "start": 22.5,
+      "end": 22.82
+    },
+    {
+      "text": "stream",
+      "start": 22.82,
+      "end": 23.18
+    },
+    {
+      "text": "waits",
+      "start": 23.24,
+      "end": 23.52
+    },
+    {
+      "text": "for",
+      "start": 23.59,
+      "end": 23.77
+    },
+    {
+      "text": "the",
+      "start": 23.77,
+      "end": 23.87
+    },
+    {
+      "text": "resend.",
+      "start": 23.97,
+      "end": 24.55
+    },
+    {
+      "text": "HTTP",
+      "start": 24.66,
+      "end": 25.06
+    },
+    {
+      "text": "3",
+      "start": 25.17,
+      "end": 25.44
+    },
+    {
+      "text": "runs",
+      "start": 25.52,
+      "end": 26.02
+    },
+    {
+      "text": "on",
+      "start": 26.02,
+      "end": 26.25
+    },
+    {
+      "text": "QUIC,",
+      "start": 26.32,
+      "end": 26.92
+    },
+    {
+      "text": "over",
+      "start": 26.92,
+      "end": 27.66
+    },
+    {
+      "text": "UDP.",
+      "start": 27.66,
+      "end": 28.94
+    },
+    {
+      "text": "Each",
+      "start": 28.98,
+      "end": 29.22
+    },
+    {
+      "text": "stream",
+      "start": 29.22,
+      "end": 29.62
+    },
+    {
+      "text": "recovers",
+      "start": 29.62,
+      "end": 30.15
+    },
+    {
+      "text": "from",
+      "start": 30.15,
+      "end": 30.35
+    },
+    {
+      "text": "loss",
+      "start": 30.45,
+      "end": 30.64
+    },
+    {
+      "text": "on",
+      "start": 30.67,
+      "end": 30.8
+    },
+    {
+      "text": "its",
+      "start": 30.8,
+      "end": 31.0
+    },
+    {
+      "text": "own.",
+      "start": 31.0,
+      "end": 31.37
+    },
+    {
+      "text": "It",
+      "start": 31.46,
+      "end": 31.55
+    },
+    {
+      "text": "also",
+      "start": 31.55,
+      "end": 31.77
+    },
+    {
+      "text": "connects",
+      "start": 31.77,
+      "end": 32.22
+    },
+    {
+      "text": "faster,",
+      "start": 32.22,
+      "end": 32.58
+    },
+    {
+      "text": "and",
+      "start": 32.58,
+      "end": 32.73
+    },
+    {
+      "text": "can",
+      "start": 32.73,
+      "end": 32.83
+    },
+    {
+      "text": "survive",
+      "start": 32.93,
+      "end": 33.26
+    },
+    {
+      "text": "your",
+      "start": 33.26,
+      "end": 33.42
+    },
+    {
+      "text": "phone",
+      "start": 33.42,
+      "end": 33.64
+    },
+    {
+      "text": "switching",
+      "start": 33.64,
+      "end": 34.04
+    },
+    {
+      "text": "from",
+      "start": 34.06,
+      "end": 34.36
+    },
+    {
+      "text": "Wi-Fi",
+      "start": 34.36,
+      "end": 34.74
+    },
+    {
+      "text": "to",
+      "start": 34.8,
+      "end": 34.84
+    },
+    {
+      "text": "mobile",
+      "start": 34.92,
+      "end": 35.4
+    },
+    {
+      "text": "data.",
+      "start": 35.4,
+      "end": 36.0
+    },
+    {
+      "text": "Several",
+      "start": 36.02,
+      "end": 36.36
+    },
+    {
+      "text": "connections,",
+      "start": 36.36,
+      "end": 37.04
+    },
+    {
+      "text": "then",
+      "start": 37.04,
+      "end": 37.39
+    },
+    {
+      "text": "one,",
+      "start": 37.49,
+      "end": 37.91
+    },
+    {
+      "text": "then",
+      "start": 37.93,
+      "end": 38.2
+    },
+    {
+      "text": "independent",
+      "start": 38.2,
+      "end": 38.99
+    },
+    {
+      "text": "streams.",
+      "start": 39.01,
+      "end": 39.76
+    },
+    {
+      "text": "Now",
+      "start": 39.78,
+      "end": 39.98
+    },
+    {
+      "text": "a",
+      "start": 39.98,
+      "end": 40.05
+    },
+    {
+      "text": "lost",
+      "start": 40.05,
+      "end": 40.34
+    },
+    {
+      "text": "packet",
+      "start": 40.34,
+      "end": 40.77
+    },
+    {
+      "text": "stalls",
+      "start": 40.77,
+      "end": 41.15
+    },
+    {
+      "text": "just",
+      "start": 41.25,
+      "end": 41.49
+    },
+    {
+      "text": "one.",
+      "start": 41.49,
+      "end": 41.96
+    },
+    {
+      "text": "Save",
+      "start": 41.98,
+      "end": 42.17
+    },
+    {
+      "text": "this",
+      "start": 42.17,
+      "end": 42.38
+    },
+    {
+      "text": "for",
+      "start": 42.38,
+      "end": 42.53
+    },
+    {
+      "text": "your",
+      "start": 42.53,
+      "end": 42.74
+    },
+    {
+      "text": "interview,",
+      "start": 42.74,
+      "end": 43.22
+    },
+    {
+      "text": "and",
+      "start": 43.22,
+      "end": 43.34
+    },
+    {
+      "text": "follow",
+      "start": 43.45,
+      "end": 43.83
+    },
+    {
+      "text": "for",
+      "start": 43.83,
+      "end": 44.03
+    },
+    {
+      "text": "part",
+      "start": 44.03,
+      "end": 44.29
+    },
+    {
+      "text": "twenty-four.",
+      "start": 44.32,
+      "end": 44.95
+    }
+  ]
+}

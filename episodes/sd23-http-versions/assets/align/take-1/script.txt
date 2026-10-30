@@ -1,0 +1,15 @@
+One lost packet can stall your whole page on HTTP 2. Not on HTTP 3.
+
+HTTP 1.1 handles one request at a time per connection, so browsers open several connections at once.
+
+HTTP 2 sends every request over one connection, as separate streams that take turns.
+
+But that connection is TCP. If one packet goes missing, every stream waits for the resend.
+
+HTTP 3 runs on QUIC, over UDP. Each stream recovers from loss on its own.
+
+It also connects faster, and can survive your phone switching from Wi-Fi to mobile data.
+
+Several connections, then one, then independent streams. Now a lost packet stalls just one.
+
+Save this for your interview, and follow for part twenty-four.

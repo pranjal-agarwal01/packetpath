@@ -1,0 +1,15 @@
+Two servers can quietly double your rate limit, unless they share one counter.
+
+Each server keeps its own count, and only sees the requests that land on it.
+
+So with a limit of a hundred, a user can get a hundred through each one.
+
+The fix: one shared counter, in a fast in-memory store like Redis.
+
+Each request adds one to that user's key, in a single atomic step, so no two servers miscount.
+
+And if the store goes down? Decide up front: let traffic through, or block it.
+
+One counter, shared by every server. The limit holds, however many you add.
+
+Save this for your interview, and follow for part twenty-five.
