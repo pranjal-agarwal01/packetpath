@@ -1,0 +1,11 @@
+{
+  "cover": "Your design needs two kinds of requirements.",
+  "sheet": [
+    "What the system does: post a photo, follow a friend, see a feed.",
+    "How well it does it: how fast, how available, how big it can grow.",
+    "Functional ones shape your APIs and data. Non-functional ones shape the architecture.",
+    "Feed must load fast? Add a cache. Can't go down? Add replicas.",
+    "\"The feed loads in under a second.\" You can't design for \"fast\"."
+  ],
+  "takeaway": "WRITE BOTH LISTS FIRST"
+}

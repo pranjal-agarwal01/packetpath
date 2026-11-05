@@ -76,6 +76,35 @@ pinned to 0.8.112).
 - Calm: one picture per step, at most 3 elements, revealed one at a time, no decorative motion.
 - Frame 1 is the cover. The header, strip and hook picture are on screen at t=0.
 
+## Carousels (trial, user, 2026-11-05)
+
+The user wants Instagram carousels too, two a day at their own two times like the reels, and asked to try one
+first. "packetpath" and "GO" make no carousels until the user has seen the trial and picked the two times.
+
+- A carousel is the twin of a finished reel, so it costs no voice credits and makes no new claims. It has 8 slides
+  at 1080×1350: the cover, the 5 steps (each spoken line in full, keywords underlined), a cheat sheet, and the
+  recap line with save and follow. The pictures are the reel's own strip and panels.
+- Write `episodes/sdNN-<slug>/carousel.json`: the cheat sheet's 5 short rows (the step tags label them), optionally
+  a shorter `cover` line and the recap pill as `takeaway`. Example: `episodes/sd28-requirements/carousel.json`.
+- `python tools/carousel.py sdNN` snapshots the panels and writes `posts/sdNN/carousel/01.png`–`08.png`. It exits
+  with an error if a text block still overflows at its smallest size. Look at every slide.
+- `posts/sdNN/carousel/caption.txt` passes the same gates as a reel's (`caption.py` READY, `detect.py` PASS). Point
+  to the cheat sheet on slide 7 and end on the save ask, with no "Part N drops ..." line.
+- Post it after its reel, never before: the carousel gives the whole topic away.
+- Schedule it in Business Suite's post composer (how Episode 28's went, 2026-11-05):
+  1. Open `business.facebook.com/latest/composer/?asset_id=714584051731573&business_id=1049036477372660` and check
+     that "Post it in" says packetpath1210 (Instagram only; Boost stays off).
+  2. Run `tools/mbs_file_input.js`, click "Add photos/videos", `find` "pp video file input" (it takes several files)
+     and `file_upload` 01.png–08.png in one call. Check the order: each slide's progress rail at y=132 is lit up to
+     x = 80 + 115·n, so fetch each 1080×1350 image and count the lit samples at x = 250, 365, … 940.
+  3. The caption box is the same Draft.js editor as the reel composer's, but its role is `combobox`, not `textbox`.
+     Paste caption.txt the same way and check it block by block.
+  4. Turn on the "Set the date and time" switch, click the day in the date picker (the `dd-mm-yyyy` field), and type
+     the time into the three spinbuttons by position (hour, minutes, then "A"/"P").
+  5. Click the bottom Schedule. "Your post is scheduled" comes with a Boost upsell: never boost. Content → Scheduled
+     lists the carousel as a public "Photo ·" ("फ़ोटो ·") row; in its page text each row's date and time come after
+     its caption.
+
 ## Posting: browsers and steps
 
 Use Claude in Chrome, and pick the browser by this machine's deviceId from the Machines table below (the
@@ -210,6 +239,11 @@ stop and tell the user; don't work around it.
   7 November 2026") and gave the minute and AM/PM fields Hindi aria-labels, so a day picked by its full label went
   missing. The tool picks the day by number and year, checks the month in the date field and finds the time fields
   by position. Right after Schedule, Content → Scheduled may not list the new reel until it's reloaded.
+- **Getting the logged-in tab back** (2026-11-05, carousel run): while another Claude session was posting from the
+  same browser, the logged-in composer tab kept "dropping out" of this session's tab group, four times in a few
+  minutes. The tab never left its group: `select_browser` with the same deviceId re-attached the session to it every
+  time, with the upload, caption and date intact. Do that before each batch while it keeps happening. Don't open a
+  new tab instead: a fresh Business Suite tab is the "Pranjal Agarwal" account again, and the user has to log in.
 
 ## Rules that travel with the folder
 

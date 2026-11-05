@@ -1,0 +1,13 @@
+Your design needs 2 kinds of requirements. It's easy to stop after the first, but the second shapes your architecture.
+
+Say you're designing Instagram. The functional requirements are what it does: post a photo, follow a friend, see a feed.
+
+The non-functional ones are how well it does all of that, which means how fast it is, how available it stays and how big it can grow before something gives.
+
+Here's why you need both lists. The first shapes your APIs and your data. The second drives the big choices. Feed has to be fast? Add a cache, like Redis. It can't go down? Add replicas.
+
+Then put a number on every "how well": the feed loads in under 1 second, the app is up 99.9% of the time. You can't design for "fast".
+
+I'd write both lists before drawing a single box. The cheat sheet is on slide 7. Save it for your next interview.
+
+#systemdesign #interviewprep #softwareengineering #backend #coding

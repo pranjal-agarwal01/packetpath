@@ -15,7 +15,7 @@ and the profile copy.
 | `CHANNEL.md` | The plan: format, voice, music, visual rules, pillars, episode list, profile |
 | `TOPICS.md` | The next 300 episodes in posting order, with target dates and where to check facts |
 | `episodes/sdNN-<slug>/` | One HyperFrames project per episode (script, voice takes, music, templates, compositions) |
-| `posts/sdNN/` | What went up: the final video, the cover, the caption and the links (`POSTED.md`) |
+| `posts/sdNN/` | What went up: the final video, the cover, the caption and the links (`POSTED.md`), plus `carousel/` when the episode has one |
 | `brand/` | Profile picture, reel cover template, fonts, `render.py` for stills |
 | `SCHEDULE.md` | Every episode's date, links and status, plus the last scheduled day |
 | `CLAUDE.md` | How Claude works here: the "packetpath" / "GO" / "setup" triggers, the full episode flow, posting steps, machines |
@@ -28,6 +28,7 @@ and the profile copy.
 | `tools/shared.py` | Helpers every episode's tools import (whisper transcript, media length) |
 | `tools/epkit.py`, `tools/templates/` | Writes a new episode's panel templates, recap/close panels and build config |
 | `tools/generators/` | The generators that made Episodes 03–06, as worked examples |
+| `tools/carousel.py` | Turns a finished episode into an 8-slide Instagram carousel (template: `tools/templates/carousel.html`) |
 | `tools/ig/` | Quality checks: hook score, caption lint, human-tone score (vendored, MIT) |
 | `tools/vendor/` | Copied tools: script-align (word timings to the script), the audio carve (HyperFrames, Apache-2.0) |
 | `tools/mbs_file_input.js` | Lets the browser tools upload a video in Meta Business Suite |

@@ -13,6 +13,13 @@ days. Still to do:
 - **YouTube 37-40:** the unverified channel hit its 10-a-day upload limit after Episode 36 (uploads about 11:50-12:15
   IST on 5 Nov). Upload them after about 12:15 IST on 6 Nov, or sooner after the channel's one-time verification.
 
+**Carousels (Instagram only, trial from 2026-11-05):** each is the twin of a reel that has already gone out (see
+CLAUDE.md, "Carousels"). The user picks the two daily times after this trial.
+
+| Carousel of | Goes live (IST) | Instagram (@packetpath1210) | Status |
+|---|---|---|---|
+| 28: Functional vs non-functional requirements | Sat 7 Nov 2026, 1:00 PM | Scheduled (Business Suite, Photo post, 8 slides) | Scheduled |
+
 | # | Topic | Goes live (IST) | Instagram (@packetpath1210) | YouTube Short | Status |
 |---|---|---|---|---|---|
 | 01 | What happens when you type google.com | Mon 12 Oct 2026 | [reel](https://www.instagram.com/packetpath1210/reel/DeZHzwbKYJF/) | [lf9C-eeo0Lo](https://youtube.com/shorts/lf9C-eeo0Lo) | Live |

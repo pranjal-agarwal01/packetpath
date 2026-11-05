@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<!-- Instagram carousel slides (1080x1350), stacked top to bottom; tools/carousel.py fills DATA and screenshots
+     each slide. Header, rail, captions and pills copy the reel's chrome.tpl and captions.tpl values. -->
+<style>
+  /*__FONTS__*/
+  html, body { margin: 0; padding: 0; background: #050505; }
+  .slide { position: relative; width: 1080px; height: 1350px; overflow: hidden; background: #050505;
+    color: #f2f2f0; font-family: "Geist", sans-serif; }
+  .chrome { position: absolute; left: 0; top: 0; width: 1080px; height: 1350px; }
+  .brand { font: 600 32px "Geist", sans-serif; letter-spacing: 0.22em; fill: #f2f2f0; }
+  .ep { font: 500 28px "Geist Mono", monospace; letter-spacing: 0.14em; fill: #8c8c8a; }
+  .rail-base { stroke: #2a2a28; stroke-width: 2; fill: none; }
+  .tick { stroke: #4a4a48; stroke-width: 2; }
+  .fill { stroke: #f2f2f0; stroke-width: 4; stroke-linecap: round; fill: none; }
+  .foot { font: 500 24px "Geist Mono", monospace; letter-spacing: 0.1em; fill: #6e6e6c; }
+  .foot-on { fill: #f2f2f0; }
+  .pic { position: absolute; left: 0; width: 1080px; display: block; }
+
+  /* the spoken line, styled like the reel's captions: grey words, keywords white and underlined */
+  .line { position: absolute; left: 80px; right: 80px; display: flex; flex-direction: column;
+    justify-content: center; text-align: center; }
+  .line p { margin: 0; font: 500 46px/1.25 "Geist", sans-serif; letter-spacing: -0.012em; color: #8c8c8a;
+    text-wrap: balance; }
+  .w { display: inline-block; position: relative; margin: 0 0.1em; }
+  .w.k { color: #f2f2f0; font-weight: 600; }
+  .w.k::after { content: ""; position: absolute; left: 0; right: 0; bottom: -2px; height: 4px;
+    background: #f2f2f0; border-radius: 2px; }
+  .line p.title { font: 600 66px/1.1 "Geist", sans-serif; letter-spacing: -0.02em; color: #f2f2f0; }
+
+  .pill { display: inline-block; background: #f2f2f0; color: #050505; font: 500 28px/1 "Geist Mono", monospace;
+    letter-spacing: 0.1em; padding: 12px 14px 11px 18px; border-radius: 6px; white-space: nowrap; }
+
+  /* cheat sheet */
+  .sheet-tag { position: absolute; left: 80px; top: 176px; }
+  .sheet-title { position: absolute; left: 80px; right: 80px; top: 250px; font: 600 54px/1.12 "Geist", sans-serif;
+    letter-spacing: -0.02em; }
+  .rows { position: absolute; left: 80px; right: 80px; top: 404px; }
+  .row { display: grid; grid-template-columns: 74px 1fr; padding: 26px 0 28px; border-top: 2px solid #2a2a28; }
+  .row:last-child { border-bottom: 2px solid #2a2a28; }
+  .row .n { font: 500 26px/34px "Geist Mono", monospace; color: #6e6e6c; letter-spacing: 0.06em; }
+  .row .lab { font: 500 26px/34px "Geist Mono", monospace; letter-spacing: 0.08em; color: #f2f2f0; }
+  .row .txt { margin-top: 8px; font: 400 33px/1.3 "Geist", sans-serif; color: #b9b9b7; text-wrap: pretty; }
+  .takeaway { position: absolute; left: 0; right: 0; text-align: center; }
+
+  /* close */
+  .center { position: absolute; left: 60px; right: 60px; text-align: center; }
+  .save { font: 600 104px/1 "Geist", sans-serif; letter-spacing: -0.03em; }
+  .sub { font: 500 32px/1.2 "Geist Mono", monospace; letter-spacing: 0.06em; color: #8c8c8a; }
+  .more { font: 400 36px/1.3 "Geist", sans-serif; color: #8c8c8a; }
+</style>
+</head>
+<body>
+<div id="deck"></div>
+<script>
+/*__DATA__*/
+(function () {
+  var NS = "http://www.w3.org/2000/svg", N = DATA.slides.length, deck = document.getElementById("deck");
+
+  function svgEl(tag, attrs, parent) {
+    var e = document.createElementNS(NS, tag);
+    for (var k in attrs) e.setAttribute(k, attrs[k]);
+    parent.appendChild(e);
+    return e;
+  }
+  function div(cls, parent, css) {
+    var e = document.createElement("div");
+    if (cls) e.className = cls;
+    if (css) for (var k in css) e.style[k] = css[k];
+    parent.appendChild(e);
+    return e;
+  }
+  function pic(src, top, parent) {
+    var img = document.createElement("img");
+    img.className = "pic";
+    img.src = src;
+    img.style.top = top + "px";
+    parent.appendChild(img);
+    return img;
+  }
+  function pill(text, parent) {
+    var p = div("pill", parent);
+    p.textContent = text;
+    return p;
+  }
+
+  // Header and progress rail as in the reel (one tick per slide), the handle and a swipe cue at the foot.
+  function chrome(slide, i) {
+    var svg = svgEl("svg", { "class": "chrome", viewBox: "0 0 1080 1350" }, slide);
+    svgEl("text", { x: 80, y: 92, "class": "brand" }, svg).textContent = "PACKET PATH";
+    svgEl("text", { x: 1000, y: 91, "class": "ep", "text-anchor": "end" }, svg).textContent =
+      "SYSTEM DESIGN · " + DATA.episode;
+    svgEl("path", { d: "M80 132H1000", "class": "rail-base" }, svg);
+    for (var k = 0; k < N; k++) {
+      var x = (80 + 920 * k / N).toFixed(1);
+      svgEl("path", { d: "M" + x + " 126V138", "class": "tick" }, svg);
+    }
+    svgEl("path", { d: "M80 132H" + (80 + 920 * (i + 1) / N).toFixed(1), "class": "fill" }, svg);
+    svgEl("text", { x: 80, y: 1306, "class": "foot" }, svg).textContent = DATA.handle;
+    if (i < N - 1) svgEl("text", { x: 1000, y: 1306, "class": i === 0 ? "foot foot-on" : "foot", "text-anchor": "end" },
+      svg).textContent = i === 0 ? "SWIPE →" : "→";
+  }
+
+  // A title is plain white text; a spoken line gets the caption treatment word by word.
+  function line(words, slide, title) {
+    var box = div("line", slide, { top: "160px", height: "180px" });
+    var p = document.createElement("p");
+    if (title) {
+      p.className = "title";
+      p.textContent = title;
+      box.appendChild(p);
+      return { box: box, p: p };
+    }
+    words.forEach(function (w, j) {
+      var s = document.createElement("span");
+      s.className = "w" + (w.k ? " k" : "");
+      s.textContent = w.w;
+      p.appendChild(s);
+      if (j < words.length - 1) p.appendChild(document.createTextNode(" "));
+    });
+    box.appendChild(p);
+    return { box: box, p: p };
+  }
+
+  var fits = [];
+  DATA.slides.forEach(function (s, i) {
+    var slide = div("slide", deck);
+    chrome(slide, i);
+    if (s.kind === "cover" || s.kind === "step") {
+      fits.push(line(s.words, slide, s.title));
+      pic(s.strip, 352, slide);
+      pic(s.panel, 574, slide);
+    } else if (s.kind === "sheet") {
+      pill(s.tag, div("sheet-tag", slide));
+      div("sheet-title", slide).textContent = s.title;
+      var rows = div("rows", slide);
+      s.rows.forEach(function (r, k) {
+        var row = div("row", rows);
+        div("n", row).textContent = "0" + (k + 1);
+        var c = div("", row);
+        div("lab", c).textContent = r[0];
+        div("txt", c).textContent = r[1];
+      });
+      if (s.takeaway) pill(s.takeaway, div("takeaway", slide, { top: "1196px" }));
+    } else if (s.kind === "close") {
+      // the recap line and the finished strip where every other slide has them, then save and follow
+      fits.push(line(s.words, slide));
+      pic(s.strip, 352, slide);
+      var mark = svgEl("svg", { width: 96, height: 126, viewBox: "0 0 96 126" },
+        div("center", slide, { top: "636px" }));
+      svgEl("path", { d: "M4 3H92V121L48 90L4 121Z", fill: "#f2f2f0" }, mark);
+      div("center save", slide, { top: "800px" }).textContent = "Save this.";
+      div("center sub", slide, { top: "926px" }).textContent = "for your next interview";
+      pill("FOLLOW " + DATA.handle.toUpperCase(), div("center", slide, { top: "1018px" }));
+      div("center more", slide, { top: "1110px" }).textContent = s.more;
+    }
+  });
+
+  // Shrink a line that runs past its box (the cover title starts bigger), and the cheat sheet's
+  // rows if they run into the takeaway.
+  function fit() {
+    fits.forEach(function (l) {
+      var size = parseFloat(getComputedStyle(l.p).fontSize);
+      while (l.p.offsetHeight > l.box.clientHeight && size > 34) {
+        size -= 2;
+        l.p.style.fontSize = size + "px";
+      }
+      if (l.p.offsetHeight > l.box.clientHeight) l.box.setAttribute("data-overflow", "1");
+    });
+    document.querySelectorAll(".rows").forEach(function (rows) {
+      var size = 33;
+      while (rows.offsetTop + rows.offsetHeight > 1172 && size > 26) {
+        size -= 1;
+        rows.querySelectorAll(".txt").forEach(function (t) { t.style.fontSize = size + "px"; });
+      }
+      if (rows.offsetTop + rows.offsetHeight > 1172) rows.setAttribute("data-overflow", "1");
+    });
+  }
+
+  Promise.all([document.fonts.ready].concat(Array.prototype.map.call(document.images, function (img) {
+    return img.complete ? Promise.resolve() : new Promise(function (r) { img.onload = img.onerror = r; });
+  }))).then(function () {
+    fit();
+    window.__overflow = document.querySelectorAll("[data-overflow]").length;
+    window.__ready = true;
+  });
+})();
+</script>
+</body>
+</html>
