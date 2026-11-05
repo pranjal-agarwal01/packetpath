@@ -4,15 +4,15 @@ Every episode, when it goes out and where. Episodes 01-06 went out at 7:00 PM IS
 a day, at 9:00 AM and 7:00 PM IST (user, 2026-10-22). Claude updates this after each run. Details per episode are in
 `posts/sdNN/POSTED.md`.
 
-**Last scheduled day: YouTube Tue 10 Nov 2026 (7:00 PM), Episode 36. Instagram: Mon 2 Nov 2026 (7:00 PM), Episode
-26.** The run on 2026-11-05 made Episodes 27-40 (all rendered, captioned and in `posts/sdNN/`) for Fri 6 Nov to Thu
+**Last scheduled day: YouTube Tue 10 Nov 2026 (7:00 PM), Episode 36. Instagram: Fri 6 Nov 2026 (9:00 AM), Episode
+27.** The run on 2026-11-05 made Episodes 27-40 (all rendered, captioned and in `posts/sdNN/`) for Fri 6 Nov to Thu
 12 Nov, 9:00 AM and 7:00 PM IST. The six 3-5 Nov slots were skipped while ElevenLabs was out of credits, so every later
 target in TOPICS.md moved three days. Still to do:
 
-- **Instagram 27-40:** Business Suite in the Instagram profile (685b5ce6) was logged in as jobreach.app only, and the
-  Packet Path asset (714584051731573) said "this content isn't available". Once Business Suite there is logged back
-  into the account that manages @packetpath1210, schedule all 14 at the slots below (video and caption.txt from
-  `posts/sdNN/`).
+- **Instagram 28-40:** Business Suite in the Instagram profile (685b5ce6) first had only jobreach.app. After the user
+  logged it back in on 5 Nov, Episode 27 was scheduled. Then it switched to a Facebook account ("Pranjal Agarwal")
+  with no access to any Page or Instagram profile. Once Business Suite there shows "Share here:
+  packetpath1210" again, schedule 28-40 at the slots below (video and caption.txt from `posts/sdNN/`).
 - **YouTube 37-40:** the unverified channel hit its 10-a-day upload limit after Episode 36 (uploads about 11:50-12:15
   IST on 5 Nov). Upload them after about 12:15 IST on 6 Nov, or sooner after the channel's one-time verification.
 
@@ -44,7 +44,7 @@ target in TOPICS.md moved three days. Still to do:
 | 24 | Design a rate limiter, part 2 | Sun 1 Nov 2026, 7:00 PM | Scheduled (Business Suite) | [k_2J0pAc5E4](https://youtube.com/shorts/k_2J0pAc5E4) | Scheduled |
 | 25 | How Google Search finds a page: crawl, index, rank | Mon 2 Nov 2026, 9:00 AM | Scheduled (Business Suite) | [xJ-YIqcoP6M](https://youtube.com/shorts/xJ-YIqcoP6M) | Scheduled |
 | 26 | Facebook, Instagram and WhatsApp go dark (Oct 4, 2021) | Mon 2 Nov 2026, 7:00 PM | Scheduled (Business Suite) | [Q5QkmZnW33Q](https://youtube.com/shorts/Q5QkmZnW33Q) | Scheduled |
-| 27 | Quiz: TCP or UDP? Five apps, you pick | Fri 6 Nov 2026, 9:00 AM | Not scheduled yet (Business Suite login) | [mHKDFgaGUds](https://youtube.com/shorts/mHKDFgaGUds) | YouTube scheduled; Instagram waiting |
+| 27 | Quiz: TCP or UDP? Five apps, you pick | Fri 6 Nov 2026, 9:00 AM | Scheduled (Business Suite) | [mHKDFgaGUds](https://youtube.com/shorts/mHKDFgaGUds) | Scheduled |
 | 28 | Functional vs non-functional requirements | Fri 6 Nov 2026, 7:00 PM | Not scheduled yet (Business Suite login) | [tpIicJ5KPi8](https://youtube.com/shorts/tpIicJ5KPi8) | YouTube scheduled; Instagram waiting |
 | 29 | What's inside an HTTP request and response | Sat 7 Nov 2026, 9:00 AM | Not scheduled yet (Business Suite login) | [o65ljl1FRB8](https://youtube.com/shorts/o65ljl1FRB8) | YouTube scheduled; Instagram waiting |
 | 30 | GET vs POST, and why GET should never change data | Sat 7 Nov 2026, 7:00 PM | Not scheduled yet (Business Suite login) | [O0Fx4Qf0J-s](https://youtube.com/shorts/O0Fx4Qf0J-s) | YouTube scheduled; Instagram waiting |

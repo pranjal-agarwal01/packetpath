@@ -82,7 +82,7 @@ systems, so each concept builds on the ones before.
 | 024 | Sun 1 Nov 2026, 7 PM | Design | Design a rate limiter, part 2: counting across many servers | Made 2026-10-30 (posts/sd24); scheduled on Instagram and YouTube |
 | 025 | Mon 2 Nov 2026, 9 AM | Real app | How Google Search finds a page: crawl, index, rank | Google Search Central, "How Search works"; Made 2026-10-30 (posts/sd25); scheduled on Instagram and YouTube |
 | 026 | Mon 2 Nov 2026, 7 PM | When it fails | Outage: Facebook, Instagram and WhatsApp go dark (Oct 4, 2021) | Meta engineering postmortem; Made 2026-10-30 (posts/sd26); scheduled on Instagram and YouTube |
-| 027 | Fri 6 Nov 2026, 9 AM | Quiz / recap | Quiz: TCP or UDP? Five apps, you pick | Made 2026-11-05 (posts/sd27); YouTube scheduled, Instagram waiting on the Business Suite login |
+| 027 | Fri 6 Nov 2026, 9 AM | Quiz / recap | Quiz: TCP or UDP? Five apps, you pick | Made 2026-11-05 (posts/sd27); scheduled on Instagram and YouTube |
 | 028 | Fri 6 Nov 2026, 7 PM | Interview skills | Functional vs non-functional requirements | Made 2026-11-05 (posts/sd28); YouTube scheduled, Instagram waiting on the Business Suite login |
 | 029 | Sat 7 Nov 2026, 9 AM | Concept | What's inside an HTTP request and response | Made 2026-11-05 (posts/sd29); YouTube scheduled, Instagram waiting on the Business Suite login |
 | 030 | Sat 7 Nov 2026, 7 PM | This vs that | GET vs POST, and why GET should never change data | Made 2026-11-05 (posts/sd30); YouTube scheduled, Instagram waiting on the Business Suite login |

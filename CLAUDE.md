@@ -189,6 +189,18 @@ stop and tell the user; don't work around it.
 - **Caption tone** (2026-11-05): `detect.py` passes a caption only at 70+ overall with every signal at 55+. A list of
   same-length steps written in the third person lands in REVIEW; contractions, "you" and "I", and a few short
   sentences between long ones fix it.
+- **Business Suite caption by paste** (2026-11-05): the caption box is a Draft.js editor. `execCommand('insertText')`
+  with line breaks garbles it: the browser adds lines Draft doesn't know about, and select-all plus Delete leaves them
+  on screen. Into the empty box, put the caret at its start and dispatch a `paste` ClipboardEvent whose DataTransfer
+  holds caption.txt as text/plain. Draft makes one `[data-block=true]` per line, so each block's textContent can be
+  checked against the caption line by line. To start a reel over, don't use the composer's Cancel: it opens an
+  in-page "leave page?" modal (its Cancel keeps the composer, "Exit now" throws the reel away), and a plain
+  navigation stops at Chrome's "Leave site?" dialog. The Scheduled list's caption preview goes through Chrome's
+  translate (it showed "a video calls"); the editor itself is `notranslate`, so check the caption there.
+- **Business Suite login can change mid-run** (2026-11-05): after one reel was scheduled, the Instagram profile's
+  Business Suite turned into a Facebook login ("Pranjal Agarwal") with no access to any Page or Instagram profile,
+  and the next composer showed "Unable to access Meta Business Suite with this account". Check "Share here" before
+  every upload, and stop for the user when it isn't packetpath1210.
 
 ## Rules that travel with the folder
 

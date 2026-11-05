@@ -2,5 +2,5 @@
 
 | Platform | When | Link | Notes |
 |---|---|---|---|
-| Instagram Reel (@packetpath1210) | Not scheduled yet (slot Fri 6 Nov 2026, 9:00 AM IST) | - | On 2026-11-05 Business Suite in the Instagram profile (685b5ce6) was logged in as jobreach.app only, and asset 714584051731573 was not available |
+| Instagram Reel (@packetpath1210) | Scheduled for Fri 6 Nov 2026, 9:00 AM IST | (live link after it posts) | Meta Business Suite (Business Suite profile 685b5ce6), scheduled 2026-11-05. Business Suite post ID 2223705441891778. Caption: caption.txt. Thumbnail left at Business Suite's default; frame 1 is the cover (first-frame.png) |
 | YouTube Short (Packet Path, YouTube profile 88866aa0) | Scheduled for Fri 6 Nov 2026, 9:00 AM IST | https://youtube.com/shorts/mHKDFgaGUds | Title from youtube-title.txt, description: caption.txt. Not made for kids, no paid promotion, AI use: No |
