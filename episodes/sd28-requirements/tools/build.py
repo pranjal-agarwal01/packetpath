@@ -26,43 +26,44 @@ CARVE = PROJECT.parents[1] / "tools/vendor/hyperframes-audio/carve.mjs"  # packe
 # One frame per script line: composition id, template, spoken words the motion lands on (in the
 # order they are spoken), and derived cues (name -> (base cue, offset)) for beats near a word.
 FRAMES = [
-    ("f01-hook", "01-hook.html", {"who": "who", "answers": "answers", "first": "first", "browser": "browser",
-                                  "cdn": "cdn", "server": "server"}, {}),
-    ("f02-browser", "02-browser.html", {"browser": "browser", "cache": "cache", "fresh": "fresh", "then": "then",
-                                        "nothing": "nothing", "device": "device"}, {}),
-    ("f03-edge", "03-edge.html", {"expired": "expired", "request": "request", "goes": "goes", "edge": "edge",
-                                  "closest": "closest"}, {}),
-    ("f04-hit", "04-hit.html", {"edge": "edge", "copy": "copy", "answers": "answers", "nearby": "nearby",
-                                "server": "server", "never": "never"}, {}),
-    ("f05-origin", "05-origin.html", {"only": "only", "miss": "miss", "travel": "travel", "origin": "origin",
-                                      "server": "server"}, {}),
-    ("f06-keep", "06-keep.html", {"server": "server", "answers": "answers", "edge": "edge", "keeps": "keeps",
-                                  "copy": "copy", "next": "next", "fast": "fast"}, {}),
-    ("f07-recap", "07-recap.html", {"browser": "browser", "cdn": "cdn", "server": "server", "closest": "closest",
-                                    "right": "right"}, {}),
+    ("f01-hook", "01-hook.html", {"design": "design", "two": "two", "kinds": "kinds", "requirements": "requirements",
+                                  "stop": "stop", "firstw": "first"}, {}),
+    ("f02-what", "02-what.html", {"functional": "functional", "what": "what", "does": "does", "photo": "photo",
+                                  "friend": "friend", "feed": "feed"}, {}),
+    ("f03-how", "03-how.html", {"nonf": "non-functional", "well": "well", "fast": "fast", "available": "available",
+                                "grow": "grow"}, {}),
+    ("f04-shape", "04-shape.html", {"functional": "functional", "shape": "shape", "apis": "apis", "data": "data",
+                                    "nonf": "non-functional", "shape2": "shape", "architecture": "architecture"}, {}),
+    ("f05-choices", "05-choices.html", {"feed": "feed", "fast": "fast", "cache": "cache", "down": "down",
+                                        "replicas": "replicas"}, {}),
+    ("f06-number", "06-number.html", {"number": "number", "each": "each", "feed": "feed", "second": "second",
+                                      "design": "design", "fast": "fast"}, {}),
+    ("f07-recap", "07-recap.html", {"what": "what", "how": "how", "both": "both", "drawing": "drawing"}, {}),
     ("f08-close", "08-close.html", {"save": "save", "interview": "interview", "follow": "follow",
-                                    "n21": "twenty-one"}, {}),
+                                    "n29": "twenty-nine"}, {}),
 ]
 
 # Words shown white and underlined in the captions, per line.
 KEYWORDS = [
-    {"answers", "first", "browser", "cdn", "server"},
-    {"browser", "cache", "fresh", "nothing", "leaves"},
-    {"expired", "cdn", "edge", "closest"},
-    {"edge", "copy", "nearby", "never"},
-    {"miss", "origin", "server"},
-    {"edge", "keeps", "copy", "next", "fast"},
-    {"browser", "cdn", "server", "closest", "copy", "wins"},
-    {"save", "follow", "part", "twenty-one"},
+    {"two", "kinds", "requirements", "stop", "first"},
+    {"functional", "what", "photo", "friend", "feed"},
+    {"non-functional", "well", "fast", "available", "grow"},
+    {"apis", "data", "architecture"},
+    {"fast", "cache", "down", "replicas"},
+    {"number", "second", "fast"},
+    {"what", "how", "well", "both", "lists"},
+    {"save", "follow", "part", "twenty-nine"},
 ]
 
-EPISODE = "20"
-STAGES = ["BROWSER", "EDGE", "HIT", "ORIGIN", "KEEP"]
+EPISODE = "28"
+# Strip labels stay short (about 6 letters): the cubes sit ~136 px apart on screen.
+STAGES = ["WHAT", "HOW", "SHAPE", "PICK", "NUMBER"]
 HOOK_STAGE = False  # the hook asks the question; stage 1 starts with frame 2
-HIDE = True  # a quiz: strip labels read "?" until each stage lights, so the cover doesn't give the answer
-# Step tag per frame (the recap and close share one); quiz steps don't name themselves early.
-TAGS = ["THE QUESTION"] + ["STEP 0%d" % (k + 1) for k in range(5)] + ["THE WHOLE IDEA"] * 2
-RECAP_WORDS = [("browser", 0), ("cdn", 1), ("server", 3)]  # spoken name -> stage
+HIDE = False  # not a quiz: the strip names its stages from frame 1
+# Step tag per frame (the recap and close share one); the tags spell the full names.
+TAGS = ["THE QUESTION"] + ["STEP 0%d · %s" % (k + 1, s) for k, s in enumerate(
+    ["FUNCTIONAL", "NON-FUNCTIONAL", "WHAT THEY SHAPE", "NEEDS → CHOICES", "PUT A NUMBER ON IT"])] + ["THE WHOLE IDEA"] * 2
+RECAP_WORDS = [("what", 0), ("how", 1)]  # spoken name -> stage
 
 
 def load_beats():
@@ -218,11 +219,22 @@ def main():
     # Music bed (optional): trimmed to the film, levelled, faded, then carved under the voice.
     music, bed = PROJECT / "assets" / "music.mp3", ""
     if music.exists():
-        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(music), "-af",
-                        f"atrim=0:{total},loudnorm=I={MUSIC_LUFS}:TP=-2:LRA=11,"
-                        f"afade=t=in:d=0.12,afade=t=out:st={total - 1.6:.2f}:d=1.6",
-                        "-ar", "44100", "-c:a", "libmp3lame", "-b:a", "192k",
-                        str(PROJECT / "assets" / "music-bed.mp3")], check=True)
+        level = (f"loudnorm=I={MUSIC_LUFS}:TP=-2:LRA=11,"
+                 f"afade=t=in:d=0.12,afade=t=out:st={total - 1.6:.2f}:d=1.6")
+        mlen = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0",
+                                     str(music)], check=True, capture_output=True, text=True).stdout)
+        cmd = ["ffmpeg", "-y", "-loglevel", "error", "-i", str(music)]
+        if total > mlen and len(beats) > 40:
+            # A film longer than the track: on a beat near its end, jump back 32 beats (8 bars) and play on, so
+            # the bed never stops before the film does. The second piece starts 30 ms early for the crossfade.
+            j = max(k for k, b in enumerate(beats) if b <= mlen - 2.0)
+            cut, back = beats[j], beats[j - 32] - 0.03
+            cmd += ["-filter_complex", f"[0:a]atrim=0:{cut},asetpts=N/SR/TB[a];[0:a]atrim={back:.3f},asetpts=N/SR/TB[b];"
+                                       f"[a][b]acrossfade=d=0.03[m];[m]atrim=0:{total},{level}"]
+        else:
+            cmd += ["-af", f"atrim=0:{total},{level}"]
+        subprocess.run(cmd + ["-ar", "44100", "-c:a", "libmp3lame", "-b:a", "192k",
+                              str(PROJECT / "assets" / "music-bed.mp3")], check=True)
         bed = (f'      <audio id="bed" src="assets/music-bed.mp3" data-start="0" data-duration="{total}" '
                f'data-track-index="7" data-volume="1"></audio>')
 

@@ -1,0 +1,15 @@
+Your design needs two kinds of requirements. Don't stop at the first.
+
+Functional requirements say what the system does: post a photo, follow a friend, see a feed.
+
+Non-functional ones say how well it does it: how fast, how available, how big it can grow.
+
+Functional ones shape your APIs and data. Non-functional ones shape the architecture.
+
+The feed must load fast? Add a cache. It can't go down? Add replicas.
+
+Put a number on each, like the feed loads in under a second. You can't design for "fast".
+
+What it does, and how well. Write both lists before you start drawing.
+
+Save this for your interview, and follow for part twenty-nine.

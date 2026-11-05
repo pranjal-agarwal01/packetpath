@@ -4,16 +4,17 @@ Every episode, when it goes out and where. Episodes 01-06 went out at 7:00 PM IS
 a day, at 9:00 AM and 7:00 PM IST (user, 2026-10-22). Claude updates this after each run. Details per episode are in
 `posts/sdNN/POSTED.md`.
 
-**Last scheduled day: Mon 2 Nov 2026 (7:00 PM), Episode 26, on Instagram and YouTube.** The run on 2026-10-30
-made and scheduled Episodes 21-26, and uploaded the four YouTube Shorts that the daily limit had blocked (17-20) as
-extra afternoon slots on 31 Oct and 1 Nov. Both 30 Oct slots were skipped, so Episode 21 opened on 31 Oct and every
-later target in TOPICS.md moved one day. Still to do:
+**Last scheduled day: YouTube Tue 10 Nov 2026 (7:00 PM), Episode 36. Instagram: Mon 2 Nov 2026 (7:00 PM), Episode
+26.** The run on 2026-11-05 made Episodes 27-40 (all rendered, captioned and in `posts/sdNN/`) for Fri 6 Nov to Thu
+12 Nov, 9:00 AM and 7:00 PM IST. The six 3-5 Nov slots were skipped while ElevenLabs was out of credits, so every later
+target in TOPICS.md moved three days. Still to do:
 
-- **Episodes 27-34 (Tue 3 Nov to Fri 6 Nov):** the scripts are written (`episodes/sd27-quiz-tcp-udp` to
-  `episodes/sd34-quiz-status-codes`, hooks scored), but ElevenLabs ran out of credits after Episode 26 (388 of 34,426
-  left), so there's no voice yet. They need about 5,000 credits. Then: voice, panels, render, captions, schedule.
-- **YouTube:** 10 Shorts were uploaded on 30 Oct (about 22:55-23:45 IST), the unverified channel's daily limit.
-  Upload 27-34 from the evening of 31 Oct, or sooner after the channel's one-time phone verification.
+- **Instagram 27-40:** Business Suite in the Instagram profile (685b5ce6) was logged in as jobreach.app only, and the
+  Packet Path asset (714584051731573) said "this content isn't available". Once Business Suite there is logged back
+  into the account that manages @packetpath1210, schedule all 14 at the slots below (video and caption.txt from
+  `posts/sdNN/`).
+- **YouTube 37-40:** the unverified channel hit its 10-a-day upload limit after Episode 36 (uploads about 11:50-12:15
+  IST on 5 Nov). Upload them after about 12:15 IST on 6 Nov, or sooner after the channel's one-time verification.
 
 | # | Topic | Goes live (IST) | Instagram (@packetpath1210) | YouTube Short | Status |
 |---|---|---|---|---|---|
@@ -43,11 +44,17 @@ later target in TOPICS.md moved one day. Still to do:
 | 24 | Design a rate limiter, part 2 | Sun 1 Nov 2026, 7:00 PM | Scheduled (Business Suite) | [k_2J0pAc5E4](https://youtube.com/shorts/k_2J0pAc5E4) | Scheduled |
 | 25 | How Google Search finds a page: crawl, index, rank | Mon 2 Nov 2026, 9:00 AM | Scheduled (Business Suite) | [xJ-YIqcoP6M](https://youtube.com/shorts/xJ-YIqcoP6M) | Scheduled |
 | 26 | Facebook, Instagram and WhatsApp go dark (Oct 4, 2021) | Mon 2 Nov 2026, 7:00 PM | Scheduled (Business Suite) | [Q5QkmZnW33Q](https://youtube.com/shorts/Q5QkmZnW33Q) | Scheduled |
-| 27 | Quiz: TCP or UDP? Five apps, you pick | Tue 3 Nov 2026, 9:00 AM | - | - | Script written; no voice (ElevenLabs credits) |
-| 28 | Functional vs non-functional requirements | Tue 3 Nov 2026, 7:00 PM | - | - | Script written; no voice (ElevenLabs credits) |
-| 29 | What's inside an HTTP request and response | Wed 4 Nov 2026, 9:00 AM | - | - | Script written; no voice (ElevenLabs credits) |
-| 30 | GET vs POST, and why GET should never change data | Wed 4 Nov 2026, 7:00 PM | - | - | Script written; no voice (ElevenLabs credits) |
-| 31 | Design a unique ID generator (Snowflake-style IDs) | Thu 5 Nov 2026, 9:00 AM | - | - | Script written; no voice (ElevenLabs credits) |
-| 32 | How an email reaches an inbox | Thu 5 Nov 2026, 7:00 PM | - | - | Script written; no voice (ElevenLabs credits) |
-| 33 | Retry storm: when every client tries again at once | Fri 6 Nov 2026, 9:00 AM | - | - | Script written; no voice (ElevenLabs credits) |
-| 34 | Quiz: what do 200, 301, 404, 429 and 503 mean? | Fri 6 Nov 2026, 7:00 PM | - | - | Script written; no voice (ElevenLabs credits) |
+| 27 | Quiz: TCP or UDP? Five apps, you pick | Fri 6 Nov 2026, 9:00 AM | Not scheduled yet (Business Suite login) | [mHKDFgaGUds](https://youtube.com/shorts/mHKDFgaGUds) | YouTube scheduled; Instagram waiting |
+| 28 | Functional vs non-functional requirements | Fri 6 Nov 2026, 7:00 PM | Not scheduled yet (Business Suite login) | [tpIicJ5KPi8](https://youtube.com/shorts/tpIicJ5KPi8) | YouTube scheduled; Instagram waiting |
+| 29 | What's inside an HTTP request and response | Sat 7 Nov 2026, 9:00 AM | Not scheduled yet (Business Suite login) | [o65ljl1FRB8](https://youtube.com/shorts/o65ljl1FRB8) | YouTube scheduled; Instagram waiting |
+| 30 | GET vs POST, and why GET should never change data | Sat 7 Nov 2026, 7:00 PM | Not scheduled yet (Business Suite login) | [O0Fx4Qf0J-s](https://youtube.com/shorts/O0Fx4Qf0J-s) | YouTube scheduled; Instagram waiting |
+| 31 | Design a unique ID generator (Snowflake-style IDs) | Sun 8 Nov 2026, 9:00 AM | Not scheduled yet (Business Suite login) | [998hWIXRsPI](https://youtube.com/shorts/998hWIXRsPI) | YouTube scheduled; Instagram waiting |
+| 32 | How an email reaches an inbox | Sun 8 Nov 2026, 7:00 PM | Not scheduled yet (Business Suite login) | [G2iFm-v4EIg](https://youtube.com/shorts/G2iFm-v4EIg) | YouTube scheduled; Instagram waiting |
+| 33 | Retry storm: when every client tries again at once | Mon 9 Nov 2026, 9:00 AM | Not scheduled yet (Business Suite login) | [kS8lbI8-meI](https://youtube.com/shorts/kS8lbI8-meI) | YouTube scheduled; Instagram waiting |
+| 34 | Quiz: what do 200, 301, 404, 429 and 503 mean? | Mon 9 Nov 2026, 7:00 PM | Not scheduled yet (Business Suite login) | [Lnhz-qIKOiU](https://youtube.com/shorts/Lnhz-qIKOiU) | YouTube scheduled; Instagram waiting |
+| 35 | Back-of-envelope estimation: the method | Tue 10 Nov 2026, 9:00 AM | Not scheduled yet (Business Suite login) | [qsoSg64uhmI](https://youtube.com/shorts/qsoSg64uhmI) | YouTube scheduled; Instagram waiting |
+| 36 | The TLS handshake: how two strangers agree on a secret | Tue 10 Nov 2026, 7:00 PM | Not scheduled yet (Business Suite login) | [ApJ4MRxCP4c](https://youtube.com/shorts/ApJ4MRxCP4c) | YouTube scheduled; Instagram waiting |
+| 37 | Forward proxy vs reverse proxy | Wed 11 Nov 2026, 9:00 AM | Not scheduled yet (Business Suite login) | Not uploaded yet (daily limit) | Made; both platforms waiting |
+| 38 | Design a leaderboard | Wed 11 Nov 2026, 7:00 PM | Not scheduled yet (Business Suite login) | Not uploaded yet (daily limit) | Made; both platforms waiting |
+| 39 | How spam filters decide: SPF, DKIM and DMARC | Thu 12 Nov 2026, 9:00 AM | Not scheduled yet (Business Suite login) | Not uploaded yet (daily limit) | Made; both platforms waiting |
+| 40 | AWS S3 down for hours: one wrong input (Feb 28, 2017) | Thu 12 Nov 2026, 7:00 PM | Not scheduled yet (Business Suite login) | Not uploaded yet (daily limit) | Made; both platforms waiting |

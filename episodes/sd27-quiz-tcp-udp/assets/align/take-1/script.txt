@@ -1,0 +1,15 @@
+Quiz: TCP or UDP? Five apps, and you pick before I do.
+
+One: sending an email. Every word has to arrive, in the right order. That's TCP.
+
+Two: a DNS lookup. One tiny question, one tiny answer, no setup needed. Usually UDP.
+
+Three: a video call. A frame that shows up late is useless, so usually UDP.
+
+Four: typing commands on a server over SSH. Every keystroke counts. TCP.
+
+Five: player positions in a fast online game. Old positions are worthless, so usually UDP.
+
+Every byte matters? TCP. Late means useless? UDP. How many did you get right?
+
+Save this for your interview, and follow for part twenty-eight.

@@ -1,0 +1,564 @@
+{
+  "words": [
+    {
+      "text": "Your",
+      "start": 0.08,
+      "end": 0.23
+    },
+    {
+      "text": "design",
+      "start": 0.23,
+      "end": 0.58
+    },
+    {
+      "text": "needs",
+      "start": 0.58,
+      "end": 0.87
+    },
+    {
+      "text": "two",
+      "start": 0.87,
+      "end": 1.04
+    },
+    {
+      "text": "kinds",
+      "start": 1.04,
+      "end": 1.33
+    },
+    {
+      "text": "of",
+      "start": 1.33,
+      "end": 1.45
+    },
+    {
+      "text": "requirements.",
+      "start": 1.45,
+      "end": 2.64
+    },
+    {
+      "text": "Don't",
+      "start": 2.72,
+      "end": 3.07
+    },
+    {
+      "text": "stop",
+      "start": 3.07,
+      "end": 3.33
+    },
+    {
+      "text": "at",
+      "start": 3.45,
+      "end": 3.59
+    },
+    {
+      "text": "the",
+      "start": 3.59,
+      "end": 3.85
+    },
+    {
+      "text": "first.",
+      "start": 3.85,
+      "end": 4.57
+    },
+    {
+      "text": "Functional",
+      "start": 4.66,
+      "end": 5.18
+    },
+    {
+      "text": "requirements",
+      "start": 5.18,
+      "end": 5.91
+    },
+    {
+      "text": "say",
+      "start": 5.91,
+      "end": 6.09
+    },
+    {
+      "text": "what",
+      "start": 6.09,
+      "end": 6.33
+    },
+    {
+      "text": "the",
+      "start": 6.33,
+      "end": 6.51
+    },
+    {
+      "text": "system",
+      "start": 6.51,
+      "end": 6.79
+    },
+    {
+      "text": "does:",
+      "start": 7.11,
+      "end": 7.32
+    },
+    {
+      "text": "post",
+      "start": 7.4,
+      "end": 7.76
+    },
+    {
+      "text": "a",
+      "start": 7.76,
+      "end": 7.87
+    },
+    {
+      "text": "photo,",
+      "start": 7.87,
+      "end": 8.64
+    },
+    {
+      "text": "follow",
+      "start": 8.64,
+      "end": 9.1
+    },
+    {
+      "text": "a",
+      "start": 9.1,
+      "end": 9.19
+    },
+    {
+      "text": "friend,",
+      "start": 9.19,
+      "end": 9.84
+    },
+    {
+      "text": "see",
+      "start": 10.04,
+      "end": 10.08
+    },
+    {
+      "text": "a",
+      "start": 10.08,
+      "end": 10.16
+    },
+    {
+      "text": "feed.",
+      "start": 10.16,
+      "end": 10.7
+    },
+    {
+      "text": "Non-functional",
+      "start": 11.72,
+      "end": 12.05
+    },
+    {
+      "text": "ones",
+      "start": 12.05,
+      "end": 12.41
+    },
+    {
+      "text": "say",
+      "start": 12.43,
+      "end": 12.71
+    },
+    {
+      "text": "how",
+      "start": 12.71,
+      "end": 12.99
+    },
+    {
+      "text": "well",
+      "start": 12.99,
+      "end": 13.36
+    },
+    {
+      "text": "it",
+      "start": 13.38,
+      "end": 13.56
+    },
+    {
+      "text": "does",
+      "start": 13.56,
+      "end": 13.92
+    },
+    {
+      "text": "it:",
+      "start": 14.13,
+      "end": 14.48
+    },
+    {
+      "text": "how",
+      "start": 14.56,
+      "end": 14.71
+    },
+    {
+      "text": "fast,",
+      "start": 14.71,
+      "end": 15.17
+    },
+    {
+      "text": "how",
+      "start": 15.17,
+      "end": 15.39
+    },
+    {
+      "text": "available,",
+      "start": 15.4,
+      "end": 16.26
+    },
+    {
+      "text": "how",
+      "start": 16.26,
+      "end": 16.48
+    },
+    {
+      "text": "big",
+      "start": 16.51,
+      "end": 16.69
+    },
+    {
+      "text": "it",
+      "start": 16.69,
+      "end": 16.945
+    },
+    {
+      "text": "can",
+      "start": 16.945,
+      "end": 17.2
+    },
+    {
+      "text": "grow.",
+      "start": 17.2,
+      "end": 17.65
+    },
+    {
+      "text": "Functional",
+      "start": 17.65,
+      "end": 19.04
+    },
+    {
+      "text": "ones",
+      "start": 19.04,
+      "end": 19.29
+    },
+    {
+      "text": "shape",
+      "start": 19.29,
+      "end": 19.85
+    },
+    {
+      "text": "your",
+      "start": 19.85,
+      "end": 20.29
+    },
+    {
+      "text": "APIs",
+      "start": 20.3,
+      "end": 20.74
+    },
+    {
+      "text": "and",
+      "start": 20.74,
+      "end": 21.07
+    },
+    {
+      "text": "data.",
+      "start": 21.07,
+      "end": 21.9
+    },
+    {
+      "text": "Non-functional",
+      "start": 21.98,
+      "end": 22.59
+    },
+    {
+      "text": "ones",
+      "start": 22.71,
+      "end": 22.96
+    },
+    {
+      "text": "shape",
+      "start": 22.96,
+      "end": 23.26
+    },
+    {
+      "text": "the",
+      "start": 23.26,
+      "end": 23.44
+    },
+    {
+      "text": "architecture.",
+      "start": 23.44,
+      "end": 24.36
+    },
+    {
+      "text": "The",
+      "start": 24.44,
+      "end": 24.6
+    },
+    {
+      "text": "feed",
+      "start": 24.6,
+      "end": 24.92
+    },
+    {
+      "text": "must",
+      "start": 24.92,
+      "end": 25.24
+    },
+    {
+      "text": "load",
+      "start": 25.24,
+      "end": 25.56
+    },
+    {
+      "text": "fast?",
+      "start": 25.56,
+      "end": 26.04
+    },
+    {
+      "text": "Add",
+      "start": 26.04,
+      "end": 26.31
+    },
+    {
+      "text": "a",
+      "start": 26.32,
+      "end": 26.39
+    },
+    {
+      "text": "cache.",
+      "start": 26.4,
+      "end": 27.1
+    },
+    {
+      "text": "It",
+      "start": 27.18,
+      "end": 27.26
+    },
+    {
+      "text": "can't",
+      "start": 27.26,
+      "end": 27.66
+    },
+    {
+      "text": "go",
+      "start": 27.66,
+      "end": 27.79
+    },
+    {
+      "text": "down?",
+      "start": 27.82,
+      "end": 28.3
+    },
+    {
+      "text": "Add",
+      "start": 28.3,
+      "end": 28.53
+    },
+    {
+      "text": "replicas.",
+      "start": 28.54,
+      "end": 29.31
+    },
+    {
+      "text": "Put",
+      "start": 29.31,
+      "end": 29.715
+    },
+    {
+      "text": "a",
+      "start": 29.715,
+      "end": 30.12
+    },
+    {
+      "text": "number",
+      "start": 30.12,
+      "end": 30.24
+    },
+    {
+      "text": "on",
+      "start": 30.24,
+      "end": 30.39
+    },
+    {
+      "text": "each,",
+      "start": 30.39,
+      "end": 30.77
+    },
+    {
+      "text": "like",
+      "start": 30.85,
+      "end": 31.14
+    },
+    {
+      "text": "the",
+      "start": 31.17,
+      "end": 31.39
+    },
+    {
+      "text": "feed",
+      "start": 31.39,
+      "end": 31.68
+    },
+    {
+      "text": "loads",
+      "start": 31.7,
+      "end": 32.04
+    },
+    {
+      "text": "in",
+      "start": 32.09,
+      "end": 32.23
+    },
+    {
+      "text": "under",
+      "start": 32.23,
+      "end": 32.25
+    },
+    {
+      "text": "a",
+      "start": 32.25,
+      "end": 32.76
+    },
+    {
+      "text": "second.",
+      "start": 32.76,
+      "end": 33.42
+    },
+    {
+      "text": "You",
+      "start": 33.52,
+      "end": 33.75
+    },
+    {
+      "text": "can't",
+      "start": 33.75,
+      "end": 34.27
+    },
+    {
+      "text": "design",
+      "start": 34.27,
+      "end": 34.89
+    },
+    {
+      "text": "for",
+      "start": 34.9,
+      "end": 35.21
+    },
+    {
+      "text": "\"fast\".",
+      "start": 35.21,
+      "end": 35.65
+    },
+    {
+      "text": "What",
+      "start": 36.16,
+      "end": 36.26
+    },
+    {
+      "text": "it",
+      "start": 36.26,
+      "end": 36.43
+    },
+    {
+      "text": "does,",
+      "start": 36.48,
+      "end": 36.82
+    },
+    {
+      "text": "and",
+      "start": 36.89,
+      "end": 37.16
+    },
+    {
+      "text": "how",
+      "start": 37.2,
+      "end": 37.26
+    },
+    {
+      "text": "well.",
+      "start": 37.51,
+      "end": 38.32
+    },
+    {
+      "text": "Write",
+      "start": 38.4,
+      "end": 38.66
+    },
+    {
+      "text": "both",
+      "start": 38.66,
+      "end": 38.93
+    },
+    {
+      "text": "lists",
+      "start": 38.93,
+      "end": 39.27
+    },
+    {
+      "text": "before",
+      "start": 39.27,
+      "end": 39.68
+    },
+    {
+      "text": "you",
+      "start": 39.68,
+      "end": 39.87
+    },
+    {
+      "text": "start",
+      "start": 39.91,
+      "end": 40.22
+    },
+    {
+      "text": "drawing.",
+      "start": 40.22,
+      "end": 40.91
+    },
+    {
+      "text": "Save",
+      "start": 41.0,
+      "end": 41.21
+    },
+    {
+      "text": "this",
+      "start": 41.21,
+      "end": 41.5
+    },
+    {
+      "text": "for",
+      "start": 41.5,
+      "end": 41.65
+    },
+    {
+      "text": "your",
+      "start": 41.73,
+      "end": 42.01
+    },
+    {
+      "text": "interview,",
+      "start": 42.01,
+      "end": 42.66
+    },
+    {
+      "text": "and",
+      "start": 42.66,
+      "end": 42.87
+    },
+    {
+      "text": "follow",
+      "start": 42.88,
+      "end": 43.13
+    },
+    {
+      "text": "for",
+      "start": 43.13,
+      "end": 43.385
+    },
+    {
+      "text": "part",
+      "start": 43.64,
+      "end": 43.91
+    },
+    {
+      "text": "twenty-nine.",
+      "start": 43.91,
+      "end": 44.59
+    }
+  ]
+}

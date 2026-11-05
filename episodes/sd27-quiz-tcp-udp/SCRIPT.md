@@ -1,7 +1,7 @@
 # SCRIPT v1 — sd27-quiz-tcp-udp (2026-10-30)
 
 **Topic:** Quiz: TCP or UDP? Five apps, you pick (TOPICS.md episode 027)
-**Voice:** ElevenLabs "Todd - Clear, Engaging and Educational" (g14YnDYCsy3k7XLlcKlO), eleven_multilingual_v2, 1 take
+**Voice:** ElevenLabs "Todd - Clear, Engaging and Educational" (g14YnDYCsy3k7XLlcKlO), eleven_multilingual_v2, 1 take, recorded 2026-11-05 with every "UDP" voiced from "U.D.P." (Episode 23's take slurred it)
 **Pacing:** tools/pace.py after recording
 **Target:** about 45s, 108 words.
 **Hook:** "Quiz: TCP or UDP? Five apps, and you pick before I do." Scores 80.8 with `tools/ig/hookscore.py`.

@@ -1,0 +1,554 @@
+{
+  "words": [
+    {
+      "text": "A",
+      "start": 0.06,
+      "end": 0.08
+    },
+    {
+      "text": "delete",
+      "start": 0.08,
+      "end": 0.6
+    },
+    {
+      "text": "link",
+      "start": 0.6,
+      "end": 0.95
+    },
+    {
+      "text": "that",
+      "start": 0.95,
+      "end": 1.3
+    },
+    {
+      "text": "uses",
+      "start": 1.3,
+      "end": 1.65
+    },
+    {
+      "text": "GET",
+      "start": 1.65,
+      "end": 1.88
+    },
+    {
+      "text": "can",
+      "start": 1.91,
+      "end": 1.95
+    },
+    {
+      "text": "let",
+      "start": 2.3,
+      "end": 2.48
+    },
+    {
+      "text": "Google's",
+      "start": 2.48,
+      "end": 2.92
+    },
+    {
+      "text": "crawler",
+      "start": 2.92,
+      "end": 3.32
+    },
+    {
+      "text": "wipe",
+      "start": 3.32,
+      "end": 3.92
+    },
+    {
+      "text": "your",
+      "start": 3.92,
+      "end": 4.16
+    },
+    {
+      "text": "data.",
+      "start": 5.12,
+      "end": 5.28
+    },
+    {
+      "text": "GET",
+      "start": 5.34,
+      "end": 5.48
+    },
+    {
+      "text": "asks",
+      "start": 5.48,
+      "end": 5.7
+    },
+    {
+      "text": "for",
+      "start": 5.78,
+      "end": 5.94
+    },
+    {
+      "text": "something.",
+      "start": 5.94,
+      "end": 6.67
+    },
+    {
+      "text": "It's",
+      "start": 6.82,
+      "end": 7.18
+    },
+    {
+      "text": "meant",
+      "start": 7.19,
+      "end": 7.73
+    },
+    {
+      "text": "to",
+      "start": 7.73,
+      "end": 7.95
+    },
+    {
+      "text": "be",
+      "start": 7.95,
+      "end": 8.15
+    },
+    {
+      "text": "safe:",
+      "start": 8.27,
+      "end": 8.7
+    },
+    {
+      "text": "it",
+      "start": 9.02,
+      "end": 9.28
+    },
+    {
+      "text": "reads,",
+      "start": 9.28,
+      "end": 10.08
+    },
+    {
+      "text": "and",
+      "start": 10.08,
+      "end": 10.35
+    },
+    {
+      "text": "changes",
+      "start": 10.47,
+      "end": 10.84
+    },
+    {
+      "text": "nothing.",
+      "start": 11.26,
+      "end": 12.4
+    },
+    {
+      "text": "POST",
+      "start": 12.46,
+      "end": 12.61
+    },
+    {
+      "text": "sends",
+      "start": 12.61,
+      "end": 12.82
+    },
+    {
+      "text": "something",
+      "start": 12.9,
+      "end": 13.34
+    },
+    {
+      "text": "for",
+      "start": 13.34,
+      "end": 13.49
+    },
+    {
+      "text": "the",
+      "start": 13.49,
+      "end": 13.64
+    },
+    {
+      "text": "server",
+      "start": 13.64,
+      "end": 13.91
+    },
+    {
+      "text": "to",
+      "start": 13.94,
+      "end": 14.05
+    },
+    {
+      "text": "act",
+      "start": 14.05,
+      "end": 14.19
+    },
+    {
+      "text": "on:",
+      "start": 14.19,
+      "end": 14.35
+    },
+    {
+      "text": "a",
+      "start": 14.58,
+      "end": 14.64
+    },
+    {
+      "text": "form,",
+      "start": 14.64,
+      "end": 15.34
+    },
+    {
+      "text": "a",
+      "start": 15.37,
+      "end": 15.48
+    },
+    {
+      "text": "payment,",
+      "start": 15.48,
+      "end": 16.4
+    },
+    {
+      "text": "a",
+      "start": 16.4,
+      "end": 16.63
+    },
+    {
+      "text": "new",
+      "start": 16.82,
+      "end": 17.04
+    },
+    {
+      "text": "comment.",
+      "start": 17.04,
+      "end": 18.26
+    },
+    {
+      "text": "Because",
+      "start": 18.32,
+      "end": 18.85
+    },
+    {
+      "text": "GET",
+      "start": 18.85,
+      "end": 19.08
+    },
+    {
+      "text": "is",
+      "start": 19.11,
+      "end": 19.27
+    },
+    {
+      "text": "safe,",
+      "start": 19.27,
+      "end": 19.65
+    },
+    {
+      "text": "browsers,",
+      "start": 19.77,
+      "end": 20.59
+    },
+    {
+      "text": "caches",
+      "start": 20.59,
+      "end": 21.23
+    },
+    {
+      "text": "and",
+      "start": 21.26,
+      "end": 21.5
+    },
+    {
+      "text": "crawlers",
+      "start": 21.5,
+      "end": 22.16
+    },
+    {
+      "text": "send",
+      "start": 22.16,
+      "end": 22.41
+    },
+    {
+      "text": "it",
+      "start": 22.41,
+      "end": 22.66
+    },
+    {
+      "text": "freely,",
+      "start": 22.66,
+      "end": 23.52
+    },
+    {
+      "text": "even",
+      "start": 23.59,
+      "end": 23.79
+    },
+    {
+      "text": "repeating",
+      "start": 23.79,
+      "end": 24.4
+    },
+    {
+      "text": "it.",
+      "start": 24.4,
+      "end": 24.76
+    },
+    {
+      "text": "So",
+      "start": 24.82,
+      "end": 24.91
+    },
+    {
+      "text": "a",
+      "start": 24.91,
+      "end": 24.98
+    },
+    {
+      "text": "delete",
+      "start": 24.98,
+      "end": 25.43
+    },
+    {
+      "text": "button",
+      "start": 25.43,
+      "end": 25.88
+    },
+    {
+      "text": "built",
+      "start": 25.88,
+      "end": 26.15
+    },
+    {
+      "text": "as",
+      "start": 26.27,
+      "end": 26.41
+    },
+    {
+      "text": "a",
+      "start": 26.41,
+      "end": 26.48
+    },
+    {
+      "text": "GET",
+      "start": 26.48,
+      "end": 26.64
+    },
+    {
+      "text": "link?",
+      "start": 27.0,
+      "end": 27.28
+    },
+    {
+      "text": "Any",
+      "start": 27.34,
+      "end": 27.49
+    },
+    {
+      "text": "crawler",
+      "start": 27.49,
+      "end": 27.96
+    },
+    {
+      "text": "that",
+      "start": 28.03,
+      "end": 28.28
+    },
+    {
+      "text": "finds",
+      "start": 28.28,
+      "end": 28.64
+    },
+    {
+      "text": "it",
+      "start": 28.64,
+      "end": 28.67
+    },
+    {
+      "text": "can",
+      "start": 28.79,
+      "end": 28.99
+    },
+    {
+      "text": "press",
+      "start": 28.99,
+      "end": 29.16
+    },
+    {
+      "text": "it.",
+      "start": 29.49,
+      "end": 29.76
+    },
+    {
+      "text": "GET",
+      "start": 29.82,
+      "end": 29.97
+    },
+    {
+      "text": "also",
+      "start": 29.97,
+      "end": 30.39
+    },
+    {
+      "text": "puts",
+      "start": 30.39,
+      "end": 30.83
+    },
+    {
+      "text": "its",
+      "start": 30.83,
+      "end": 31.15
+    },
+    {
+      "text": "data",
+      "start": 31.15,
+      "end": 31.58
+    },
+    {
+      "text": "in",
+      "start": 31.58,
+      "end": 31.65
+    },
+    {
+      "text": "the",
+      "start": 32.06,
+      "end": 32.11
+    },
+    {
+      "text": "URL,",
+      "start": 32.11,
+      "end": 32.61
+    },
+    {
+      "text": "which",
+      "start": 32.67,
+      "end": 33.18
+    },
+    {
+      "text": "lands",
+      "start": 33.18,
+      "end": 33.72
+    },
+    {
+      "text": "in",
+      "start": 33.72,
+      "end": 33.91
+    },
+    {
+      "text": "logs",
+      "start": 33.91,
+      "end": 33.98
+    },
+    {
+      "text": "and",
+      "start": 34.35,
+      "end": 34.68
+    },
+    {
+      "text": "history.",
+      "start": 34.95,
+      "end": 35.87
+    },
+    {
+      "text": "GET",
+      "start": 35.95,
+      "end": 36.18
+    },
+    {
+      "text": "reads,",
+      "start": 36.18,
+      "end": 36.88
+    },
+    {
+      "text": "POST",
+      "start": 36.88,
+      "end": 37.27
+    },
+    {
+      "text": "changes.",
+      "start": 37.28,
+      "end": 38.3
+    },
+    {
+      "text": "Never",
+      "start": 38.38,
+      "end": 38.72
+    },
+    {
+      "text": "let",
+      "start": 38.72,
+      "end": 38.96
+    },
+    {
+      "text": "a",
+      "start": 38.96,
+      "end": 39.0
+    },
+    {
+      "text": "plain",
+      "start": 39.07,
+      "end": 39.44
+    },
+    {
+      "text": "link",
+      "start": 39.44,
+      "end": 39.71
+    },
+    {
+      "text": "change",
+      "start": 39.83,
+      "end": 40.2
+    },
+    {
+      "text": "your",
+      "start": 40.2,
+      "end": 40.62
+    },
+    {
+      "text": "data.",
+      "start": 40.62,
+      "end": 41.16
+    },
+    {
+      "text": "Save",
+      "start": 41.22,
+      "end": 41.38
+    },
+    {
+      "text": "this",
+      "start": 41.38,
+      "end": 41.58
+    },
+    {
+      "text": "for",
+      "start": 41.59,
+      "end": 41.76
+    },
+    {
+      "text": "your",
+      "start": 41.76,
+      "end": 41.96
+    },
+    {
+      "text": "interview,",
+      "start": 41.98,
+      "end": 42.48
+    },
+    {
+      "text": "and",
+      "start": 42.48,
+      "end": 42.55
+    },
+    {
+      "text": "follow",
+      "start": 42.67,
+      "end": 42.97
+    },
+    {
+      "text": "for",
+      "start": 42.97,
+      "end": 43.04
+    },
+    {
+      "text": "part",
+      "start": 43.04,
+      "end": 43.46
+    },
+    {
+      "text": "thirty-one.",
+      "start": 43.46,
+      "end": 43.72
+    }
+  ]
+}

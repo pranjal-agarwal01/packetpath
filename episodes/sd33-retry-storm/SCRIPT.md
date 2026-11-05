@@ -1,7 +1,7 @@
 # SCRIPT v1 — sd33-retry-storm (2026-10-30)
 
 **Topic:** Pattern: Retry storm: when every client tries again at once (TOPICS.md episode 033)
-**Voice:** ElevenLabs "Todd - Clear, Engaging and Educational" (g14YnDYCsy3k7XLlcKlO), eleven_multilingual_v2, 1 take
+**Voice:** ElevenLabs "Todd - Clear, Engaging and Educational" (g14YnDYCsy3k7XLlcKlO), eleven_multilingual_v2, 1 take, line 1 re-recorded and spliced in (take-2: "retries" came out as "re-trees", heard by both whisper models; the new line was voiced from "re-tries")
 **Pacing:** tools/pace.py after recording
 **Target:** about 45s, 106 words.
 **Hook:** "Two slow seconds, and your own retries won't let your service recover." Scores 80.0 with `tools/ig/hookscore.py`.

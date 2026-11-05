@@ -1,0 +1,569 @@
+{
+  "words": [
+    {
+      "text": "Your",
+      "start": 0.11,
+      "end": 0.3
+    },
+    {
+      "text": "inbox",
+      "start": 0.3,
+      "end": 0.68
+    },
+    {
+      "text": "doesn't",
+      "start": 0.68,
+      "end": 1.21
+    },
+    {
+      "text": "trust",
+      "start": 1.21,
+      "end": 1.59
+    },
+    {
+      "text": "the",
+      "start": 1.59,
+      "end": 1.8
+    },
+    {
+      "text": "From",
+      "start": 1.8,
+      "end": 1.99
+    },
+    {
+      "text": "line.",
+      "start": 2.44,
+      "end": 2.46
+    },
+    {
+      "text": "It",
+      "start": 2.57,
+      "end": 2.65
+    },
+    {
+      "text": "checks",
+      "start": 2.65,
+      "end": 3.24
+    },
+    {
+      "text": "three",
+      "start": 3.24,
+      "end": 3.67
+    },
+    {
+      "text": "DNS",
+      "start": 3.73,
+      "end": 4.02
+    },
+    {
+      "text": "records",
+      "start": 4.02,
+      "end": 4.39
+    },
+    {
+      "text": "first.",
+      "start": 4.97,
+      "end": 5.38
+    },
+    {
+      "text": "First,",
+      "start": 5.65,
+      "end": 6.62
+    },
+    {
+      "text": "SPF:",
+      "start": 6.62,
+      "end": 7.43
+    },
+    {
+      "text": "your",
+      "start": 7.67,
+      "end": 8.08
+    },
+    {
+      "text": "bank",
+      "start": 8.08,
+      "end": 8.59
+    },
+    {
+      "text": "lists",
+      "start": 8.59,
+      "end": 9.26
+    },
+    {
+      "text": "in",
+      "start": 9.26,
+      "end": 9.43
+    },
+    {
+      "text": "DNS",
+      "start": 9.43,
+      "end": 10.09
+    },
+    {
+      "text": "which",
+      "start": 10.09,
+      "end": 10.47
+    },
+    {
+      "text": "servers",
+      "start": 10.47,
+      "end": 11.01
+    },
+    {
+      "text": "may",
+      "start": 11.01,
+      "end": 11.17
+    },
+    {
+      "text": "send",
+      "start": 11.24,
+      "end": 11.54
+    },
+    {
+      "text": "its",
+      "start": 11.54,
+      "end": 11.77
+    },
+    {
+      "text": "mail.",
+      "start": 11.77,
+      "end": 12.25
+    },
+    {
+      "text": "The",
+      "start": 12.45,
+      "end": 12.47
+    },
+    {
+      "text": "receiving",
+      "start": 12.47,
+      "end": 12.87
+    },
+    {
+      "text": "server",
+      "start": 12.87,
+      "end": 13.14
+    },
+    {
+      "text": "checks",
+      "start": 13.14,
+      "end": 13.42
+    },
+    {
+      "text": "the",
+      "start": 13.42,
+      "end": 13.54
+    },
+    {
+      "text": "message",
+      "start": 13.54,
+      "end": 13.74
+    },
+    {
+      "text": "came",
+      "start": 13.95,
+      "end": 14.04
+    },
+    {
+      "text": "from",
+      "start": 14.11,
+      "end": 14.36
+    },
+    {
+      "text": "one",
+      "start": 14.36,
+      "end": 14.53
+    },
+    {
+      "text": "of",
+      "start": 14.59,
+      "end": 14.69
+    },
+    {
+      "text": "those",
+      "start": 14.69,
+      "end": 15.02
+    },
+    {
+      "text": "servers.",
+      "start": 15.02,
+      "end": 15.69
+    },
+    {
+      "text": "Second,",
+      "start": 15.83,
+      "end": 16.93
+    },
+    {
+      "text": "DKIM:",
+      "start": 16.99,
+      "end": 17.74
+    },
+    {
+      "text": "the",
+      "start": 18.19,
+      "end": 18.28
+    },
+    {
+      "text": "bank's",
+      "start": 18.35,
+      "end": 18.89
+    },
+    {
+      "text": "server",
+      "start": 18.89,
+      "end": 19.37
+    },
+    {
+      "text": "signs",
+      "start": 19.44,
+      "end": 19.89
+    },
+    {
+      "text": "each",
+      "start": 19.89,
+      "end": 20.07
+    },
+    {
+      "text": "email,",
+      "start": 20.59,
+      "end": 20.76
+    },
+    {
+      "text": "and",
+      "start": 20.87,
+      "end": 21.05
+    },
+    {
+      "text": "the",
+      "start": 21.05,
+      "end": 21.34
+    },
+    {
+      "text": "key",
+      "start": 21.34,
+      "end": 21.62
+    },
+    {
+      "text": "to",
+      "start": 21.63,
+      "end": 21.82
+    },
+    {
+      "text": "check",
+      "start": 21.82,
+      "end": 22.31
+    },
+    {
+      "text": "it",
+      "start": 22.31,
+      "end": 22.5
+    },
+    {
+      "text": "is",
+      "start": 22.5,
+      "end": 22.65
+    },
+    {
+      "text": "in",
+      "start": 22.65,
+      "end": 22.78
+    },
+    {
+      "text": "DNS.",
+      "start": 23.02,
+      "end": 23.52
+    },
+    {
+      "text": "A",
+      "start": 23.52,
+      "end": 23.63
+    },
+    {
+      "text": "valid",
+      "start": 23.63,
+      "end": 23.85
+    },
+    {
+      "text": "signature",
+      "start": 23.85,
+      "end": 24.36
+    },
+    {
+      "text": "means",
+      "start": 24.36,
+      "end": 24.64
+    },
+    {
+      "text": "the",
+      "start": 24.64,
+      "end": 24.81
+    },
+    {
+      "text": "bank's",
+      "start": 24.81,
+      "end": 25.14
+    },
+    {
+      "text": "domain",
+      "start": 25.14,
+      "end": 25.39
+    },
+    {
+      "text": "signed",
+      "start": 25.52,
+      "end": 25.54
+    },
+    {
+      "text": "it,",
+      "start": 26.03,
+      "end": 26.1
+    },
+    {
+      "text": "and",
+      "start": 26.23,
+      "end": 26.32
+    },
+    {
+      "text": "nobody",
+      "start": 26.32,
+      "end": 26.72
+    },
+    {
+      "text": "changed",
+      "start": 26.72,
+      "end": 27.19
+    },
+    {
+      "text": "it",
+      "start": 27.19,
+      "end": 27.32
+    },
+    {
+      "text": "on",
+      "start": 27.32,
+      "end": 27.41
+    },
+    {
+      "text": "the",
+      "start": 27.47,
+      "end": 27.64
+    },
+    {
+      "text": "way.",
+      "start": 27.65,
+      "end": 28.02
+    },
+    {
+      "text": "Third,",
+      "start": 28.19,
+      "end": 28.87
+    },
+    {
+      "text": "DMARC",
+      "start": 28.87,
+      "end": 29.37
+    },
+    {
+      "text": "checks",
+      "start": 29.43,
+      "end": 30.01
+    },
+    {
+      "text": "the",
+      "start": 30.01,
+      "end": 30.44
+    },
+    {
+      "text": "From",
+      "start": 30.59,
+      "end": 30.9
+    },
+    {
+      "text": "domain",
+      "start": 30.92,
+      "end": 31.55
+    },
+    {
+      "text": "matches.",
+      "start": 31.68,
+      "end": 32.76
+    },
+    {
+      "text": "If",
+      "start": 32.87,
+      "end": 32.95
+    },
+    {
+      "text": "not,",
+      "start": 32.95,
+      "end": 33.41
+    },
+    {
+      "text": "the",
+      "start": 33.43,
+      "end": 33.72
+    },
+    {
+      "text": "bank's",
+      "start": 33.72,
+      "end": 34.28
+    },
+    {
+      "text": "rule",
+      "start": 34.29,
+      "end": 34.63
+    },
+    {
+      "text": "says",
+      "start": 34.63,
+      "end": 34.79
+    },
+    {
+      "text": "spam",
+      "start": 35.27,
+      "end": 35.43
+    },
+    {
+      "text": "folder,",
+      "start": 35.43,
+      "end": 36.06
+    },
+    {
+      "text": "or",
+      "start": 36.17,
+      "end": 36.61
+    },
+    {
+      "text": "reject.",
+      "start": 36.61,
+      "end": 37.92
+    },
+    {
+      "text": "Right",
+      "start": 38.57,
+      "end": 38.78
+    },
+    {
+      "text": "server,",
+      "start": 38.78,
+      "end": 39.4
+    },
+    {
+      "text": "real",
+      "start": 39.4,
+      "end": 39.67
+    },
+    {
+      "text": "signature,",
+      "start": 39.74,
+      "end": 40.34
+    },
+    {
+      "text": "matching",
+      "start": 40.43,
+      "end": 40.72
+    },
+    {
+      "text": "From",
+      "start": 40.72,
+      "end": 40.88
+    },
+    {
+      "text": "line.",
+      "start": 40.88,
+      "end": 41.06
+    },
+    {
+      "text": "That's",
+      "start": 41.06,
+      "end": 41.463
+    },
+    {
+      "text": "how",
+      "start": 41.463,
+      "end": 41.867
+    },
+    {
+      "text": "a",
+      "start": 41.867,
+      "end": 42.27
+    },
+    {
+      "text": "fake",
+      "start": 42.27,
+      "end": 42.36
+    },
+    {
+      "text": "bank",
+      "start": 42.43,
+      "end": 42.77
+    },
+    {
+      "text": "email",
+      "start": 42.81,
+      "end": 43.28
+    },
+    {
+      "text": "gets",
+      "start": 43.28,
+      "end": 43.56
+    },
+    {
+      "text": "caught.",
+      "start": 43.67,
+      "end": 44.28
+    },
+    {
+      "text": "Save",
+      "start": 44.39,
+      "end": 44.46
+    },
+    {
+      "text": "this",
+      "start": 44.46,
+      "end": 44.64
+    },
+    {
+      "text": "for",
+      "start": 44.64,
+      "end": 44.77
+    },
+    {
+      "text": "your",
+      "start": 44.77,
+      "end": 44.93
+    },
+    {
+      "text": "interview,",
+      "start": 44.95,
+      "end": 45.36
+    },
+    {
+      "text": "and",
+      "start": 45.36,
+      "end": 45.49
+    },
+    {
+      "text": "follow",
+      "start": 45.55,
+      "end": 45.87
+    },
+    {
+      "text": "for",
+      "start": 45.87,
+      "end": 46.04
+    },
+    {
+      "text": "part",
+      "start": 46.04,
+      "end": 46.21
+    },
+    {
+      "text": "forty.",
+      "start": 46.21,
+      "end": 46.72
+    }
+  ]
+}

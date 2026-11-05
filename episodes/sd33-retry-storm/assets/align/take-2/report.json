@@ -1,0 +1,15 @@
+{
+  "script_words": 106,
+  "transcript_words": 105,
+  "match_ratio": 1.0,
+  "corrections": [
+    {
+      "heard": "timeout,",
+      "script": "time out,",
+      "at": 6.19
+    }
+  ],
+  "dropped_transcript_words": [],
+  "unheard_script_words": [],
+  "verdict": "ok"
+}

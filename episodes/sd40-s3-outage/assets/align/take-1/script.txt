@@ -1,0 +1,15 @@
+One wrong input took Amazon S3 down for hours. Your tools need this guardrail.
+
+February 28th, 2017. An engineer followed a playbook to remove a few servers used for S3 billing.
+
+One input was typed wrong, and far more servers were removed than intended.
+
+Those servers also ran S3's index, which tracks where every object lives. No index, no reads or writes.
+
+The index needed a full restart, not done at that size in years. It took hours.
+
+The fix: the tool now removes servers slowly, and never below a system's minimum.
+
+One wrong input, no guardrail, hours down. Make your tools refuse big mistakes.
+
+Save this for your interview, and follow for part forty-one.

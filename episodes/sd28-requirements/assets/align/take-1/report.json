@@ -1,0 +1,20 @@
+{
+  "script_words": 112,
+  "transcript_words": 114,
+  "match_ratio": 1.0,
+  "corrections": [
+    {
+      "heard": "AP is",
+      "script": "APIs",
+      "at": 20.3
+    }
+  ],
+  "dropped_transcript_words": [
+    {
+      "heard": "a",
+      "at": 43.385
+    }
+  ],
+  "unheard_script_words": [],
+  "verdict": "ok"
+}

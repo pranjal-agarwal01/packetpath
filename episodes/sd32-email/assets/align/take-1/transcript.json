@@ -1,0 +1,674 @@
+[
+  {
+    "text": "Your",
+    "start": 0.09,
+    "end": 0.18,
+    "id": "w0"
+  },
+  {
+    "text": "email",
+    "start": 0.29,
+    "end": 0.53,
+    "id": "w1"
+  },
+  {
+    "text": "never",
+    "start": 0.53,
+    "end": 0.82,
+    "id": "w2"
+  },
+  {
+    "text": "goes",
+    "start": 0.82,
+    "end": 1.04,
+    "id": "w3"
+  },
+  {
+    "text": "straight",
+    "start": 1.04,
+    "end": 1.53,
+    "id": "w4"
+  },
+  {
+    "text": "to",
+    "start": 1.53,
+    "end": 1.61,
+    "id": "w5"
+  },
+  {
+    "text": "your",
+    "start": 1.72,
+    "end": 1.89,
+    "id": "w6"
+  },
+  {
+    "text": "friend.",
+    "start": 1.89,
+    "end": 2.28,
+    "id": "w7"
+  },
+  {
+    "text": "It",
+    "start": 2.37,
+    "end": 2.44,
+    "id": "w8"
+  },
+  {
+    "text": "crosses",
+    "start": 2.44,
+    "end": 3.01,
+    "id": "w9"
+  },
+  {
+    "text": "at",
+    "start": 3.06,
+    "end": 3.18,
+    "id": "w10"
+  },
+  {
+    "text": "least",
+    "start": 3.18,
+    "end": 3.57,
+    "id": "w11"
+  },
+  {
+    "text": "two",
+    "start": 3.67,
+    "end": 3.85,
+    "id": "w12"
+  },
+  {
+    "text": "servers.",
+    "start": 3.85,
+    "end": 4.7,
+    "id": "w13"
+  },
+  {
+    "text": "Your",
+    "start": 4.81,
+    "end": 4.89,
+    "id": "w14"
+  },
+  {
+    "text": "mail",
+    "start": 5.01,
+    "end": 5.22,
+    "id": "w15"
+  },
+  {
+    "text": "app",
+    "start": 5.22,
+    "end": 5.41,
+    "id": "w16"
+  },
+  {
+    "text": "hands",
+    "start": 5.41,
+    "end": 5.73,
+    "id": "w17"
+  },
+  {
+    "text": "it",
+    "start": 5.73,
+    "end": 5.81,
+    "id": "w18"
+  },
+  {
+    "text": "to",
+    "start": 5.87,
+    "end": 5.97,
+    "id": "w19"
+  },
+  {
+    "text": "your",
+    "start": 5.97,
+    "end": 6.16,
+    "id": "w20"
+  },
+  {
+    "text": "provider's",
+    "start": 6.16,
+    "end": 6.63,
+    "id": "w21"
+  },
+  {
+    "text": "outgoing",
+    "start": 6.73,
+    "end": 7.3,
+    "id": "w22"
+  },
+  {
+    "text": "server",
+    "start": 7.3,
+    "end": 7.8,
+    "id": "w23"
+  },
+  {
+    "text": "using",
+    "start": 7.9,
+    "end": 8.51,
+    "id": "w24"
+  },
+  {
+    "text": "a",
+    "start": 8.51,
+    "end": 8.65,
+    "id": "w25"
+  },
+  {
+    "text": "protocol",
+    "start": 8.65,
+    "end": 9.64,
+    "id": "w26"
+  },
+  {
+    "text": "called",
+    "start": 9.81,
+    "end": 10.64,
+    "id": "w27"
+  },
+  {
+    "text": "SMTP.",
+    "start": 10.64,
+    "end": 11.64,
+    "id": "w28"
+  },
+  {
+    "text": "That",
+    "start": 11.76,
+    "end": 12.26,
+    "id": "w29"
+  },
+  {
+    "text": "server",
+    "start": 12.26,
+    "end": 13.15,
+    "id": "w30"
+  },
+  {
+    "text": "asks",
+    "start": 13.15,
+    "end": 13.68,
+    "id": "w31"
+  },
+  {
+    "text": "DNS",
+    "start": 14,
+    "end": 14.24,
+    "id": "w32"
+  },
+  {
+    "text": "for",
+    "start": 14.24,
+    "end": 14.52,
+    "id": "w33"
+  },
+  {
+    "text": "the",
+    "start": 14.52,
+    "end": 14.79,
+    "id": "w34"
+  },
+  {
+    "text": "MX",
+    "start": 14.8,
+    "end": 14.98,
+    "id": "w35"
+  },
+  {
+    "text": "record",
+    "start": 14.98,
+    "end": 15.52,
+    "id": "w36"
+  },
+  {
+    "text": "of",
+    "start": 15.65,
+    "end": 15.69,
+    "id": "w37"
+  },
+  {
+    "text": "your",
+    "start": 15.69,
+    "end": 15.96,
+    "id": "w38"
+  },
+  {
+    "text": "friend's",
+    "start": 15.96,
+    "end": 16.5,
+    "id": "w39"
+  },
+  {
+    "text": "domain,",
+    "start": 16.5,
+    "end": 17.08,
+    "id": "w40"
+  },
+  {
+    "text": "the",
+    "start": 17.08,
+    "end": 17.17,
+    "id": "w41"
+  },
+  {
+    "text": "address",
+    "start": 17.25,
+    "end": 17.6,
+    "id": "w42"
+  },
+  {
+    "text": "of",
+    "start": 17.6,
+    "end": 17.9,
+    "id": "w43"
+  },
+  {
+    "text": "its",
+    "start": 17.9,
+    "end": 18.05,
+    "id": "w44"
+  },
+  {
+    "text": "mail",
+    "start": 18.08,
+    "end": 18.31,
+    "id": "w45"
+  },
+  {
+    "text": "server.",
+    "start": 18.31,
+    "end": 18.94,
+    "id": "w46"
+  },
+  {
+    "text": "Then",
+    "start": 19.03,
+    "end": 19.11,
+    "id": "w47"
+  },
+  {
+    "text": "it",
+    "start": 19.22,
+    "end": 19.33,
+    "id": "w48"
+  },
+  {
+    "text": "connects",
+    "start": 19.33,
+    "end": 19.86,
+    "id": "w49"
+  },
+  {
+    "text": "to",
+    "start": 19.86,
+    "end": 19.98,
+    "id": "w50"
+  },
+  {
+    "text": "that",
+    "start": 19.99,
+    "end": 20.24,
+    "id": "w51"
+  },
+  {
+    "text": "mail",
+    "start": 20.24,
+    "end": 20.51,
+    "id": "w52"
+  },
+  {
+    "text": "server",
+    "start": 20.51,
+    "end": 20.92,
+    "id": "w53"
+  },
+  {
+    "text": "and",
+    "start": 21.04,
+    "end": 21.3,
+    "id": "w54"
+  },
+  {
+    "text": "relays",
+    "start": 21.3,
+    "end": 22.02,
+    "id": "w55"
+  },
+  {
+    "text": "the",
+    "start": 22.02,
+    "end": 22.37,
+    "id": "w56"
+  },
+  {
+    "text": "message",
+    "start": 22.37,
+    "end": 22.95,
+    "id": "w57"
+  },
+  {
+    "text": "with",
+    "start": 23.28,
+    "end": 23.71,
+    "id": "w58"
+  },
+  {
+    "text": "SMTP",
+    "start": 23.71,
+    "end": 24.08,
+    "id": "w59"
+  },
+  {
+    "text": "again.",
+    "start": 24.25,
+    "end": 24.99,
+    "id": "w60"
+  },
+  {
+    "text": "The",
+    "start": 25.31,
+    "end": 25.35,
+    "id": "w61"
+  },
+  {
+    "text": "receiving",
+    "start": 25.35,
+    "end": 25.76,
+    "id": "w62"
+  },
+  {
+    "text": "server",
+    "start": 25.76,
+    "end": 26.03,
+    "id": "w63"
+  },
+  {
+    "text": "checks",
+    "start": 26.03,
+    "end": 26.3,
+    "id": "w64"
+  },
+  {
+    "text": "it",
+    "start": 26.3,
+    "end": 26.42,
+    "id": "w65"
+  },
+  {
+    "text": "for",
+    "start": 26.42,
+    "end": 26.66,
+    "id": "w66"
+  },
+  {
+    "text": "spam",
+    "start": 26.66,
+    "end": 26.98,
+    "id": "w67"
+  },
+  {
+    "text": "and",
+    "start": 26.98,
+    "end": 27.18,
+    "id": "w68"
+  },
+  {
+    "text": "fakes,",
+    "start": 27.18,
+    "end": 27.52,
+    "id": "w69"
+  },
+  {
+    "text": "then",
+    "start": 27.61,
+    "end": 27.69,
+    "id": "w70"
+  },
+  {
+    "text": "files",
+    "start": 27.81,
+    "end": 28.11,
+    "id": "w71"
+  },
+  {
+    "text": "it",
+    "start": 28.11,
+    "end": 28.24,
+    "id": "w72"
+  },
+  {
+    "text": "in",
+    "start": 28.24,
+    "end": 28.37,
+    "id": "w73"
+  },
+  {
+    "text": "the",
+    "start": 28.37,
+    "end": 28.56,
+    "id": "w74"
+  },
+  {
+    "text": "right",
+    "start": 28.56,
+    "end": 28.83,
+    "id": "w75"
+  },
+  {
+    "text": "mailbox.",
+    "start": 28.91,
+    "end": 29.55,
+    "id": "w76"
+  },
+  {
+    "text": "Your",
+    "start": 29.68,
+    "end": 29.75,
+    "id": "w77"
+  },
+  {
+    "text": "friend's",
+    "start": 29.87,
+    "end": 30.38,
+    "id": "w78"
+  },
+  {
+    "text": "app",
+    "start": 30.38,
+    "end": 30.58,
+    "id": "w79"
+  },
+  {
+    "text": "then",
+    "start": 30.58,
+    "end": 30.85,
+    "id": "w80"
+  },
+  {
+    "text": "pulls",
+    "start": 30.85,
+    "end": 31.18,
+    "id": "w81"
+  },
+  {
+    "text": "it",
+    "start": 31.18,
+    "end": 31.34,
+    "id": "w82"
+  },
+  {
+    "text": "from",
+    "start": 31.34,
+    "end": 31.51,
+    "id": "w83"
+  },
+  {
+    "text": "that",
+    "start": 31.52,
+    "end": 31.61,
+    "id": "w84"
+  },
+  {
+    "text": "mailbox,",
+    "start": 31.92,
+    "end": 32.56,
+    "id": "w85"
+  },
+  {
+    "text": "often",
+    "start": 32.66,
+    "end": 33.17,
+    "id": "w86"
+  },
+  {
+    "text": "over",
+    "start": 33.17,
+    "end": 33.65,
+    "id": "w87"
+  },
+  {
+    "text": "IMAP.",
+    "start": 33.71,
+    "end": 34.51,
+    "id": "w88"
+  },
+  {
+    "text": "Send,",
+    "start": 34.62,
+    "end": 35.19,
+    "id": "w89"
+  },
+  {
+    "text": "look",
+    "start": 35.19,
+    "end": 35.61,
+    "id": "w90"
+  },
+  {
+    "text": "up,",
+    "start": 35.66,
+    "end": 36.08,
+    "id": "w91"
+  },
+  {
+    "text": "relay,",
+    "start": 36.08,
+    "end": 36.92,
+    "id": "w92"
+  },
+  {
+    "text": "check,",
+    "start": 36.96,
+    "end": 37.66,
+    "id": "w93"
+  },
+  {
+    "text": "fetch.",
+    "start": 37.83,
+    "end": 38.59,
+    "id": "w94"
+  },
+  {
+    "text": "Server",
+    "start": 38.94,
+    "end": 39.39,
+    "id": "w95"
+  },
+  {
+    "text": "to",
+    "start": 39.39,
+    "end": 39.57,
+    "id": "w96"
+  },
+  {
+    "text": "server,",
+    "start": 39.57,
+    "end": 40.28,
+    "id": "w97"
+  },
+  {
+    "text": "never",
+    "start": 40.32,
+    "end": 40.64,
+    "id": "w98"
+  },
+  {
+    "text": "straight",
+    "start": 40.64,
+    "end": 40.86,
+    "id": "w99"
+  },
+  {
+    "text": "to",
+    "start": 41.18,
+    "end": 41.29,
+    "id": "w100"
+  },
+  {
+    "text": "them.",
+    "start": 41.29,
+    "end": 41.73,
+    "id": "w101"
+  },
+  {
+    "text": "Save",
+    "start": 41.85,
+    "end": 41.94,
+    "id": "w102"
+  },
+  {
+    "text": "this",
+    "start": 42.04,
+    "end": 42.2,
+    "id": "w103"
+  },
+  {
+    "text": "for",
+    "start": 42.2,
+    "end": 42.36,
+    "id": "w104"
+  },
+  {
+    "text": "your",
+    "start": 42.36,
+    "end": 42.58,
+    "id": "w105"
+  },
+  {
+    "text": "interview",
+    "start": 42.58,
+    "end": 43.05,
+    "id": "w106"
+  },
+  {
+    "text": "and",
+    "start": 43.15,
+    "end": 43.32,
+    "id": "w107"
+  },
+  {
+    "text": "follow",
+    "start": 43.32,
+    "end": 43.77,
+    "id": "w108"
+  },
+  {
+    "text": "for",
+    "start": 43.77,
+    "end": 44.1,
+    "id": "w109"
+  },
+  {
+    "text": "part",
+    "start": 44.1,
+    "end": 44.35,
+    "id": "w110"
+  },
+  {
+    "text": "33.",
+    "start": 44.35,
+    "end": 45.08,
+    "id": "w111"
+  }
+]

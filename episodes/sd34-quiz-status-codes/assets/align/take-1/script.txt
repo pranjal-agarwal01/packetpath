@@ -1,0 +1,15 @@
+Quiz: five status codes. Name all five before I do.
+
+Two hundred: OK. The request worked, and here's what you asked for.
+
+Three oh one: moved permanently. The page has a new address, so update your links and bookmarks.
+
+Four oh four: not found. The server has nothing at that address.
+
+Four twenty-nine: too many requests. You've hit a rate limit, so slow down and try later.
+
+Five oh three: service unavailable. The server is overloaded or down for maintenance.
+
+Twos worked, threes moved, fours are your mistake, fives are the server's. How many did you get?
+
+Save this for your interview, and follow for part thirty-five.

@@ -1,0 +1,15 @@
+Two slow seconds, and your own retries won't let your service recover.
+
+A server slows down, requests time out, and every client tries again.
+
+Now the slow server gets those requests twice, plus all the new ones.
+
+It slows down more, more requests fail, and they retry too. That's a retry storm.
+
+Stack it: three layers that each try three times turn one request into twenty-seven.
+
+The fix: back off, wait longer each time, add random jitter, and cap retries at one layer.
+
+Slow, retry, slower. Back off, add jitter, cap it, and the storm passes.
+
+Save this for your interview, and follow for part thirty-four.

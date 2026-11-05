@@ -1,0 +1,15 @@
+Only four parts make up every request your browser sends. Here they are.
+
+First, a method and a path: GET, and which page you want.
+
+Then headers: extra details, like which site it's for, what formats you accept, and your cookies.
+
+Last, a body, but only when you're sending something, like a form, with POST.
+
+The response starts with a status code. Two hundred means OK. Four oh four, not found.
+
+Then its own headers, like how long to cache it, and the body: the page, or some JSON.
+
+Method, path, headers, body. Status, headers, body. Every HTTP call has this shape.
+
+Save this for your interview, and follow for part thirty.

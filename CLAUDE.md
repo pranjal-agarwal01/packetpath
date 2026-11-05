@@ -171,7 +171,24 @@ stop and tell the user; don't work around it.
   has an optional thumbnail picker; leaving it at the default keeps frame 1 as the cover.
 - **Credits ran out** (2026-10-30): the workspace showed a quota of 34,426 with 388 left after six takes, and the
   other eight generations failed (failed takes aren't charged). A full batch needs about 9,000 credits, so check
-  with the user before a batch if the month's credits may be low.
+  with the user before a batch if the month's credits may be low. By 2026-11-05 they had reset: the 14 takes of
+  Episodes 27-40 plus one line re-record cost about 9,000. A failed take costs nothing, so the first take of a batch
+  doubles as the credit check.
+- **More voice slips** (2026-11-05): "retries" came out as "re-trees" (voice it from "re-tries"); "UDP" was voiced
+  from "U.D.P." from the start. Several takes generated at once can queue on a concurrency limit; they finish on
+  their own.
+- **Panel kit** (2026-11-05): `tools/generators/kit.py` has the shared pictures (server cube, database, browser,
+  phone, laptop, envelope, key, lock, a card of code lines) and the reveal moves; generators ep27-ep40 put it in
+  front of their own scene code. `build.py` joins scene.js into one line, so a comment in scene code must sit on a
+  line of its own. Recap items can't contain an apostrophe: `write_recap` turns every ' into " (Episode 34's
+  "SERVER'S" broke the recap's JS, and `hf check` caught it as invalid_inline_script_syntax). Five-item recaps call
+  `tighten_recap` so the last row clears the summary pill.
+- **Films longer than the music** (2026-11-05): `assets/music.mp3` is 52.0 s. From Episode 27 on, `tools/build.py`
+  loops it on a beat (jumps back 32 beats, 30 ms crossfade) when the film is longer; shorter films build exactly as
+  before.
+- **Caption tone** (2026-11-05): `detect.py` passes a caption only at 70+ overall with every signal at 55+. A list of
+  same-length steps written in the third person lands in REVIEW; contractions, "you" and "I", and a few short
+  sentences between long ones fix it.
 
 ## Rules that travel with the folder
 

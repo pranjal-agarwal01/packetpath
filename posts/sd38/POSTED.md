@@ -1,0 +1,6 @@
+# Posted
+
+| Platform | When | Link | Notes |
+|---|---|---|---|
+| Instagram Reel (@packetpath1210) | Not scheduled yet (slot Wed 11 Nov 2026, 7:00 PM IST) | - | On 2026-11-05 Business Suite in the Instagram profile (685b5ce6) was logged in as jobreach.app only, and asset 714584051731573 was not available |
+| YouTube Short (Packet Path, YouTube profile 88866aa0) | Not uploaded yet (slot Wed 11 Nov 2026, 7:00 PM IST) | - | The unverified channel's 10-uploads-a-day limit; upload on the next run |

@@ -1,0 +1,20 @@
+{
+  "script_words": 112,
+  "transcript_words": 109,
+  "match_ratio": 0.988,
+  "corrections": [
+    {
+      "heard": "okay,",
+      "script": "OK.",
+      "at": 26.83
+    },
+    {
+      "heard": "404",
+      "script": "oh",
+      "at": 27.617
+    }
+  ],
+  "dropped_transcript_words": [],
+  "unheard_script_words": [],
+  "verdict": "ok"
+}

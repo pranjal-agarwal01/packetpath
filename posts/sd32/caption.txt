@@ -1,0 +1,15 @@
+Your email never goes straight to your friend's phone. It passes through at least 2 mail servers on the way.
+
+(Simplified. SMTP is RFC 5321, IMAP is RFC 9051.)
+
+1. Send: your mail app hands the message to your provider's outgoing server, using SMTP.
+2. Look up: that server asks DNS for the MX record of your friend's domain, which says where its mail goes.
+3. Relay: it connects to that mail server and passes the message along, with SMTP again.
+4. Check: the receiving server checks it for spam and fakes (SPF, DKIM and DMARC get their own part soon), then files it in the right mailbox.
+5. Fetch: your friend's app pulls it from the mailbox, often over IMAP.
+
+Send, look up, relay, check, fetch. Server to server, never straight to them.
+
+Save it for your next interview. Part thirty-three drops tomorrow.
+
+#systemdesign #email #networking #backend #softwareengineering

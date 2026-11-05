@@ -1,0 +1,30 @@
+{
+  "script_words": 107,
+  "transcript_words": 99,
+  "match_ratio": 0.972,
+  "corrections": [
+    {
+      "heard": "301",
+      "script": "oh",
+      "at": 11.013
+    },
+    {
+      "heard": "404",
+      "script": "oh",
+      "at": 17.123
+    },
+    {
+      "heard": "503.",
+      "script": "oh",
+      "at": 29.263
+    }
+  ],
+  "dropped_transcript_words": [
+    {
+      "heard": "429.",
+      "at": 22.111
+    }
+  ],
+  "unheard_script_words": [],
+  "verdict": "ok"
+}

@@ -1,0 +1,15 @@
+Quiz: TCP or UDP? Email, DNS, a video call, SSH and a game. Pick yours before you scroll down.
+
+1. Sending an email: TCP. Every word you write has to arrive, in order, and SMTP runs over TCP to make sure it does.
+2. A DNS lookup: usually UDP, on port 53. One small question, one small answer. There's no connection to set up first, and big answers fall back to TCP.
+3. A video call: usually UDP. WebRTC sends audio and video that way, because a frame that shows up late is useless. Skip it.
+4. Typing commands over SSH: TCP. You can't lose a keystroke.
+5. Player positions in a fast online game: usually UDP. Once you've got a newer position, the old one's worthless.
+
+My rule: if every byte matters, it's TCP. If late means useless, it's UDP. Simple.
+
+How many did you get right?
+
+Save it for your next interview. Part twenty-eight drops tonight.
+
+#systemdesign #networking #tcp #udp #softwareengineering

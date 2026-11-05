@@ -1,0 +1,15 @@
+Nobody in a design interview wants your exact number. They want your method.
+
+First, say your assumptions out loud: ten million daily users, each posting twice a day.
+
+Next, per second: a day is about a hundred thousand seconds, so two hundred posts a second.
+
+Traffic isn't flat, so plan for double at peak: four hundred a second.
+
+Storage: at one kilobyte a post, that's twenty gigabytes a day, about thirty-six terabytes in five years.
+
+Last, decide: one database takes those writes, but that much data means planning to shard.
+
+Assume, divide, double, store, decide. Show the method, not just the number.
+
+Save this for your interview, and follow for part thirty-six.

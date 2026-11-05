@@ -1,0 +1,13 @@
+Quiz: 200, 301, 404, 429 and 503. Can you name all 5 HTTP status codes before you read on?
+
+1. 200 OK. Your request worked, and here's what you asked for.
+2. 301 Moved Permanently. The page has a new address for good, so update your links and bookmarks, because browsers are allowed to cache this answer.
+3. 404 Not Found. Nothing at that address.
+4. 429 Too Many Requests. You've hit a rate limit, so slow down and try later; it may even tell you when, in a Retry-After header.
+5. 503 Service Unavailable. The server's overloaded, or down for maintenance.
+
+The pattern I remember: 2xx worked, 3xx moved, 4xx is your mistake, 5xx is the server's. How many did you get?
+
+Save it for your next interview. Part thirty-five drops tomorrow.
+
+#systemdesign #http #webdev #backend #softwareengineering

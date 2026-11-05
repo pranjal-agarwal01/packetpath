@@ -1,0 +1,15 @@
+Your HTTPS key never crosses the internet. Not once. Here's how both sides get it.
+
+First, your browser says hello: the ciphers it supports, and a public key share.
+
+The server picks a cipher and answers with its own public key share.
+
+Each side mixes the other's share with its own private key. Both get the same secret.
+
+Then the server proves who it is, with a certificate signed by an authority your device trusts.
+
+That secret becomes the keys, and everything after is encrypted, in just one round trip.
+
+Hello, shares, secret, proof, encrypt. The key is made on both ends, never sent.
+
+Save this for your interview, and follow for part thirty-seven.

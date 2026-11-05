@@ -56,3 +56,31 @@
 .q-t { font: 600 32px "Geist Mono", monospace; fill: #f2f2f0; text-anchor: middle; }
 .doc { fill: #f2f2f0; stroke: none; }
 .doc-l { stroke: #050505; stroke-width: 2.6; stroke-linecap: round; fill: none; }
+.k-dash { fill: #0b0b0b; stroke: #8c8c8a; stroke-width: 2.4; stroke-dasharray: 10 9; }
+.k-cyl-on { stroke: #f2f2f0; stroke-width: 3; }
+.k-usr-d { fill: none; stroke: #6e6e6c; stroke-width: 3; stroke-linecap: round; }
+.k-cloud { fill: #0b0b0b; stroke: #f2f2f0; stroke-width: 3; stroke-linejoin: round; }
+.k-pg { fill: #0b0b0b; stroke: #8c8c8a; stroke-width: 2.4; stroke-linejoin: round; }
+.k-pg-on { fill: #0b0b0b; stroke: #f2f2f0; stroke-width: 2.8; stroke-linejoin: round; }
+.k-l { stroke: #4a4a48; stroke-width: 6; stroke-linecap: round; fill: none; }
+.k-l-on { stroke: #b9b9b7; stroke-width: 6; stroke-linecap: round; fill: none; }
+.k-env { fill: #0b0b0b; stroke: #8c8c8a; stroke-width: 2.6; stroke-linejoin: round; }
+.k-env-on { fill: #0b0b0b; stroke: #f2f2f0; stroke-width: 3; stroke-linejoin: round; }
+.k-flap { fill: none; stroke: #8c8c8a; stroke-width: 2.6; stroke-linejoin: round; }
+.k-flap-on { fill: none; stroke: #f2f2f0; stroke-width: 3; stroke-linejoin: round; }
+.k-lock { fill: #f2f2f0; }
+.k-shk { fill: none; stroke: #f2f2f0; stroke-width: 6; stroke-linecap: round; }
+.k-hole { fill: #050505; }
+.k-key { fill: none; stroke: #f2f2f0; stroke-width: 5; stroke-linecap: round; }
+.k-key-d { fill: none; stroke: #6e6e6c; stroke-width: 5; stroke-linecap: round; }
+.k-strike { stroke: #f2f2f0; stroke-width: 4; stroke-linecap: round; fill: none; }
+.k-big { font: 600 96px "Geist Mono", monospace; fill: #f2f2f0; text-anchor: middle; letter-spacing: 0.02em; }
+.k-num { font: 600 56px "Geist Mono", monospace; fill: #f2f2f0; text-anchor: middle; }
+.k-num-d { font: 600 56px "Geist Mono", monospace; fill: #5e5e5c; text-anchor: middle; }
+.k-code { font: 500 32px "Geist Mono", monospace; fill: #f2f2f0; letter-spacing: 0.01em; }
+.k-code-d { font: 400 32px "Geist Mono", monospace; fill: #8c8c8a; letter-spacing: 0.01em; }
+.sm { font-size: 24px; }
+
+.sf-c { fill: #161615; stroke: #3c3c3a; stroke-width: 1.2; }
+.sf-on { fill: #f2f2f0; }
+.sf-mid { fill: #6e6e6c; }

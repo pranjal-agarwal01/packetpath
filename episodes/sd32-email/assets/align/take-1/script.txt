@@ -1,0 +1,15 @@
+Your email never goes straight to your friend. It crosses at least two servers.
+
+Your mail app hands it to your provider's outgoing server, using a protocol called SMTP.
+
+That server asks DNS for the MX record of your friend's domain: the address of its mail server.
+
+Then it connects to that mail server and relays the message, with SMTP again.
+
+The receiving server checks it for spam and fakes, then files it in the right mailbox.
+
+Your friend's app then pulls it from that mailbox, often over IMAP.
+
+Send, look up, relay, check, fetch. Server to server, never straight to them.
+
+Save this for your interview, and follow for part thirty-three.

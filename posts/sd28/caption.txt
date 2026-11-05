@@ -1,0 +1,13 @@
+Your design needs 2 kinds of requirements. Most people stop after the first, and the second one shapes your architecture.
+
+1. Functional requirements: what your system does. Post a photo. Follow a friend. See a feed.
+2. Non-functional requirements: how well it does it, meaning how fast, how available, and how big it can grow before something gives.
+3. Functional ones shape your APIs and your data model. Non-functional ones shape the architecture.
+4. Each need points you to a choice. Fast feed? Add a cache. It can't go down? Add replicas.
+5. Put a number on every one, like "the feed loads in under a second". You can't design for "fast".
+
+I'd write both lists before you draw a single box. It takes 5 minutes. It shapes everything after.
+
+Save it for your next interview. Part twenty-nine drops tomorrow.
+
+#systemdesign #interviewprep #softwareengineering #backend #coding

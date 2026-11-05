@@ -1,0 +1,574 @@
+{
+  "words": [
+    {
+      "text": "Your",
+      "start": 0.07,
+      "end": 0.46
+    },
+    {
+      "text": "HTTPS",
+      "start": 0.49,
+      "end": 0.98
+    },
+    {
+      "text": "key",
+      "start": 1.29,
+      "end": 1.49
+    },
+    {
+      "text": "never",
+      "start": 1.49,
+      "end": 2.08
+    },
+    {
+      "text": "crosses",
+      "start": 2.14,
+      "end": 2.98
+    },
+    {
+      "text": "the",
+      "start": 2.98,
+      "end": 3.35
+    },
+    {
+      "text": "internet.",
+      "start": 3.35,
+      "end": 4.4
+    },
+    {
+      "text": "Not",
+      "start": 4.47,
+      "end": 4.73
+    },
+    {
+      "text": "once.",
+      "start": 4.73,
+      "end": 5.38
+    },
+    {
+      "text": "Here's",
+      "start": 5.59,
+      "end": 5.98
+    },
+    {
+      "text": "how",
+      "start": 5.98,
+      "end": 6.09
+    },
+    {
+      "text": "both",
+      "start": 6.21,
+      "end": 6.5
+    },
+    {
+      "text": "sides",
+      "start": 6.81,
+      "end": 6.91
+    },
+    {
+      "text": "get",
+      "start": 6.91,
+      "end": 7.12
+    },
+    {
+      "text": "it.",
+      "start": 7.17,
+      "end": 7.4
+    },
+    {
+      "text": "First,",
+      "start": 7.63,
+      "end": 8.02
+    },
+    {
+      "text": "your",
+      "start": 8.02,
+      "end": 8.29
+    },
+    {
+      "text": "browser",
+      "start": 8.29,
+      "end": 8.56
+    },
+    {
+      "text": "says",
+      "start": 8.85,
+      "end": 9.03
+    },
+    {
+      "text": "hello:",
+      "start": 9.03,
+      "end": 9.44
+    },
+    {
+      "text": "the",
+      "start": 9.59,
+      "end": 9.71
+    },
+    {
+      "text": "ciphers",
+      "start": 9.8,
+      "end": 10.22
+    },
+    {
+      "text": "it",
+      "start": 10.22,
+      "end": 10.36
+    },
+    {
+      "text": "supports,",
+      "start": 10.36,
+      "end": 10.96
+    },
+    {
+      "text": "and",
+      "start": 11.03,
+      "end": 11.15
+    },
+    {
+      "text": "a",
+      "start": 11.26,
+      "end": 11.32
+    },
+    {
+      "text": "public",
+      "start": 11.32,
+      "end": 11.86
+    },
+    {
+      "text": "key",
+      "start": 11.86,
+      "end": 11.95
+    },
+    {
+      "text": "share.",
+      "start": 12.25,
+      "end": 12.87
+    },
+    {
+      "text": "The",
+      "start": 12.95,
+      "end": 13.03
+    },
+    {
+      "text": "server",
+      "start": 13.03,
+      "end": 13.33
+    },
+    {
+      "text": "picks",
+      "start": 13.33,
+      "end": 13.58
+    },
+    {
+      "text": "a",
+      "start": 13.58,
+      "end": 13.63
+    },
+    {
+      "text": "cipher",
+      "start": 13.63,
+      "end": 13.86
+    },
+    {
+      "text": "and",
+      "start": 14.03,
+      "end": 14.15
+    },
+    {
+      "text": "answers",
+      "start": 14.26,
+      "end": 14.67
+    },
+    {
+      "text": "with",
+      "start": 14.67,
+      "end": 14.94
+    },
+    {
+      "text": "its",
+      "start": 14.94,
+      "end": 14.96
+    },
+    {
+      "text": "own",
+      "start": 15.25,
+      "end": 15.37
+    },
+    {
+      "text": "public",
+      "start": 15.37,
+      "end": 15.8
+    },
+    {
+      "text": "key",
+      "start": 15.8,
+      "end": 15.93
+    },
+    {
+      "text": "share.",
+      "start": 16.01,
+      "end": 16.64
+    },
+    {
+      "text": "Each",
+      "start": 16.71,
+      "end": 16.83
+    },
+    {
+      "text": "side",
+      "start": 16.94,
+      "end": 17.1
+    },
+    {
+      "text": "mixes",
+      "start": 17.1,
+      "end": 17.37
+    },
+    {
+      "text": "the",
+      "start": 17.38,
+      "end": 17.56
+    },
+    {
+      "text": "other's",
+      "start": 17.56,
+      "end": 17.96
+    },
+    {
+      "text": "share",
+      "start": 17.96,
+      "end": 18.25
+    },
+    {
+      "text": "with",
+      "start": 18.35,
+      "end": 18.47
+    },
+    {
+      "text": "its",
+      "start": 18.58,
+      "end": 18.73
+    },
+    {
+      "text": "own",
+      "start": 18.73,
+      "end": 18.85
+    },
+    {
+      "text": "private",
+      "start": 18.97,
+      "end": 19.26
+    },
+    {
+      "text": "key.",
+      "start": 19.57,
+      "end": 19.79
+    },
+    {
+      "text": "Both",
+      "start": 19.87,
+      "end": 19.99
+    },
+    {
+      "text": "get",
+      "start": 20.1,
+      "end": 20.26
+    },
+    {
+      "text": "the",
+      "start": 20.26,
+      "end": 20.37
+    },
+    {
+      "text": "same",
+      "start": 20.49,
+      "end": 20.74
+    },
+    {
+      "text": "secret.",
+      "start": 20.74,
+      "end": 21.4
+    },
+    {
+      "text": "Then",
+      "start": 21.47,
+      "end": 21.59
+    },
+    {
+      "text": "the",
+      "start": 21.7,
+      "end": 21.86
+    },
+    {
+      "text": "server",
+      "start": 21.91,
+      "end": 22.35
+    },
+    {
+      "text": "proves",
+      "start": 22.35,
+      "end": 22.8
+    },
+    {
+      "text": "who",
+      "start": 22.8,
+      "end": 23.0
+    },
+    {
+      "text": "it",
+      "start": 23.05,
+      "end": 23.2
+    },
+    {
+      "text": "is,",
+      "start": 23.2,
+      "end": 23.28
+    },
+    {
+      "text": "with",
+      "start": 23.45,
+      "end": 23.57
+    },
+    {
+      "text": "a",
+      "start": 23.57,
+      "end": 23.68
+    },
+    {
+      "text": "certificate",
+      "start": 23.68,
+      "end": 24.22
+    },
+    {
+      "text": "signed",
+      "start": 24.22,
+      "end": 24.37
+    },
+    {
+      "text": "by",
+      "start": 24.67,
+      "end": 24.72
+    },
+    {
+      "text": "an",
+      "start": 24.72,
+      "end": 24.82
+    },
+    {
+      "text": "authority",
+      "start": 24.82,
+      "end": 25.26
+    },
+    {
+      "text": "your",
+      "start": 25.35,
+      "end": 25.65
+    },
+    {
+      "text": "device",
+      "start": 25.65,
+      "end": 26.2
+    },
+    {
+      "text": "trusts.",
+      "start": 26.2,
+      "end": 27.04
+    },
+    {
+      "text": "That",
+      "start": 27.11,
+      "end": 27.23
+    },
+    {
+      "text": "secret",
+      "start": 27.34,
+      "end": 27.77
+    },
+    {
+      "text": "becomes",
+      "start": 27.77,
+      "end": 28.04
+    },
+    {
+      "text": "the",
+      "start": 28.33,
+      "end": 28.52
+    },
+    {
+      "text": "keys,",
+      "start": 28.52,
+      "end": 28.84
+    },
+    {
+      "text": "and",
+      "start": 28.91,
+      "end": 29.03
+    },
+    {
+      "text": "everything",
+      "start": 29.14,
+      "end": 29.7
+    },
+    {
+      "text": "after",
+      "start": 29.7,
+      "end": 29.83
+    },
+    {
+      "text": "is",
+      "start": 30.13,
+      "end": 30.17
+    },
+    {
+      "text": "encrypted,",
+      "start": 30.17,
+      "end": 30.75
+    },
+    {
+      "text": "in",
+      "start": 30.83,
+      "end": 30.95
+    },
+    {
+      "text": "just",
+      "start": 30.95,
+      "end": 31.33
+    },
+    {
+      "text": "one",
+      "start": 31.33,
+      "end": 31.63
+    },
+    {
+      "text": "round",
+      "start": 31.63,
+      "end": 32.11
+    },
+    {
+      "text": "trip.",
+      "start": 32.14,
+      "end": 32.84
+    },
+    {
+      "text": "Hello,",
+      "start": 32.91,
+      "end": 33.41
+    },
+    {
+      "text": "shares,",
+      "start": 33.53,
+      "end": 34.12
+    },
+    {
+      "text": "secret,",
+      "start": 34.13,
+      "end": 34.81
+    },
+    {
+      "text": "proof,",
+      "start": 34.89,
+      "end": 35.5
+    },
+    {
+      "text": "encrypt.",
+      "start": 35.5,
+      "end": 36.48
+    },
+    {
+      "text": "The",
+      "start": 36.55,
+      "end": 36.67
+    },
+    {
+      "text": "key",
+      "start": 36.78,
+      "end": 36.88
+    },
+    {
+      "text": "is",
+      "start": 36.88,
+      "end": 37.01
+    },
+    {
+      "text": "made",
+      "start": 37.01,
+      "end": 37.28
+    },
+    {
+      "text": "on",
+      "start": 37.28,
+      "end": 37.41
+    },
+    {
+      "text": "both",
+      "start": 37.41,
+      "end": 37.46
+    },
+    {
+      "text": "ends,",
+      "start": 37.77,
+      "end": 38.07
+    },
+    {
+      "text": "never",
+      "start": 38.13,
+      "end": 38.56
+    },
+    {
+      "text": "sent.",
+      "start": 38.62,
+      "end": 39.31
+    },
+    {
+      "text": "Save",
+      "start": 39.41,
+      "end": 39.53
+    },
+    {
+      "text": "this",
+      "start": 39.64,
+      "end": 39.8
+    },
+    {
+      "text": "for",
+      "start": 39.8,
+      "end": 39.91
+    },
+    {
+      "text": "your",
+      "start": 40.03,
+      "end": 40.2
+    },
+    {
+      "text": "interview,",
+      "start": 40.2,
+      "end": 40.69
+    },
+    {
+      "text": "and",
+      "start": 40.79,
+      "end": 40.91
+    },
+    {
+      "text": "follow",
+      "start": 41.02,
+      "end": 41.42
+    },
+    {
+      "text": "for",
+      "start": 41.42,
+      "end": 41.65
+    },
+    {
+      "text": "part",
+      "start": 41.65,
+      "end": 41.7
+    },
+    {
+      "text": "thirty-seven.",
+      "start": 42.01,
+      "end": 42.6
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+GET vs POST, and why GET should never change data | System Design 30

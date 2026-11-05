@@ -1,0 +1,13 @@
+Every request your browser sends is built from the same 4 parts, and every response from 3. Here's what's in each.
+
+1. Method and path: GET /photos says what you want done, and to which page.
+2. Headers: extra details, like Host (which site it's for), Accept (which formats you can read) and Cookie.
+3. Body: only when you're sending something, like a form submitted with POST. A plain GET usually has none.
+4. The response starts with a status code: 200 means OK, 404 means not found.
+5. Then its own headers, like Cache-Control (how long to keep a copy), and the body: the page, or some JSON.
+
+Method, path, headers, body. Status, headers, body. HTTP/2 and HTTP/3 send these as binary frames, but the parts are the same.
+
+Save it for your next interview. Part thirty drops tonight.
+
+#systemdesign #http #webdev #backend #softwareengineering

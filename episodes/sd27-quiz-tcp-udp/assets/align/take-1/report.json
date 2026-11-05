@@ -1,0 +1,20 @@
+{
+  "script_words": 108,
+  "transcript_words": 106,
+  "match_ratio": 0.963,
+  "corrections": [
+    {
+      "heard": "UDP3,",
+      "script": "UDP. Three:",
+      "at": 18.94
+    },
+    {
+      "heard": "UDP4,",
+      "script": "UDP. Four:",
+      "at": 24.04
+    }
+  ],
+  "dropped_transcript_words": [],
+  "unheard_script_words": [],
+  "verdict": "ok"
+}

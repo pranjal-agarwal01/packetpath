@@ -1,0 +1,15 @@
+Anyone can type your bank's address into an email's From line. Your inbox checks 3 DNS records before it believes it.
+
+(Simplified, from RFC 7208, RFC 6376 and RFC 7489.)
+
+1. SPF. Your bank publishes in DNS which servers may send its mail.
+2. Your mail provider then checks that the message really came from one of those servers, by looking at the address of the server that's connecting.
+3. DKIM. The bank's server signs each email, and the public key you'd check it with sits in DNS.
+4. Valid signature? Then the bank's domain signed it, and nobody changed it on the way.
+5. DMARC. The From domain has to match what SPF or DKIM checked. If it doesn't, the bank's rule says spam folder, or reject.
+
+Right server, real signature, matching From line. Real spam filters also weigh the content and the sender's reputation, but that's how a fake bank email gets caught.
+
+Save it for your next interview. Part forty drops tonight.
+
+#systemdesign #email #security #dns #softwareengineering

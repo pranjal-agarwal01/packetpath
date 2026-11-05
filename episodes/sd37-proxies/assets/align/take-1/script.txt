@@ -1,0 +1,15 @@
+Forward or reverse proxy? Don't mix them up. One question tells you which.
+
+A forward proxy sits in front of clients, like every laptop on an office network.
+
+Your request goes to it first, and it goes out to the website for you.
+
+The website only talks to the proxy, which can also block sites and cache pages.
+
+A reverse proxy sits in front of servers. You connect to it, and it picks a server.
+
+It balances load, handles HTTPS and caching, and you never see the servers behind it.
+
+So ask: who does it work for? Forward, the clients. Reverse, the servers.
+
+Save this for your interview, and follow for part thirty-eight.

@@ -1,0 +1,20 @@
+{
+  "script_words": 112,
+  "transcript_words": 108,
+  "match_ratio": 0.988,
+  "corrections": [
+    {
+      "heard": "100,000",
+      "script": "a",
+      "at": 13.06
+    },
+    {
+      "heard": "rights,",
+      "script": "writes,",
+      "at": 33.63
+    }
+  ],
+  "dropped_transcript_words": [],
+  "unheard_script_words": [],
+  "verdict": "ok"
+}

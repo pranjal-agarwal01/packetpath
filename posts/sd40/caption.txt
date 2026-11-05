@@ -1,0 +1,17 @@
+On February 28, 2017, one wrong input in a routine command took Amazon S3 in Northern Virginia down for hours.
+
+(From AWS's summary of the S3 service disruption in US-EAST-1.)
+
+1. An engineer followed an established playbook to remove a few servers from a subsystem that S3's billing uses.
+2. One input to the command was entered incorrectly, and a much larger set of servers was removed.
+3. Those servers also ran S3's index, which tracks where every object in the region lives. Without it, no reads and no writes.
+4. The index needed a full restart, which hadn't been done in the larger regions for many years. It took hours.
+5. AWS changed the tool to remove capacity more slowly, and to refuse to take any system below its minimum.
+
+Even AWS's own status dashboard couldn't be updated for a while, because it depended on S3.
+
+The lesson I take from it: make your tools refuse big mistakes.
+
+Save it for your next interview. Part forty-one drops tomorrow.
+
+#systemdesign #sre #outage #aws #devops

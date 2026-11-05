@@ -1,0 +1,13 @@
+A delete link that uses GET can get your data wiped by a crawler that's only following links. It's happened before.
+
+1. GET asks for something. It's meant to be safe: it reads, and it doesn't change anything.
+2. POST sends something for the server to act on: a form, a payment, a new comment.
+3. Because GET is safe, browsers, caches and crawlers send it freely. Some prefetch your links, and some retry them.
+4. So if your delete button is a plain GET link, you've built a trap. Any crawler that finds it can press it.
+5. GET also puts its data in the URL, and URLs end up in server logs and browser history.
+
+GET reads, POST changes. Don't ever let a plain link change your data.
+
+Save it for your next interview. Part thirty-one drops tomorrow.
+
+#systemdesign #http #webdev #backend #websecurity

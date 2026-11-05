@@ -1,0 +1,15 @@
+{
+  "script_words": 106,
+  "transcript_words": 103,
+  "match_ratio": 0.991,
+  "corrections": [],
+  "dropped_transcript_words": [],
+  "unheard_script_words": [
+    {
+      "script": "and",
+      "gap_s": 0.0,
+      "at": 30.849
+    }
+  ],
+  "verdict": "ok"
+}

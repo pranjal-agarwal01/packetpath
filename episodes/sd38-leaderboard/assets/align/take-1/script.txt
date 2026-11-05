@@ -1,0 +1,15 @@
+Never rank a million players by counting rows. Use this instead.
+
+First idea: a database table of scores. With an index on score, the top ten is quick.
+
+But "what's my rank?" means counting everyone above you, on every single request.
+
+Instead, keep a sorted set in Redis. It holds every player in score order, in memory.
+
+Adding points, the top ten, and any player's rank are each one fast command.
+
+Still write scores to a database, so you can rebuild the set if Redis loses it.
+
+A sorted set for ranks, a database for safety. No counting rows, even at a million.
+
+Save this for your interview, and follow for part thirty-nine.

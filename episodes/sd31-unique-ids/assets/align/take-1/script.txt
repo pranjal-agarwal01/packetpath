@@ -1,0 +1,15 @@
+Your tweet's ID never came from a central counter. It's sixty-four bits.
+
+One database counting up is simple, until every server is waiting on it.
+
+Random UUIDs need no coordination, but they're long, and they don't sort by time.
+
+Twitter's Snowflake fits an ID in sixty-four bits. Forty-one of them hold the time, in milliseconds.
+
+Ten bits name the machine, and twelve count up within the same millisecond.
+
+So each machine can make four thousand and ninety-six IDs per millisecond, roughly in time order.
+
+Time, machine, counter. Unique everywhere, and no server has to ask another.
+
+Save this for your interview, and follow for part thirty-two.

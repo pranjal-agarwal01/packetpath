@@ -1,0 +1,13 @@
+Your tweet's ID is 64 bits, and no central counter handed it out. Here's how Twitter's Snowflake makes IDs.
+
+1. One database counting 1, 2, 3 is simple, until every server is waiting on it. It's also one machine that can take everything down.
+2. Random UUIDs need no coordination, but they're 128 bits long and they don't sort by time.
+3. Snowflake packs an ID into 64 bits. 41 of them hold the time in milliseconds, counted from a fixed start date.
+4. 10 bits name the machine, and 12 bits count up within the same millisecond. One bit stays unused.
+5. So each machine can make 4,096 IDs per millisecond, and the IDs come out roughly in time order.
+
+Time, machine, counter. Unique everywhere, and no server has to ask another. If you'd rather use a standard, UUID v7 also puts the time first.
+
+Save it for your next interview. Part thirty-two drops tonight.
+
+#systemdesign #distributedsystems #backend #softwareengineering #twitter

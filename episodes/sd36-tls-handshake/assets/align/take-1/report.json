@@ -1,0 +1,15 @@
+{
+  "script_words": 114,
+  "transcript_words": 115,
+  "match_ratio": 0.998,
+  "corrections": [
+    {
+      "heard": "and crypt.",
+      "script": "encrypt.",
+      "at": 35.5
+    }
+  ],
+  "dropped_transcript_words": [],
+  "unheard_script_words": [],
+  "verdict": "ok"
+}
