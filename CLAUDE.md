@@ -201,7 +201,15 @@ stop and tell the user; don't work around it.
   scheduled, the Business Suite tab dropped out of Claude's tab group. Every new tab then opened Business Suite as
   the Facebook account "Pranjal Agarwal", which has no access to any Page or Instagram profile ("Unable to access
   Meta Business Suite with this account"). The packetpath1210 login seemed to hold only in the tab where the user
-  made it. Check "Share here" before every upload, and stop for the user when it isn't packetpath1210.
+  made it: after the user logged in again, that same tab scheduled the other 12 reels without dropping. Check "Share
+  here" before every upload, and stop for the user when it isn't packetpath1210.
+- **Business Suite reels in two batches** (2026-11-05): `python tools/mbs_reel_batch.py NN YYYY-MM-DD 9am|7pm <tabId>`
+  prints the steps that scheduled Episodes 28-40: one browser_batch up to "Add video", the `file_upload`, then one
+  browser_batch that pastes the caption, sets the date and time and clicks Schedule only after every check passes.
+  Mid-run, Chrome's translate changed the date picker's day labels ("Saturday, November 7, 2026" became "Saturday,
+  7 November 2026") and gave the minute and AM/PM fields Hindi aria-labels, so a day picked by its full label went
+  missing. The tool picks the day by number and year, checks the month in the date field and finds the time fields
+  by position. Right after Schedule, Content → Scheduled may not list the new reel until it's reloaded.
 
 ## Rules that travel with the folder
 

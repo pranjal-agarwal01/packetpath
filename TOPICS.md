@@ -84,18 +84,18 @@ systems, so each concept builds on the ones before.
 | 026 | Mon 2 Nov 2026, 7 PM | When it fails | Outage: Facebook, Instagram and WhatsApp go dark (Oct 4, 2021) | Meta engineering postmortem; Made 2026-10-30 (posts/sd26); scheduled on Instagram and YouTube |
 | 027 | Fri 6 Nov 2026, 9 AM | Quiz / recap | Quiz: TCP or UDP? Five apps, you pick | Made 2026-11-05 (posts/sd27); scheduled on Instagram and YouTube |
 | 028 | Fri 6 Nov 2026, 7 PM | Interview skills | Functional vs non-functional requirements | Made 2026-11-05 (posts/sd28); scheduled on Instagram and YouTube |
-| 029 | Sat 7 Nov 2026, 9 AM | Concept | What's inside an HTTP request and response | Made 2026-11-05 (posts/sd29); YouTube scheduled, Instagram waiting on the Business Suite login |
-| 030 | Sat 7 Nov 2026, 7 PM | This vs that | GET vs POST, and why GET should never change data | Made 2026-11-05 (posts/sd30); YouTube scheduled, Instagram waiting on the Business Suite login |
-| 031 | Sun 8 Nov 2026, 9 AM | Design | Design a unique ID generator (Snowflake-style IDs) | Made 2026-11-05 (posts/sd31); YouTube scheduled, Instagram waiting on the Business Suite login |
-| 032 | Sun 8 Nov 2026, 7 PM | Real app | How an email reaches an inbox | SMTP (RFC 5321), MX records; Made 2026-11-05 (posts/sd32); YouTube scheduled, Instagram waiting on the Business Suite login |
-| 033 | Mon 9 Nov 2026, 9 AM | When it fails | Pattern: Retry storm: when every client tries again at once | Made 2026-11-05 (posts/sd33); YouTube scheduled, Instagram waiting on the Business Suite login |
-| 034 | Mon 9 Nov 2026, 7 PM | Quiz / recap | Quiz: what do 200, 301, 404, 429 and 503 mean? | Made 2026-11-05 (posts/sd34); YouTube scheduled, Instagram waiting on the Business Suite login |
-| 035 | Tue 10 Nov 2026, 9 AM | Interview skills | Back-of-envelope estimation: the method | Made 2026-11-05 (posts/sd35); YouTube scheduled, Instagram waiting on the Business Suite login |
-| 036 | Tue 10 Nov 2026, 7 PM | Concept | The TLS handshake: how two strangers agree on a secret | Made 2026-11-05 (posts/sd36); YouTube scheduled, Instagram waiting on the Business Suite login |
-| 037 | Wed 11 Nov 2026, 9 AM | This vs that | Forward proxy vs reverse proxy | Made 2026-11-05 (posts/sd37); Instagram and YouTube not scheduled yet |
-| 038 | Wed 11 Nov 2026, 7 PM | Design | Design a leaderboard | Made 2026-11-05 (posts/sd38); Instagram and YouTube not scheduled yet |
-| 039 | Thu 12 Nov 2026, 9 AM | Real app | How spam filters decide: SPF, DKIM and DMARC | RFC 7208, RFC 6376, RFC 7489; Made 2026-11-05 (posts/sd39); Instagram and YouTube not scheduled yet |
-| 040 | Thu 12 Nov 2026, 7 PM | When it fails | Outage: AWS S3 and one mistyped command (Feb 28, 2017) | AWS S3 service disruption summary; Made 2026-11-05 (posts/sd40); Instagram and YouTube not scheduled yet |
+| 029 | Sat 7 Nov 2026, 9 AM | Concept | What's inside an HTTP request and response | Made 2026-11-05 (posts/sd29); scheduled on Instagram and YouTube |
+| 030 | Sat 7 Nov 2026, 7 PM | This vs that | GET vs POST, and why GET should never change data | Made 2026-11-05 (posts/sd30); scheduled on Instagram and YouTube |
+| 031 | Sun 8 Nov 2026, 9 AM | Design | Design a unique ID generator (Snowflake-style IDs) | Made 2026-11-05 (posts/sd31); scheduled on Instagram and YouTube |
+| 032 | Sun 8 Nov 2026, 7 PM | Real app | How an email reaches an inbox | SMTP (RFC 5321), MX records; Made 2026-11-05 (posts/sd32); scheduled on Instagram and YouTube |
+| 033 | Mon 9 Nov 2026, 9 AM | When it fails | Pattern: Retry storm: when every client tries again at once | Made 2026-11-05 (posts/sd33); scheduled on Instagram and YouTube |
+| 034 | Mon 9 Nov 2026, 7 PM | Quiz / recap | Quiz: what do 200, 301, 404, 429 and 503 mean? | Made 2026-11-05 (posts/sd34); scheduled on Instagram and YouTube |
+| 035 | Tue 10 Nov 2026, 9 AM | Interview skills | Back-of-envelope estimation: the method | Made 2026-11-05 (posts/sd35); scheduled on Instagram and YouTube |
+| 036 | Tue 10 Nov 2026, 7 PM | Concept | The TLS handshake: how two strangers agree on a secret | Made 2026-11-05 (posts/sd36); scheduled on Instagram and YouTube |
+| 037 | Wed 11 Nov 2026, 9 AM | This vs that | Forward proxy vs reverse proxy | Made 2026-11-05 (posts/sd37); Instagram scheduled, YouTube waiting for the daily upload limit |
+| 038 | Wed 11 Nov 2026, 7 PM | Design | Design a leaderboard | Made 2026-11-05 (posts/sd38); Instagram scheduled, YouTube waiting for the daily upload limit |
+| 039 | Thu 12 Nov 2026, 9 AM | Real app | How spam filters decide: SPF, DKIM and DMARC | RFC 7208, RFC 6376, RFC 7489; Made 2026-11-05 (posts/sd39); Instagram scheduled, YouTube waiting for the daily upload limit |
+| 040 | Thu 12 Nov 2026, 7 PM | When it fails | Outage: AWS S3 and one mistyped command (Feb 28, 2017) | AWS S3 service disruption summary; Made 2026-11-05 (posts/sd40); Instagram scheduled, YouTube waiting for the daily upload limit |
 | 041 | Fri 13 Nov 2026, 9 AM | Quiz / recap | Recap: the first month in 60 seconds |  |
 | 042 | Fri 13 Nov 2026, 7 PM | Interview skills | Latency numbers every engineer should know |  |
 | 043 | Sat 14 Nov 2026, 9 AM | Concept | Cookies and sessions: how a site remembers you |  |

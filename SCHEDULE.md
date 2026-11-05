@@ -4,16 +4,12 @@ Every episode, when it goes out and where. Episodes 01-06 went out at 7:00 PM IS
 a day, at 9:00 AM and 7:00 PM IST (user, 2026-10-22). Claude updates this after each run. Details per episode are in
 `posts/sdNN/POSTED.md`.
 
-**Last scheduled day: YouTube Tue 10 Nov 2026 (7:00 PM), Episode 36. Instagram: Fri 6 Nov 2026 (7:00 PM), Episode
-28.** The run on 2026-11-05 made Episodes 27-40 (all rendered, captioned and in `posts/sdNN/`) for Fri 6 Nov to Thu
-12 Nov, 9:00 AM and 7:00 PM IST. The six 3-5 Nov slots were skipped while ElevenLabs was out of credits, so every later
-target in TOPICS.md moved three days. Still to do:
+**Last scheduled day: Instagram Thu 12 Nov 2026 (7:00 PM), Episode 40. YouTube: Tue 10 Nov 2026 (7:00 PM), Episode
+36.** The run on 2026-11-05 made Episodes 27-40 (all rendered, captioned and in `posts/sdNN/`) for Fri 6 Nov to Thu
+12 Nov, 9:00 AM and 7:00 PM IST, and scheduled all 14 on Instagram (checked in Business Suite's Content → Scheduled).
+The six 3-5 Nov slots were skipped while ElevenLabs was out of credits, so every later target in TOPICS.md moved three
+days. Still to do:
 
-- **Instagram 29-40:** Business Suite in the Instagram profile (685b5ce6) works as packetpath1210 only in the tab
-  where the user logged in. Twice on 5 Nov (after Episode 27, and after Episode 28), that tab dropped out of Claude's
-  tab group right after a reel was scheduled, and a new tab opened Business Suite as the Facebook account "Pranjal
-  Agarwal", which has no access to any Page or Instagram profile. Once a tab Claude can reach shows "Share here:
-  packetpath1210", schedule 29-40 at the slots below (video and caption.txt from `posts/sdNN/`).
 - **YouTube 37-40:** the unverified channel hit its 10-a-day upload limit after Episode 36 (uploads about 11:50-12:15
   IST on 5 Nov). Upload them after about 12:15 IST on 6 Nov, or sooner after the channel's one-time verification.
 
@@ -47,15 +43,15 @@ target in TOPICS.md moved three days. Still to do:
 | 26 | Facebook, Instagram and WhatsApp go dark (Oct 4, 2021) | Mon 2 Nov 2026, 7:00 PM | Scheduled (Business Suite) | [Q5QkmZnW33Q](https://youtube.com/shorts/Q5QkmZnW33Q) | Scheduled |
 | 27 | Quiz: TCP or UDP? Five apps, you pick | Fri 6 Nov 2026, 9:00 AM | Scheduled (Business Suite) | [mHKDFgaGUds](https://youtube.com/shorts/mHKDFgaGUds) | Scheduled |
 | 28 | Functional vs non-functional requirements | Fri 6 Nov 2026, 7:00 PM | Scheduled (Business Suite) | [tpIicJ5KPi8](https://youtube.com/shorts/tpIicJ5KPi8) | Scheduled |
-| 29 | What's inside an HTTP request and response | Sat 7 Nov 2026, 9:00 AM | Not scheduled yet (Business Suite login) | [o65ljl1FRB8](https://youtube.com/shorts/o65ljl1FRB8) | YouTube scheduled; Instagram waiting |
-| 30 | GET vs POST, and why GET should never change data | Sat 7 Nov 2026, 7:00 PM | Not scheduled yet (Business Suite login) | [O0Fx4Qf0J-s](https://youtube.com/shorts/O0Fx4Qf0J-s) | YouTube scheduled; Instagram waiting |
-| 31 | Design a unique ID generator (Snowflake-style IDs) | Sun 8 Nov 2026, 9:00 AM | Not scheduled yet (Business Suite login) | [998hWIXRsPI](https://youtube.com/shorts/998hWIXRsPI) | YouTube scheduled; Instagram waiting |
-| 32 | How an email reaches an inbox | Sun 8 Nov 2026, 7:00 PM | Not scheduled yet (Business Suite login) | [G2iFm-v4EIg](https://youtube.com/shorts/G2iFm-v4EIg) | YouTube scheduled; Instagram waiting |
-| 33 | Retry storm: when every client tries again at once | Mon 9 Nov 2026, 9:00 AM | Not scheduled yet (Business Suite login) | [kS8lbI8-meI](https://youtube.com/shorts/kS8lbI8-meI) | YouTube scheduled; Instagram waiting |
-| 34 | Quiz: what do 200, 301, 404, 429 and 503 mean? | Mon 9 Nov 2026, 7:00 PM | Not scheduled yet (Business Suite login) | [Lnhz-qIKOiU](https://youtube.com/shorts/Lnhz-qIKOiU) | YouTube scheduled; Instagram waiting |
-| 35 | Back-of-envelope estimation: the method | Tue 10 Nov 2026, 9:00 AM | Not scheduled yet (Business Suite login) | [qsoSg64uhmI](https://youtube.com/shorts/qsoSg64uhmI) | YouTube scheduled; Instagram waiting |
-| 36 | The TLS handshake: how two strangers agree on a secret | Tue 10 Nov 2026, 7:00 PM | Not scheduled yet (Business Suite login) | [ApJ4MRxCP4c](https://youtube.com/shorts/ApJ4MRxCP4c) | YouTube scheduled; Instagram waiting |
-| 37 | Forward proxy vs reverse proxy | Wed 11 Nov 2026, 9:00 AM | Not scheduled yet (Business Suite login) | Not uploaded yet (daily limit) | Made; both platforms waiting |
-| 38 | Design a leaderboard | Wed 11 Nov 2026, 7:00 PM | Not scheduled yet (Business Suite login) | Not uploaded yet (daily limit) | Made; both platforms waiting |
-| 39 | How spam filters decide: SPF, DKIM and DMARC | Thu 12 Nov 2026, 9:00 AM | Not scheduled yet (Business Suite login) | Not uploaded yet (daily limit) | Made; both platforms waiting |
-| 40 | AWS S3 down for hours: one wrong input (Feb 28, 2017) | Thu 12 Nov 2026, 7:00 PM | Not scheduled yet (Business Suite login) | Not uploaded yet (daily limit) | Made; both platforms waiting |
+| 29 | What's inside an HTTP request and response | Sat 7 Nov 2026, 9:00 AM | Scheduled (Business Suite) | [o65ljl1FRB8](https://youtube.com/shorts/o65ljl1FRB8) | Scheduled |
+| 30 | GET vs POST, and why GET should never change data | Sat 7 Nov 2026, 7:00 PM | Scheduled (Business Suite) | [O0Fx4Qf0J-s](https://youtube.com/shorts/O0Fx4Qf0J-s) | Scheduled |
+| 31 | Design a unique ID generator (Snowflake-style IDs) | Sun 8 Nov 2026, 9:00 AM | Scheduled (Business Suite) | [998hWIXRsPI](https://youtube.com/shorts/998hWIXRsPI) | Scheduled |
+| 32 | How an email reaches an inbox | Sun 8 Nov 2026, 7:00 PM | Scheduled (Business Suite) | [G2iFm-v4EIg](https://youtube.com/shorts/G2iFm-v4EIg) | Scheduled |
+| 33 | Retry storm: when every client tries again at once | Mon 9 Nov 2026, 9:00 AM | Scheduled (Business Suite) | [kS8lbI8-meI](https://youtube.com/shorts/kS8lbI8-meI) | Scheduled |
+| 34 | Quiz: what do 200, 301, 404, 429 and 503 mean? | Mon 9 Nov 2026, 7:00 PM | Scheduled (Business Suite) | [Lnhz-qIKOiU](https://youtube.com/shorts/Lnhz-qIKOiU) | Scheduled |
+| 35 | Back-of-envelope estimation: the method | Tue 10 Nov 2026, 9:00 AM | Scheduled (Business Suite) | [qsoSg64uhmI](https://youtube.com/shorts/qsoSg64uhmI) | Scheduled |
+| 36 | The TLS handshake: how two strangers agree on a secret | Tue 10 Nov 2026, 7:00 PM | Scheduled (Business Suite) | [ApJ4MRxCP4c](https://youtube.com/shorts/ApJ4MRxCP4c) | Scheduled |
+| 37 | Forward proxy vs reverse proxy | Wed 11 Nov 2026, 9:00 AM | Scheduled (Business Suite) | Not uploaded yet (daily limit) | Instagram scheduled; YouTube waiting |
+| 38 | Design a leaderboard | Wed 11 Nov 2026, 7:00 PM | Scheduled (Business Suite) | Not uploaded yet (daily limit) | Instagram scheduled; YouTube waiting |
+| 39 | How spam filters decide: SPF, DKIM and DMARC | Thu 12 Nov 2026, 9:00 AM | Scheduled (Business Suite) | Not uploaded yet (daily limit) | Instagram scheduled; YouTube waiting |
+| 40 | AWS S3 down for hours: one wrong input (Feb 28, 2017) | Thu 12 Nov 2026, 7:00 PM | Scheduled (Business Suite) | Not uploaded yet (daily limit) | Instagram scheduled; YouTube waiting |

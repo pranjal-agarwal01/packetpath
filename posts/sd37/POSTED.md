@@ -2,5 +2,5 @@
 
 | Platform | When | Link | Notes |
 |---|---|---|---|
-| Instagram Reel (@packetpath1210) | Not scheduled yet (slot Wed 11 Nov 2026, 9:00 AM IST) | - | On 2026-11-05 Business Suite in the Instagram profile (685b5ce6) lost its packetpath1210 login: first jobreach.app only, then, twice right after a reel was scheduled, a Facebook account with no access to asset 714584051731573 |
+| Instagram Reel (@packetpath1210) | Scheduled for Wed 11 Nov 2026, 9:00 AM IST | (live link after it posts) | Meta Business Suite (Business Suite profile 685b5ce6), scheduled 2026-11-05. Caption: caption.txt. Thumbnail left at Business Suite's default; frame 1 is the cover (first-frame.png) |
 | YouTube Short (Packet Path, YouTube profile 88866aa0) | Not uploaded yet (slot Wed 11 Nov 2026, 9:00 AM IST) | - | The unverified channel's 10-uploads-a-day limit; upload on the next run |
