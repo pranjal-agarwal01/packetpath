@@ -1,0 +1,17 @@
+{
+  "lines": {
+    "2": "First, say your *assumptions* out loud: *10* *million* daily *users,* each posting *twice* a day.",
+    "3": "Next, per *second:* a day is about *100,000* seconds, so *200* *posts* a second.",
+    "4": "Traffic isn't *flat,* so plan for *double* at *peak:* *400* a second.",
+    "5": "Storage: at *1 KB* a post, that's *20 GB* a day, about *36 TB* in 5 years."
+  },
+  "title": "Back-of-envelope estimation",
+  "sheet": [
+    "10 million daily users, each posting twice a day.",
+    "A day is about 100,000 s, so 200 posts a second.",
+    "Traffic isn't flat. Double it: 400 a second.",
+    "1 KB a post: 20 GB a day, about 36 TB in 5 years.",
+    "One database takes the writes; plan to shard."
+  ],
+  "takeaway": "SHOW THE METHOD"
+}

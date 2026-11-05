@@ -1,0 +1,14 @@
+{
+  "lines": {
+    "5": "Stack it: *3* *layers* that each try *3* times turn one request into *27.*"
+  },
+  "title": "Retry storms",
+  "sheet": [
+    "A server slows, requests time out, clients retry.",
+    "The slow server gets every request twice.",
+    "It slows more, more fail, and they retry too.",
+    "3 layers × 3 tries = 27 calls from 1 request.",
+    "Back off, add jitter, retry at one layer only."
+  ],
+  "takeaway": "BACK OFF · JITTER · CAP"
+}

@@ -1,0 +1,17 @@
+{
+  "cover": "Your tweet's ID never came from a central counter. It's 64 bits.",
+  "lines": {
+    "4": "Twitter's *Snowflake* fits an ID in *64* bits. *41* of them hold the *time,* in *milliseconds.*",
+    "5": "*10* bits name the *machine,* and *12* count up within the same *millisecond.*",
+    "6": "So each machine can make *4,096* IDs per *millisecond,* roughly in time *order.*"
+  },
+  "title": "Unique IDs, Snowflake-style",
+  "sheet": [
+    "Simple, until every server waits on one database.",
+    "No coordination, but long, and not time-sorted.",
+    "64-bit ID: 41 bits are the time in milliseconds.",
+    "10 bits name the machine, 12 count per millisecond.",
+    "Up to 4,096 IDs per millisecond per machine."
+  ],
+  "takeaway": "NO SERVER ASKS ANOTHER"
+}

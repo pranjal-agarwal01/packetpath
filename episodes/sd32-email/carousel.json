@@ -1,0 +1,12 @@
+{
+  "cover": "Your email never goes straight to your friend.",
+  "title": "How an email reaches an inbox",
+  "sheet": [
+    "Your app hands it to your provider's server.",
+    "DNS gives the MX record: where the mail goes.",
+    "The message moves server to server, SMTP again.",
+    "The receiver checks for spam and fakes.",
+    "Your friend's app pulls it, often over IMAP."
+  ],
+  "takeaway": "NEVER STRAIGHT TO THEM"
+}

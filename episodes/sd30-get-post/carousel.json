@@ -1,0 +1,11 @@
+{
+  "title": "GET vs POST",
+  "sheet": [
+    "Asks for something. Safe: it changes nothing.",
+    "Sends something to act on: a form, a payment.",
+    "Browsers, caches and crawlers repeat GET freely.",
+    "A delete link with GET? A crawler can press it.",
+    "GET data sits in the URL: logs and history."
+  ],
+  "takeaway": "A LINK NEVER CHANGES DATA"
+}

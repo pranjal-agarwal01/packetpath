@@ -99,7 +99,10 @@ episode's carousel along with its reel.
   with an error if a text block still overflows at its smallest size. Look at every slide.
 - `posts/sdNN/carousel/caption.txt` passes the same gates as a reel's (`caption.py` READY, `detect.py` PASS). Point
   to the cheat sheet on slide 7 and end on the save ask, with no "Part N drops ..." line.
-- Schedule it in Business Suite's post composer (how Episode 28's went, 2026-11-05):
+- Schedule it with `python tools/mbs_carousel_batch.py NN YYYY-MM-DD 1pm|10pm <tabId>`: it prints one browser_batch
+  up to "Add photos/videos", the `file_upload` of the eight slides, and one browser_batch that checks the slide order,
+  pastes the caption, sets the date and time and clicks Schedule only when every check passes. It scheduled 27 and
+  29-40 on 2026-11-05. By hand, Business Suite's post composer works like this:
   1. Open `business.facebook.com/latest/composer/?asset_id=714584051731573&business_id=1049036477372660` and check
      that "Post it in" says packetpath1210 (Instagram only; Boost stays off).
   2. Run `tools/mbs_file_input.js`, click "Add photos/videos", `find` "pp video file input" (it takes several files)
@@ -112,6 +115,12 @@ episode's carousel along with its reel.
   5. Click the bottom Schedule. "Your post is scheduled" comes with a Boost upsell: never boost. Content → Scheduled
      lists the carousel as a public "Photo ·" ("फ़ोटो ·") row; in its page text each row's date and time come after
      its caption.
+- A stuck save (2026-11-05, Episode 39's carousel): once the composer sat on "Your post is being scheduled" for over
+  five minutes and never saved, and on the next try the date fields didn't appear after the switch. Never click
+  Schedule twice. Leave by the left menu's Content link (an in-app route, so no Chrome "Leave site?" dialog); the
+  composer's own "leave page?" modal discards with the button that isn't "Continue editing" (translate called it
+  "Do not change"). Check the slot in Content → Scheduled, then schedule it again from a fresh composer only if it's
+  missing. The third try went through.
 
 ## Posting: browsers and steps
 

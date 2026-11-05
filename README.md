@@ -32,6 +32,7 @@ and the profile copy.
 | `tools/ig/` | Quality checks: hook score, caption lint, human-tone score (vendored, MIT) |
 | `tools/vendor/` | Copied tools: script-align (word timings to the script), the audio carve (HyperFrames, Apache-2.0) |
 | `tools/mbs_file_input.js` | Lets the browser tools upload a video in Meta Business Suite |
+| `tools/mbs_carousel_batch.py` | Prints the browser steps that schedule one carousel in Business Suite's post composer |
 | `vendor/gsap/` | GSAP 3.14.2, copied into each episode's `assets/vendor/` (renders don't touch the network) |
 | `setup/claude-skills/` | The HyperFrames skills (0.8.112) that `doctor.py --fix` installs on a new machine |
 | `reference/` | The reel the format was modelled on (another creator's; for reference only) |

@@ -1,0 +1,13 @@
+Ranking a million players by counting rows gets slower with every player. Use a sorted set.
+
+1. First idea: a database table of scores. With an index on score, the top 10 is quick.
+2. But "what's my rank?" means counting everyone above you, on every single request.
+3. Instead, keep a sorted set in Redis. It holds every player in score order, in memory.
+4. Adding points (ZINCRBY), the top 10 (ZREVRANGE) and any player's rank (ZREVRANK) are one command each, O(log N).
+5. Still write every score to a database, so you can rebuild the sorted set if Redis loses it.
+
+A sorted set for ranks, a database for safety. No counting rows, even at a million players.
+
+Cheat sheet: slide 7. Save it for your next interview.
+
+#systemdesign #redis #backend #databases #softwareengineering

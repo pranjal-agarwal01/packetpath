@@ -1,0 +1,12 @@
+{
+  "cover": "Your HTTPS key never crosses the internet. Not once.",
+  "title": "The TLS handshake",
+  "sheet": [
+    "Browser sends its ciphers and a public key share.",
+    "Server picks a cipher, sends its own key share.",
+    "Other's share + own private key: same secret.",
+    "A trusted certificate proves who the server is.",
+    "The secret becomes the keys. One round trip."
+  ],
+  "takeaway": "MADE ON BOTH ENDS, NEVER SENT"
+}

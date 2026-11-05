@@ -1,0 +1,35 @@
+{
+  "cover": "Quiz: five status codes. Name all five before you swipe.",
+  "lines": {
+    "2": "*200:* *OK.* The request *worked,* and here's what you asked for.",
+    "3": "*301:* *moved* *permanently.* The page has a *new* *address,* so update your links and *bookmarks.*",
+    "4": "*404:* *not* *found.* The server has *nothing* at that address.",
+    "5": "*429:* *too* *many* *requests.* You've hit a *rate* *limit,* so slow down and try later.",
+    "6": "*503:* *service* *unavailable.* The server is *overloaded* or down for *maintenance.*",
+    "7": "*2xx* *worked,* *3xx* *moved,* *4xx* are your *mistake,* *5xx* are the *server's.* How many did you get?"
+  },
+  "title": "Status codes: the answers",
+  "sheet": [
+    [
+      "200 OK",
+      "It worked. Here's what you asked for."
+    ],
+    [
+      "301 MOVED PERMANENTLY",
+      "New address. Update your links and bookmarks."
+    ],
+    [
+      "404 NOT FOUND",
+      "Nothing at that address."
+    ],
+    [
+      "429 TOO MANY REQUESTS",
+      "Rate limited. Slow down and try later."
+    ],
+    [
+      "503 SERVICE UNAVAILABLE",
+      "Overloaded, or down for maintenance."
+    ]
+  ],
+  "takeaway": "2XX OK · 3XX MOVED · 4XX YOU · 5XX SERVER"
+}

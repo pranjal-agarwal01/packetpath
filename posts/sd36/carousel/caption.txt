@@ -1,0 +1,15 @@
+Your HTTPS key never crosses the internet. Here's how TLS 1.3 gets both sides to the same secret, step by step.
+
+(TLS 1.3, RFC 8446, simplified.)
+
+1. Hello: your browser sends the ciphers it supports and a public key share.
+2. The server picks a cipher and answers with its own public key share.
+3. Secret: each side combines the other's share with its own private key, and both get the same secret. If you only see the shares, you can't work it out.
+4. Proof: the server sends its certificate, signed by a certificate authority your device trusts, and proves it's got the matching private key.
+5. Encrypt: the secret becomes the session keys, and everything after that's encrypted. It all takes one round trip.
+
+Hello, shares, secret, proof, encrypt. It's made on both ends, and it's never sent.
+
+Cheat sheet: slide 7. Save it for your next interview.
+
+#systemdesign #security #networking #https #softwareengineering

@@ -38,7 +38,7 @@
   .sheet-title { position: absolute; left: 80px; right: 80px; top: 250px; font: 600 54px/1.12 "Geist", sans-serif;
     letter-spacing: -0.02em; }
   .rows { position: absolute; left: 80px; right: 80px; top: 404px; }
-  .row { display: grid; grid-template-columns: 74px 1fr; padding: 26px 0 28px; border-top: 2px solid #2a2a28; }
+  .row { display: grid; grid-template-columns: 74px 1fr; padding: 22px 0 24px; border-top: 2px solid #2a2a28; }
   .row:last-child { border-bottom: 2px solid #2a2a28; }
   .row .n { font: 500 26px/34px "Geist Mono", monospace; color: #6e6e6c; letter-spacing: 0.06em; }
   .row .lab { font: 500 26px/34px "Geist Mono", monospace; letter-spacing: 0.08em; color: #f2f2f0; }
@@ -170,12 +170,14 @@
       if (l.p.offsetHeight > l.box.clientHeight) l.box.setAttribute("data-overflow", "1");
     });
     document.querySelectorAll(".rows").forEach(function (rows) {
-      var size = 33;
+      var title = rows.parentNode.querySelector(".sheet-title"), size = 33;
+      rows.style.top = (title.offsetTop + title.offsetHeight + 34) + "px";
       while (rows.offsetTop + rows.offsetHeight > 1172 && size > 26) {
         size -= 1;
         rows.querySelectorAll(".txt").forEach(function (t) { t.style.fontSize = size + "px"; });
       }
       if (rows.offsetTop + rows.offsetHeight > 1172) rows.setAttribute("data-overflow", "1");
+      window.__sheetSize = size;
     });
   }
 

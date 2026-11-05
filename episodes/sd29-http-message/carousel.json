@@ -1,0 +1,30 @@
+{
+  "cover": "Only four parts make up every request your browser sends.",
+  "lines": {
+    "5": "The *response* starts with a *status* *code.* *200* means *OK.* *404*, not *found.*"
+  },
+  "title": "HTTP requests and responses",
+  "sheet": [
+    [
+      "REQUEST: METHOD + PATH",
+      "GET, and the page you want."
+    ],
+    [
+      "REQUEST: HEADERS",
+      "Which site, which formats, your cookies."
+    ],
+    [
+      "REQUEST: BODY",
+      "Only when you send something, like a form."
+    ],
+    [
+      "RESPONSE: STATUS CODE",
+      "200 means OK. 404 means not found."
+    ],
+    [
+      "RESPONSE: HEADERS + BODY",
+      "How long to cache it, then the page or JSON."
+    ]
+  ],
+  "takeaway": "EVERY HTTP CALL HAS THIS SHAPE"
+}

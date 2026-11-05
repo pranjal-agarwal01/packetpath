@@ -1,0 +1,12 @@
+{
+  "cover": "Your inbox doesn't trust the From line. It checks three DNS records first.",
+  "title": "SPF, DKIM and DMARC",
+  "sheet": [
+    "Your bank lists in DNS which servers may send.",
+    "Did the message come from one of those servers?",
+    "The bank's server signs each email. Key in DNS.",
+    "Valid signature: signed by the bank, unchanged.",
+    "No match? The bank's rule: spam folder or reject."
+  ],
+  "takeaway": "SERVER · SIGNATURE · MATCHING FROM"
+}

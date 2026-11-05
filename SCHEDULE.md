@@ -4,9 +4,10 @@ Every episode, when it goes out and where. Episodes 01-06 went out at 7:00 PM IS
 a day, at 9:00 AM and 7:00 PM IST (user, 2026-10-22). Claude updates this after each run. Details per episode are in
 `posts/sdNN/POSTED.md`.
 
-**Last scheduled day: Instagram Thu 12 Nov 2026 (7:00 PM), Episode 40. YouTube: Tue 10 Nov 2026 (7:00 PM), Episode
-36.** The run on 2026-11-05 made Episodes 27-40 (all rendered, captioned and in `posts/sdNN/`) for Fri 6 Nov to Thu
-12 Nov, 9:00 AM and 7:00 PM IST, and scheduled all 14 on Instagram (checked in Business Suite's Content → Scheduled).
+**Last scheduled day: Instagram Thu 12 Nov 2026 (7:00 PM), Episode 40; carousels Fri 13 Nov 2026 (1:00 PM),
+Episode 40's. YouTube: Tue 10 Nov 2026 (7:00 PM), Episode 36.** The run on 2026-11-05 made Episodes 27-40 (all
+rendered, captioned and in `posts/sdNN/`) for Fri 6 Nov to Thu 12 Nov, 9:00 AM and 7:00 PM IST, and scheduled all 14
+on Instagram (checked in Business Suite's Content → Scheduled).
 The six 3-5 Nov slots were skipped while ElevenLabs was out of credits, so every later target in TOPICS.md moved three
 days. Still to do:
 
@@ -15,12 +16,25 @@ days. Still to do:
 
 **Carousels (Instagram only, 1:00 PM and 10:00 PM IST; user, 2026-11-05):** each is the twin of a reel that has
 already gone out, in the second carousel slot after it: a 9 AM reel's at 10 PM the same day, a 7 PM reel's at 1 PM
-the next day (CLAUDE.md, "Carousels"). Episode 28's was the trial. The next "packetpath" batch makes the rest with
-their reels; reels 27 and 29-40 have no carousel yet.
+the next day (CLAUDE.md, "Carousels"). Episode 28's was the trial; the carousels of 27 and 29-40
+were backfilled the same day, so every reel of 6-12 Nov has one (checked in Content → Scheduled).
 
 | Carousel of | Goes live (IST) | Instagram (@packetpath1210) | Status |
 |---|---|---|---|
+| 27: Quiz: TCP or UDP? Five apps, you pick | Fri 6 Nov 2026, 10:00 PM | Scheduled (Business Suite, Photo post, 8 slides) | Scheduled |
 | 28: Functional vs non-functional requirements | Sat 7 Nov 2026, 1:00 PM | Scheduled (Business Suite, Photo post, 8 slides) | Scheduled |
+| 29: What's inside an HTTP request and response | Sat 7 Nov 2026, 10:00 PM | Scheduled (Business Suite, Photo post, 8 slides) | Scheduled |
+| 30: GET vs POST, and why GET should never change data | Sun 8 Nov 2026, 1:00 PM | Scheduled (Business Suite, Photo post, 8 slides) | Scheduled |
+| 31: Design a unique ID generator (Snowflake-style IDs) | Sun 8 Nov 2026, 10:00 PM | Scheduled (Business Suite, Photo post, 8 slides) | Scheduled |
+| 32: How an email reaches an inbox | Mon 9 Nov 2026, 1:00 PM | Scheduled (Business Suite, Photo post, 8 slides) | Scheduled |
+| 33: Retry storm: when every client tries again at once | Mon 9 Nov 2026, 10:00 PM | Scheduled (Business Suite, Photo post, 8 slides) | Scheduled |
+| 34: Quiz: what do 200, 301, 404, 429 and 503 mean? | Tue 10 Nov 2026, 1:00 PM | Scheduled (Business Suite, Photo post, 8 slides) | Scheduled |
+| 35: Back-of-envelope estimation: the method | Tue 10 Nov 2026, 10:00 PM | Scheduled (Business Suite, Photo post, 8 slides) | Scheduled |
+| 36: The TLS handshake: how two strangers agree on a secret | Wed 11 Nov 2026, 1:00 PM | Scheduled (Business Suite, Photo post, 8 slides) | Scheduled |
+| 37: Forward proxy vs reverse proxy | Wed 11 Nov 2026, 10:00 PM | Scheduled (Business Suite, Photo post, 8 slides) | Scheduled |
+| 38: Design a leaderboard | Thu 12 Nov 2026, 1:00 PM | Scheduled (Business Suite, Photo post, 8 slides) | Scheduled |
+| 39: How spam filters decide: SPF, DKIM and DMARC | Thu 12 Nov 2026, 10:00 PM | Scheduled (Business Suite, Photo post, 8 slides) | Scheduled |
+| 40: AWS S3 down for hours: one wrong input (Feb 28, 2017) | Fri 13 Nov 2026, 1:00 PM | Scheduled (Business Suite, Photo post, 8 slides) | Scheduled |
 
 | # | Topic | Goes live (IST) | Instagram (@packetpath1210) | YouTube Short | Status |
 |---|---|---|---|---|---|

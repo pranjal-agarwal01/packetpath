@@ -10,8 +10,15 @@ just before each panel fades out, so they are fully drawn. The words come from S
 step tags from the episode's tools/build.py, and the cheat sheet from the episode's carousel.json:
 
     {"cover": "Your design needs two kinds of requirements.",        (optional; default: script line 1)
+     "lines": {"5": "*200* means *OK.* *404*, not *found.*"},          (optional: script lines 2-7 as read, not
+                                                                     spoken; *word* marks a keyword)
+     "title": "GET vs POST",                                         (optional cheat sheet title; default: the
+                                                                     YouTube title)
      "sheet": ["What the system does: ...", ... five rows ...],      (a row may be ["LABEL", "text"])
      "takeaway": "WRITE BOTH LISTS FIRST"}                           (optional pill under the rows)
+
+A script spells numbers out for the voice ("four oh four"); give those lines in "lines" with digits. Keep the
+cheat sheet's title to one line and its rows to about 50 characters, or its text shrinks below 30 px.
 
 Writes posts/sdNN/carousel/01.png .. 08.png. Snapshots and the slide page go to the episode's
 snapshots/carousel/ (not in git).
@@ -91,6 +98,11 @@ def words(text, keys, norm):
     return [{"w": w, "k": norm(w) in keys} for w in text.split()]
 
 
+def marked(text):
+    """An override line: *word* is a keyword. Only plain spaces split words, so "1 KB" stays one."""
+    return [{"w": w.replace("*", ""), "k": w.startswith("*") and "*" in w[1:]} for w in text.split(" ") if w]
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("ep", help="episode, e.g. sd28")
@@ -112,8 +124,13 @@ def main():
     times = [0.0] + [round(frames[k + 1] - SETTLE, 3) for k in range(1, 6)] + [round(frames[7] - SETTLE, 3)]
     shots = snapshot(ep_dir, times, work, args.fresh)
 
-    title = (ROOT / "posts" / args.ep / "youtube-title.txt").read_text(encoding="utf-8").split(" | ")[0].strip()
-    names = [t.split(" · ", 1)[1] for t in build.TAGS[1:6]]
+    title = spec.get("title") or (ROOT / "posts" / args.ep / "youtube-title.txt").read_text(
+        encoding="utf-8").split(" | ")[0].strip()
+    names = [t.split(" · ", 1)[-1] for t in build.TAGS[1:6]]
+    over = spec.get("lines", {})
+
+    def line_words(k):
+        return marked(over[str(k + 1)]) if str(k + 1) in over else words(lines[k], build.KEYWORDS[k], build.norm)
     rows = [r if isinstance(r, list) else [names[k], r] for k, r in enumerate(spec["sheet"])]
     if len(rows) != 5:
         raise SystemExit("carousel.json: the cheat sheet needs five rows")
@@ -121,11 +138,11 @@ def main():
     slides = [{"kind": "cover", "title": spec.get("cover", lines[0]),
                "strip": crop(shots[0], STRIP, work / "strip-0.png"), "panel": crop(shots[0], PANEL, work / "panel-0.png")}]
     for k in range(1, 6):
-        slides.append({"kind": "step", "words": words(lines[k], build.KEYWORDS[k], build.norm),
+        slides.append({"kind": "step", "words": line_words(k),
                        "strip": crop(shots[k], STRIP, work / f"strip-{k}.png"),
                        "panel": crop(shots[k], PANEL, work / f"panel-{k}.png")})
     slides.append({"kind": "sheet", "tag": "CHEAT SHEET", "title": title, "rows": rows, "takeaway": spec.get("takeaway")})
-    slides.append({"kind": "close", "words": words(lines[6], build.KEYWORDS[6], build.norm),
+    slides.append({"kind": "close", "words": line_words(6),
                    "strip": crop(shots[6], STRIP, work / "strip-6.png"), "more": MORE})
 
     fonts = ROOT / "brand/fonts"
@@ -150,6 +167,7 @@ def main():
         tab.goto(page_file.as_uri())
         tab.wait_for_function("window.__ready === true")
         overflow = tab.evaluate("window.__overflow")
+        sheet_size = tab.evaluate("window.__sheetSize")
         for i in range(len(slides)):
             tab.screenshot(path=str(out / f"{i + 1:02d}.png"), clip={"x": 0, "y": i * H, "width": W, "height": H})
         browser.close()
@@ -159,7 +177,9 @@ def main():
         im = Image.open(out / f"{i + 1:02d}.png").resize((270, 338), Image.LANCZOS)
         sheet.paste(im, (12 + (i % 4) * 282, 12 + (i // 4) * 350))
     sheet.save(work / "contact.png")
-    print(f"wrote {len(slides)} slides to {out}  (contact sheet: {work / 'contact.png'})")
+    print(f"wrote {len(slides)} slides to {out}  (contact sheet: {work / 'contact.png'}, cheat sheet text {sheet_size} px)")
+    if sheet_size < 30:
+        print("NOTE: the cheat sheet text shrank below 30 px; shorten its title or rows")
     if overflow:
         print(f"WARNING: {overflow} text block(s) still overflow at the smallest size; shorten them")
         sys.exit(1)

@@ -1,0 +1,15 @@
+2 slow seconds can turn into a retry storm that keeps your service down. Here's how it builds, and the fix.
+
+1. A server slows down, your requests time out, and every client tries again.
+2. Now the slow server gets those requests twice, plus all the new ones.
+3. It slows down more, more requests fail, and they retry too. The extra load feeds itself.
+4. Stack it: if 3 layers each retry 3 times, one user request can turn into 27 calls at the bottom.
+5. The fix: back off (wait longer each time), add random jitter so your clients don't retry in sync, and retry at one layer only.
+
+Slow, retry, slower. Back off, add jitter, cap it, and you'll see the storm pass.
+
+(From the Google SRE book's chapter on cascading failures, and the AWS Builders' Library on timeouts, retries and backoff.)
+
+Cheat sheet: slide 7. Save it for your next interview.
+
+#systemdesign #sre #distributedsystems #devops #softwareengineering

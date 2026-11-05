@@ -1,0 +1,13 @@
+Forward proxy or reverse proxy? 2 kinds, opposite jobs, and one question that tells them apart.
+
+1. A forward proxy sits in front of clients, like every laptop on your office network.
+2. Your request goes to it first, and it goes out to the website for you.
+3. The website only talks to the proxy, and your proxy can block sites and cache pages.
+4. A reverse proxy sits in front of servers. You connect to it, and it picks a server behind it.
+5. It balances load, handles HTTPS and caching, and you never see the servers behind it. Nginx, HAProxy and Cloudflare work this way.
+
+Forward works for you, the client. Reverse works for the servers. That's the whole trick.
+
+Cheat sheet: slide 7. Save it for your next interview.
+
+#systemdesign #networking #backend #devops #softwareengineering

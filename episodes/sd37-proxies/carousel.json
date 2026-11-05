@@ -1,0 +1,12 @@
+{
+  "cover": "Forward or reverse proxy? One question tells you which.",
+  "title": "Forward proxy vs reverse proxy",
+  "sheet": [
+    "In front of clients, like an office network.",
+    "It goes out to the website for you.",
+    "Sites see only the proxy. It can block and cache.",
+    "In front of servers. It picks a server for you.",
+    "Balances load, handles HTTPS, hides the servers."
+  ],
+  "takeaway": "FORWARD → CLIENTS · REVERSE → SERVERS"
+}

@@ -1,0 +1,12 @@
+{
+  "cover": "One wrong input took Amazon S3 down for hours.",
+  "title": "The S3 outage, Feb 28, 2017",
+  "sheet": [
+    "A playbook step to remove a few billing servers.",
+    "One input typed wrong: far more servers removed.",
+    "They ran S3's index. No index, no reads or writes.",
+    "A full restart, not done at that size in years.",
+    "Now the tool removes slowly, never below a minimum."
+  ],
+  "takeaway": "MAKE TOOLS REFUSE BIG MISTAKES"
+}

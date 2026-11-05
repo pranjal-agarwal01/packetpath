@@ -1,0 +1,12 @@
+{
+  "cover": "Never rank a million players by counting rows.",
+  "title": "Design a leaderboard",
+  "sheet": [
+    "Scores in a table, indexed: the top ten is quick.",
+    "Your rank means counting everyone above you.",
+    "A Redis sorted set keeps players in score order.",
+    "Points, top ten, any rank: one fast command each.",
+    "Keep a database copy to rebuild the set."
+  ],
+  "takeaway": "SORTED SET → RANKS · DATABASE → SAFETY"
+}

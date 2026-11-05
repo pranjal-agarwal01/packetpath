@@ -1,0 +1,13 @@
+Back-of-envelope estimation in 5 steps: from 10 million users to about 200 posts a second and 36 TB.
+
+1. Assume out loud. 10 million daily users, each posting twice a day, gives you 20 million posts a day.
+2. Per second: a day has 86,400 seconds. Round it to 100,000. That's about 200 posts a second.
+3. Peak. Traffic isn't flat, so a common rule of thumb is to plan for about double, which takes you to 400 a second.
+4. Storage: 1 KB a post is 20 GB a day. Over 5 years, about 36 TB.
+5. Decide. One database handles 400 writes a second fine, but 36 TB is where I'd start planning to shard.
+
+Assume, divide, double, store, decide. Round hard. Say each step out loud so they can follow you.
+
+Cheat sheet: slide 7. Save it for your next interview.
+
+#systemdesign #interviewprep #softwareengineering #backend #coding

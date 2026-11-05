@@ -1,0 +1,27 @@
+{
+  "cover": "Quiz: TCP or UDP? Five apps. Pick before you swipe.",
+  "title": "TCP or UDP? The five answers",
+  "sheet": [
+    [
+      "EMAIL",
+      "TCP. Every word has to arrive, in order."
+    ],
+    [
+      "DNS LOOKUP",
+      "Usually UDP. One tiny question, one tiny answer."
+    ],
+    [
+      "VIDEO CALL",
+      "Usually UDP. A late frame is useless."
+    ],
+    [
+      "SSH",
+      "TCP. Every keystroke counts."
+    ],
+    [
+      "GAME POSITIONS",
+      "Usually UDP. Old positions are worthless."
+    ]
+  ],
+  "takeaway": "EVERY BYTE → TCP · LATE = USELESS → UDP"
+}
