@@ -15,10 +15,13 @@ and YouTube Studio in the browser (2026-10-12).
 ## What the user's words mean
 
 - **"packetpath"**: make AND schedule the next 7 days of episodes, two a day at **9:00 AM and 7:00 PM IST**
-  (user, 2026-10-22; before that it was one a day at 7 PM), so 14 episodes per batch. Start the day after the
+  (user, 2026-10-22; before that it was one a day at 7 PM), so 14 episodes per batch. Each episode also gets an
+  Instagram carousel at **1:00 PM or 10:00 PM IST** (user, 2026-11-05; Carousels below says which), so a batch
+  schedules 28 Instagram posts and 14 YouTube Shorts. Start the day after the
   last scheduled day, not today (if that day has already passed, start tomorrow). The last scheduled day is at the
   top of `SCHEDULE.md`; confirm it in the Business Suite Planner or YouTube Studio → Content → Shorts. Take topics
-  from `TOPICS.md` in order. Don't ask anything along the way. Report once at the end with a table of dates and links.
+  from `TOPICS.md` in order. Don't ask anything along the way. Report once at the end with a table of dates and
+  links, carousels included.
 - **"GO"**: the same full flow for the next single episode (or the ones the user names).
 - No script or video approval is needed. Keep every quality gate below. Stop only for a real blocker
   (out of credits, a browser not connected, a click the safety check refuses, a fact you can't verify) and say
@@ -67,7 +70,9 @@ pinned to 0.8.112).
    - YouTube title: "<topic> | System Design NN".
 8. **Schedule** both platforms (below), then write `posts/sdNN/POSTED.md` with the dates and links, add the row to
    `SCHEDULE.md` and move its "Last scheduled day" line. Once a post is live, change its status to Live and add
-   the Instagram link. Tick the episode in `TOPICS.md` too. Commit and push (see Repo and machines).
+   the Instagram link. Tick the episode in `TOPICS.md` too.
+9. **Carousel**: make and schedule the episode's carousel (Carousels, below), and add it to `POSTED.md` and to the
+   carousel table in `SCHEDULE.md`. Then commit and push (see Repo and machines).
 
 ## Format rules (locked by the user)
 
@@ -76,11 +81,15 @@ pinned to 0.8.112).
 - Calm: one picture per step, at most 3 elements, revealed one at a time, no decorative motion.
 - Frame 1 is the cover. The header, strip and hook picture are on screen at t=0.
 
-## Carousels (trial, user, 2026-11-05)
+## Carousels (user, 2026-11-05)
 
-The user wants Instagram carousels too, two a day at their own two times like the reels, and asked to try one
-first. "packetpath" and "GO" make no carousels until the user has seen the trial and picked the two times.
+Every episode also goes out as an Instagram carousel (Instagram only), two a day at **1:00 PM and 10:00 PM IST**.
+The user picked the times on 2026-11-05, after the Episode 28 trial. "packetpath" and "GO" make and schedule each
+episode's carousel along with its reel.
 
+- A carousel goes out in the second carousel slot after its reel, so a topic never comes back within a few hours:
+  a 9 AM reel's carousel at 10 PM the same day, a 7 PM reel's at 1 PM the next day (Episode 28: reel Fri 6 Nov
+  7 PM, carousel Sat 7 Nov 1 PM). Never before its reel: the carousel gives the whole topic away.
 - A carousel is the twin of a finished reel, so it costs no voice credits and makes no new claims. It has 8 slides
   at 1080×1350: the cover, the 5 steps (each spoken line in full, keywords underlined), a cheat sheet, and the
   recap line with save and follow. The pictures are the reel's own strip and panels.
@@ -90,7 +99,6 @@ first. "packetpath" and "GO" make no carousels until the user has seen the trial
   with an error if a text block still overflows at its smallest size. Look at every slide.
 - `posts/sdNN/carousel/caption.txt` passes the same gates as a reel's (`caption.py` READY, `detect.py` PASS). Point
   to the cheat sheet on slide 7 and end on the save ask, with no "Part N drops ..." line.
-- Post it after its reel, never before: the carousel gives the whole topic away.
 - Schedule it in Business Suite's post composer (how Episode 28's went, 2026-11-05):
   1. Open `business.facebook.com/latest/composer/?asset_id=714584051731573&business_id=1049036477372660` and check
      that "Post it in" says packetpath1210 (Instagram only; Boost stays off).

@@ -75,6 +75,8 @@ Cadence: TWICE A DAY from 23 Oct 2026 (user, 2026-10-22); daily before that (use
 bio says "New everyday!").
 Post times: 9:00 AM and 7:00 PM IST every day, Instagram and YouTube (user, 2026-10-22; 7:00 PM only before). Revisit with Insights'
 most-active times and YouTube's "When your viewers are on YouTube" once there's enough data.
+Carousels: every reel also goes out as an Instagram carousel, at 1:00 PM and 10:00 PM IST every day (user, 2026-11-05,
+after the Episode 28 trial). A 9 AM reel's carousel goes out at 10 PM, a 7 PM reel's at 1 PM the next day.
 Budget ~1,200 voice credits per episode; the series beat is reused, so no music credits. ~1,200 voice credits per episode (two takes).
 
 ## Profile (copy-ready)

@@ -13,8 +13,10 @@ days. Still to do:
 - **YouTube 37-40:** the unverified channel hit its 10-a-day upload limit after Episode 36 (uploads about 11:50-12:15
   IST on 5 Nov). Upload them after about 12:15 IST on 6 Nov, or sooner after the channel's one-time verification.
 
-**Carousels (Instagram only, trial from 2026-11-05):** each is the twin of a reel that has already gone out (see
-CLAUDE.md, "Carousels"). The user picks the two daily times after this trial.
+**Carousels (Instagram only, 1:00 PM and 10:00 PM IST; user, 2026-11-05):** each is the twin of a reel that has
+already gone out, in the second carousel slot after it: a 9 AM reel's at 10 PM the same day, a 7 PM reel's at 1 PM
+the next day (CLAUDE.md, "Carousels"). Episode 28's was the trial. The next "packetpath" batch makes the rest with
+their reels; reels 27 and 29-40 have no carousel yet.
 
 | Carousel of | Goes live (IST) | Instagram (@packetpath1210) | Status |
 |---|---|---|---|
