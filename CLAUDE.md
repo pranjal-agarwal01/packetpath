@@ -197,10 +197,11 @@ stop and tell the user; don't work around it.
   in-page "leave page?" modal (its Cancel keeps the composer, "Exit now" throws the reel away), and a plain
   navigation stops at Chrome's "Leave site?" dialog. The Scheduled list's caption preview goes through Chrome's
   translate (it showed "a video calls"); the editor itself is `notranslate`, so check the caption there.
-- **Business Suite login can change mid-run** (2026-11-05): after one reel was scheduled, the Instagram profile's
-  Business Suite turned into a Facebook login ("Pranjal Agarwal") with no access to any Page or Instagram profile,
-  and the next composer showed "Unable to access Meta Business Suite with this account". Check "Share here" before
-  every upload, and stop for the user when it isn't packetpath1210.
+- **Business Suite login can change mid-run** (2026-11-05): twice, a few seconds to minutes after a reel was
+  scheduled, the Business Suite tab dropped out of Claude's tab group. Every new tab then opened Business Suite as
+  the Facebook account "Pranjal Agarwal", which has no access to any Page or Instagram profile ("Unable to access
+  Meta Business Suite with this account"). The packetpath1210 login seemed to hold only in the tab where the user
+  made it. Check "Share here" before every upload, and stop for the user when it isn't packetpath1210.
 
 ## Rules that travel with the folder
 
