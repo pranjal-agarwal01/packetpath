@@ -1,0 +1,15 @@
+Logged in doesn't mean allowed. Your app needs both checks: authentication and authorization.
+
+Authentication asks one thing: who are you? You prove it with a password, a code, or a passkey.
+
+The server checks that proof, then gives you a session or a token that says it's you.
+
+Authorization asks the next thing: what are you allowed to do? It's checked on every request.
+
+Logged in, but trying to delete someone else's post? You're known, not allowed. That's a four oh three.
+
+No valid login at all is a four oh one, even though it's confusingly named Unauthorized.
+
+Authentication proves who you are. Authorization decides what you can do. Always check both.
+
+Save this for your interview, and follow for part forty-five.

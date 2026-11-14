@@ -1,0 +1,17 @@
+Never do byte math the slow way in an interview. Learn four jumps instead.
+
+2^10 is 1,024. Call it a thousand and the rest gets easy:
+
+1. 2^10 is about a thousand. That's a kilobyte.
+2. Every ten more powers of two, times a thousand again. 2^20 is about a million (MB), 2^30 a billion (GB), 2^40 a trillion (TB).
+3. Know your sizes. A character is 1 byte, a 32-bit int is 4, a 64-bit number is 8.
+4. Now multiply. A million users at 1 KB each? About 1 GB.
+5. A billion rows of 100 bytes is 100 GB. That fits on one disk.
+
+I round on purpose. You should too. Nobody in an interview cares that it's 1,073,741,824 bytes; they care that you got to about a gigabyte in five seconds and moved on.
+
+Thousand, million, billion, trillion. Four jumps.
+
+Cheat sheet: slide 7. Save it for your next interview.
+
+#systemdesign #softwareengineering #codinginterview #backend #programming

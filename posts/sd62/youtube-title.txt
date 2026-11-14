@@ -1,0 +1,1 @@
+Estimate: storage for 1 million photos | System Design 62

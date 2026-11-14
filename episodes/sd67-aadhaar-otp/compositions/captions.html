@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+  <head><meta charset="UTF-8"></head>
+  <body>
+    <template>
+      <style>
+        @font-face { font-family: "Geist"; src: url("fonts/Geist-400.woff2") format("woff2"); font-weight: 400; }
+@font-face { font-family: "Geist"; src: url("fonts/Geist-500.woff2") format("woff2"); font-weight: 500; }
+@font-face { font-family: "Geist"; src: url("fonts/Geist-600.woff2") format("woff2"); font-weight: 600; }
+@font-face { font-family: "Geist"; src: url("fonts/Geist-700.woff2") format("woff2"); font-weight: 700; }
+@font-face { font-family: "Geist Mono"; src: url("fonts/GeistMono-400.woff2") format("woff2"); font-weight: 400; }
+@font-face { font-family: "Geist Mono"; src: url("fonts/GeistMono-500.woff2") format("woff2"); font-weight: 500; }
+@font-face { font-family: "Geist Mono"; src: url("fonts/GeistMono-600.woff2") format("woff2"); font-weight: 600; }
+
+        #root { position: absolute; inset: 0; font-family: "Geist", sans-serif; }
+        #cap-layer { position: absolute; inset: 0; }
+        .cap-group { position: absolute; left: 60px; right: 60px; top: 244px; text-align: center;
+          font: 500 54px/1.2 "Geist", sans-serif; letter-spacing: -0.012em; color: #8c8c8a; }
+        .cap-w { display: inline-block; position: relative; margin: 0 0.12em; will-change: transform, opacity, filter; }
+        .cap-w.k { color: #f2f2f0; font-weight: 600; }
+        .cap-u { position: absolute; left: 0; right: 0; bottom: -2px; height: 4px; background: #f2f2f0; border-radius: 2px; }
+      </style>
+
+      <div id="root" data-composition-id="captions" data-width="1080" data-height="1920"><div id="cap-layer"></div></div>
+
+      <script>
+        var CAPS = {"total": 56.79, "groups": [[{"w": "The", "s": 0.38, "e": 0.647, "k": false}, {"w": "app", "s": 0.647, "e": 0.913, "k": true}, {"w": "never", "s": 0.913, "e": 1.298, "k": true}, {"w": "checks", "s": 1.298, "e": 1.742, "k": true}, {"w": "your", "s": 1.742, "e": 2.068, "k": false}, {"w": "Aadhaar", "s": 2.068, "e": 2.571, "k": true}, {"w": "OTP.", "s": 2.571, "e": 3.086, "k": true}], [{"w": "UIDAI", "s": 3.536, "e": 4.26, "k": true}, {"w": "checks", "s": 4.26, "e": 4.663, "k": true}, {"w": "it,", "s": 4.82, "e": 5.296, "k": false}, {"w": "in", "s": 5.496, "e": 5.758, "k": false}, {"w": "five", "s": 5.758, "e": 6.169, "k": true}, {"w": "steps.", "s": 6.169, "e": 6.655, "k": false}], [{"w": "One:", "s": 7.305, "e": 7.673, "k": false}, {"w": "the", "s": 7.95, "e": 8.209, "k": false}, {"w": "app", "s": 8.209, "e": 8.468, "k": false}, {"w": "sends", "s": 8.468, "e": 8.843, "k": false}, {"w": "your", "s": 8.843, "e": 9.16, "k": false}, {"w": "Aadhaar", "s": 9.16, "e": 9.649, "k": true}, {"w": "number", "s": 9.649, "e": 10.081, "k": true}, {"w": "to", "s": 10.081, "e": 10.283, "k": false}, {"w": "UIDAI,", "s": 10.283, "e": 11.06, "k": true}], [{"w": "through", "s": 11.261, "e": 11.536, "k": false}, {"w": "a", "s": 11.693, "e": 11.869, "k": false}, {"w": "licensed", "s": 11.869, "e": 12.538, "k": true}, {"w": "agency's", "s": 12.646, "e": 13.159, "k": true}, {"w": "secure", "s": 13.159, "e": 13.612, "k": true}, {"w": "link.", "s": 13.612, "e": 13.944, "k": true}], [{"w": "Two:", "s": 14.594, "e": 14.932, "k": false}], [{"w": "UIDAI", "s": 15.21, "e": 16.157, "k": false}, {"w": "makes", "s": 16.291, "e": 16.69, "k": false}, {"w": "a", "s": 16.69, "e": 16.844, "k": false}, {"w": "one-time", "s": 16.844, "e": 17.367, "k": true}, {"w": "password", "s": 17.367, "e": 17.951, "k": true}, {"w": "and", "s": 17.951, "e": 18.228, "k": false}, {"w": "sends", "s": 18.228, "e": 18.628, "k": false}, {"w": "it", "s": 18.628, "e": 18.843, "k": false}, {"w": "to", "s": 18.843, "e": 19.058, "k": false}, {"w": "your", "s": 19.058, "e": 19.396, "k": false}, {"w": "registered", "s": 19.396, "e": 20.104, "k": true}, {"w": "mobile", "s": 20.104, "e": 20.565, "k": true}, {"w": "or", "s": 20.661, "e": 20.893, "k": false}, {"w": "email.", "s": 20.893, "e": 21.325, "k": true}], [{"w": "Three:", "s": 21.975, "e": 22.374, "k": false}, {"w": "you", "s": 22.674, "e": 22.937, "k": false}, {"w": "type", "s": 22.937, "e": 23.258, "k": true}, {"w": "it", "s": 23.342, "e": 23.546, "k": false}, {"w": "into", "s": 23.546, "e": 23.865, "k": false}, {"w": "the", "s": 23.865, "e": 24.127, "k": false}, {"w": "app.", "s": 24.439, "e": 24.735, "k": false}], [{"w": "Only", "s": 24.735, "e": 25.097, "k": true}, {"w": "one", "s": 25.097, "e": 25.394, "k": true}, {"w": "OTP", "s": 25.394, "e": 25.966, "k": false}, {"w": "is", "s": 25.966, "e": 26.197, "k": false}, {"w": "valid", "s": 26.197, "e": 26.625, "k": true}, {"w": "at", "s": 26.625, "e": 26.855, "k": false}, {"w": "a", "s": 26.855, "e": 27.02, "k": false}, {"w": "time,", "s": 27.02, "e": 27.382, "k": false}, {"w": "and", "s": 27.677, "e": 28.001, "k": false}, {"w": "it", "s": 28.184, "e": 28.447, "k": false}, {"w": "expires.", "s": 28.447, "e": 29.087, "k": true}], [{"w": "Four:", "s": 29.737, "e": 30.02, "k": false}, {"w": "the", "s": 30.308, "e": 30.581, "k": false}, {"w": "app", "s": 30.581, "e": 30.854, "k": false}, {"w": "encrypts", "s": 30.854, "e": 31.431, "k": true}, {"w": "it", "s": 31.431, "e": 31.644, "k": false}, {"w": "with", "s": 31.644, "e": 31.977, "k": false}, {"w": "a", "s": 31.977, "e": 32.129, "k": false}, {"w": "fresh", "s": 32.129, "e": 32.524, "k": true}, {"w": "key,", "s": 32.826, "e": 33.107, "k": true}], [{"w": "which", "s": 33.107, "e": 33.511, "k": false}, {"w": "is", "s": 33.511, "e": 33.729, "k": false}, {"w": "locked", "s": 33.729, "e": 34.196, "k": true}, {"w": "with", "s": 34.196, "e": 34.539, "k": false}, {"w": "UIDAI's", "s": 34.539, "e": 35.006, "k": false}, {"w": "public", "s": 35.006, "e": 35.473, "k": true}, {"w": "key.", "s": 35.56, "e": 35.793, "k": true}], [{"w": "Five:", "s": 36.444, "e": 36.763, "k": false}], [{"w": "UIDAI's", "s": 37.135, "e": 37.682, "k": false}, {"w": "central", "s": 37.682, "e": 38.302, "k": true}, {"w": "database", "s": 38.302, "e": 38.995, "k": true}, {"w": "checks", "s": 38.995, "e": 39.541, "k": true}, {"w": "it", "s": 39.541, "e": 39.797, "k": false}, {"w": "and", "s": 39.797, "e": 40.125, "k": false}, {"w": "sends", "s": 40.283, "e": 40.71, "k": false}, {"w": "back", "s": 40.71, "e": 41.071, "k": false}, {"w": "a", "s": 41.071, "e": 41.235, "k": false}, {"w": "digitally", "s": 41.235, "e": 41.924, "k": false}, {"w": "signed", "s": 41.924, "e": 42.417, "k": true}, {"w": "yes", "s": 42.417, "e": 42.712, "k": true}, {"w": "or", "s": 42.712, "e": 42.942, "k": false}, {"w": "no.", "s": 42.942, "e": 43.172, "k": true}], [{"w": "Number", "s": 43.822, "e": 44.499, "k": true}, {"w": "in,", "s": 44.499, "e": 44.814, "k": false}, {"w": "code", "s": 45.102, "e": 45.442, "k": true}, {"w": "to", "s": 45.442, "e": 45.658, "k": false}, {"w": "your", "s": 45.658, "e": 45.998, "k": false}, {"w": "phone,", "s": 45.998, "e": 46.4, "k": false}], [{"w": "encrypted", "s": 46.765, "e": 47.157, "k": true}, {"w": "check,", "s": 47.248, "e": 47.817, "k": false}, {"w": "signed", "s": 48.073, "e": 48.593, "k": true}, {"w": "answer.", "s": 48.593, "e": 49.113, "k": true}], [{"w": "The", "s": 49.563, "e": 49.692, "k": false}, {"w": "app", "s": 49.801, "e": 50.035, "k": false}, {"w": "just", "s": 50.255, "e": 50.429, "k": false}, {"w": "passes", "s": 50.534, "e": 50.956, "k": true}, {"w": "it", "s": 50.956, "e": 51.153, "k": false}, {"w": "on.", "s": 51.265, "e": 51.591, "k": false}], [{"w": "Save", "s": 52.241, "e": 52.476, "k": true}, {"w": "this", "s": 52.476, "e": 52.712, "k": false}, {"w": "for", "s": 52.712, "e": 52.905, "k": false}, {"w": "your", "s": 52.905, "e": 53.14, "k": false}, {"w": "interview,", "s": 53.14, "e": 53.59, "k": false}], [{"w": "and", "s": 53.788, "e": 53.795, "k": false}, {"w": "follow", "s": 53.892, "e": 54.307, "k": true}, {"w": "for", "s": 54.307, "e": 54.555, "k": false}, {"w": "part", "s": 54.555, "e": 54.859, "k": true}, {"w": "sixty-eight.", "s": 54.859, "e": 55.495, "k": true}]]};
+        (function () {
+          var root = document.getElementById("cap-layer");
+          var tl = gsap.timeline({ paused: true });
+          var groups = CAPS.groups, gate = 0;
+          groups.forEach(function (grp, gi) {
+            var box = document.createElement("div");
+            box.className = "cap-group";
+            box.id = "cap-" + gi;
+            root.appendChild(box);
+            grp.forEach(function (w, wi) {
+              var span = document.createElement("span");
+              span.className = "cap-w" + (w.k ? " k" : "");
+              span.textContent = w.w;
+              box.appendChild(span);
+              if (wi < grp.length - 1) box.appendChild(document.createTextNode(" "));
+              var t = Math.max(0, w.s - 0.05, gate);
+              tl.fromTo(span, { opacity: 0, y: 6 },
+                { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, t);
+              if (w.k) {
+                var u = document.createElement("span");
+                u.className = "cap-u";
+                span.appendChild(u);
+                tl.fromTo(u, { scaleX: 0, transformOrigin: "0% 50%" },
+                  { scaleX: 1, duration: 0.32, ease: "power3.out" }, t + 0.08);
+              }
+            });
+            var next = groups[gi + 1];
+            if (next) {
+              var out = Math.max(grp[grp.length - 1].e + 0.02, next[0].s - 0.26);
+              tl.fromTo(box, { opacity: 1, filter: "blur(0px)" },
+                { opacity: 0, filter: "blur(8px)", duration: 0.16, ease: "power2.in", immediateRender: false }, out);
+              gate = out + 0.17;
+            }
+          });
+          window.__timelines["captions"] = tl;
+        })();
+      </script>
+    </template>
+  </body>
+</html>

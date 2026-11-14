@@ -1,0 +1,15 @@
+The app you type your Aadhaar OTP into never checks it. UIDAI does, in 5 steps.
+
+(Simplified, from UIDAI's OTP Request API 2.5 and authentication documents.)
+
+1. The app sends your Aadhaar number to UIDAI, through a licensed agency (an ASA) over a secure link.
+2. UIDAI makes a one-time password and sends it to your registered mobile or email.
+3. You type it into the app. Only one OTP is valid at a time, and it expires.
+4. The app encrypts it with a fresh key, and that key is locked with UIDAI's public key, so only UIDAI can open it.
+5. UIDAI's central database checks it and sends back a digitally signed yes or no.
+
+What I find neat: the app never knows the right code. It just passes yours on and waits for the answer.
+
+Save it for your next interview. Part sixty-eight drops tonight.
+
+#systemdesign #aadhaar #security #india #softwareengineering

@@ -1,0 +1,12 @@
+{
+  "cover": "Never send a shared key in the open.",
+  "title": "Symmetric vs asymmetric",
+  "sheet": [
+    "One key locks and unlocks. Fast (AES).",
+    "Both sides need it; sent openly, it leaks.",
+    "Key pair: public locks, only private unlocks.",
+    "Safe to share, but much slower.",
+    "HTTPS: agree on a key, then go symmetric."
+  ],
+  "takeaway": "SHARE SAFELY, THEN GO FAST"
+}

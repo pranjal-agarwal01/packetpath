@@ -1,0 +1,15 @@
+Without one small cookie, you'd have to log in again on every single page. Here's how a site remembers you, in 5 steps.
+
+(Simplified, from RFC 9110 and RFC 6265.)
+
+1. HTTP is stateless. Each request shows up alone, and the server has no memory of the one before.
+2. When you log in, the server creates a session: a random, hard-to-guess ID, with your account stored next to it on the server.
+3. It sends that ID back in a Set-Cookie header. Your browser saves it.
+4. On every later request to that site, the browser sends the cookie back on its own. You don't do a thing.
+5. The server looks up the ID and knows it's you. Log out, and it deletes the session, so the old ID stops working.
+
+Here's the part I like: the cookie holds only the ID, never your password. But anyone holding that ID looks like you, so good sites mark the cookie HttpOnly and Secure.
+
+Cheat sheet: slide 7. Save it for your next interview.
+
+#systemdesign #webdev #cookies #security #softwareengineering

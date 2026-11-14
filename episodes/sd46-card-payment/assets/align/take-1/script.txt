@@ -1,0 +1,15 @@
+Your card tap doesn't move money. It asks one question across four companies.
+
+You tap. The terminal sends the card details and the amount to the shop's bank, the acquirer.
+
+The acquirer passes the request to the card network, like Visa, Mastercard or RuPay.
+
+The network routes it to the issuer, your bank. It checks the card, your balance and fraud signals.
+
+Your bank says approve and holds the amount. The answer travels back the same way.
+
+The money moves later. In clearing and settlement, the banks pay each other within a few days.
+
+One question, four companies, an answer in seconds. The money follows later.
+
+Save this for your interview, and follow for part forty-seven.

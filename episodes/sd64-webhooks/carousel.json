@@ -1,0 +1,11 @@
+{
+  "title": "Webhooks in five steps",
+  "sheet": [
+    ["POLL", "Without one: keep asking. Mostly no."],
+    ["URL", "Register one URL with the provider, once."],
+    ["EVENT", "It happens: the provider POSTs the details."],
+    ["VERIFY", "Check the signature, reply 200 quickly."],
+    ["RETRY", "Retries mean repeats: one pass per event ID."]
+  ],
+  "takeaway": "WE WILL CALL YOU"
+}

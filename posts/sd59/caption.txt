@@ -1,0 +1,15 @@
+Don't scan 1,000,000 words every time you press a key. A trie finds your suggestions instead.
+
+Design autocomplete, part 1. (The standard interview design, simplified.)
+
+1. Autocomplete takes a prefix, like "ca", and returns the most popular words that start with it.
+2. You could check every word in a huge list on every keystroke. Don't. It's far too slow.
+3. A trie stores words letter by letter. Each node is one letter, and words that start the same way share the same nodes.
+4. To complete "ca", you walk down C, then A, and every word below that node starts with "ca", so you never even look at the rest of the tree.
+5. I'd store the top few suggestions right at each node. Then there's no branch to search.
+
+Prefix in, walk the trie, top suggestions out. Part 2 is about keeping those suggestions fresh.
+
+Save it for your next interview. Part sixty drops tonight.
+
+#systemdesign #datastructures #algorithms #codinginterview #softwareengineering

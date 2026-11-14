@@ -1,0 +1,27 @@
+{
+  "cover": "Never encrypt passwords. Hash them. Here's the one difference that matters.",
+  "title": "Hashing vs encryption",
+  "sheet": [
+    [
+      "ENCRYPT",
+      "a key locks it; the key unlocks it"
+    ],
+    [
+      "HASH",
+      "fixed-length fingerprint, no way back"
+    ],
+    [
+      "1 LETTER",
+      "changes the whole hash"
+    ],
+    [
+      "USE ENCRYPT",
+      "when you need the data back"
+    ],
+    [
+      "USE HASH",
+      "to check: passwords, slow + salted"
+    ]
+  ],
+  "takeaway": "NEVER ENCRYPT PASSWORDS"
+}

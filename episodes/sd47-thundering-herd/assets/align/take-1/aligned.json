@@ -1,0 +1,574 @@
+{
+  "words": [
+    {
+      "text": "Never",
+      "start": 0.19,
+      "end": 0.55
+    },
+    {
+      "text": "let",
+      "start": 0.55,
+      "end": 0.77
+    },
+    {
+      "text": "every",
+      "start": 0.95,
+      "end": 1.42
+    },
+    {
+      "text": "client",
+      "start": 1.43,
+      "end": 2.09
+    },
+    {
+      "text": "reconnect",
+      "start": 2.15,
+      "end": 2.94
+    },
+    {
+      "text": "at",
+      "start": 3.15,
+      "end": 3.32
+    },
+    {
+      "text": "once.",
+      "start": 3.32,
+      "end": 4.08
+    },
+    {
+      "text": "The",
+      "start": 4.08,
+      "end": 4.25
+    },
+    {
+      "text": "thundering",
+      "start": 4.25,
+      "end": 4.82
+    },
+    {
+      "text": "herd",
+      "start": 4.82,
+      "end": 5.01
+    },
+    {
+      "text": "can",
+      "start": 5.11,
+      "end": 5.24
+    },
+    {
+      "text": "crash",
+      "start": 5.24,
+      "end": 5.66
+    },
+    {
+      "text": "you",
+      "start": 5.79,
+      "end": 5.94
+    },
+    {
+      "text": "again.",
+      "start": 5.94,
+      "end": 7.0
+    },
+    {
+      "text": "A",
+      "start": 7.0,
+      "end": 7.19
+    },
+    {
+      "text": "thundering",
+      "start": 7.19,
+      "end": 8.01
+    },
+    {
+      "text": "herd",
+      "start": 8.01,
+      "end": 8.37
+    },
+    {
+      "text": "is",
+      "start": 8.37,
+      "end": 8.55
+    },
+    {
+      "text": "many",
+      "start": 8.55,
+      "end": 8.76
+    },
+    {
+      "text": "waiters",
+      "start": 8.93,
+      "end": 9.45
+    },
+    {
+      "text": "woken",
+      "start": 9.55,
+      "end": 9.94
+    },
+    {
+      "text": "by",
+      "start": 10.14,
+      "end": 10.2
+    },
+    {
+      "text": "one",
+      "start": 10.2,
+      "end": 10.42
+    },
+    {
+      "text": "event,",
+      "start": 10.53,
+      "end": 11.12
+    },
+    {
+      "text": "like",
+      "start": 11.23,
+      "end": 11.54
+    },
+    {
+      "text": "your",
+      "start": 11.54,
+      "end": 11.9
+    },
+    {
+      "text": "server",
+      "start": 11.9,
+      "end": 12.44
+    },
+    {
+      "text": "coming",
+      "start": 12.44,
+      "end": 12.98
+    },
+    {
+      "text": "back",
+      "start": 12.98,
+      "end": 13.34
+    },
+    {
+      "text": "after",
+      "start": 13.34,
+      "end": 13.78
+    },
+    {
+      "text": "an",
+      "start": 13.78,
+      "end": 13.86
+    },
+    {
+      "text": "outage.",
+      "start": 14.32,
+      "end": 15.0
+    },
+    {
+      "text": "The",
+      "start": 15.19,
+      "end": 15.24
+    },
+    {
+      "text": "moment",
+      "start": 15.24,
+      "end": 15.72
+    },
+    {
+      "text": "it's",
+      "start": 15.72,
+      "end": 16.04
+    },
+    {
+      "text": "up,",
+      "start": 16.04,
+      "end": 16.3
+    },
+    {
+      "text": "every",
+      "start": 16.36,
+      "end": 16.75
+    },
+    {
+      "text": "client",
+      "start": 16.76,
+      "end": 17.24
+    },
+    {
+      "text": "rushes",
+      "start": 17.24,
+      "end": 17.45
+    },
+    {
+      "text": "in",
+      "start": 17.74,
+      "end": 17.88
+    },
+    {
+      "text": "together,",
+      "start": 17.88,
+      "end": 18.42
+    },
+    {
+      "text": "in",
+      "start": 18.53,
+      "end": 18.68
+    },
+    {
+      "text": "the",
+      "start": 18.68,
+      "end": 18.91
+    },
+    {
+      "text": "same",
+      "start": 19.05,
+      "end": 19.24
+    },
+    {
+      "text": "second.",
+      "start": 19.24,
+      "end": 19.99
+    },
+    {
+      "text": "The",
+      "start": 19.99,
+      "end": 20.19
+    },
+    {
+      "text": "server",
+      "start": 20.19,
+      "end": 20.47
+    },
+    {
+      "text": "can't",
+      "start": 20.51,
+      "end": 20.76
+    },
+    {
+      "text": "handle",
+      "start": 20.76,
+      "end": 21.09
+    },
+    {
+      "text": "them",
+      "start": 21.09,
+      "end": 21.28
+    },
+    {
+      "text": "all",
+      "start": 21.36,
+      "end": 21.47
+    },
+    {
+      "text": "at",
+      "start": 21.47,
+      "end": 21.58
+    },
+    {
+      "text": "once.",
+      "start": 21.58,
+      "end": 22.0
+    },
+    {
+      "text": "Requests",
+      "start": 22.0,
+      "end": 22.45
+    },
+    {
+      "text": "time",
+      "start": 22.74,
+      "end": 22.94
+    },
+    {
+      "text": "out,",
+      "start": 23.15,
+      "end": 23.26
+    },
+    {
+      "text": "and",
+      "start": 23.26,
+      "end": 23.42
+    },
+    {
+      "text": "it",
+      "start": 23.53,
+      "end": 23.7
+    },
+    {
+      "text": "falls",
+      "start": 24.04,
+      "end": 24.12
+    },
+    {
+      "text": "over",
+      "start": 24.23,
+      "end": 24.52
+    },
+    {
+      "text": "again.",
+      "start": 24.52,
+      "end": 25.0
+    },
+    {
+      "text": "Fix",
+      "start": 25.19,
+      "end": 25.23
+    },
+    {
+      "text": "one:",
+      "start": 25.23,
+      "end": 25.69
+    },
+    {
+      "text": "jitter.",
+      "start": 25.69,
+      "end": 26.37
+    },
+    {
+      "text": "Each",
+      "start": 26.37,
+      "end": 26.67
+    },
+    {
+      "text": "client",
+      "start": 26.67,
+      "end": 27.09
+    },
+    {
+      "text": "waits",
+      "start": 27.15,
+      "end": 27.45
+    },
+    {
+      "text": "a",
+      "start": 27.45,
+      "end": 27.74
+    },
+    {
+      "text": "random",
+      "start": 27.74,
+      "end": 27.94
+    },
+    {
+      "text": "delay",
+      "start": 28.14,
+      "end": 28.41
+    },
+    {
+      "text": "first,",
+      "start": 28.41,
+      "end": 28.94
+    },
+    {
+      "text": "so",
+      "start": 29.04,
+      "end": 29.1
+    },
+    {
+      "text": "the",
+      "start": 29.1,
+      "end": 29.33
+    },
+    {
+      "text": "arrivals",
+      "start": 29.33,
+      "end": 29.98
+    },
+    {
+      "text": "spread",
+      "start": 30.14,
+      "end": 30.47
+    },
+    {
+      "text": "out.",
+      "start": 30.47,
+      "end": 31.0
+    },
+    {
+      "text": "Fix",
+      "start": 31.19,
+      "end": 31.33
+    },
+    {
+      "text": "two:",
+      "start": 31.33,
+      "end": 32.0
+    },
+    {
+      "text": "let",
+      "start": 32.0,
+      "end": 32.22
+    },
+    {
+      "text": "traffic",
+      "start": 32.22,
+      "end": 32.73
+    },
+    {
+      "text": "back",
+      "start": 32.73,
+      "end": 33.02
+    },
+    {
+      "text": "in",
+      "start": 33.02,
+      "end": 33.16
+    },
+    {
+      "text": "slowly,",
+      "start": 33.16,
+      "end": 33.74
+    },
+    {
+      "text": "a",
+      "start": 33.74,
+      "end": 33.81
+    },
+    {
+      "text": "small",
+      "start": 33.81,
+      "end": 34.17
+    },
+    {
+      "text": "share",
+      "start": 34.17,
+      "end": 34.42
+    },
+    {
+      "text": "at",
+      "start": 34.53,
+      "end": 34.67
+    },
+    {
+      "text": "a",
+      "start": 34.67,
+      "end": 34.7
+    },
+    {
+      "text": "time,",
+      "start": 34.75,
+      "end": 35.12
+    },
+    {
+      "text": "while",
+      "start": 35.23,
+      "end": 35.53
+    },
+    {
+      "text": "the",
+      "start": 35.53,
+      "end": 35.75
+    },
+    {
+      "text": "server",
+      "start": 35.75,
+      "end": 36.19
+    },
+    {
+      "text": "warms",
+      "start": 36.19,
+      "end": 36.55
+    },
+    {
+      "text": "up.",
+      "start": 36.55,
+      "end": 37.0
+    },
+    {
+      "text": "Same",
+      "start": 37.19,
+      "end": 37.34
+    },
+    {
+      "text": "event,",
+      "start": 37.34,
+      "end": 37.77
+    },
+    {
+      "text": "same",
+      "start": 37.95,
+      "end": 38.27
+    },
+    {
+      "text": "second,",
+      "start": 38.27,
+      "end": 38.95
+    },
+    {
+      "text": "same",
+      "start": 38.95,
+      "end": 39.29
+    },
+    {
+      "text": "crash.",
+      "start": 39.29,
+      "end": 39.94
+    },
+    {
+      "text": "Spread",
+      "start": 40.14,
+      "end": 40.63
+    },
+    {
+      "text": "the",
+      "start": 40.63,
+      "end": 40.91
+    },
+    {
+      "text": "herd",
+      "start": 41.05,
+      "end": 41.36
+    },
+    {
+      "text": "out.",
+      "start": 41.36,
+      "end": 41.99
+    },
+    {
+      "text": "Save",
+      "start": 42.19,
+      "end": 42.34
+    },
+    {
+      "text": "this",
+      "start": 42.34,
+      "end": 42.67
+    },
+    {
+      "text": "for",
+      "start": 42.67,
+      "end": 42.77
+    },
+    {
+      "text": "your",
+      "start": 42.95,
+      "end": 43.28
+    },
+    {
+      "text": "interview,",
+      "start": 43.28,
+      "end": 44.06
+    },
+    {
+      "text": "and",
+      "start": 44.06,
+      "end": 44.32
+    },
+    {
+      "text": "follow",
+      "start": 44.32,
+      "end": 44.84
+    },
+    {
+      "text": "for",
+      "start": 44.84,
+      "end": 44.94
+    },
+    {
+      "text": "part",
+      "start": 45.14,
+      "end": 45.42
+    },
+    {
+      "text": "forty-eight.",
+      "start": 45.44,
+      "end": 46.0
+    }
+  ]
+}

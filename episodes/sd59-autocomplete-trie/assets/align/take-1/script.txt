@@ -1,0 +1,15 @@
+Don't scan a million words per keystroke. A trie finds your suggestions instead.
+
+Autocomplete takes a prefix, like CA, and returns the most popular words that start with it.
+
+Checking every word in a huge list on every keystroke is far too slow.
+
+A trie stores words letter by letter. Each node is one letter, and words share their prefixes.
+
+To complete CA, walk down C, then A. Every word below that node starts with CA.
+
+Store the top few suggestions at each node, so you never search the whole branch.
+
+Prefix in, walk the trie, top suggestions out. That's autocomplete, part one.
+
+Save this for your interview, and follow for part sixty.

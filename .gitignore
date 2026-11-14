@@ -14,3 +14,6 @@ Thumbs.db
 desktop.ini
 .vscode/
 *.log
+
+# Local voice: per-line takes cached by tools/voice_local.py (take-1.mp3 is kept)
+episodes/*/assets/takes/lines/

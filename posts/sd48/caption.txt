@@ -1,0 +1,15 @@
+Quiz: SQL or NoSQL? A bank, a store, a cart, a chat app and a catalog. Pick yours before you scroll.
+
+1. A bank transfer: SQL. Money leaves one account and lands in another, together or not at all, and that's exactly the kind of transaction relational databases were built for.
+2. An online store's orders: usually SQL. You'll join them constantly.
+3. A shopping cart: NoSQL. One key in, one cart out. Amazon's 2007 Dynamo paper uses exactly this example.
+4. Billions of chat messages, fetched by channel: NoSQL. Discord stored theirs in Cassandra.
+5. A product catalog where every item has different fields? Often NoSQL, because a document store fits, though Postgres with JSON columns works fine too.
+
+My rule: joins and transactions, SQL. Huge scale and lookups by key, NoSQL. But lots of NoSQL stores do transactions now. So say "it depends", then say why.
+
+How many did you get right?
+
+Save it for your next interview. Part forty-nine drops tomorrow.
+
+#systemdesign #databases #sql #nosql #softwareengineering

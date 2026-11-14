@@ -1,0 +1,710 @@
+[
+  {
+    "text": "Logged",
+    "start": 0.19,
+    "end": 0.44,
+    "id": "w0"
+  },
+  {
+    "text": "in",
+    "start": 0.56,
+    "end": 0.61,
+    "id": "w1"
+  },
+  {
+    "text": "doesn't",
+    "start": 0.61,
+    "end": 1.11,
+    "id": "w2"
+  },
+  {
+    "text": "mean",
+    "start": 1.16,
+    "end": 1.44,
+    "id": "w3"
+  },
+  {
+    "text": "allowed.",
+    "start": 1.44,
+    "end": 2.03,
+    "id": "w4"
+  },
+  {
+    "text": "Your",
+    "start": 2.23,
+    "end": 2.42,
+    "id": "w5"
+  },
+  {
+    "text": "app",
+    "start": 2.49,
+    "end": 2.68,
+    "id": "w6"
+  },
+  {
+    "text": "needs",
+    "start": 2.8,
+    "end": 3.15,
+    "id": "w7"
+  },
+  {
+    "text": "both",
+    "start": 3.2,
+    "end": 3.44,
+    "id": "w8"
+  },
+  {
+    "text": "checks.",
+    "start": 3.5,
+    "end": 4.08,
+    "id": "w9"
+  },
+  {
+    "text": "Authentication",
+    "start": 4.18,
+    "end": 5.06,
+    "id": "w10"
+  },
+  {
+    "text": "and",
+    "start": 5.06,
+    "end": 5.28,
+    "id": "w11"
+  },
+  {
+    "text": "authorization.",
+    "start": 5.28,
+    "end": 6.88,
+    "id": "w12"
+  },
+  {
+    "text": "Authentication",
+    "start": 7.09,
+    "end": 8.11,
+    "id": "w13"
+  },
+  {
+    "text": "asks",
+    "start": 8.11,
+    "end": 8.46,
+    "id": "w14"
+  },
+  {
+    "text": "one",
+    "start": 8.46,
+    "end": 8.72,
+    "id": "w15"
+  },
+  {
+    "text": "thing.",
+    "start": 8.72,
+    "end": 9.44,
+    "id": "w16"
+  },
+  {
+    "text": "Who",
+    "start": 9.44,
+    "end": 9.74,
+    "id": "w17"
+  },
+  {
+    "text": "are",
+    "start": 9.74,
+    "end": 10.03,
+    "id": "w18"
+  },
+  {
+    "text": "you?",
+    "start": 10.04,
+    "end": 10.61,
+    "id": "w19"
+  },
+  {
+    "text": "You",
+    "start": 10.69,
+    "end": 10.82,
+    "id": "w20"
+  },
+  {
+    "text": "prove",
+    "start": 11.06,
+    "end": 11.18,
+    "id": "w21"
+  },
+  {
+    "text": "it",
+    "start": 11.27,
+    "end": 11.36,
+    "id": "w22"
+  },
+  {
+    "text": "with",
+    "start": 11.36,
+    "end": 11.65,
+    "id": "w23"
+  },
+  {
+    "text": "a",
+    "start": 11.65,
+    "end": 11.72,
+    "id": "w24"
+  },
+  {
+    "text": "password,",
+    "start": 11.72,
+    "end": 12.43,
+    "id": "w25"
+  },
+  {
+    "text": "a",
+    "start": 12.48,
+    "end": 12.59,
+    "id": "w26"
+  },
+  {
+    "text": "code,",
+    "start": 12.59,
+    "end": 13.28,
+    "id": "w27"
+  },
+  {
+    "text": "or",
+    "start": 13.28,
+    "end": 13.43,
+    "id": "w28"
+  },
+  {
+    "text": "a",
+    "start": 13.43,
+    "end": 13.88,
+    "id": "w29"
+  },
+  {
+    "text": "passkey.",
+    "start": 13.88,
+    "end": 14.63,
+    "id": "w30"
+  },
+  {
+    "text": "The",
+    "start": 14.85,
+    "end": 14.95,
+    "id": "w31"
+  },
+  {
+    "text": "server",
+    "start": 14.95,
+    "end": 15.57,
+    "id": "w32"
+  },
+  {
+    "text": "checks",
+    "start": 15.57,
+    "end": 16.19,
+    "id": "w33"
+  },
+  {
+    "text": "that",
+    "start": 16.19,
+    "end": 16.6,
+    "id": "w34"
+  },
+  {
+    "text": "proof,",
+    "start": 16.6,
+    "end": 17.32,
+    "id": "w35"
+  },
+  {
+    "text": "then",
+    "start": 17.44,
+    "end": 17.65,
+    "id": "w36"
+  },
+  {
+    "text": "gives",
+    "start": 17.65,
+    "end": 17.99,
+    "id": "w37"
+  },
+  {
+    "text": "you",
+    "start": 18.08,
+    "end": 18.23,
+    "id": "w38"
+  },
+  {
+    "text": "a",
+    "start": 18.23,
+    "end": 18.32,
+    "id": "w39"
+  },
+  {
+    "text": "session",
+    "start": 18.32,
+    "end": 18.94,
+    "id": "w40"
+  },
+  {
+    "text": "or",
+    "start": 19.03,
+    "end": 19.14,
+    "id": "w41"
+  },
+  {
+    "text": "a",
+    "start": 19.14,
+    "end": 19.23,
+    "id": "w42"
+  },
+  {
+    "text": "token",
+    "start": 19.23,
+    "end": 19.69,
+    "id": "w43"
+  },
+  {
+    "text": "that",
+    "start": 19.69,
+    "end": 20.05,
+    "id": "w44"
+  },
+  {
+    "text": "says",
+    "start": 20.05,
+    "end": 20.39,
+    "id": "w45"
+  },
+  {
+    "text": "it's",
+    "start": 20.46,
+    "end": 20.77,
+    "id": "w46"
+  },
+  {
+    "text": "you.",
+    "start": 20.77,
+    "end": 21.19,
+    "id": "w47"
+  },
+  {
+    "text": "Authorization",
+    "start": 21.57,
+    "end": 22.48,
+    "id": "w48"
+  },
+  {
+    "text": "asks",
+    "start": 22.52,
+    "end": 22.84,
+    "id": "w49"
+  },
+  {
+    "text": "the",
+    "start": 22.84,
+    "end": 23.1,
+    "id": "w50"
+  },
+  {
+    "text": "next",
+    "start": 23.1,
+    "end": 23.33,
+    "id": "w51"
+  },
+  {
+    "text": "thing.",
+    "start": 23.59,
+    "end": 24.04,
+    "id": "w52"
+  },
+  {
+    "text": "What",
+    "start": 24.16,
+    "end": 24.46,
+    "id": "w53"
+  },
+  {
+    "text": "are",
+    "start": 24.46,
+    "end": 24.69,
+    "id": "w54"
+  },
+  {
+    "text": "you",
+    "start": 24.69,
+    "end": 24.71,
+    "id": "w55"
+  },
+  {
+    "text": "allowed",
+    "start": 24.89,
+    "end": 25.27,
+    "id": "w56"
+  },
+  {
+    "text": "to",
+    "start": 25.54,
+    "end": 25.6,
+    "id": "w57"
+  },
+  {
+    "text": "do?",
+    "start": 25.6,
+    "end": 25.97,
+    "id": "w58"
+  },
+  {
+    "text": "It's",
+    "start": 26.06,
+    "end": 26.22,
+    "id": "w59"
+  },
+  {
+    "text": "checked",
+    "start": 26.32,
+    "end": 26.86,
+    "id": "w60"
+  },
+  {
+    "text": "on",
+    "start": 26.86,
+    "end": 27.04,
+    "id": "w61"
+  },
+  {
+    "text": "every",
+    "start": 27.04,
+    "end": 27.34,
+    "id": "w62"
+  },
+  {
+    "text": "request.",
+    "start": 27.34,
+    "end": 28.4,
+    "id": "w63"
+  },
+  {
+    "text": "Logged",
+    "start": 28.59,
+    "end": 28.82,
+    "id": "w64"
+  },
+  {
+    "text": "in",
+    "start": 28.82,
+    "end": 28.84,
+    "id": "w65"
+  },
+  {
+    "text": "but",
+    "start": 28.95,
+    "end": 29.17,
+    "id": "w66"
+  },
+  {
+    "text": "trying",
+    "start": 29.17,
+    "end": 29.6,
+    "id": "w67"
+  },
+  {
+    "text": "to",
+    "start": 29.6,
+    "end": 29.74,
+    "id": "w68"
+  },
+  {
+    "text": "delete",
+    "start": 29.74,
+    "end": 30.17,
+    "id": "w69"
+  },
+  {
+    "text": "someone",
+    "start": 30.17,
+    "end": 30.67,
+    "id": "w70"
+  },
+  {
+    "text": "else's",
+    "start": 30.67,
+    "end": 31.08,
+    "id": "w71"
+  },
+  {
+    "text": "post?",
+    "start": 31.2,
+    "end": 31.68,
+    "id": "w72"
+  },
+  {
+    "text": "You're",
+    "start": 31.68,
+    "end": 32.11,
+    "id": "w73"
+  },
+  {
+    "text": "known,",
+    "start": 32.11,
+    "end": 32.64,
+    "id": "w74"
+  },
+  {
+    "text": "not",
+    "start": 32.64,
+    "end": 32.86,
+    "id": "w75"
+  },
+  {
+    "text": "allowed.",
+    "start": 32.86,
+    "end": 33.52,
+    "id": "w76"
+  },
+  {
+    "text": "That's",
+    "start": 33.65,
+    "end": 34.07,
+    "id": "w77"
+  },
+  {
+    "text": "a",
+    "start": 34.07,
+    "end": 34.15,
+    "id": "w78"
+  },
+  {
+    "text": "403.",
+    "start": 34.15,
+    "end": 34.88,
+    "id": "w79"
+  },
+  {
+    "text": "No",
+    "start": 34.88,
+    "end": 35.65,
+    "id": "w80"
+  },
+  {
+    "text": "valid",
+    "start": 35.65,
+    "end": 35.89,
+    "id": "w81"
+  },
+  {
+    "text": "login",
+    "start": 36,
+    "end": 36.63,
+    "id": "w82"
+  },
+  {
+    "text": "at",
+    "start": 36.63,
+    "end": 36.92,
+    "id": "w83"
+  },
+  {
+    "text": "all",
+    "start": 36.92,
+    "end": 37.36,
+    "id": "w84"
+  },
+  {
+    "text": "is",
+    "start": 37.36,
+    "end": 37.42,
+    "id": "w85"
+  },
+  {
+    "text": "a",
+    "start": 37.67,
+    "end": 37.79,
+    "id": "w86"
+  },
+  {
+    "text": "401,",
+    "start": 37.79,
+    "end": 39.35,
+    "id": "w87"
+  },
+  {
+    "text": "even",
+    "start": 39.62,
+    "end": 39.9,
+    "id": "w88"
+  },
+  {
+    "text": "though",
+    "start": 39.9,
+    "end": 40.56,
+    "id": "w89"
+  },
+  {
+    "text": "it's",
+    "start": 40.69,
+    "end": 41.06,
+    "id": "w90"
+  },
+  {
+    "text": "confusingly",
+    "start": 41.06,
+    "end": 42.34,
+    "id": "w91"
+  },
+  {
+    "text": "named,",
+    "start": 42.44,
+    "end": 43.11,
+    "id": "w92"
+  },
+  {
+    "text": "unauthorized.",
+    "start": 43.11,
+    "end": 44.24,
+    "id": "w93"
+  },
+  {
+    "text": "Authentication",
+    "start": 44.53,
+    "end": 45.4,
+    "id": "w94"
+  },
+  {
+    "text": "proves",
+    "start": 45.4,
+    "end": 45.86,
+    "id": "w95"
+  },
+  {
+    "text": "who",
+    "start": 45.86,
+    "end": 46.09,
+    "id": "w96"
+  },
+  {
+    "text": "you",
+    "start": 46.09,
+    "end": 46.29,
+    "id": "w97"
+  },
+  {
+    "text": "are.",
+    "start": 46.54,
+    "end": 46.74,
+    "id": "w98"
+  },
+  {
+    "text": "Authorization",
+    "start": 46.81,
+    "end": 47.67,
+    "id": "w99"
+  },
+  {
+    "text": "decides",
+    "start": 47.82,
+    "end": 48.23,
+    "id": "w100"
+  },
+  {
+    "text": "what",
+    "start": 48.5,
+    "end": 48.62,
+    "id": "w101"
+  },
+  {
+    "text": "you",
+    "start": 48.71,
+    "end": 48.82,
+    "id": "w102"
+  },
+  {
+    "text": "can",
+    "start": 48.86,
+    "end": 49.09,
+    "id": "w103"
+  },
+  {
+    "text": "do.",
+    "start": 49.09,
+    "end": 49.44,
+    "id": "w104"
+  },
+  {
+    "text": "Always",
+    "start": 49.57,
+    "end": 50.05,
+    "id": "w105"
+  },
+  {
+    "text": "check",
+    "start": 50.05,
+    "end": 50.49,
+    "id": "w106"
+  },
+  {
+    "text": "both.",
+    "start": 50.49,
+    "end": 50.88,
+    "id": "w107"
+  },
+  {
+    "text": "Save",
+    "start": 51.31,
+    "end": 51.38,
+    "id": "w108"
+  },
+  {
+    "text": "this",
+    "start": 51.38,
+    "end": 51.56,
+    "id": "w109"
+  },
+  {
+    "text": "for",
+    "start": 51.68,
+    "end": 51.83,
+    "id": "w110"
+  },
+  {
+    "text": "your",
+    "start": 51.83,
+    "end": 52.09,
+    "id": "w111"
+  },
+  {
+    "text": "interview",
+    "start": 52.09,
+    "end": 52.67,
+    "id": "w112"
+  },
+  {
+    "text": "and",
+    "start": 52.67,
+    "end": 52.86,
+    "id": "w113"
+  },
+  {
+    "text": "follow",
+    "start": 52.86,
+    "end": 53.09,
+    "id": "w114"
+  },
+  {
+    "text": "for",
+    "start": 53.34,
+    "end": 53.44,
+    "id": "w115"
+  },
+  {
+    "text": "part",
+    "start": 53.44,
+    "end": 53.7,
+    "id": "w116"
+  },
+  {
+    "text": "45.",
+    "start": 53.7,
+    "end": 54.24,
+    "id": "w117"
+  }
+]

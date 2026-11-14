@@ -1,0 +1,17 @@
+Don't poll your server every second. Open one line and let it talk.
+
+How a WebSocket works (RFC 6455, simplified):
+
+1. Polling means the browser keeps asking "anything new?" Usually it's no. Each ask still costs a full request.
+2. A WebSocket starts as a normal HTTP request with one extra header: Upgrade: websocket.
+3. The server answers 101 Switching Protocols. Done. The connection stays open.
+4. Now either side can send a message any time. The server pushes news the moment it happens.
+5. The catch? Every open line holds server memory, so you plan for lots of long-lived connections.
+
+You'll see it in chat, live scores and multiplayer games. I'd say it's the first thing to reach for when you're asked how a server can talk first.
+
+Stop asking. Upgrade once. Let the server talk.
+
+Cheat sheet: slide 7. Save it for your next interview.
+
+#systemdesign #websockets #softwareengineering #backend #webdevelopment

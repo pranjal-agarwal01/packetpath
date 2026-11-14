@@ -1,0 +1,12 @@
+{
+  "cover": "Never do byte math the slow way. Learn four jumps.",
+  "title": "Powers of two, fast",
+  "sheet": [
+    "2^10 = 1,024, about a thousand: KB.",
+    "Each +10 powers: x1000. MB, GB, TB.",
+    "Char 1 byte, 32-bit int 4, 64-bit number 8.",
+    "1 million users x 1 KB = about 1 GB.",
+    "1 billion rows x 100 B = 100 GB, one disk."
+  ],
+  "takeaway": "THOUSAND, MILLION, BILLION, TRILLION"
+}

@@ -1,0 +1,15 @@
+Never encrypt passwords. Hash them. One difference decides it.
+
+1. Encryption locks data with a key. With the key, you get the original back.
+2. Hashing turns data into a fixed-length fingerprint, like the 256 bits of SHA-256, whether you feed it one word or a whole movie. No key. No way back.
+3. Same input, same hash. Change one letter, and the hash looks completely different.
+4. Use encryption when you need the data back: messages, files you'll open later.
+5. Use hashing when you only need to check, like passwords. Pick a slow hash such as bcrypt or Argon2, with a salt.
+
+Slow on purpose. If your database leaks, each of the attacker's billions of guesses costs real time.
+
+I put it this way: encryption gives it back, hashing only checks.
+
+Save it for your next interview. Part fifty-nine drops tomorrow.
+
+#systemdesign #security #cryptography #softwareengineering #codinginterview

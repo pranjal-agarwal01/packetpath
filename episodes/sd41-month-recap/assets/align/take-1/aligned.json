@@ -1,0 +1,569 @@
+{
+  "words": [
+    {
+      "text": "Don't",
+      "start": 0.18,
+      "end": 0.31
+    },
+    {
+      "text": "walk",
+      "start": 0.31,
+      "end": 0.56
+    },
+    {
+      "text": "into",
+      "start": 0.56,
+      "end": 0.81
+    },
+    {
+      "text": "a",
+      "start": 0.81,
+      "end": 0.85
+    },
+    {
+      "text": "design",
+      "start": 0.91,
+      "end": 1.16
+    },
+    {
+      "text": "interview",
+      "start": 1.26,
+      "end": 1.86
+    },
+    {
+      "text": "without",
+      "start": 1.86,
+      "end": 2.39
+    },
+    {
+      "text": "these",
+      "start": 2.5,
+      "end": 2.81
+    },
+    {
+      "text": "five",
+      "start": 2.81,
+      "end": 3.13
+    },
+    {
+      "text": "ideas.",
+      "start": 3.13,
+      "end": 3.8
+    },
+    {
+      "text": "One",
+      "start": 3.98,
+      "end": 4.07
+    },
+    {
+      "text": "month,",
+      "start": 4.07,
+      "end": 4.8
+    },
+    {
+      "text": "one",
+      "start": 4.98,
+      "end": 5.05
+    },
+    {
+      "text": "minute.",
+      "start": 5.05,
+      "end": 5.8
+    },
+    {
+      "text": "One:",
+      "start": 5.98,
+      "end": 6.8
+    },
+    {
+      "text": "DNS",
+      "start": 6.8,
+      "end": 6.98
+    },
+    {
+      "text": "turns",
+      "start": 6.98,
+      "end": 7.18
+    },
+    {
+      "text": "a",
+      "start": 7.28,
+      "end": 7.34
+    },
+    {
+      "text": "name",
+      "start": 7.34,
+      "end": 7.5
+    },
+    {
+      "text": "like",
+      "start": 7.58,
+      "end": 7.82
+    },
+    {
+      "text": "google.com",
+      "start": 7.82,
+      "end": 8.46
+    },
+    {
+      "text": "into",
+      "start": 8.54,
+      "end": 8.75
+    },
+    {
+      "text": "an",
+      "start": 8.82,
+      "end": 8.9
+    },
+    {
+      "text": "address",
+      "start": 8.9,
+      "end": 9.32
+    },
+    {
+      "text": "your",
+      "start": 9.32,
+      "end": 9.49
+    },
+    {
+      "text": "computer",
+      "start": 9.56,
+      "end": 9.98
+    },
+    {
+      "text": "can",
+      "start": 10.12,
+      "end": 10.22
+    },
+    {
+      "text": "reach.",
+      "start": 10.22,
+      "end": 10.89
+    },
+    {
+      "text": "Two:",
+      "start": 11.18,
+      "end": 12.0
+    },
+    {
+      "text": "a",
+      "start": 12.0,
+      "end": 12.18
+    },
+    {
+      "text": "load",
+      "start": 12.18,
+      "end": 12.35
+    },
+    {
+      "text": "balancer",
+      "start": 12.35,
+      "end": 12.84
+    },
+    {
+      "text": "spreads",
+      "start": 12.91,
+      "end": 13.41
+    },
+    {
+      "text": "requests",
+      "start": 13.41,
+      "end": 13.95
+    },
+    {
+      "text": "across",
+      "start": 14.02,
+      "end": 14.39
+    },
+    {
+      "text": "many",
+      "start": 14.5,
+      "end": 14.69
+    },
+    {
+      "text": "servers,",
+      "start": 14.69,
+      "end": 15.21
+    },
+    {
+      "text": "so",
+      "start": 15.31,
+      "end": 15.47
+    },
+    {
+      "text": "no",
+      "start": 15.47,
+      "end": 15.48
+    },
+    {
+      "text": "single",
+      "start": 15.67,
+      "end": 16.04
+    },
+    {
+      "text": "one",
+      "start": 16.04,
+      "end": 16.09
+    },
+    {
+      "text": "drowns.",
+      "start": 16.48,
+      "end": 16.9
+    },
+    {
+      "text": "Three:",
+      "start": 17.34,
+      "end": 18.16
+    },
+    {
+      "text": "a",
+      "start": 18.16,
+      "end": 18.34
+    },
+    {
+      "text": "cache",
+      "start": 18.34,
+      "end": 18.65
+    },
+    {
+      "text": "keeps",
+      "start": 18.65,
+      "end": 19.0
+    },
+    {
+      "text": "popular",
+      "start": 19.07,
+      "end": 19.63
+    },
+    {
+      "text": "answers",
+      "start": 19.63,
+      "end": 20.2
+    },
+    {
+      "text": "close,",
+      "start": 20.2,
+      "end": 20.55
+    },
+    {
+      "text": "so",
+      "start": 20.66,
+      "end": 20.77
+    },
+    {
+      "text": "the",
+      "start": 20.77,
+      "end": 21.01
+    },
+    {
+      "text": "second",
+      "start": 21.01,
+      "end": 21.34
+    },
+    {
+      "text": "request",
+      "start": 21.5,
+      "end": 22.07
+    },
+    {
+      "text": "is",
+      "start": 22.07,
+      "end": 22.23
+    },
+    {
+      "text": "faster.",
+      "start": 22.23,
+      "end": 23.0
+    },
+    {
+      "text": "Four:",
+      "start": 24.18,
+      "end": 25.0
+    },
+    {
+      "text": "a",
+      "start": 25.09,
+      "end": 25.128
+    },
+    {
+      "text": "queue",
+      "start": 25.128,
+      "end": 25.318
+    },
+    {
+      "text": "lets",
+      "start": 25.318,
+      "end": 25.47
+    },
+    {
+      "text": "one",
+      "start": 25.48,
+      "end": 25.7
+    },
+    {
+      "text": "service",
+      "start": 25.78,
+      "end": 26.45
+    },
+    {
+      "text": "hand",
+      "start": 26.45,
+      "end": 26.84
+    },
+    {
+      "text": "off",
+      "start": 26.84,
+      "end": 27.13
+    },
+    {
+      "text": "work",
+      "start": 27.13,
+      "end": 27.52
+    },
+    {
+      "text": "and",
+      "start": 27.52,
+      "end": 27.81
+    },
+    {
+      "text": "move",
+      "start": 27.81,
+      "end": 28.18
+    },
+    {
+      "text": "on,",
+      "start": 28.18,
+      "end": 28.58
+    },
+    {
+      "text": "instead",
+      "start": 28.67,
+      "end": 29.09
+    },
+    {
+      "text": "of",
+      "start": 29.26,
+      "end": 29.44
+    },
+    {
+      "text": "waiting.",
+      "start": 29.48,
+      "end": 29.9
+    },
+    {
+      "text": "Five:",
+      "start": 30.38,
+      "end": 31.2
+    },
+    {
+      "text": "sharding",
+      "start": 31.34,
+      "end": 31.76
+    },
+    {
+      "text": "splits",
+      "start": 31.76,
+      "end": 32.18
+    },
+    {
+      "text": "your",
+      "start": 32.18,
+      "end": 32.36
+    },
+    {
+      "text": "data",
+      "start": 32.47,
+      "end": 32.74
+    },
+    {
+      "text": "across",
+      "start": 32.74,
+      "end": 33.15
+    },
+    {
+      "text": "machines.",
+      "start": 33.22,
+      "end": 33.89
+    },
+    {
+      "text": "Replication",
+      "start": 34.14,
+      "end": 34.92
+    },
+    {
+      "text": "copies",
+      "start": 34.92,
+      "end": 35.45
+    },
+    {
+      "text": "it,",
+      "start": 35.45,
+      "end": 35.79
+    },
+    {
+      "text": "so",
+      "start": 35.79,
+      "end": 35.91
+    },
+    {
+      "text": "one",
+      "start": 35.98,
+      "end": 36.22
+    },
+    {
+      "text": "dead",
+      "start": 36.22,
+      "end": 36.57
+    },
+    {
+      "text": "machine",
+      "start": 36.57,
+      "end": 37.12
+    },
+    {
+      "text": "doesn't",
+      "start": 37.18,
+      "end": 37.8
+    },
+    {
+      "text": "take",
+      "start": 37.8,
+      "end": 38.05
+    },
+    {
+      "text": "it",
+      "start": 38.14,
+      "end": 38.32
+    },
+    {
+      "text": "offline.",
+      "start": 38.44,
+      "end": 39.28
+    },
+    {
+      "text": "Find",
+      "start": 39.46,
+      "end": 39.67
+    },
+    {
+      "text": "it,",
+      "start": 39.76,
+      "end": 40.28
+    },
+    {
+      "text": "spread",
+      "start": 40.46,
+      "end": 40.82
+    },
+    {
+      "text": "it,",
+      "start": 40.82,
+      "end": 41.28
+    },
+    {
+      "text": "cache",
+      "start": 41.46,
+      "end": 41.78
+    },
+    {
+      "text": "it,",
+      "start": 41.78,
+      "end": 42.28
+    },
+    {
+      "text": "queue",
+      "start": 42.46,
+      "end": 42.76
+    },
+    {
+      "text": "it,",
+      "start": 42.76,
+      "end": 43.28
+    },
+    {
+      "text": "split",
+      "start": 43.46,
+      "end": 43.78
+    },
+    {
+      "text": "it.",
+      "start": 43.78,
+      "end": 44.28
+    },
+    {
+      "text": "Five",
+      "start": 44.28,
+      "end": 44.46
+    },
+    {
+      "text": "ideas",
+      "start": 44.46,
+      "end": 44.58
+    },
+    {
+      "text": "behind",
+      "start": 44.58,
+      "end": 44.78
+    },
+    {
+      "text": "most",
+      "start": 44.78,
+      "end": 44.91
+    },
+    {
+      "text": "designs.",
+      "start": 44.91,
+      "end": 45.28
+    },
+    {
+      "text": "Save",
+      "start": 45.46,
+      "end": 45.54
+    },
+    {
+      "text": "this",
+      "start": 45.54,
+      "end": 45.8
+    },
+    {
+      "text": "for",
+      "start": 45.8,
+      "end": 45.98
+    },
+    {
+      "text": "your",
+      "start": 46.06,
+      "end": 46.26
+    },
+    {
+      "text": "interview,",
+      "start": 46.26,
+      "end": 46.86
+    },
+    {
+      "text": "and",
+      "start": 46.86,
+      "end": 47.06
+    },
+    {
+      "text": "follow",
+      "start": 47.06,
+      "end": 47.44
+    },
+    {
+      "text": "for",
+      "start": 47.53,
+      "end": 47.65
+    },
+    {
+      "text": "part",
+      "start": 47.78,
+      "end": 47.92
+    },
+    {
+      "text": "forty-two.",
+      "start": 47.92,
+      "end": 48.4
+    }
+  ]
+}

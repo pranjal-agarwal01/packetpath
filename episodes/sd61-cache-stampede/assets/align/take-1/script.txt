@@ -1,0 +1,15 @@
+Never let a hot cache key expire on its own. Your database pays for it.
+
+A popular item sits in the cache, so the database barely sees its traffic.
+
+Then its timer runs out, and every request in that moment misses the cache.
+
+They all go to the database to rebuild the same value at once. That's a stampede.
+
+Fix one: a lock. The first request rebuilds it. The rest wait, or get the old value.
+
+Fix two: refresh hot keys just before they expire, and add a little random jitter to expiry times.
+
+One key expires, everyone stampedes. Let one request rebuild, and refresh early.
+
+Save this for your interview, and follow for part sixty-two.

@@ -1,0 +1,20 @@
+{
+  "script_words": 111,
+  "transcript_words": 111,
+  "match_ratio": 0.982,
+  "corrections": [
+    {
+      "heard": "try",
+      "script": "trie",
+      "at": 0.9
+    },
+    {
+      "heard": "try",
+      "script": "trie",
+      "at": 21.62
+    }
+  ],
+  "dropped_transcript_words": [],
+  "unheard_script_words": [],
+  "verdict": "ok"
+}

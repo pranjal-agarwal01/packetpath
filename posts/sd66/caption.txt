@@ -1,0 +1,15 @@
+Autocomplete doesn't search a trie on every keystroke. It stores the top five answers ahead of time.
+
+1. At every prefix node, keep its top five suggestions, so one lookup answers the search box.
+2. Popularity comes from search logs. A batch job counts queries (say every hour) and rebuilds those lists.
+3. Keep the trie in memory, split across servers by prefix, with copies to share the load.
+4. Cache hot prefixes, even in the browser. "s" repeats all day.
+5. On the phone or browser, wait for a short pause in typing before you send anything, so someone typing a 20-letter query makes one or two requests instead of 20.
+
+How often to rebuild depends on the product. Hourly is just a starting point you can defend.
+
+Precompute, rebuild, split, cache, wait. That's the shape of the answer I'd give.
+
+Save it for your next interview. Part sixty-seven drops tomorrow.
+
+#systemdesign #autocomplete #datastructures #softwareengineering #codinginterview

@@ -1,0 +1,15 @@
+Don't walk into a design interview without these five ideas. One month, one minute.
+
+One: DNS turns a name like google.com into an address your computer can reach.
+
+Two: a load balancer spreads requests across many servers, so no single one drowns.
+
+Three: a cache keeps popular answers close, so the second request is faster.
+
+Four: a queue lets one service hand off work and move on, instead of waiting.
+
+Five: sharding splits your data across machines. Replication copies it, so one dead machine doesn't take it offline.
+
+Find it, spread it, cache it, queue it, split it. Five ideas behind most designs.
+
+Save this for your interview, and follow for part forty-two.

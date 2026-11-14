@@ -1,0 +1,534 @@
+{
+  "words": [
+    {
+      "text": "Don't",
+      "start": 0.18,
+      "end": 0.38
+    },
+    {
+      "text": "guess",
+      "start": 0.38,
+      "end": 0.74
+    },
+    {
+      "text": "latency",
+      "start": 0.75,
+      "end": 1.29
+    },
+    {
+      "text": "in",
+      "start": 1.3,
+      "end": 1.45
+    },
+    {
+      "text": "your",
+      "start": 1.45,
+      "end": 1.71
+    },
+    {
+      "text": "interview.",
+      "start": 1.78,
+      "end": 2.61
+    },
+    {
+      "text": "Know",
+      "start": 2.61,
+      "end": 2.85
+    },
+    {
+      "text": "these",
+      "start": 2.88,
+      "end": 3.05
+    },
+    {
+      "text": "five",
+      "start": 3.24,
+      "end": 3.46
+    },
+    {
+      "text": "numbers.",
+      "start": 3.48,
+      "end": 4.14
+    },
+    {
+      "text": "First,",
+      "start": 4.58,
+      "end": 5.12
+    },
+    {
+      "text": "memory.",
+      "start": 5.35,
+      "end": 6.16
+    },
+    {
+      "text": "One",
+      "start": 6.41,
+      "end": 6.56
+    },
+    {
+      "text": "read",
+      "start": 6.56,
+      "end": 6.88
+    },
+    {
+      "text": "from",
+      "start": 6.88,
+      "end": 6.9
+    },
+    {
+      "text": "main",
+      "start": 7.04,
+      "end": 7.36
+    },
+    {
+      "text": "memory",
+      "start": 7.54,
+      "end": 7.75
+    },
+    {
+      "text": "takes",
+      "start": 7.89,
+      "end": 8.29
+    },
+    {
+      "text": "about",
+      "start": 8.29,
+      "end": 8.7
+    },
+    {
+      "text": "a",
+      "start": 8.74,
+      "end": 8.941
+    },
+    {
+      "text": "hundred",
+      "start": 8.941,
+      "end": 9.41
+    },
+    {
+      "text": "nanoseconds.",
+      "start": 9.47,
+      "end": 10.64
+    },
+    {
+      "text": "An",
+      "start": 10.64,
+      "end": 10.81
+    },
+    {
+      "text": "SSD",
+      "start": 10.81,
+      "end": 11.06
+    },
+    {
+      "text": "random",
+      "start": 11.06,
+      "end": 11.26
+    },
+    {
+      "text": "read",
+      "start": 11.26,
+      "end": 11.94
+    },
+    {
+      "text": "takes",
+      "start": 11.94,
+      "end": 12.32
+    },
+    {
+      "text": "about",
+      "start": 12.7,
+      "end": 12.75
+    },
+    {
+      "text": "a",
+      "start": 12.75,
+      "end": 12.87
+    },
+    {
+      "text": "hundred",
+      "start": 12.87,
+      "end": 13.15
+    },
+    {
+      "text": "microseconds.",
+      "start": 13.77,
+      "end": 14.88
+    },
+    {
+      "text": "That's",
+      "start": 14.88,
+      "end": 15.76
+    },
+    {
+      "text": "roughly",
+      "start": 15.76,
+      "end": 16.64
+    },
+    {
+      "text": "a",
+      "start": 16.64,
+      "end": 16.82
+    },
+    {
+      "text": "thousand",
+      "start": 16.82,
+      "end": 17.41
+    },
+    {
+      "text": "times",
+      "start": 17.41,
+      "end": 17.84
+    },
+    {
+      "text": "slower.",
+      "start": 17.84,
+      "end": 18.62
+    },
+    {
+      "text": "A",
+      "start": 18.62,
+      "end": 18.67
+    },
+    {
+      "text": "network",
+      "start": 18.75,
+      "end": 19.3
+    },
+    {
+      "text": "round",
+      "start": 19.3,
+      "end": 19.69
+    },
+    {
+      "text": "trip",
+      "start": 19.87,
+      "end": 20.07
+    },
+    {
+      "text": "inside",
+      "start": 20.07,
+      "end": 20.48
+    },
+    {
+      "text": "one",
+      "start": 20.6,
+      "end": 20.77
+    },
+    {
+      "text": "data",
+      "start": 20.77,
+      "end": 21.22
+    },
+    {
+      "text": "center",
+      "start": 21.22,
+      "end": 21.66
+    },
+    {
+      "text": "is",
+      "start": 21.66,
+      "end": 21.86
+    },
+    {
+      "text": "about",
+      "start": 21.99,
+      "end": 22.3
+    },
+    {
+      "text": "half",
+      "start": 22.3,
+      "end": 22.45
+    },
+    {
+      "text": "a",
+      "start": 22.69,
+      "end": 22.8
+    },
+    {
+      "text": "millisecond.",
+      "start": 23.07,
+      "end": 24.0
+    },
+    {
+      "text": "A",
+      "start": 24.0,
+      "end": 24.18
+    },
+    {
+      "text": "spinning",
+      "start": 24.18,
+      "end": 24.77
+    },
+    {
+      "text": "disk",
+      "start": 24.77,
+      "end": 25.06
+    },
+    {
+      "text": "seek",
+      "start": 25.16,
+      "end": 25.45
+    },
+    {
+      "text": "is",
+      "start": 25.45,
+      "end": 25.62
+    },
+    {
+      "text": "around",
+      "start": 25.62,
+      "end": 26.14
+    },
+    {
+      "text": "ten",
+      "start": 26.14,
+      "end": 26.66
+    },
+    {
+      "text": "milliseconds,",
+      "start": 26.66,
+      "end": 27.85
+    },
+    {
+      "text": "so",
+      "start": 27.85,
+      "end": 28.04
+    },
+    {
+      "text": "random",
+      "start": 28.04,
+      "end": 28.13
+    },
+    {
+      "text": "reads",
+      "start": 28.58,
+      "end": 28.96
+    },
+    {
+      "text": "there",
+      "start": 29.35,
+      "end": 29.42
+    },
+    {
+      "text": "hurt.",
+      "start": 29.42,
+      "end": 29.94
+    },
+    {
+      "text": "And",
+      "start": 30.43,
+      "end": 31.6
+    },
+    {
+      "text": "a",
+      "start": 31.6,
+      "end": 31.69
+    },
+    {
+      "text": "packet",
+      "start": 31.69,
+      "end": 32.23
+    },
+    {
+      "text": "from",
+      "start": 32.28,
+      "end": 32.56
+    },
+    {
+      "text": "California",
+      "start": 32.74,
+      "end": 33.61
+    },
+    {
+      "text": "to",
+      "start": 33.61,
+      "end": 33.79
+    },
+    {
+      "text": "Europe",
+      "start": 33.86,
+      "end": 34.45
+    },
+    {
+      "text": "and",
+      "start": 34.45,
+      "end": 34.76
+    },
+    {
+      "text": "back",
+      "start": 34.76,
+      "end": 35.18
+    },
+    {
+      "text": "takes",
+      "start": 35.18,
+      "end": 35.61
+    },
+    {
+      "text": "about",
+      "start": 35.8,
+      "end": 36.24
+    },
+    {
+      "text": "a",
+      "start": 36.24,
+      "end": 36.43
+    },
+    {
+      "text": "hundred",
+      "start": 36.43,
+      "end": 36.873
+    },
+    {
+      "text": "and",
+      "start": 36.873,
+      "end": 36.873
+    },
+    {
+      "text": "fifty",
+      "start": 36.873,
+      "end": 37.19
+    },
+    {
+      "text": "milliseconds.",
+      "start": 37.19,
+      "end": 38.77
+    },
+    {
+      "text": "Memory,",
+      "start": 38.99,
+      "end": 39.4
+    },
+    {
+      "text": "SSD,",
+      "start": 39.4,
+      "end": 39.92
+    },
+    {
+      "text": "data",
+      "start": 39.92,
+      "end": 40.34
+    },
+    {
+      "text": "center,",
+      "start": 40.34,
+      "end": 41.33
+    },
+    {
+      "text": "disk,",
+      "start": 41.33,
+      "end": 41.92
+    },
+    {
+      "text": "ocean.",
+      "start": 42.1,
+      "end": 42.66
+    },
+    {
+      "text": "Every",
+      "start": 42.67,
+      "end": 43.14
+    },
+    {
+      "text": "step",
+      "start": 43.14,
+      "end": 43.52
+    },
+    {
+      "text": "is",
+      "start": 43.52,
+      "end": 43.63
+    },
+    {
+      "text": "a",
+      "start": 43.71,
+      "end": 43.8
+    },
+    {
+      "text": "big",
+      "start": 43.8,
+      "end": 44.08
+    },
+    {
+      "text": "jump,",
+      "start": 44.08,
+      "end": 44.65
+    },
+    {
+      "text": "so",
+      "start": 44.65,
+      "end": 44.77
+    },
+    {
+      "text": "keep",
+      "start": 44.85,
+      "end": 45.22
+    },
+    {
+      "text": "hot",
+      "start": 45.22,
+      "end": 45.5
+    },
+    {
+      "text": "data",
+      "start": 45.5,
+      "end": 45.78
+    },
+    {
+      "text": "close.",
+      "start": 45.88,
+      "end": 46.72
+    },
+    {
+      "text": "Save",
+      "start": 46.72,
+      "end": 46.95
+    },
+    {
+      "text": "this",
+      "start": 47.27,
+      "end": 47.48
+    },
+    {
+      "text": "for",
+      "start": 47.48,
+      "end": 47.67
+    },
+    {
+      "text": "your",
+      "start": 47.77,
+      "end": 48.14
+    },
+    {
+      "text": "interview,",
+      "start": 48.35,
+      "end": 48.72
+    },
+    {
+      "text": "and",
+      "start": 48.72,
+      "end": 48.82
+    },
+    {
+      "text": "follow",
+      "start": 48.96,
+      "end": 49.36
+    },
+    {
+      "text": "for",
+      "start": 49.36,
+      "end": 49.6
+    },
+    {
+      "text": "part",
+      "start": 49.78,
+      "end": 50.0
+    },
+    {
+      "text": "forty-three.",
+      "start": 50.13,
+      "end": 50.8
+    }
+  ]
+}

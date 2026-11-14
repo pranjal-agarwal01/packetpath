@@ -1,0 +1,12 @@
+{
+  "cover": "Quiz: SQL or NoSQL? Five apps. Pick before you swipe.",
+  "title": "SQL or NoSQL? The five answers",
+  "sheet": [
+    ["BANK TRANSFER", "SQL. Both sides change, or neither."],
+    ["STORE ORDERS", "Usually SQL. Lots of joins."],
+    ["SHOPPING CART", "NoSQL. One key, one cart (Dynamo)."],
+    ["CHAT MESSAGES", "NoSQL. By channel (Discord, Cassandra)."],
+    ["PRODUCT CATALOG", "Often NoSQL. Different fields per item."]
+  ],
+  "takeaway": "TRANSACTIONS → SQL · KEY LOOKUPS → NOSQL"
+}

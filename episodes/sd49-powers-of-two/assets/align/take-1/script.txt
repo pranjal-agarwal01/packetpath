@@ -1,0 +1,15 @@
+Never do byte math the slow way in an interview. Learn four jumps instead.
+
+Two to the ten is about a thousand. That's a kilobyte.
+
+Every ten more powers of two, multiply by a thousand again: megabyte, gigabyte, terabyte.
+
+Know your sizes. A character is one byte, a 32-bit int is four, a 64-bit number is eight.
+
+Now multiply. A million users, one kilobyte each, is about one gigabyte.
+
+A billion rows of a hundred bytes is a hundred gigabytes. That fits on one disk.
+
+Thousand, million, billion, trillion. Four jumps, and the math takes seconds.
+
+Save this for your interview, and follow for part fifty.

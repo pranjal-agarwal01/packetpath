@@ -1,0 +1,15 @@
+Your card tap doesn't move money. Here's the question it asks, in 5 steps.
+
+1. You tap. The terminal sends the card details and the amount to the shop's bank, called the acquirer.
+2. The acquirer passes the request to the card network: Visa, Mastercard or RuPay.
+3. The network routes it to the issuer, which is your bank. It checks the card, your balance and fraud signals.
+4. Your bank says yes and puts a hold on the amount. Beep. The answer travels back the same way.
+5. The money moves later. Days later, usually: in clearing and settlement, the banks work out who owes whom across thousands of payments and pay each other the difference.
+
+That's the simplified four-party model. Real shops often add a gateway or processor in the middle, but the question and the answer follow this path.
+
+So an approval is a promise, not a payment. I think that's the part most people miss.
+
+Cheat sheet: slide 7. Save it for your next interview.
+
+#systemdesign #payments #fintech #softwareengineering #codinginterview

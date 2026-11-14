@@ -1,0 +1,33 @@
+{
+  "cover": "Don't guess latency in your interview. Know these five numbers.",
+  "title": "Latency numbers (approximate)",
+  "lines": {
+    "2": "First, *memory.* One read from *main* memory takes about *100* *nanoseconds.*",
+    "3": "An *SSD* random read takes about *100* *microseconds.* That's roughly a *thousand* times *slower.*",
+    "5": "A spinning *disk* *seek* is around *10* *milliseconds,* so random reads there *hurt.*",
+    "6": "And a packet from *California* to *Europe* and back takes about *150* *milliseconds.*"
+  },
+  "sheet": [
+    [
+      "MEMORY",
+      "about 100 ns per read"
+    ],
+    [
+      "SSD",
+      "about 100 µs, roughly 1,000x memory"
+    ],
+    [
+      "DATA CENTER",
+      "about 0.5 ms there and back"
+    ],
+    [
+      "DISK SEEK",
+      "about 10 ms"
+    ],
+    [
+      "OCEAN",
+      "about 150 ms, California to Europe and back"
+    ]
+  ],
+  "takeaway": "KEEP HOT DATA CLOSE"
+}

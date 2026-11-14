@@ -1,0 +1,25 @@
+{
+  "script_words": 118,
+  "transcript_words": 118,
+  "match_ratio": 0.983,
+  "corrections": [
+    {
+      "heard": "ODDR",
+      "script": "Aadhaar",
+      "at": 2.16
+    },
+    {
+      "heard": "ODDR",
+      "script": "Aadhaar",
+      "at": 8.72
+    },
+    {
+      "heard": "agency",
+      "script": "agency's",
+      "at": 12.11
+    }
+  ],
+  "dropped_transcript_words": [],
+  "unheard_script_words": [],
+  "verdict": "ok"
+}

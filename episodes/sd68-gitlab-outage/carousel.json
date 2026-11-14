@@ -1,0 +1,13 @@
+{
+  "title": "GitLab's database outage, Jan 31, 2017",
+  "lines": {"3": "To reset the *replica,* an engineer *wiped* its data folder, but on the *primary.* About *300* *gigabytes,* *gone.*",
+            "6": "GitLab was *down* about *18* *hours,* and *lost* those six hours of data, at least five *thousand* *projects.*"},
+  "sheet": [
+    ["LAG", "Spam load: the replica fell behind."],
+    ["WIPE", "Replica reset run on the primary. ~300 GB gone."],
+    ["DUMPS", "Backups failing: wrong version, emails bounced."],
+    ["SNAP", "Saved by a snapshot taken 6 hours earlier."],
+    ["COST", "~18 hours down, 6 hours of data lost."]
+  ],
+  "takeaway": "TEST THE RESTORE"
+}

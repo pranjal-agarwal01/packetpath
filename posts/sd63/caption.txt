@@ -1,0 +1,15 @@
+Before you draw a single server, sketch your data model. 4 quick steps, and the rest of your design leans on them.
+
+Here's how I'd do it for a photo app (simplified):
+
+1. Find the nouns: users, photos, likes, follows.
+2. Each noun becomes a table, with an ID and only the fields you really need. Not the ones you might need someday.
+3. Draw the links. One user has many photos, so each photo stores its user's ID.
+3, part 2. Many-to-many? Users follow users, so that gets its own table: follows(follower_id, followee_id).
+4. Ask how you'll read it. A profile loads one user's photos, newest first, which is exactly why you'd index (user_id, created_at) and not just the photo's ID.
+
+Nouns, tables, links, reads. Now your servers have something to store.
+
+Save it for your next interview. Part sixty-four drops tonight.
+
+#systemdesign #database #sql #codinginterview #softwareengineering

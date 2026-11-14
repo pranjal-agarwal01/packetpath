@@ -1,0 +1,30 @@
+{
+  "cover": "One bad regex broke Cloudflare for 27 minutes. Don't push your rules everywhere at once.",
+  "title": "Cloudflare's regex outage",
+  "lines": {
+    "5": "*CPUs* serving web traffic hit nearly *100* *percent* everywhere, and visitors saw *502* *errors.*"
+  },
+  "sheet": [
+    [
+      "13:42 UTC",
+      "a small firewall rule change for XSS"
+    ],
+    [
+      "GLOBAL",
+      "pushed to every server in seconds"
+    ],
+    [
+      "REGEX",
+      ".*(?:.*=.*) backtracks on some inputs"
+    ],
+    [
+      "CPU",
+      "nearly 100%, visitors see 502s"
+    ],
+    [
+      "FIX",
+      "rules off; safer engine; staged rollouts"
+    ]
+  ],
+  "takeaway": "ROLL OUT IN STAGES"
+}

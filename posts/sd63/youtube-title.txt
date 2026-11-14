@@ -1,0 +1,1 @@
+Sketch the data model in 4 steps | System Design 63

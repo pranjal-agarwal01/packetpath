@@ -1,0 +1,11 @@
+{
+  "title": "Spot the single point of failure",
+  "sheet": [
+    ["LB", "One load balancer: nothing gets in."],
+    ["DB", "One database, no replica: all stops."],
+    ["SITE", "One data center: one outage, all down."],
+    ["DNS", "One DNS provider: lookups fail."],
+    ["AUTH", "One auth server: nobody signs in."]
+  ],
+  "takeaway": "ONLY ONE? IT CAN TAKE YOU DOWN"
+}

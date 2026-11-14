@@ -28,7 +28,7 @@ with an everyday analogy per step and a recap you can save.
 
 - 45-60s, hard cap 90s. ~100-110 spoken words, one short line per step; visuals carry detail.
 - Black canvas, white wireframes, Geist + Geist Mono, persistent stage strip, step tag, readout.
-- Voice: Todd (g14YnDYCsy3k7XLlcKlO), eleven_multilingual_v2, human pauses (tools/pace.py).
+- Voice: local Qwen3-TTS CustomVoice "Ryan" through Voicebox (tools/voice_local.py; from Episode 41, user 2026-11-14), human pauses (tools/pace.py). Episodes 01-40 used ElevenLabs Todd (g14YnDYCsy3k7XLlcKlO).
 - Music: one series beat, 126 BPM constant (reuse sd01 assets/music.mp3 so every reel sounds
   like the channel and costs no music credits).
 - Hook = the interview question; close = "Save this for your interview, and follow for part N."

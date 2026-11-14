@@ -1,0 +1,15 @@
+Don't poll your server every second. Open one line and let it talk.
+
+Polling means the browser keeps asking, "anything new?" Most answers are no, and each one costs a request.
+
+A WebSocket starts as a normal HTTP request, with one extra header: upgrade.
+
+The server answers 101, switching protocols, and the connection stays open.
+
+Now either side can send a message any time. The server pushes news the moment it happens.
+
+The catch: every open line holds server memory, so plan for many long-lived connections.
+
+Stop asking. Upgrade once, keep the line open, and let the server talk.
+
+Save this for your interview, and follow for part fifty-eight.

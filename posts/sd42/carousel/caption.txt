@@ -1,0 +1,15 @@
+Five latency numbers to know before your next system design interview. All of them on one slide.
+
+1. Main memory read: about 100 nanoseconds.
+2. SSD random read: about 100 microseconds. A thousand times slower. Ouch.
+3. Network round trip inside one data center: about half a millisecond.
+4. Spinning disk seek: around 10 milliseconds, which is why a database that does lots of random reads on an old hard disk feels slow no matter how good your code is.
+5. A packet from California to Europe and back: about 150 milliseconds.
+
+These are the classic approximate figures (Jeff Dean and Peter Norvig's table). Your hardware will differ, and that's fine. Interviewers want the order of magnitude.
+
+The rule I keep: every step down this list is a big jump, so keep your hot data close.
+
+Cheat sheet: slide 7. Save it for your next interview.
+
+#systemdesign #latency #performance #softwareengineering #codinginterview

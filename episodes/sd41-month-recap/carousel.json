@@ -1,0 +1,12 @@
+{
+  "cover": "Don't walk into a design interview without these five ideas.",
+  "title": "Month one, five ideas",
+  "sheet": [
+    "A name becomes an address you can reach.",
+    "Requests spread over many servers.",
+    "Popular answers close, repeats get fast.",
+    "Hand off the work, move on, don't wait.",
+    "Split the data, then keep copies of it."
+  ],
+  "takeaway": "FIND, SPREAD, CACHE, QUEUE, SPLIT"
+}

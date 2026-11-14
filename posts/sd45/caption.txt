@@ -1,0 +1,17 @@
+Don't build three notification systems for push, SMS and email. Build one.
+
+Here's the design I'd sketch in an interview (simplified):
+
+1. Every service, whether it's orders, chat or login, calls one notification API: who, what, and which channels.
+2. The API checks the request and saves it first. Then it drops one job per channel onto a queue.
+3. Each channel gets its own queue and its own workers: push, SMS, email.
+4. Each worker calls its provider: Apple's or Google's push service, an SMS gateway, an email service.
+5. If SMS slows down? Only the SMS queue backs up. Push and email keep flowing.
+
+One API, a queue per channel, a worker per provider. That's it. I'd draw it in under two minutes, and you'll still have time left for the questions an interviewer actually cares about.
+
+Part two covers retries, duplicates and user preferences.
+
+Save it for your next interview. Part forty-six drops tonight.
+
+#systemdesign #softwareengineering #codinginterview #backend #distributedsystems

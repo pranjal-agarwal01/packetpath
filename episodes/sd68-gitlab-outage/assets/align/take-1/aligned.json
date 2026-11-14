@@ -1,0 +1,599 @@
+{
+  "words": [
+    {
+      "text": "One",
+      "start": 0.18,
+      "end": 0.23
+    },
+    {
+      "text": "wrong",
+      "start": 0.23,
+      "end": 0.61
+    },
+    {
+      "text": "command",
+      "start": 0.61,
+      "end": 1.15
+    },
+    {
+      "text": "deleted",
+      "start": 1.15,
+      "end": 1.61
+    },
+    {
+      "text": "GitLab's",
+      "start": 1.7,
+      "end": 2.3
+    },
+    {
+      "text": "database.",
+      "start": 2.3,
+      "end": 3.03
+    },
+    {
+      "text": "Your",
+      "start": 3.28,
+      "end": 3.36
+    },
+    {
+      "text": "backups",
+      "start": 3.36,
+      "end": 3.81
+    },
+    {
+      "text": "might",
+      "start": 3.81,
+      "end": 4.13
+    },
+    {
+      "text": "not",
+      "start": 4.13,
+      "end": 4.32
+    },
+    {
+      "text": "work",
+      "start": 4.32,
+      "end": 4.58
+    },
+    {
+      "text": "either.",
+      "start": 4.58,
+      "end": 5.14
+    },
+    {
+      "text": "January",
+      "start": 5.41,
+      "end": 5.93
+    },
+    {
+      "text": "31st,",
+      "start": 5.97,
+      "end": 6.8
+    },
+    {
+      "text": "2017.",
+      "start": 6.88,
+      "end": 8.2
+    },
+    {
+      "text": "Heavy",
+      "start": 8.4,
+      "end": 8.6
+    },
+    {
+      "text": "spam",
+      "start": 8.6,
+      "end": 8.92
+    },
+    {
+      "text": "load",
+      "start": 8.92,
+      "end": 9.24
+    },
+    {
+      "text": "made",
+      "start": 9.24,
+      "end": 9.56
+    },
+    {
+      "text": "GitLab's",
+      "start": 9.56,
+      "end": 10.18
+    },
+    {
+      "text": "replica",
+      "start": 10.18,
+      "end": 10.76
+    },
+    {
+      "text": "database",
+      "start": 10.76,
+      "end": 11.18
+    },
+    {
+      "text": "fall",
+      "start": 11.42,
+      "end": 11.6
+    },
+    {
+      "text": "behind",
+      "start": 11.6,
+      "end": 11.91
+    },
+    {
+      "text": "the",
+      "start": 12.04,
+      "end": 12.21
+    },
+    {
+      "text": "primary.",
+      "start": 12.21,
+      "end": 12.8
+    },
+    {
+      "text": "To",
+      "start": 12.8,
+      "end": 13.02
+    },
+    {
+      "text": "reset",
+      "start": 13.02,
+      "end": 13.38
+    },
+    {
+      "text": "the",
+      "start": 13.38,
+      "end": 13.62
+    },
+    {
+      "text": "replica,",
+      "start": 13.62,
+      "end": 14.4
+    },
+    {
+      "text": "an",
+      "start": 14.4,
+      "end": 14.56
+    },
+    {
+      "text": "engineer",
+      "start": 14.56,
+      "end": 15.21
+    },
+    {
+      "text": "wiped",
+      "start": 15.21,
+      "end": 15.61
+    },
+    {
+      "text": "its",
+      "start": 15.61,
+      "end": 15.83
+    },
+    {
+      "text": "data",
+      "start": 16.02,
+      "end": 16.18
+    },
+    {
+      "text": "folder,",
+      "start": 16.18,
+      "end": 16.87
+    },
+    {
+      "text": "but",
+      "start": 16.87,
+      "end": 17.13
+    },
+    {
+      "text": "on",
+      "start": 17.13,
+      "end": 17.26
+    },
+    {
+      "text": "the",
+      "start": 17.36,
+      "end": 17.56
+    },
+    {
+      "text": "primary.",
+      "start": 17.56,
+      "end": 18.36
+    },
+    {
+      "text": "About",
+      "start": 18.36,
+      "end": 18.77
+    },
+    {
+      "text": "300",
+      "start": 18.77,
+      "end": 19.43
+    },
+    {
+      "text": "gigabytes,",
+      "start": 19.5,
+      "end": 20.36
+    },
+    {
+      "text": "gone.",
+      "start": 20.4,
+      "end": 20.97
+    },
+    {
+      "text": "The",
+      "start": 21.17,
+      "end": 21.21
+    },
+    {
+      "text": "regular",
+      "start": 21.22,
+      "end": 21.71
+    },
+    {
+      "text": "database",
+      "start": 21.71,
+      "end": 22.28
+    },
+    {
+      "text": "dumps",
+      "start": 22.28,
+      "end": 22.61
+    },
+    {
+      "text": "had",
+      "start": 22.7,
+      "end": 22.84
+    },
+    {
+      "text": "been",
+      "start": 22.85,
+      "end": 23.12
+    },
+    {
+      "text": "failing",
+      "start": 23.12,
+      "end": 23.62
+    },
+    {
+      "text": "quietly:",
+      "start": 23.62,
+      "end": 24.4
+    },
+    {
+      "text": "wrong",
+      "start": 24.62,
+      "end": 24.96
+    },
+    {
+      "text": "tool",
+      "start": 24.96,
+      "end": 25.41
+    },
+    {
+      "text": "version,",
+      "start": 25.41,
+      "end": 26.35
+    },
+    {
+      "text": "and",
+      "start": 26.35,
+      "end": 26.52
+    },
+    {
+      "text": "the",
+      "start": 26.61,
+      "end": 26.79
+    },
+    {
+      "text": "alert",
+      "start": 26.79,
+      "end": 27.16
+    },
+    {
+      "text": "emails",
+      "start": 27.16,
+      "end": 27.62
+    },
+    {
+      "text": "were",
+      "start": 27.62,
+      "end": 27.92
+    },
+    {
+      "text": "rejected.",
+      "start": 27.92,
+      "end": 28.8
+    },
+    {
+      "text": "What",
+      "start": 29.0,
+      "end": 29.258
+    },
+    {
+      "text": "saved",
+      "start": 29.258,
+      "end": 29.58
+    },
+    {
+      "text": "them:",
+      "start": 29.59,
+      "end": 30.4
+    },
+    {
+      "text": "a",
+      "start": 30.4,
+      "end": 30.61
+    },
+    {
+      "text": "disk",
+      "start": 30.61,
+      "end": 30.85
+    },
+    {
+      "text": "snapshot",
+      "start": 30.85,
+      "end": 31.58
+    },
+    {
+      "text": "made",
+      "start": 31.58,
+      "end": 31.94
+    },
+    {
+      "text": "six",
+      "start": 31.94,
+      "end": 32.18
+    },
+    {
+      "text": "hours",
+      "start": 32.22,
+      "end": 32.66
+    },
+    {
+      "text": "earlier,",
+      "start": 32.66,
+      "end": 33.23
+    },
+    {
+      "text": "for",
+      "start": 33.23,
+      "end": 33.58
+    },
+    {
+      "text": "a",
+      "start": 33.58,
+      "end": 33.66
+    },
+    {
+      "text": "staging",
+      "start": 33.66,
+      "end": 34.3
+    },
+    {
+      "text": "copy.",
+      "start": 34.3,
+      "end": 35.0
+    },
+    {
+      "text": "GitLab",
+      "start": 35.2,
+      "end": 35.72
+    },
+    {
+      "text": "was",
+      "start": 35.72,
+      "end": 36.08
+    },
+    {
+      "text": "down",
+      "start": 36.08,
+      "end": 36.56
+    },
+    {
+      "text": "about",
+      "start": 36.56,
+      "end": 37.02
+    },
+    {
+      "text": "18",
+      "start": 37.2,
+      "end": 37.84
+    },
+    {
+      "text": "hours,",
+      "start": 38.18,
+      "end": 38.69
+    },
+    {
+      "text": "and",
+      "start": 38.69,
+      "end": 38.97
+    },
+    {
+      "text": "lost",
+      "start": 38.97,
+      "end": 39.35
+    },
+    {
+      "text": "those",
+      "start": 39.35,
+      "end": 39.82
+    },
+    {
+      "text": "six",
+      "start": 39.82,
+      "end": 39.95
+    },
+    {
+      "text": "hours",
+      "start": 40.4,
+      "end": 40.59
+    },
+    {
+      "text": "of",
+      "start": 40.59,
+      "end": 40.78
+    },
+    {
+      "text": "data,",
+      "start": 40.78,
+      "end": 41.2
+    },
+    {
+      "text": "at",
+      "start": 41.2,
+      "end": 41.37
+    },
+    {
+      "text": "least",
+      "start": 41.37,
+      "end": 41.63
+    },
+    {
+      "text": "five",
+      "start": 42.0,
+      "end": 42.267
+    },
+    {
+      "text": "thousand",
+      "start": 42.267,
+      "end": 42.8
+    },
+    {
+      "text": "projects.",
+      "start": 43.42,
+      "end": 44.0
+    },
+    {
+      "text": "A",
+      "start": 44.0,
+      "end": 44.22
+    },
+    {
+      "text": "backup",
+      "start": 44.22,
+      "end": 44.63
+    },
+    {
+      "text": "you",
+      "start": 44.63,
+      "end": 44.9
+    },
+    {
+      "text": "never",
+      "start": 44.9,
+      "end": 45.35
+    },
+    {
+      "text": "restore",
+      "start": 45.35,
+      "end": 45.99
+    },
+    {
+      "text": "is",
+      "start": 45.99,
+      "end": 46.12
+    },
+    {
+      "text": "just",
+      "start": 46.21,
+      "end": 46.53
+    },
+    {
+      "text": "a",
+      "start": 46.53,
+      "end": 46.62
+    },
+    {
+      "text": "hope.",
+      "start": 46.62,
+      "end": 47.3
+    },
+    {
+      "text": "Test",
+      "start": 47.48,
+      "end": 47.58
+    },
+    {
+      "text": "the",
+      "start": 47.58,
+      "end": 47.79
+    },
+    {
+      "text": "restore,",
+      "start": 47.79,
+      "end": 48.42
+    },
+    {
+      "text": "not",
+      "start": 48.42,
+      "end": 48.63
+    },
+    {
+      "text": "only",
+      "start": 48.63,
+      "end": 48.9
+    },
+    {
+      "text": "the",
+      "start": 48.91,
+      "end": 49.08
+    },
+    {
+      "text": "backup.",
+      "start": 49.12,
+      "end": 49.8
+    },
+    {
+      "text": "Save",
+      "start": 49.98,
+      "end": 50.04
+    },
+    {
+      "text": "this",
+      "start": 50.04,
+      "end": 50.28
+    },
+    {
+      "text": "for",
+      "start": 50.28,
+      "end": 50.46
+    },
+    {
+      "text": "your",
+      "start": 50.46,
+      "end": 50.7
+    },
+    {
+      "text": "interview,",
+      "start": 50.7,
+      "end": 51.4
+    },
+    {
+      "text": "and",
+      "start": 51.4,
+      "end": 51.63
+    },
+    {
+      "text": "follow",
+      "start": 51.64,
+      "end": 52.13
+    },
+    {
+      "text": "for",
+      "start": 52.13,
+      "end": 52.37
+    },
+    {
+      "text": "part",
+      "start": 52.37,
+      "end": 52.66
+    },
+    {
+      "text": "sixty-nine.",
+      "start": 53.02,
+      "end": 53.3
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+On July 2, 2019, one regex in a firewall rule took Cloudflare down for 27 minutes. Visitors everywhere saw 502 errors.
+
+1. At 13:42 UTC, an engineer deployed a small change to the firewall rules that catch cross-site scripting.
+2. Rule changes were allowed to go out globally. You can guess the rest: they reach every server in seconds, and this one did.
+3. Part of the rule's regex, .*(?:.*=.*), backtracks. Badly. On some inputs the engine keeps trying more and more ways to match, and the work grows far faster than the input does.
+4. CPUs serving web traffic hit nearly 100%. Everywhere. Visitors got 502 errors.
+5. At 14:07 the team switched the firewall rules off globally, and traffic was back by 14:09. The fixes: a regex engine with run-time guarantees, and staged rollouts for rules.
+
+(From Cloudflare's postmortem, "Details of the Cloudflare outage on July 2, 2019". It's short, and I'd read the whole thing.)
+
+The lesson I take from it: don't push a rule change everywhere at once. Stage it.
+
+Save it for your next interview. Part fifty-five drops tomorrow.
+
+#systemdesign #sre #outage #cloudflare #devops

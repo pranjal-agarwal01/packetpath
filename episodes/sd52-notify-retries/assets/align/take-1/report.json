@@ -1,0 +1,20 @@
+{
+  "script_words": 126,
+  "transcript_words": 130,
+  "match_ratio": 0.989,
+  "corrections": [
+    {
+      "heard": "Q,",
+      "script": "queue,",
+      "at": 18.96
+    },
+    {
+      "heard": "back off, D, do",
+      "script": "backoff, dedupe",
+      "at": 45.58
+    }
+  ],
+  "dropped_transcript_words": [],
+  "unheard_script_words": [],
+  "verdict": "ok"
+}

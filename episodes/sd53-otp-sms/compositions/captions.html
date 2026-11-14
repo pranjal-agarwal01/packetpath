@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+  <head><meta charset="UTF-8"></head>
+  <body>
+    <template>
+      <style>
+        @font-face { font-family: "Geist"; src: url("fonts/Geist-400.woff2") format("woff2"); font-weight: 400; }
+@font-face { font-family: "Geist"; src: url("fonts/Geist-500.woff2") format("woff2"); font-weight: 500; }
+@font-face { font-family: "Geist"; src: url("fonts/Geist-600.woff2") format("woff2"); font-weight: 600; }
+@font-face { font-family: "Geist"; src: url("fonts/Geist-700.woff2") format("woff2"); font-weight: 700; }
+@font-face { font-family: "Geist Mono"; src: url("fonts/GeistMono-400.woff2") format("woff2"); font-weight: 400; }
+@font-face { font-family: "Geist Mono"; src: url("fonts/GeistMono-500.woff2") format("woff2"); font-weight: 500; }
+@font-face { font-family: "Geist Mono"; src: url("fonts/GeistMono-600.woff2") format("woff2"); font-weight: 600; }
+
+        #root { position: absolute; inset: 0; font-family: "Geist", sans-serif; }
+        #cap-layer { position: absolute; inset: 0; }
+        .cap-group { position: absolute; left: 60px; right: 60px; top: 244px; text-align: center;
+          font: 500 54px/1.2 "Geist", sans-serif; letter-spacing: -0.012em; color: #8c8c8a; }
+        .cap-w { display: inline-block; position: relative; margin: 0 0.12em; will-change: transform, opacity, filter; }
+        .cap-w.k { color: #f2f2f0; font-weight: 600; }
+        .cap-u { position: absolute; left: 0; right: 0; bottom: -2px; height: 4px; background: #f2f2f0; border-radius: 2px; }
+      </style>
+
+      <div id="root" data-composition-id="captions" data-width="1080" data-height="1920"><div id="cap-layer"></div></div>
+
+      <script>
+        var CAPS = {"total": 51.12, "groups": [[{"w": "Your", "s": 0.38, "e": 0.671, "k": false}, {"w": "OTP", "s": 0.671, "e": 1.131, "k": true}, {"w": "never", "s": 1.131, "e": 1.474, "k": false}, {"w": "comes", "s": 1.474, "e": 1.818, "k": false}, {"w": "straight", "s": 1.818, "e": 2.32, "k": true}, {"w": "from", "s": 2.32, "e": 2.61, "k": false}, {"w": "the", "s": 2.61, "e": 2.848, "k": false}, {"w": "app.", "s": 2.848, "e": 3.086, "k": true}], [{"w": "Usually", "s": 3.536, "e": 4.044, "k": false}, {"w": "two", "s": 4.044, "e": 4.313, "k": true}, {"w": "other", "s": 4.448, "e": 4.735, "k": false}, {"w": "companies", "s": 4.889, "e": 5.57, "k": true}, {"w": "touch", "s": 5.57, "e": 5.991, "k": false}, {"w": "it", "s": 5.991, "e": 6.218, "k": false}, {"w": "first.", "s": 6.218, "e": 6.639, "k": false}], [{"w": "First,", "s": 7.289, "e": 7.793, "k": false}, {"w": "the", "s": 7.995, "e": 8.213, "k": false}, {"w": "server", "s": 8.213, "e": 8.575, "k": false}, {"w": "makes", "s": 8.575, "e": 8.888, "k": false}, {"w": "a", "s": 8.888, "e": 9.009, "k": false}, {"w": "random", "s": 9.009, "e": 9.371, "k": true}, {"w": "code,", "s": 9.371, "e": 9.637, "k": true}], [{"w": "saves", "s": 9.836, "e": 10.148, "k": false}, {"w": "a", "s": 10.148, "e": 10.268, "k": false}, {"w": "hash", "s": 10.268, "e": 10.531, "k": true}, {"w": "of", "s": 10.531, "e": 10.699, "k": false}, {"w": "it,", "s": 10.699, "e": 10.867, "k": false}, {"w": "and", "s": 11.067, "e": 11.444, "k": false}, {"w": "starts", "s": 11.556, "e": 11.942, "k": false}, {"w": "a", "s": 11.942, "e": 12.071, "k": false}, {"w": "short", "s": 12.071, "e": 12.406, "k": false}, {"w": "timer.", "s": 12.406, "e": 12.74, "k": true}], [{"w": "It", "s": 13.39, "e": 13.592, "k": false}, {"w": "sends", "s": 13.592, "e": 13.968, "k": false}, {"w": "the", "s": 13.968, "e": 14.229, "k": false}, {"w": "text", "s": 14.229, "e": 14.547, "k": false}, {"w": "to", "s": 14.547, "e": 14.749, "k": false}, {"w": "an", "s": 14.749, "e": 14.952, "k": false}, {"w": "SMS", "s": 14.952, "e": 15.455, "k": true}, {"w": "gateway,", "s": 15.536, "e": 16.096, "k": true}], [{"w": "a", "s": 16.411, "e": 16.558, "k": false}, {"w": "company", "s": 16.558, "e": 17.06, "k": true}, {"w": "that", "s": 17.06, "e": 17.385, "k": false}, {"w": "connects", "s": 17.385, "e": 17.946, "k": false}, {"w": "apps", "s": 17.946, "e": 18.271, "k": false}, {"w": "to", "s": 18.271, "e": 18.477, "k": false}, {"w": "phone", "s": 18.477, "e": 18.861, "k": false}, {"w": "networks.", "s": 18.977, "e": 19.143, "k": true}], [{"w": "The", "s": 19.794, "e": 20.03, "k": false}, {"w": "gateway", "s": 20.03, "e": 20.477, "k": false}, {"w": "hands", "s": 20.477, "e": 20.819, "k": false}, {"w": "it", "s": 20.819, "e": 21.003, "k": false}, {"w": "to", "s": 21.003, "e": 21.187, "k": false}, {"w": "your", "s": 21.187, "e": 21.476, "k": false}, {"w": "carrier's", "s": 21.476, "e": 21.975, "k": true}, {"w": "message", "s": 21.975, "e": 22.422, "k": true}, {"w": "center,", "s": 22.422, "e": 22.816, "k": true}], [{"w": "usually", "s": 23.184, "e": 23.729, "k": false}, {"w": "over", "s": 23.729, "e": 24.082, "k": false}, {"w": "a", "s": 24.082, "e": 24.243, "k": false}, {"w": "protocol", "s": 24.243, "e": 24.852, "k": false}, {"w": "called", "s": 24.852, "e": 25.333, "k": false}, {"w": "SMPP.", "s": 25.333, "e": 26.046, "k": true}], [{"w": "The", "s": 26.695, "e": 26.903, "k": false}, {"w": "message", "s": 26.903, "e": 27.297, "k": false}, {"w": "center", "s": 27.297, "e": 27.643, "k": false}, {"w": "finds", "s": 27.643, "e": 27.944, "k": true}, {"w": "your", "s": 27.944, "e": 28.198, "k": false}, {"w": "phone", "s": 28.198, "e": 28.499, "k": false}, {"w": "and", "s": 28.646, "e": 28.858, "k": false}, {"w": "delivers", "s": 28.858, "e": 29.306, "k": true}, {"w": "it.", "s": 29.306, "e": 29.471, "k": false}], [{"w": "If", "s": 29.6, "e": 29.6, "k": false}, {"w": "your", "s": 30.026, "e": 30.325, "k": false}, {"w": "phone", "s": 30.325, "e": 30.678, "k": false}, {"w": "is", "s": 30.678, "e": 30.868, "k": false}, {"w": "off,", "s": 30.868, "e": 31.112, "k": true}, {"w": "it", "s": 31.362, "e": 31.56, "k": false}, {"w": "holds", "s": 31.56, "e": 31.928, "k": true}, {"w": "the", "s": 31.928, "e": 32.183, "k": false}, {"w": "text", "s": 32.183, "e": 32.495, "k": false}, {"w": "and", "s": 32.495, "e": 32.75, "k": false}, {"w": "retries.", "s": 32.75, "e": 33.232, "k": true}], [{"w": "You", "s": 33.882, "e": 34.043, "k": false}, {"w": "type", "s": 34.043, "e": 34.24, "k": false}, {"w": "the", "s": 34.329, "e": 34.566, "k": false}, {"w": "code.", "s": 34.566, "e": 34.855, "k": true}], [{"w": "The", "s": 35.305, "e": 35.308, "k": false}, {"w": "server", "s": 35.413, "e": 35.812, "k": false}, {"w": "checks", "s": 35.812, "e": 36.21, "k": false}, {"w": "the", "s": 36.21, "e": 36.449, "k": false}, {"w": "hash", "s": 36.449, "e": 36.741, "k": true}, {"w": "and", "s": 36.741, "e": 36.98, "k": false}, {"w": "the", "s": 36.98, "e": 37.219, "k": false}, {"w": "timer,", "s": 37.219, "e": 37.565, "k": true}], [{"w": "then", "s": 37.915, "e": 38.155, "k": false}, {"w": "deletes", "s": 38.155, "e": 38.526, "k": true}, {"w": "it,", "s": 38.526, "e": 38.678, "k": false}, {"w": "so", "s": 38.956, "e": 39.189, "k": false}, {"w": "it", "s": 39.189, "e": 39.422, "k": false}, {"w": "works", "s": 39.422, "e": 39.854, "k": false}, {"w": "once.", "s": 39.854, "e": 40.22, "k": true}], [{"w": "Code,", "s": 40.87, "e": 41.209, "k": true}, {"w": "gateway,", "s": 41.409, "e": 41.971, "k": true}, {"w": "carrier,", "s": 42.172, "e": 42.576, "k": true}, {"w": "phone,", "s": 42.795, "e": 43.099, "k": true}, {"w": "check.", "s": 43.299, "e": 43.633, "k": true}], [{"w": "Two", "s": 44.083, "e": 44.29, "k": false}, {"w": "companies", "s": 44.29, "e": 44.776, "k": false}, {"w": "you", "s": 44.905, "e": 45.114, "k": false}, {"w": "never", "s": 45.114, "e": 45.416, "k": true}, {"w": "see.", "s": 45.416, "e": 45.625, "k": false}], [{"w": "Save", "s": 46.275, "e": 46.536, "k": true}, {"w": "this", "s": 46.536, "e": 46.796, "k": false}, {"w": "for", "s": 46.796, "e": 47.01, "k": false}, {"w": "your", "s": 47.01, "e": 47.27, "k": false}, {"w": "interview,", "s": 47.352, "e": 47.845, "k": false}], [{"w": "and", "s": 48.072, "e": 48.315, "k": false}, {"w": "follow", "s": 48.315, "e": 48.719, "k": true}, {"w": "for", "s": 48.719, "e": 48.961, "k": false}, {"w": "part", "s": 48.961, "e": 49.257, "k": true}, {"w": "fifty-four.", "s": 49.257, "e": 49.823, "k": true}]]};
+        (function () {
+          var root = document.getElementById("cap-layer");
+          var tl = gsap.timeline({ paused: true });
+          var groups = CAPS.groups, gate = 0;
+          groups.forEach(function (grp, gi) {
+            var box = document.createElement("div");
+            box.className = "cap-group";
+            box.id = "cap-" + gi;
+            root.appendChild(box);
+            grp.forEach(function (w, wi) {
+              var span = document.createElement("span");
+              span.className = "cap-w" + (w.k ? " k" : "");
+              span.textContent = w.w;
+              box.appendChild(span);
+              if (wi < grp.length - 1) box.appendChild(document.createTextNode(" "));
+              var t = Math.max(0, w.s - 0.05, gate);
+              tl.fromTo(span, { opacity: 0, y: 6 },
+                { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, t);
+              if (w.k) {
+                var u = document.createElement("span");
+                u.className = "cap-u";
+                span.appendChild(u);
+                tl.fromTo(u, { scaleX: 0, transformOrigin: "0% 50%" },
+                  { scaleX: 1, duration: 0.32, ease: "power3.out" }, t + 0.08);
+              }
+            });
+            var next = groups[gi + 1];
+            if (next) {
+              var out = Math.max(grp[grp.length - 1].e + 0.02, next[0].s - 0.26);
+              tl.fromTo(box, { opacity: 1, filter: "blur(0px)" },
+                { opacity: 0, filter: "blur(8px)", duration: 0.16, ease: "power2.in", immediateRender: false }, out);
+              gate = out + 0.17;
+            }
+          });
+          window.__timelines["captions"] = tl;
+        })();
+      </script>
+    </template>
+  </body>
+</html>

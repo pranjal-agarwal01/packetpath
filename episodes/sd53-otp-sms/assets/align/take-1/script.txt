@@ -1,0 +1,15 @@
+Your OTP never comes straight from the app. Usually two other companies touch it first.
+
+First, the server makes a random code, saves a hash of it, and starts a short timer.
+
+It sends the text to an SMS gateway, a company that connects apps to phone networks.
+
+The gateway hands it to your carrier's message center, usually over a protocol called SMPP.
+
+The message center finds your phone and delivers it. If your phone is off, it holds the text and retries.
+
+You type the code. The server checks the hash and the timer, then deletes it, so it works once.
+
+Code, gateway, carrier, phone, check. Two companies you never see.
+
+Save this for your interview, and follow for part fifty-four.

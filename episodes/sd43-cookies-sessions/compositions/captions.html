@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+  <head><meta charset="UTF-8"></head>
+  <body>
+    <template>
+      <style>
+        @font-face { font-family: "Geist"; src: url("fonts/Geist-400.woff2") format("woff2"); font-weight: 400; }
+@font-face { font-family: "Geist"; src: url("fonts/Geist-500.woff2") format("woff2"); font-weight: 500; }
+@font-face { font-family: "Geist"; src: url("fonts/Geist-600.woff2") format("woff2"); font-weight: 600; }
+@font-face { font-family: "Geist"; src: url("fonts/Geist-700.woff2") format("woff2"); font-weight: 700; }
+@font-face { font-family: "Geist Mono"; src: url("fonts/GeistMono-400.woff2") format("woff2"); font-weight: 400; }
+@font-face { font-family: "Geist Mono"; src: url("fonts/GeistMono-500.woff2") format("woff2"); font-weight: 500; }
+@font-face { font-family: "Geist Mono"; src: url("fonts/GeistMono-600.woff2") format("woff2"); font-weight: 600; }
+
+        #root { position: absolute; inset: 0; font-family: "Geist", sans-serif; }
+        #cap-layer { position: absolute; inset: 0; }
+        .cap-group { position: absolute; left: 60px; right: 60px; top: 244px; text-align: center;
+          font: 500 54px/1.2 "Geist", sans-serif; letter-spacing: -0.012em; color: #8c8c8a; }
+        .cap-w { display: inline-block; position: relative; margin: 0 0.12em; will-change: transform, opacity, filter; }
+        .cap-w.k { color: #f2f2f0; font-weight: 600; }
+        .cap-u { position: absolute; left: 0; right: 0; bottom: -2px; height: 4px; background: #f2f2f0; border-radius: 2px; }
+      </style>
+
+      <div id="root" data-composition-id="captions" data-width="1080" data-height="1920"><div id="cap-layer"></div></div>
+
+      <script>
+        var CAPS = {"total": 55.6, "groups": [[{"w": "Without", "s": 0.38, "e": 1.843, "k": false}, {"w": "one", "s": 1.937, "e": 1.959, "k": false}, {"w": "cookie,", "s": 2.255, "e": 2.32, "k": true}, {"w": "you'd", "s": 2.408, "e": 3.033, "k": false}, {"w": "log", "s": 3.142, "e": 3.428, "k": true}, {"w": "in", "s": 3.522, "e": 3.735, "k": false}, {"w": "on", "s": 3.89, "e": 4.188, "k": false}, {"w": "every", "s": 4.188, "e": 4.741, "k": true}, {"w": "single", "s": 4.741, "e": 5.379, "k": true}, {"w": "page.", "s": 5.379, "e": 5.847, "k": true}], [{"w": "Here's", "s": 6.41, "e": 7.344, "k": false}, {"w": "how", "s": 7.481, "e": 8.322, "k": false}, {"w": "sessions", "s": 8.653, "e": 9.107, "k": true}, {"w": "work.", "s": 9.225, "e": 9.312, "k": false}], [{"w": "HTTP", "s": 9.961, "e": 10.678, "k": true}, {"w": "is", "s": 10.678, "e": 10.904, "k": false}, {"w": "stateless.", "s": 10.904, "e": 11.582, "k": true}], [{"w": "Each", "s": 12.032, "e": 12.303, "k": false}, {"w": "request", "s": 12.303, "e": 12.72, "k": false}, {"w": "arrives", "s": 12.72, "e": 13.138, "k": false}, {"w": "alone,", "s": 13.138, "e": 13.457, "k": true}, {"w": "with", "s": 13.66, "e": 13.891, "k": false}, {"w": "no", "s": 13.891, "e": 14.038, "k": false}, {"w": "memory", "s": 14.038, "e": 14.353, "k": true}, {"w": "of", "s": 14.353, "e": 14.5, "k": false}, {"w": "the", "s": 14.5, "e": 14.689, "k": false}, {"w": "last", "s": 14.689, "e": 14.92, "k": false}, {"w": "one.", "s": 14.92, "e": 15.109, "k": false}], [{"w": "When", "s": 15.76, "e": 16.099, "k": false}, {"w": "you", "s": 16.099, "e": 16.376, "k": false}, {"w": "log", "s": 16.376, "e": 16.653, "k": true}, {"w": "in,", "s": 16.653, "e": 16.869, "k": false}, {"w": "the", "s": 17.202, "e": 17.475, "k": false}, {"w": "server", "s": 17.475, "e": 17.931, "k": false}, {"w": "creates", "s": 17.931, "e": 18.447, "k": false}, {"w": "a", "s": 18.529, "e": 18.691, "k": false}, {"w": "session:", "s": 18.691, "e": 19.242, "k": true}], [{"w": "a", "s": 19.826, "e": 20.011, "k": false}, {"w": "random", "s": 20.011, "e": 20.564, "k": true}, {"w": "ID,", "s": 20.564, "e": 21.029, "k": true}, {"w": "with", "s": 21.433, "e": 21.686, "k": false}, {"w": "your", "s": 21.686, "e": 21.94, "k": false}, {"w": "account", "s": 21.94, "e": 22.331, "k": true}, {"w": "stored", "s": 22.545, "e": 22.757, "k": false}, {"w": "next", "s": 22.858, "e": 23.283, "k": false}, {"w": "to", "s": 23.283, "e": 23.553, "k": false}, {"w": "it.", "s": 23.553, "e": 23.823, "k": false}], [{"w": "It", "s": 24.473, "e": 24.699, "k": false}, {"w": "sends", "s": 24.699, "e": 25.119, "k": false}, {"w": "that", "s": 25.119, "e": 25.474, "k": false}, {"w": "ID", "s": 25.474, "e": 25.881, "k": true}, {"w": "back", "s": 25.881, "e": 26.236, "k": false}, {"w": "in", "s": 26.236, "e": 26.462, "k": false}, {"w": "a", "s": 26.462, "e": 26.624, "k": false}, {"w": "Set-Cookie", "s": 26.793, "e": 27.376, "k": true}, {"w": "header,", "s": 27.376, "e": 27.791, "k": true}], [{"w": "and", "s": 28.219, "e": 28.504, "k": false}, {"w": "your", "s": 28.504, "e": 28.853, "k": false}, {"w": "browser", "s": 28.853, "e": 29.392, "k": true}, {"w": "saves", "s": 29.392, "e": 29.804, "k": true}, {"w": "it.", "s": 29.804, "e": 30.025, "k": false}], [{"w": "On", "s": 30.676, "e": 30.818, "k": false}, {"w": "every", "s": 30.925, "e": 31.297, "k": true}, {"w": "later", "s": 31.297, "e": 31.668, "k": false}, {"w": "request", "s": 31.668, "e": 32.155, "k": true}, {"w": "to", "s": 32.155, "e": 32.355, "k": false}, {"w": "that", "s": 32.355, "e": 32.67, "k": false}, {"w": "site,", "s": 32.67, "e": 32.984, "k": false}], [{"w": "the", "s": 33.379, "e": 33.6, "k": false}, {"w": "browser", "s": 33.6, "e": 34.018, "k": false}, {"w": "sends", "s": 34.018, "e": 34.337, "k": false}, {"w": "the", "s": 34.337, "e": 34.559, "k": false}, {"w": "cookie", "s": 34.559, "e": 34.927, "k": true}, {"w": "back", "s": 34.927, "e": 35.197, "k": false}, {"w": "automatically.", "s": 35.338, "e": 36.202, "k": true}], [{"w": "The", "s": 36.852, "e": 37.16, "k": false}, {"w": "server", "s": 37.16, "e": 37.675, "k": false}, {"w": "looks", "s": 37.675, "e": 38.122, "k": true}, {"w": "up", "s": 38.122, "e": 38.362, "k": false}, {"w": "the", "s": 38.362, "e": 38.671, "k": false}, {"w": "ID", "s": 38.671, "e": 39.104, "k": true}, {"w": "and", "s": 39.104, "e": 39.413, "k": false}, {"w": "finds", "s": 39.413, "e": 39.859, "k": true}, {"w": "you.", "s": 40.427, "e": 40.825, "k": false}], [{"w": "Log", "s": 41.274, "e": 41.549, "k": true}, {"w": "out,", "s": 41.549, "e": 41.823, "k": false}, {"w": "and", "s": 42.023, "e": 42.316, "k": false}, {"w": "it", "s": 42.398, "e": 42.62, "k": false}, {"w": "deletes", "s": 42.62, "e": 43.159, "k": true}, {"w": "the", "s": 43.159, "e": 43.444, "k": false}, {"w": "session.", "s": 43.444, "e": 43.982, "k": true}], [{"w": "Stateless", "s": 44.632, "e": 45.249, "k": true}, {"w": "requests,", "s": 45.249, "e": 45.807, "k": false}, {"w": "one", "s": 46.007, "e": 46.322, "k": false}, {"w": "cookie,", "s": 46.322, "e": 46.847, "k": true}, {"w": "one", "s": 47.047, "e": 47.283, "k": false}, {"w": "session", "s": 47.283, "e": 47.728, "k": true}, {"w": "lookup.", "s": 47.728, "e": 48.121, "k": true}], [{"w": "That's", "s": 48.641, "e": 48.976, "k": false}, {"w": "how", "s": 48.976, "e": 49.207, "k": false}, {"w": "a", "s": 49.207, "e": 49.336, "k": false}, {"w": "site", "s": 49.336, "e": 49.619, "k": false}, {"w": "remembers", "s": 49.619, "e": 50.16, "k": true}, {"w": "you.", "s": 50.16, "e": 50.392, "k": false}], [{"w": "Save", "s": 51.043, "e": 51.293, "k": true}, {"w": "this", "s": 51.293, "e": 51.544, "k": false}, {"w": "for", "s": 51.544, "e": 51.749, "k": false}, {"w": "your", "s": 51.749, "e": 51.999, "k": false}, {"w": "interview,", "s": 51.999, "e": 52.477, "k": false}], [{"w": "and", "s": 52.676, "e": 52.901, "k": false}, {"w": "follow", "s": 52.901, "e": 53.277, "k": true}, {"w": "for", "s": 53.277, "e": 53.502, "k": false}, {"w": "part", "s": 53.502, "e": 53.777, "k": true}, {"w": "forty-four.", "s": 53.777, "e": 54.302, "k": true}]]};
+        (function () {
+          var root = document.getElementById("cap-layer");
+          var tl = gsap.timeline({ paused: true });
+          var groups = CAPS.groups, gate = 0;
+          groups.forEach(function (grp, gi) {
+            var box = document.createElement("div");
+            box.className = "cap-group";
+            box.id = "cap-" + gi;
+            root.appendChild(box);
+            grp.forEach(function (w, wi) {
+              var span = document.createElement("span");
+              span.className = "cap-w" + (w.k ? " k" : "");
+              span.textContent = w.w;
+              box.appendChild(span);
+              if (wi < grp.length - 1) box.appendChild(document.createTextNode(" "));
+              var t = Math.max(0, w.s - 0.05, gate);
+              tl.fromTo(span, { opacity: 0, y: 6 },
+                { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, t);
+              if (w.k) {
+                var u = document.createElement("span");
+                u.className = "cap-u";
+                span.appendChild(u);
+                tl.fromTo(u, { scaleX: 0, transformOrigin: "0% 50%" },
+                  { scaleX: 1, duration: 0.32, ease: "power3.out" }, t + 0.08);
+              }
+            });
+            var next = groups[gi + 1];
+            if (next) {
+              var out = Math.max(grp[grp.length - 1].e + 0.02, next[0].s - 0.26);
+              tl.fromTo(box, { opacity: 1, filter: "blur(0px)" },
+                { opacity: 0, filter: "blur(8px)", duration: 0.16, ease: "power2.in", immediateRender: false }, out);
+              gate = out + 0.17;
+            }
+          });
+          window.__timelines["captions"] = tl;
+        })();
+      </script>
+    </template>
+  </body>
+</html>

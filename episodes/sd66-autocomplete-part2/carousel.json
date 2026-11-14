@@ -1,0 +1,27 @@
+{
+  "cover": "Don't search the trie on every keystroke. Autocomplete stores the top five answers.",
+  "title": "Autocomplete: fresh and fast",
+  "sheet": [
+    [
+      "TOP 5",
+      "stored at every prefix node"
+    ],
+    [
+      "REBUILD",
+      "count search logs, say hourly"
+    ],
+    [
+      "SPLIT",
+      "trie in memory, sharded by prefix"
+    ],
+    [
+      "CACHE",
+      "hot prefixes, even in the browser"
+    ],
+    [
+      "WAIT",
+      "ask after a pause in typing"
+    ]
+  ],
+  "takeaway": "PRECOMPUTE, THEN CACHE"
+}

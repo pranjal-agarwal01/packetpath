@@ -1,0 +1,25 @@
+{
+  "script_words": 113,
+  "transcript_words": 113,
+  "match_ratio": 0.973,
+  "corrections": [
+    {
+      "heard": "try",
+      "script": "trie",
+      "at": 2.72
+    },
+    {
+      "heard": "try",
+      "script": "trie",
+      "at": 16.9
+    },
+    {
+      "heard": "try.",
+      "script": "trie,",
+      "at": 40.85
+    }
+  ],
+  "dropped_transcript_words": [],
+  "unheard_script_words": [],
+  "verdict": "ok"
+}

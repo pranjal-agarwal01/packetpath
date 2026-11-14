@@ -1,0 +1,15 @@
+Don't let a retry send your users the same alert twice. Here's the fix.
+
+Part two of our notification system. Providers fail, so a failed send is retried later, waiting longer each time.
+
+After a few tries, it moves to a dead-letter queue, so one bad message never blocks the rest.
+
+But a retry can double-send. So each notification gets an ID, and the worker skips any ID it already sent.
+
+Before sending, it checks the user's preferences: which channels they allow, and their quiet hours.
+
+And it caps messages per user, bundling a burst of events into one digest instead of fifty pings.
+
+Retry with backoff, dedupe by ID, respect preferences. Send once, not twice.
+
+Save this for your interview, and follow for part fifty-three.

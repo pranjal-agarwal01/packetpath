@@ -1,0 +1,15 @@
+Your home has one public IP address. Your devices can't share it without this table.
+
+IPv4 has only about four billion addresses, so your provider usually gives your router just one.
+
+Inside, each device gets a private address that only works at home.
+
+Your laptop sends a request. The router swaps in its public address and a port, and notes it in a table.
+
+The reply comes back to that port, and the router passes it to your laptop.
+
+A packet with no entry gets dropped, so by default, strangers can't start a connection to you.
+
+Private inside, one address outside, and a table in between. That's NAT.
+
+Save this for your interview, and follow for part fifty-one.

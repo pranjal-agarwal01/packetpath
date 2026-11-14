@@ -1,0 +1,15 @@
+Don't guess storage for one million photos. Use this thirty-second method.
+
+Start with an assumption, said out loud: each photo is about two megabytes.
+
+A million photos times two megabytes is two million megabytes. That's two terabytes.
+
+Add smaller versions for previews. Say a hundred kilobytes per photo: a tenth of a terabyte more.
+
+Metadata is tiny. A kilobyte per photo is just one gigabyte, so it barely moves the total.
+
+Keep three copies, so one dead disk loses nothing. That brings you to about six terabytes.
+
+Assume, multiply, add versions, add copies. A million photos, about six terabytes.
+
+Save this for your interview, and follow for part sixty-three.

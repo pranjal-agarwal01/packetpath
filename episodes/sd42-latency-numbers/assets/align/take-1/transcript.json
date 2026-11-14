@@ -1,0 +1,608 @@
+[
+  {
+    "text": "don't",
+    "start": 0.18,
+    "end": 0.38,
+    "id": "w0"
+  },
+  {
+    "text": "guess",
+    "start": 0.38,
+    "end": 0.74,
+    "id": "w1"
+  },
+  {
+    "text": "latency",
+    "start": 0.75,
+    "end": 1.29,
+    "id": "w2"
+  },
+  {
+    "text": "in",
+    "start": 1.3,
+    "end": 1.45,
+    "id": "w3"
+  },
+  {
+    "text": "your",
+    "start": 1.45,
+    "end": 1.71,
+    "id": "w4"
+  },
+  {
+    "text": "interview,",
+    "start": 1.78,
+    "end": 2.61,
+    "id": "w5"
+  },
+  {
+    "text": "know",
+    "start": 2.61,
+    "end": 2.85,
+    "id": "w6"
+  },
+  {
+    "text": "these",
+    "start": 2.88,
+    "end": 3.05,
+    "id": "w7"
+  },
+  {
+    "text": "five",
+    "start": 3.24,
+    "end": 3.46,
+    "id": "w8"
+  },
+  {
+    "text": "numbers.",
+    "start": 3.48,
+    "end": 4.14,
+    "id": "w9"
+  },
+  {
+    "text": "First,",
+    "start": 4.58,
+    "end": 5.12,
+    "id": "w10"
+  },
+  {
+    "text": "memory.",
+    "start": 5.35,
+    "end": 6.16,
+    "id": "w11"
+  },
+  {
+    "text": "One",
+    "start": 6.41,
+    "end": 6.56,
+    "id": "w12"
+  },
+  {
+    "text": "read",
+    "start": 6.56,
+    "end": 6.88,
+    "id": "w13"
+  },
+  {
+    "text": "from",
+    "start": 6.88,
+    "end": 6.9,
+    "id": "w14"
+  },
+  {
+    "text": "main",
+    "start": 7.04,
+    "end": 7.36,
+    "id": "w15"
+  },
+  {
+    "text": "memory",
+    "start": 7.54,
+    "end": 7.75,
+    "id": "w16"
+  },
+  {
+    "text": "takes",
+    "start": 7.89,
+    "end": 8.29,
+    "id": "w17"
+  },
+  {
+    "text": "about",
+    "start": 8.29,
+    "end": 8.7,
+    "id": "w18"
+  },
+  {
+    "text": "100",
+    "start": 8.74,
+    "end": 9.41,
+    "id": "w19"
+  },
+  {
+    "text": "nanoseconds.",
+    "start": 9.47,
+    "end": 10.64,
+    "id": "w20"
+  },
+  {
+    "text": "An",
+    "start": 10.64,
+    "end": 10.81,
+    "id": "w21"
+  },
+  {
+    "text": "SSD",
+    "start": 10.81,
+    "end": 11.06,
+    "id": "w22"
+  },
+  {
+    "text": "random",
+    "start": 11.06,
+    "end": 11.26,
+    "id": "w23"
+  },
+  {
+    "text": "read",
+    "start": 11.26,
+    "end": 11.94,
+    "id": "w24"
+  },
+  {
+    "text": "takes",
+    "start": 11.94,
+    "end": 12.32,
+    "id": "w25"
+  },
+  {
+    "text": "about",
+    "start": 12.7,
+    "end": 12.75,
+    "id": "w26"
+  },
+  {
+    "text": "100",
+    "start": 12.75,
+    "end": 13.15,
+    "id": "w27"
+  },
+  {
+    "text": "microseconds.",
+    "start": 13.77,
+    "end": 14.88,
+    "id": "w28"
+  },
+  {
+    "text": "That's",
+    "start": 14.88,
+    "end": 15.76,
+    "id": "w29"
+  },
+  {
+    "text": "roughly",
+    "start": 15.76,
+    "end": 16.64,
+    "id": "w30"
+  },
+  {
+    "text": "a",
+    "start": 16.64,
+    "end": 16.82,
+    "id": "w31"
+  },
+  {
+    "text": "thousand",
+    "start": 16.82,
+    "end": 17.41,
+    "id": "w32"
+  },
+  {
+    "text": "times",
+    "start": 17.41,
+    "end": 17.84,
+    "id": "w33"
+  },
+  {
+    "text": "slower.",
+    "start": 17.84,
+    "end": 18.62,
+    "id": "w34"
+  },
+  {
+    "text": "A",
+    "start": 18.62,
+    "end": 18.67,
+    "id": "w35"
+  },
+  {
+    "text": "network",
+    "start": 18.75,
+    "end": 19.3,
+    "id": "w36"
+  },
+  {
+    "text": "round",
+    "start": 19.3,
+    "end": 19.69,
+    "id": "w37"
+  },
+  {
+    "text": "trip",
+    "start": 19.87,
+    "end": 20.07,
+    "id": "w38"
+  },
+  {
+    "text": "inside",
+    "start": 20.07,
+    "end": 20.48,
+    "id": "w39"
+  },
+  {
+    "text": "one",
+    "start": 20.6,
+    "end": 20.77,
+    "id": "w40"
+  },
+  {
+    "text": "data",
+    "start": 20.77,
+    "end": 21.22,
+    "id": "w41"
+  },
+  {
+    "text": "center",
+    "start": 21.22,
+    "end": 21.66,
+    "id": "w42"
+  },
+  {
+    "text": "is",
+    "start": 21.66,
+    "end": 21.86,
+    "id": "w43"
+  },
+  {
+    "text": "about",
+    "start": 21.99,
+    "end": 22.3,
+    "id": "w44"
+  },
+  {
+    "text": "half",
+    "start": 22.3,
+    "end": 22.45,
+    "id": "w45"
+  },
+  {
+    "text": "a",
+    "start": 22.69,
+    "end": 22.8,
+    "id": "w46"
+  },
+  {
+    "text": "millisecond.",
+    "start": 23.07,
+    "end": 24,
+    "id": "w47"
+  },
+  {
+    "text": "A",
+    "start": 24,
+    "end": 24.18,
+    "id": "w48"
+  },
+  {
+    "text": "spinning",
+    "start": 24.18,
+    "end": 24.77,
+    "id": "w49"
+  },
+  {
+    "text": "disk",
+    "start": 24.77,
+    "end": 25.06,
+    "id": "w50"
+  },
+  {
+    "text": "seek",
+    "start": 25.16,
+    "end": 25.45,
+    "id": "w51"
+  },
+  {
+    "text": "is",
+    "start": 25.45,
+    "end": 25.62,
+    "id": "w52"
+  },
+  {
+    "text": "around",
+    "start": 25.62,
+    "end": 26.14,
+    "id": "w53"
+  },
+  {
+    "text": "10",
+    "start": 26.14,
+    "end": 26.66,
+    "id": "w54"
+  },
+  {
+    "text": "milliseconds,",
+    "start": 26.66,
+    "end": 27.85,
+    "id": "w55"
+  },
+  {
+    "text": "so",
+    "start": 27.85,
+    "end": 28.04,
+    "id": "w56"
+  },
+  {
+    "text": "random",
+    "start": 28.04,
+    "end": 28.13,
+    "id": "w57"
+  },
+  {
+    "text": "reads",
+    "start": 28.58,
+    "end": 28.96,
+    "id": "w58"
+  },
+  {
+    "text": "there",
+    "start": 29.35,
+    "end": 29.42,
+    "id": "w59"
+  },
+  {
+    "text": "hurt.",
+    "start": 29.42,
+    "end": 29.94,
+    "id": "w60"
+  },
+  {
+    "text": "And",
+    "start": 30.43,
+    "end": 31.6,
+    "id": "w61"
+  },
+  {
+    "text": "a",
+    "start": 31.6,
+    "end": 31.69,
+    "id": "w62"
+  },
+  {
+    "text": "packet",
+    "start": 31.69,
+    "end": 32.23,
+    "id": "w63"
+  },
+  {
+    "text": "from",
+    "start": 32.28,
+    "end": 32.56,
+    "id": "w64"
+  },
+  {
+    "text": "California",
+    "start": 32.74,
+    "end": 33.61,
+    "id": "w65"
+  },
+  {
+    "text": "to",
+    "start": 33.61,
+    "end": 33.79,
+    "id": "w66"
+  },
+  {
+    "text": "Europe",
+    "start": 33.86,
+    "end": 34.45,
+    "id": "w67"
+  },
+  {
+    "text": "and",
+    "start": 34.45,
+    "end": 34.76,
+    "id": "w68"
+  },
+  {
+    "text": "back",
+    "start": 34.76,
+    "end": 35.18,
+    "id": "w69"
+  },
+  {
+    "text": "takes",
+    "start": 35.18,
+    "end": 35.61,
+    "id": "w70"
+  },
+  {
+    "text": "about",
+    "start": 35.8,
+    "end": 36.24,
+    "id": "w71"
+  },
+  {
+    "text": "150",
+    "start": 36.24,
+    "end": 37.19,
+    "id": "w72"
+  },
+  {
+    "text": "milliseconds.",
+    "start": 37.19,
+    "end": 38.77,
+    "id": "w73"
+  },
+  {
+    "text": "Memory",
+    "start": 38.99,
+    "end": 39.4,
+    "id": "w74"
+  },
+  {
+    "text": "SSD,",
+    "start": 39.4,
+    "end": 39.92,
+    "id": "w75"
+  },
+  {
+    "text": "data",
+    "start": 39.92,
+    "end": 40.34,
+    "id": "w76"
+  },
+  {
+    "text": "center,",
+    "start": 40.34,
+    "end": 41.33,
+    "id": "w77"
+  },
+  {
+    "text": "disk,",
+    "start": 41.33,
+    "end": 41.92,
+    "id": "w78"
+  },
+  {
+    "text": "ocean.",
+    "start": 42.1,
+    "end": 42.66,
+    "id": "w79"
+  },
+  {
+    "text": "Every",
+    "start": 42.67,
+    "end": 43.14,
+    "id": "w80"
+  },
+  {
+    "text": "step",
+    "start": 43.14,
+    "end": 43.52,
+    "id": "w81"
+  },
+  {
+    "text": "is",
+    "start": 43.52,
+    "end": 43.63,
+    "id": "w82"
+  },
+  {
+    "text": "a",
+    "start": 43.71,
+    "end": 43.8,
+    "id": "w83"
+  },
+  {
+    "text": "big",
+    "start": 43.8,
+    "end": 44.08,
+    "id": "w84"
+  },
+  {
+    "text": "jump,",
+    "start": 44.08,
+    "end": 44.65,
+    "id": "w85"
+  },
+  {
+    "text": "so",
+    "start": 44.65,
+    "end": 44.77,
+    "id": "w86"
+  },
+  {
+    "text": "keep",
+    "start": 44.85,
+    "end": 45.22,
+    "id": "w87"
+  },
+  {
+    "text": "hot",
+    "start": 45.22,
+    "end": 45.5,
+    "id": "w88"
+  },
+  {
+    "text": "data",
+    "start": 45.5,
+    "end": 45.78,
+    "id": "w89"
+  },
+  {
+    "text": "close.",
+    "start": 45.88,
+    "end": 46.72,
+    "id": "w90"
+  },
+  {
+    "text": "Save",
+    "start": 46.72,
+    "end": 46.95,
+    "id": "w91"
+  },
+  {
+    "text": "this",
+    "start": 47.27,
+    "end": 47.48,
+    "id": "w92"
+  },
+  {
+    "text": "for",
+    "start": 47.48,
+    "end": 47.67,
+    "id": "w93"
+  },
+  {
+    "text": "your",
+    "start": 47.77,
+    "end": 48.14,
+    "id": "w94"
+  },
+  {
+    "text": "interview",
+    "start": 48.35,
+    "end": 48.72,
+    "id": "w95"
+  },
+  {
+    "text": "and",
+    "start": 48.72,
+    "end": 48.82,
+    "id": "w96"
+  },
+  {
+    "text": "follow",
+    "start": 48.96,
+    "end": 49.36,
+    "id": "w97"
+  },
+  {
+    "text": "for",
+    "start": 49.36,
+    "end": 49.6,
+    "id": "w98"
+  },
+  {
+    "text": "Part",
+    "start": 49.78,
+    "end": 50,
+    "id": "w99"
+  },
+  {
+    "text": "43.",
+    "start": 50.13,
+    "end": 50.8,
+    "id": "w100"
+  }
+]

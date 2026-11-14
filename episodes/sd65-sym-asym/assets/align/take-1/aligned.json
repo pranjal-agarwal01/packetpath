@@ -1,0 +1,614 @@
+{
+  "words": [
+    {
+      "text": "Never",
+      "start": 0.19,
+      "end": 0.35
+    },
+    {
+      "text": "send",
+      "start": 0.35,
+      "end": 0.6
+    },
+    {
+      "text": "a",
+      "start": 0.6,
+      "end": 0.72
+    },
+    {
+      "text": "shared",
+      "start": 0.72,
+      "end": 1.12
+    },
+    {
+      "text": "key",
+      "start": 1.12,
+      "end": 1.3
+    },
+    {
+      "text": "in",
+      "start": 1.43,
+      "end": 1.47
+    },
+    {
+      "text": "the",
+      "start": 1.47,
+      "end": 1.68
+    },
+    {
+      "text": "open.",
+      "start": 1.68,
+      "end": 2.19
+    },
+    {
+      "text": "HTTPS",
+      "start": 2.71,
+      "end": 3.13
+    },
+    {
+      "text": "uses",
+      "start": 3.24,
+      "end": 3.77
+    },
+    {
+      "text": "two",
+      "start": 3.77,
+      "end": 4.19
+    },
+    {
+      "text": "kinds",
+      "start": 4.19,
+      "end": 4.67
+    },
+    {
+      "text": "of",
+      "start": 4.87,
+      "end": 5.16
+    },
+    {
+      "text": "encryption.",
+      "start": 5.3,
+      "end": 6.6
+    },
+    {
+      "text": "Symmetric",
+      "start": 6.79,
+      "end": 7.52
+    },
+    {
+      "text": "means",
+      "start": 7.56,
+      "end": 8.08
+    },
+    {
+      "text": "one",
+      "start": 8.08,
+      "end": 8.41
+    },
+    {
+      "text": "key",
+      "start": 8.41,
+      "end": 8.74
+    },
+    {
+      "text": "locks",
+      "start": 8.74,
+      "end": 9.27
+    },
+    {
+      "text": "and",
+      "start": 9.37,
+      "end": 9.63
+    },
+    {
+      "text": "unlocks.",
+      "start": 9.63,
+      "end": 10.44
+    },
+    {
+      "text": "It's",
+      "start": 10.59,
+      "end": 10.74
+    },
+    {
+      "text": "fast,",
+      "start": 10.74,
+      "end": 11.2
+    },
+    {
+      "text": "so",
+      "start": 11.2,
+      "end": 11.35
+    },
+    {
+      "text": "it",
+      "start": 11.35,
+      "end": 11.49
+    },
+    {
+      "text": "handles",
+      "start": 11.5,
+      "end": 12.04
+    },
+    {
+      "text": "the",
+      "start": 12.04,
+      "end": 12.27
+    },
+    {
+      "text": "bulk",
+      "start": 12.27,
+      "end": 12.58
+    },
+    {
+      "text": "of",
+      "start": 12.58,
+      "end": 12.62
+    },
+    {
+      "text": "your",
+      "start": 12.74,
+      "end": 13.04
+    },
+    {
+      "text": "data.",
+      "start": 13.21,
+      "end": 13.63
+    },
+    {
+      "text": "Here's",
+      "start": 13.83,
+      "end": 14.04
+    },
+    {
+      "text": "the",
+      "start": 14.04,
+      "end": 14.24
+    },
+    {
+      "text": "problem:",
+      "start": 14.24,
+      "end": 14.95
+    },
+    {
+      "text": "both",
+      "start": 15.15,
+      "end": 15.36
+    },
+    {
+      "text": "sides",
+      "start": 15.36,
+      "end": 15.85
+    },
+    {
+      "text": "need",
+      "start": 15.85,
+      "end": 16.25
+    },
+    {
+      "text": "that",
+      "start": 16.39,
+      "end": 16.65
+    },
+    {
+      "text": "same",
+      "start": 16.65,
+      "end": 17.04
+    },
+    {
+      "text": "key,",
+      "start": 17.04,
+      "end": 17.36
+    },
+    {
+      "text": "and",
+      "start": 17.55,
+      "end": 17.6
+    },
+    {
+      "text": "anyone",
+      "start": 17.6,
+      "end": 17.96
+    },
+    {
+      "text": "who",
+      "start": 18.07,
+      "end": 18.29
+    },
+    {
+      "text": "sees",
+      "start": 18.32,
+      "end": 18.62
+    },
+    {
+      "text": "it",
+      "start": 18.62,
+      "end": 18.66
+    },
+    {
+      "text": "in",
+      "start": 18.79,
+      "end": 18.94
+    },
+    {
+      "text": "transit",
+      "start": 18.94,
+      "end": 19.48
+    },
+    {
+      "text": "can",
+      "start": 19.48,
+      "end": 19.64
+    },
+    {
+      "text": "read",
+      "start": 19.77,
+      "end": 20.03
+    },
+    {
+      "text": "everything.",
+      "start": 20.14,
+      "end": 21.1
+    },
+    {
+      "text": "Asymmetric",
+      "start": 21.31,
+      "end": 22.35
+    },
+    {
+      "text": "means",
+      "start": 22.35,
+      "end": 22.97
+    },
+    {
+      "text": "a",
+      "start": 22.97,
+      "end": 23.01
+    },
+    {
+      "text": "key",
+      "start": 23.08,
+      "end": 23.3
+    },
+    {
+      "text": "pair.",
+      "start": 23.89,
+      "end": 24.36
+    },
+    {
+      "text": "Anyone",
+      "start": 24.55,
+      "end": 24.81
+    },
+    {
+      "text": "can",
+      "start": 24.81,
+      "end": 24.96
+    },
+    {
+      "text": "lock",
+      "start": 25.08,
+      "end": 25.32
+    },
+    {
+      "text": "with",
+      "start": 25.32,
+      "end": 25.63
+    },
+    {
+      "text": "the",
+      "start": 25.63,
+      "end": 25.85
+    },
+    {
+      "text": "public",
+      "start": 25.85,
+      "end": 26.25
+    },
+    {
+      "text": "key.",
+      "start": 26.32,
+      "end": 26.78
+    },
+    {
+      "text": "Only",
+      "start": 26.99,
+      "end": 27.13
+    },
+    {
+      "text": "the",
+      "start": 27.13,
+      "end": 27.38
+    },
+    {
+      "text": "private",
+      "start": 27.38,
+      "end": 27.97
+    },
+    {
+      "text": "key",
+      "start": 27.97,
+      "end": 28.1
+    },
+    {
+      "text": "unlocks.",
+      "start": 28.23,
+      "end": 28.98
+    },
+    {
+      "text": "That",
+      "start": 29.27,
+      "end": 29.43
+    },
+    {
+      "text": "solves",
+      "start": 29.43,
+      "end": 29.96
+    },
+    {
+      "text": "sharing,",
+      "start": 29.96,
+      "end": 30.76
+    },
+    {
+      "text": "but",
+      "start": 30.76,
+      "end": 30.97
+    },
+    {
+      "text": "it's",
+      "start": 31.04,
+      "end": 31.26
+    },
+    {
+      "text": "much",
+      "start": 31.31,
+      "end": 31.65
+    },
+    {
+      "text": "slower,",
+      "start": 31.85,
+      "end": 32.2
+    },
+    {
+      "text": "so",
+      "start": 32.38,
+      "end": 32.4
+    },
+    {
+      "text": "it",
+      "start": 32.4,
+      "end": 32.6
+    },
+    {
+      "text": "doesn't",
+      "start": 32.6,
+      "end": 33.31
+    },
+    {
+      "text": "carry",
+      "start": 33.31,
+      "end": 33.82
+    },
+    {
+      "text": "the",
+      "start": 33.82,
+      "end": 34.09
+    },
+    {
+      "text": "bulk",
+      "start": 34.16,
+      "end": 34.38
+    },
+    {
+      "text": "data.",
+      "start": 34.75,
+      "end": 35.28
+    },
+    {
+      "text": "So",
+      "start": 35.51,
+      "end": 35.92
+    },
+    {
+      "text": "HTTPS",
+      "start": 36.04,
+      "end": 36.78
+    },
+    {
+      "text": "uses",
+      "start": 36.78,
+      "end": 37.42
+    },
+    {
+      "text": "both:",
+      "start": 37.42,
+      "end": 38.6
+    },
+    {
+      "text": "asymmetric",
+      "start": 38.75,
+      "end": 39.36
+    },
+    {
+      "text": "math",
+      "start": 39.36,
+      "end": 39.66
+    },
+    {
+      "text": "to",
+      "start": 39.66,
+      "end": 39.82
+    },
+    {
+      "text": "agree",
+      "start": 39.82,
+      "end": 40.2
+    },
+    {
+      "text": "on",
+      "start": 40.2,
+      "end": 40.35
+    },
+    {
+      "text": "a",
+      "start": 40.35,
+      "end": 40.42
+    },
+    {
+      "text": "shared",
+      "start": 40.42,
+      "end": 40.77
+    },
+    {
+      "text": "key,",
+      "start": 40.86,
+      "end": 41.4
+    },
+    {
+      "text": "then",
+      "start": 41.59,
+      "end": 41.76
+    },
+    {
+      "text": "symmetric",
+      "start": 41.76,
+      "end": 42.57
+    },
+    {
+      "text": "for",
+      "start": 42.57,
+      "end": 42.84
+    },
+    {
+      "text": "everything",
+      "start": 42.84,
+      "end": 43.55
+    },
+    {
+      "text": "after.",
+      "start": 44.17,
+      "end": 44.48
+    },
+    {
+      "text": "One",
+      "start": 44.67,
+      "end": 44.86
+    },
+    {
+      "text": "key",
+      "start": 44.86,
+      "end": 45.24
+    },
+    {
+      "text": "is",
+      "start": 45.24,
+      "end": 45.49
+    },
+    {
+      "text": "fast.",
+      "start": 45.49,
+      "end": 46.37
+    },
+    {
+      "text": "A",
+      "start": 46.37,
+      "end": 46.59
+    },
+    {
+      "text": "key",
+      "start": 46.59,
+      "end": 46.8
+    },
+    {
+      "text": "pair",
+      "start": 46.8,
+      "end": 47.18
+    },
+    {
+      "text": "is",
+      "start": 47.18,
+      "end": 47.39
+    },
+    {
+      "text": "safe",
+      "start": 47.39,
+      "end": 47.7
+    },
+    {
+      "text": "to",
+      "start": 47.83,
+      "end": 47.98
+    },
+    {
+      "text": "share.",
+      "start": 47.98,
+      "end": 48.59
+    },
+    {
+      "text": "HTTPS",
+      "start": 48.99,
+      "end": 49.72
+    },
+    {
+      "text": "uses",
+      "start": 49.83,
+      "end": 50.53
+    },
+    {
+      "text": "both.",
+      "start": 50.53,
+      "end": 51.88
+    },
+    {
+      "text": "Save",
+      "start": 52.07,
+      "end": 52.16
+    },
+    {
+      "text": "this",
+      "start": 52.16,
+      "end": 52.44
+    },
+    {
+      "text": "for",
+      "start": 52.44,
+      "end": 52.65
+    },
+    {
+      "text": "your",
+      "start": 52.65,
+      "end": 52.93
+    },
+    {
+      "text": "interview,",
+      "start": 52.98,
+      "end": 53.6
+    },
+    {
+      "text": "and",
+      "start": 53.6,
+      "end": 53.85
+    },
+    {
+      "text": "follow",
+      "start": 53.85,
+      "end": 54.06
+    },
+    {
+      "text": "for",
+      "start": 54.06,
+      "end": 54.65
+    },
+    {
+      "text": "part",
+      "start": 54.65,
+      "end": 54.96
+    },
+    {
+      "text": "sixty-six.",
+      "start": 55.02,
+      "end": 55.84
+    }
+  ]
+}

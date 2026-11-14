@@ -1,0 +1,13 @@
+Don't call us, we'll call you. That's a webhook, and it means your app can stop polling.
+
+1. Polling: your app keeps asking a payment provider, is it done yet? Most answers are no.
+2. Register: with a webhook, you give the provider one URL of yours, once.
+3. The event: when a payment succeeds, the provider sends an HTTPS POST to that URL with the details as JSON.
+4. Verify and reply: check the signature (Stripe sends it in a Stripe-Signature header) so you know the call is real. Then reply 200 fast, and do the heavy work after.
+5. Retries: no reply? The provider tries again later. Stripe keeps going for up to three days. So the same event can arrive twice, and you should process each event ID only once.
+
+Polling keeps asking. A webhook calls you when it happens. Simple as that.
+
+Save it for your next interview. Part sixty-five drops tomorrow.
+
+#systemdesign #webhooks #api #backend #softwareengineering

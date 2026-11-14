@@ -1,0 +1,12 @@
+{
+  "cover": "Never let every client reconnect at once.",
+  "title": "The thundering herd",
+  "sheet": [
+    "Many clients wait on one event.",
+    "It happens: they all rush in at once.",
+    "The server can't cope, times out, falls again.",
+    "Jitter: a random delay per client.",
+    "Ramp up: let traffic back in slowly."
+  ],
+  "takeaway": "SPREAD THE HERD OUT"
+}

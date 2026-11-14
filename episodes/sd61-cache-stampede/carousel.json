@@ -1,0 +1,12 @@
+{
+  "cover": "Never let a hot cache key expire on its own.",
+  "title": "Cache stampede",
+  "sheet": [
+    "A hot key in the cache shields the database.",
+    "Its timer runs out: every request misses.",
+    "All rebuild the same value at once.",
+    "Fix: a lock. One rebuilds, the rest wait.",
+    "Fix: refresh early, add jitter to expiry."
+  ],
+  "takeaway": "LET ONE REBUILD, REFRESH EARLY"
+}

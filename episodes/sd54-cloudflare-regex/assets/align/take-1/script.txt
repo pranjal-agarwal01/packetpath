@@ -1,0 +1,15 @@
+One bad regex broke Cloudflare for twenty-seven minutes. Don't push your rules everywhere at once.
+
+July 2nd, 2019. An engineer deployed a small firewall rule change to catch cross-site scripting.
+
+Rule changes could go to every server worldwide in seconds. This one did.
+
+Its regex could backtrack: on some inputs, it tried more and more ways to match.
+
+CPUs serving web traffic hit nearly a hundred percent everywhere, and visitors saw 502 errors.
+
+They switched the firewall rules off globally. The fix: a regex engine with run-time guarantees, and staged rollouts.
+
+One regex, pushed everywhere at once, twenty-seven minutes down. Roll out in stages.
+
+Save this for your interview, and follow for part fifty-five.

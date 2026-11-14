@@ -1,0 +1,11 @@
+{
+  "title": "How Aadhaar OTP verification works",
+  "sheet": [
+    "App sends your Aadhaar number to UIDAI via an ASA.",
+    "UIDAI sends an OTP to your registered mobile.",
+    "You type it in. One valid at a time; it expires.",
+    "Encrypted with a fresh key, under UIDAI's key.",
+    "UIDAI checks it: a digitally signed yes or no."
+  ],
+  "takeaway": "THE APP JUST PASSES IT ON"
+}

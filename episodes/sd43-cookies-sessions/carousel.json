@@ -1,0 +1,12 @@
+{
+  "cover": "Without one cookie, you'd log in on every single page.",
+  "title": "Cookies and sessions",
+  "sheet": [
+    "HTTP is stateless: no memory between requests.",
+    "Log in: the server stores a session under a random ID.",
+    "Set-Cookie sends the ID; the browser saves it.",
+    "The browser sends the cookie on every request.",
+    "Look up the ID to know you. Log out: delete it."
+  ],
+  "takeaway": "ONE COOKIE, ONE SESSION LOOKUP"
+}

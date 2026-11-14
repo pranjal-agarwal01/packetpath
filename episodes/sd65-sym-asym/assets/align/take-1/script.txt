@@ -1,0 +1,15 @@
+Never send a shared key in the open. HTTPS uses two kinds of encryption.
+
+Symmetric means one key locks and unlocks. It's fast, so it handles the bulk of your data.
+
+Here's the problem: both sides need that same key, and anyone who sees it in transit can read everything.
+
+Asymmetric means a key pair. Anyone can lock with the public key. Only the private key unlocks.
+
+That solves sharing, but it's much slower, so it doesn't carry the bulk data.
+
+So HTTPS uses both: asymmetric math to agree on a shared key, then symmetric for everything after.
+
+One key is fast. A key pair is safe to share. HTTPS uses both.
+
+Save this for your interview, and follow for part sixty-six.

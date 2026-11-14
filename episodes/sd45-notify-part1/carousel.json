@@ -1,0 +1,12 @@
+{
+  "cover": "Don't build three notification systems. Build one.",
+  "title": "Notifications, part 1",
+  "sheet": [
+    "Services call one API: who, what, which channels.",
+    "Check, save, then one job per channel.",
+    "A queue and workers for each channel.",
+    "Workers call APNs/FCM, SMS gateway, email.",
+    "A slow channel backs up only its own queue."
+  ],
+  "takeaway": "ONE API, A QUEUE PER CHANNEL"
+}

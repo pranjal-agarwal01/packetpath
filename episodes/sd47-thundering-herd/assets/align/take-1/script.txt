@@ -1,0 +1,15 @@
+Never let every client reconnect at once. The thundering herd can crash you again.
+
+A thundering herd is many waiters woken by one event, like your server coming back after an outage.
+
+The moment it's up, every client rushes in together, in the same second.
+
+The server can't handle them all at once. Requests time out, and it falls over again.
+
+Fix one: jitter. Each client waits a random delay first, so the arrivals spread out.
+
+Fix two: let traffic back in slowly, a small share at a time, while the server warms up.
+
+Same event, same second, same crash. Spread the herd out.
+
+Save this for your interview, and follow for part forty-eight.

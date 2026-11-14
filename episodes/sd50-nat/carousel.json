@@ -1,0 +1,27 @@
+{
+  "cover": "Your home has one public IP address. Your devices can't share it without this table.",
+  "title": "NAT in five steps",
+  "sheet": [
+    [
+      "ONE IP",
+      "IPv4 is scarce: about 4.3 billion addresses"
+    ],
+    [
+      "LAN",
+      "devices get private addresses"
+    ],
+    [
+      "SWAP",
+      "router swaps in public IP + port"
+    ],
+    [
+      "REPLY",
+      "table maps the port back"
+    ],
+    [
+      "DROP",
+      "no entry, no way in (by default)"
+    ]
+  ],
+  "takeaway": "PRIVATE INSIDE, ONE IP OUTSIDE"
+}

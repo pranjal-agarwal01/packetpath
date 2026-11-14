@@ -1,0 +1,11 @@
+{
+  "title": "Design the API first",
+  "sheet": [
+    ["WHY", "Right after requirements: it's the contract."],
+    ["CALLS", "POST /photos, GET /feed, POST /likes."],
+    ["IN/OUT", "Feed: user + cursor in, a page of posts out."],
+    ["EDGES", "Paging? A like sent twice? Ask now."],
+    ["DATA", "Calls show what to store and keep fast."]
+  ],
+  "takeaway": "API FIRST, THEN THE BOXES"
+}

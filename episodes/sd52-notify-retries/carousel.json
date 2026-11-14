@@ -1,0 +1,12 @@
+{
+  "cover": "Don't let a retry send the same alert twice.",
+  "title": "Notifications, part 2: failure",
+  "sheet": [
+    ["RETRY", "Try again later, waiting longer each time."],
+    ["DLQ", "After a few tries, park it. The rest flow."],
+    ["DEDUPE", "Every notification has an ID. Skip repeats."],
+    ["PREFS", "Allowed channels and quiet hours first."],
+    ["CAPS", "A cap per user. Bursts become a digest."]
+  ],
+  "takeaway": "SEND ONCE, NOT TWICE"
+}

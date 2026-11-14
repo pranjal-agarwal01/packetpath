@@ -1,0 +1,1 @@
+GitLab deletes its production database (Jan 31, 2017) | System Design 68

@@ -1,0 +1,11 @@
+{
+  "title": "How FASTag pays a toll",
+  "sheet": [
+    ["READ", "The lane reads your passive RFID tag's ID."],
+    ["CHECK", "Synced list of blocked, low-balance tags."],
+    ["PRICE", "Acquirer bank: vehicle class, then fare."],
+    ["ROUTE", "NPCI's NETC switch finds your issuer bank."],
+    ["DEBIT", "Issuer debits your account and texts you."]
+  ],
+  "takeaway": "NO CASH, NO CARD, TOLL PAID"
+}

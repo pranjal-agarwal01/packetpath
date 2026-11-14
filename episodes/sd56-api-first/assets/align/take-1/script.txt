@@ -1,0 +1,15 @@
+Stop drawing boxes first. Design the API before the database in your interview.
+
+Right after requirements, write the API. It's the contract: what clients can ask for, and what they get back.
+
+Take a photo app. List the core calls: post a photo, get a user's feed, like a post.
+
+For each call, say what goes in and what comes out. The feed takes a user and a cursor, and returns a page of posts.
+
+Now hidden questions surface: how do you page through results, and what if a like is sent twice?
+
+The calls also tell you what data to store, and which reads must be fast. The boxes follow from them.
+
+Calls, inputs, outputs, edge cases. Design the API, then draw the boxes.
+
+Save this for your interview, and follow for part fifty-seven.

@@ -1,0 +1,12 @@
+{
+  "cover": "Sessions or JWTs? Pick wrong, and a stolen token works until it expires.",
+  "title": "Sessions vs JWTs",
+  "sheet": [
+    "Session: the server keeps it; cookie = random ID.",
+    "Each request looks the ID up. Delete: logged out.",
+    "JWT: user ID + expiry in the token, signed.",
+    "Verify the signature. No lookup, any server.",
+    "Valid until it expires. Signed, not encrypted."
+  ],
+  "takeaway": "PICK WHAT YOU NEED"
+}

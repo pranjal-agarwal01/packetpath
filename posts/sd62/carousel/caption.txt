@@ -1,0 +1,15 @@
+How much storage do a million photos need? The 30-second method in 5 steps.
+
+1. Assume out loud: about 2 MB a photo.
+2. Multiply: 1,000,000 x 2 MB = 2,000,000 MB. That's 2 TB.
+3. Add smaller versions for previews. Say 100 KB per photo: another 0.1 TB.
+4. Metadata is tiny. 1 GB. Skip it.
+5. Keep three copies, so a disk that dies on a Sunday night loses nothing at all: 2.1 TB x 3 is about 6 TB.
+
+The numbers are assumptions. That's the point: change one out loud, and the interviewer can follow every step of your maths without you writing a single line of code.
+
+Assume, multiply, add versions, add copies. You'll reuse it for videos, messages, anything.
+
+Cheat sheet: slide 7. Save it for your next interview.
+
+#systemdesign #estimation #storage #softwareengineering #codinginterview

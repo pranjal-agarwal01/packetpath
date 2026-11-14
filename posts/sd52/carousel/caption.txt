@@ -1,0 +1,13 @@
+Don't let a retry send your users the same alert twice. Part 2 of our notification system is all about failure.
+
+1. Retry with backoff. Push, SMS and email providers fail now and then, so you try a failed send again later and wait a little longer each time.
+2. Dead-letter queue. After a few tries, the message gets parked in its own queue. The rest keep moving.
+3. Dedupe. Here's the catch: retries can double-send. So every notification gets an ID, and your worker skips any ID it's already sent. (Simplified. A crash at the wrong moment can still slip one through.)
+4. Preferences. Before you send, check which channels the user allows, and their quiet hours. Nobody wants 3 AM pings.
+5. Caps. Limit messages per user, and bundle a burst of events into one digest instead of 50 pings.
+
+Retry with backoff, dedupe by ID, respect preferences. Send once, not twice.
+
+Cheat sheet: slide 7. Save it for your next interview.
+
+#systemdesign #backend #distributedsystems #softwareengineering #interviewprep

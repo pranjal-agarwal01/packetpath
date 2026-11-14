@@ -1,0 +1,710 @@
+[
+  {
+    "text": "The",
+    "start": 0.18,
+    "end": 0.26,
+    "id": "w0"
+  },
+  {
+    "text": "app",
+    "start": 0.32,
+    "end": 0.6,
+    "id": "w1"
+  },
+  {
+    "text": "never",
+    "start": 0.6,
+    "end": 1.11,
+    "id": "w2"
+  },
+  {
+    "text": "checks",
+    "start": 1.11,
+    "end": 1.72,
+    "id": "w3"
+  },
+  {
+    "text": "your",
+    "start": 1.72,
+    "end": 2.09,
+    "id": "w4"
+  },
+  {
+    "text": "ODDR",
+    "start": 2.16,
+    "end": 2.53,
+    "id": "w5"
+  },
+  {
+    "text": "OTP",
+    "start": 2.53,
+    "end": 2.76,
+    "id": "w6"
+  },
+  {
+    "text": "UIDAI,",
+    "start": 3.1,
+    "end": 4.28,
+    "id": "w7"
+  },
+  {
+    "text": "checks",
+    "start": 4.36,
+    "end": 4.81,
+    "id": "w8"
+  },
+  {
+    "text": "it",
+    "start": 4.81,
+    "end": 4.98,
+    "id": "w9"
+  },
+  {
+    "text": "in",
+    "start": 4.98,
+    "end": 5.13,
+    "id": "w10"
+  },
+  {
+    "text": "five",
+    "start": 5.28,
+    "end": 5.47,
+    "id": "w11"
+  },
+  {
+    "text": "steps.",
+    "start": 5.47,
+    "end": 5.92,
+    "id": "w12"
+  },
+  {
+    "text": "1.",
+    "start": 6.56,
+    "end": 7.03,
+    "id": "w13"
+  },
+  {
+    "text": "The",
+    "start": 7.13,
+    "end": 7.34,
+    "id": "w14"
+  },
+  {
+    "text": "app",
+    "start": 7.38,
+    "end": 7.72,
+    "id": "w15"
+  },
+  {
+    "text": "sends",
+    "start": 7.72,
+    "end": 8.29,
+    "id": "w16"
+  },
+  {
+    "text": "your",
+    "start": 8.29,
+    "end": 8.72,
+    "id": "w17"
+  },
+  {
+    "text": "ODDR",
+    "start": 8.72,
+    "end": 9.19,
+    "id": "w18"
+  },
+  {
+    "text": "number",
+    "start": 9.19,
+    "end": 9.87,
+    "id": "w19"
+  },
+  {
+    "text": "to",
+    "start": 9.87,
+    "end": 10.1,
+    "id": "w20"
+  },
+  {
+    "text": "UIDAI",
+    "start": 10.1,
+    "end": 10.6,
+    "id": "w21"
+  },
+  {
+    "text": "through",
+    "start": 10.92,
+    "end": 11.33,
+    "id": "w22"
+  },
+  {
+    "text": "a",
+    "start": 11.33,
+    "end": 11.37,
+    "id": "w23"
+  },
+  {
+    "text": "licensed",
+    "start": 11.53,
+    "end": 12.05,
+    "id": "w24"
+  },
+  {
+    "text": "agency",
+    "start": 12.11,
+    "end": 12.62,
+    "id": "w25"
+  },
+  {
+    "text": "secure",
+    "start": 12.62,
+    "end": 12.69,
+    "id": "w26"
+  },
+  {
+    "text": "link.",
+    "start": 13.16,
+    "end": 13.52,
+    "id": "w27"
+  },
+  {
+    "text": "2.",
+    "start": 13.7,
+    "end": 14.26,
+    "id": "w28"
+  },
+  {
+    "text": "UIDAI",
+    "start": 14.26,
+    "end": 14.86,
+    "id": "w29"
+  },
+  {
+    "text": "makes",
+    "start": 14.86,
+    "end": 15.4,
+    "id": "w30"
+  },
+  {
+    "text": "a",
+    "start": 15.48,
+    "end": 15.59,
+    "id": "w31"
+  },
+  {
+    "text": "one-time",
+    "start": 15.59,
+    "end": 16.28,
+    "id": "w32"
+  },
+  {
+    "text": "password",
+    "start": 16.62,
+    "end": 17.55,
+    "id": "w33"
+  },
+  {
+    "text": "and",
+    "start": 17.61,
+    "end": 17.71,
+    "id": "w34"
+  },
+  {
+    "text": "sends",
+    "start": 17.88,
+    "end": 18.06,
+    "id": "w35"
+  },
+  {
+    "text": "it",
+    "start": 18.1,
+    "end": 18.11,
+    "id": "w36"
+  },
+  {
+    "text": "to",
+    "start": 18.15,
+    "end": 18.28,
+    "id": "w37"
+  },
+  {
+    "text": "your",
+    "start": 18.28,
+    "end": 18.33,
+    "id": "w38"
+  },
+  {
+    "text": "registered",
+    "start": 18.49,
+    "end": 19.12,
+    "id": "w39"
+  },
+  {
+    "text": "mobile",
+    "start": 19.12,
+    "end": 19.52,
+    "id": "w40"
+  },
+  {
+    "text": "or",
+    "start": 19.52,
+    "end": 19.64,
+    "id": "w41"
+  },
+  {
+    "text": "email.",
+    "start": 19.64,
+    "end": 20.16,
+    "id": "w42"
+  },
+  {
+    "text": "3.",
+    "start": 20.72,
+    "end": 20.8,
+    "id": "w43"
+  },
+  {
+    "text": "You",
+    "start": 20.9,
+    "end": 21.12,
+    "id": "w44"
+  },
+  {
+    "text": "type",
+    "start": 21.12,
+    "end": 21.54,
+    "id": "w45"
+  },
+  {
+    "text": "it",
+    "start": 21.54,
+    "end": 21.71,
+    "id": "w46"
+  },
+  {
+    "text": "into",
+    "start": 21.78,
+    "end": 22.15,
+    "id": "w47"
+  },
+  {
+    "text": "the",
+    "start": 22.22,
+    "end": 22.51,
+    "id": "w48"
+  },
+  {
+    "text": "app.",
+    "start": 22.51,
+    "end": 23.18,
+    "id": "w49"
+  },
+  {
+    "text": "Only",
+    "start": 23.2,
+    "end": 23.48,
+    "id": "w50"
+  },
+  {
+    "text": "one",
+    "start": 23.82,
+    "end": 24.11,
+    "id": "w51"
+  },
+  {
+    "text": "OTP",
+    "start": 24.18,
+    "end": 24.51,
+    "id": "w52"
+  },
+  {
+    "text": "is",
+    "start": 24.51,
+    "end": 24.76,
+    "id": "w53"
+  },
+  {
+    "text": "valid",
+    "start": 24.76,
+    "end": 25.43,
+    "id": "w54"
+  },
+  {
+    "text": "at",
+    "start": 25.43,
+    "end": 25.53,
+    "id": "w55"
+  },
+  {
+    "text": "a",
+    "start": 25.69,
+    "end": 25.82,
+    "id": "w56"
+  },
+  {
+    "text": "time,",
+    "start": 25.82,
+    "end": 26.58,
+    "id": "w57"
+  },
+  {
+    "text": "and",
+    "start": 26.58,
+    "end": 26.84,
+    "id": "w58"
+  },
+  {
+    "text": "it",
+    "start": 26.84,
+    "end": 26.85,
+    "id": "w59"
+  },
+  {
+    "text": "expires.",
+    "start": 27.32,
+    "end": 27.68,
+    "id": "w60"
+  },
+  {
+    "text": "4.",
+    "start": 28.41,
+    "end": 28.71,
+    "id": "w61"
+  },
+  {
+    "text": "The",
+    "start": 28.81,
+    "end": 28.96,
+    "id": "w62"
+  },
+  {
+    "text": "app",
+    "start": 28.96,
+    "end": 29.14,
+    "id": "w63"
+  },
+  {
+    "text": "encrypts",
+    "start": 29.2,
+    "end": 29.85,
+    "id": "w64"
+  },
+  {
+    "text": "it",
+    "start": 29.85,
+    "end": 30.01,
+    "id": "w65"
+  },
+  {
+    "text": "with",
+    "start": 30.01,
+    "end": 30.33,
+    "id": "w66"
+  },
+  {
+    "text": "a",
+    "start": 30.33,
+    "end": 30.41,
+    "id": "w67"
+  },
+  {
+    "text": "fresh",
+    "start": 30.41,
+    "end": 30.82,
+    "id": "w68"
+  },
+  {
+    "text": "key,",
+    "start": 30.82,
+    "end": 31.12,
+    "id": "w69"
+  },
+  {
+    "text": "which",
+    "start": 31.34,
+    "end": 31.8,
+    "id": "w70"
+  },
+  {
+    "text": "is",
+    "start": 31.8,
+    "end": 31.96,
+    "id": "w71"
+  },
+  {
+    "text": "locked",
+    "start": 32,
+    "end": 32.62,
+    "id": "w72"
+  },
+  {
+    "text": "with",
+    "start": 32.62,
+    "end": 33.03,
+    "id": "w73"
+  },
+  {
+    "text": "UIDAI's",
+    "start": 33.03,
+    "end": 33.73,
+    "id": "w74"
+  },
+  {
+    "text": "public",
+    "start": 33.73,
+    "end": 34.34,
+    "id": "w75"
+  },
+  {
+    "text": "key.",
+    "start": 34.34,
+    "end": 34.72,
+    "id": "w76"
+  },
+  {
+    "text": "5.",
+    "start": 34.89,
+    "end": 35.19,
+    "id": "w77"
+  },
+  {
+    "text": "UIDAI's",
+    "start": 35.29,
+    "end": 35.9,
+    "id": "w78"
+  },
+  {
+    "text": "central",
+    "start": 36,
+    "end": 36.57,
+    "id": "w79"
+  },
+  {
+    "text": "database",
+    "start": 36.57,
+    "end": 37.32,
+    "id": "w80"
+  },
+  {
+    "text": "checks",
+    "start": 37.32,
+    "end": 37.88,
+    "id": "w81"
+  },
+  {
+    "text": "it",
+    "start": 37.88,
+    "end": 38.07,
+    "id": "w82"
+  },
+  {
+    "text": "and",
+    "start": 38.07,
+    "end": 38.35,
+    "id": "w83"
+  },
+  {
+    "text": "sends",
+    "start": 38.35,
+    "end": 38.76,
+    "id": "w84"
+  },
+  {
+    "text": "back",
+    "start": 38.85,
+    "end": 39.2,
+    "id": "w85"
+  },
+  {
+    "text": "a",
+    "start": 39.2,
+    "end": 39.26,
+    "id": "w86"
+  },
+  {
+    "text": "digitally",
+    "start": 39.3,
+    "end": 40.14,
+    "id": "w87"
+  },
+  {
+    "text": "signed",
+    "start": 40.14,
+    "end": 40.77,
+    "id": "w88"
+  },
+  {
+    "text": "yes",
+    "start": 40.77,
+    "end": 40.85,
+    "id": "w89"
+  },
+  {
+    "text": "or",
+    "start": 40.85,
+    "end": 41.32,
+    "id": "w90"
+  },
+  {
+    "text": "no.",
+    "start": 41.32,
+    "end": 41.44,
+    "id": "w91"
+  },
+  {
+    "text": "Number",
+    "start": 42.26,
+    "end": 42.44,
+    "id": "w92"
+  },
+  {
+    "text": "in.",
+    "start": 42.44,
+    "end": 43.26,
+    "id": "w93"
+  },
+  {
+    "text": "Code",
+    "start": 43.35,
+    "end": 43.63,
+    "id": "w94"
+  },
+  {
+    "text": "to",
+    "start": 43.63,
+    "end": 43.8,
+    "id": "w95"
+  },
+  {
+    "text": "your",
+    "start": 43.8,
+    "end": 44.15,
+    "id": "w96"
+  },
+  {
+    "text": "phone.",
+    "start": 44.15,
+    "end": 44.84,
+    "id": "w97"
+  },
+  {
+    "text": "Encrypted",
+    "start": 44.9,
+    "end": 45.63,
+    "id": "w98"
+  },
+  {
+    "text": "check.",
+    "start": 45.63,
+    "end": 46.13,
+    "id": "w99"
+  },
+  {
+    "text": "Signed",
+    "start": 46.44,
+    "end": 46.86,
+    "id": "w100"
+  },
+  {
+    "text": "answer.",
+    "start": 46.86,
+    "end": 47.68,
+    "id": "w101"
+  },
+  {
+    "text": "The",
+    "start": 47.68,
+    "end": 47.94,
+    "id": "w102"
+  },
+  {
+    "text": "app",
+    "start": 47.98,
+    "end": 48.21,
+    "id": "w103"
+  },
+  {
+    "text": "just",
+    "start": 48.68,
+    "end": 48.72,
+    "id": "w104"
+  },
+  {
+    "text": "passes",
+    "start": 48.72,
+    "end": 48.98,
+    "id": "w105"
+  },
+  {
+    "text": "it",
+    "start": 49.32,
+    "end": 49.42,
+    "id": "w106"
+  },
+  {
+    "text": "on.",
+    "start": 49.5,
+    "end": 50.24,
+    "id": "w107"
+  },
+  {
+    "text": "Save",
+    "start": 50.41,
+    "end": 50.5,
+    "id": "w108"
+  },
+  {
+    "text": "this",
+    "start": 50.56,
+    "end": 50.71,
+    "id": "w109"
+  },
+  {
+    "text": "for",
+    "start": 50.81,
+    "end": 50.98,
+    "id": "w110"
+  },
+  {
+    "text": "your",
+    "start": 50.98,
+    "end": 51.23,
+    "id": "w111"
+  },
+  {
+    "text": "interview",
+    "start": 51.3,
+    "end": 51.85,
+    "id": "w112"
+  },
+  {
+    "text": "and",
+    "start": 51.85,
+    "end": 52.05,
+    "id": "w113"
+  },
+  {
+    "text": "follow",
+    "start": 52.05,
+    "end": 52.41,
+    "id": "w114"
+  },
+  {
+    "text": "for",
+    "start": 52.47,
+    "end": 52.58,
+    "id": "w115"
+  },
+  {
+    "text": "Part",
+    "start": 52.65,
+    "end": 52.92,
+    "id": "w116"
+  },
+  {
+    "text": "68.",
+    "start": 52.92,
+    "end": 53.36,
+    "id": "w117"
+  }
+]

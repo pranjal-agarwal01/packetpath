@@ -1,0 +1,15 @@
+One wrong command deleted GitLab's production database on Jan 31, 2017. Their backups didn't save them.
+
+(From GitLab's own public postmortem.)
+
+1. Lag: heavy load from suspected spam made the replica database fall behind the primary, and replication broke.
+2. Wipe: to reset the replica, an engineer removed its data directory. But the command ran on the primary. About 300 GB was gone before it was stopped.
+3. Backups: the regular pg_dump backups had been failing. The tool was version 9.2, the database ran 9.6, and the failure emails were rejected. Disk snapshots weren't turned on for the database servers.
+4. Saved: an LVM snapshot taken 6 hours earlier, to refresh staging, became the restore point.
+5. Cost: GitLab.com was down about 18 hours, and 6 hours of data was lost: at least 5,000 projects, 5,000 comments and roughly 700 users. Git repos and wikis weren't affected.
+
+A backup you never restore is just a hope. I'd test the restore, not only the backup.
+
+Save it for your next interview. Part sixty-nine drops tomorrow.
+
+#systemdesign #outage #postmortem #databases #softwareengineering

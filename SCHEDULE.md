@@ -74,7 +74,7 @@ were backfilled the same day, so every reel of 6-12 Nov has one (checked in Cont
 | 34 | Quiz: what do 200, 301, 404, 429 and 503 mean? | Mon 9 Nov 2026, 7:00 PM | Scheduled (Business Suite) | [Lnhz-qIKOiU](https://youtube.com/shorts/Lnhz-qIKOiU) | Scheduled |
 | 35 | Back-of-envelope estimation: the method | Tue 10 Nov 2026, 9:00 AM | Scheduled (Business Suite) | [qsoSg64uhmI](https://youtube.com/shorts/qsoSg64uhmI) | Scheduled |
 | 36 | The TLS handshake: how two strangers agree on a secret | Tue 10 Nov 2026, 7:00 PM | Scheduled (Business Suite) | [ApJ4MRxCP4c](https://youtube.com/shorts/ApJ4MRxCP4c) | Scheduled |
-| 37 | Forward proxy vs reverse proxy | Wed 11 Nov 2026, 9:00 AM | Scheduled (Business Suite) | Not uploaded yet (daily limit) | Instagram scheduled; YouTube waiting |
-| 38 | Design a leaderboard | Wed 11 Nov 2026, 7:00 PM | Scheduled (Business Suite) | Not uploaded yet (daily limit) | Instagram scheduled; YouTube waiting |
-| 39 | How spam filters decide: SPF, DKIM and DMARC | Thu 12 Nov 2026, 9:00 AM | Scheduled (Business Suite) | Not uploaded yet (daily limit) | Instagram scheduled; YouTube waiting |
-| 40 | AWS S3 down for hours: one wrong input (Feb 28, 2017) | Thu 12 Nov 2026, 7:00 PM | Scheduled (Business Suite) | Not uploaded yet (daily limit) | Instagram scheduled; YouTube waiting |
+| 37 | Forward proxy vs reverse proxy | Wed 11 Nov 2026, 9:00 AM | Scheduled (Business Suite) | [HS7GTXZFAqM](https://youtube.com/shorts/HS7GTXZFAqM), Sun 15 Nov, 1:00 PM (catch-up) | Scheduled |
+| 38 | Design a leaderboard | Wed 11 Nov 2026, 7:00 PM | Scheduled (Business Suite) | [YItpaeoNgFk](https://youtube.com/shorts/YItpaeoNgFk), Sun 15 Nov, 4:00 PM (catch-up) | Scheduled |
+| 39 | How spam filters decide: SPF, DKIM and DMARC | Thu 12 Nov 2026, 9:00 AM | Scheduled (Business Suite) | [dYUwTfo9A_4](https://youtube.com/shorts/dYUwTfo9A_4), Mon 16 Nov, 1:00 PM (catch-up) | Scheduled |
+| 40 | AWS S3 down for hours: one wrong input (Feb 28, 2017) | Thu 12 Nov 2026, 7:00 PM | Scheduled (Business Suite) | [RtSBEAH23Lg](https://youtube.com/shorts/RtSBEAH23Lg), Mon 16 Nov, 4:00 PM (catch-up) | Scheduled |

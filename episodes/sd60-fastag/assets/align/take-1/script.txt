@@ -1,0 +1,15 @@
+No cash, no card, no stopping to pay. Here's how your FASTag pays the toll.
+
+A passive RFID tag sits on your windshield. The lane's reader picks up its tag ID as you roll in.
+
+The lane checks it against a synced list of blocked and low-balance tags, so a bad tag is caught right there.
+
+The plaza sends the read to its bank, the acquirer, which looks up your vehicle class and works out the fare.
+
+NPCI's switch then routes the debit to whichever bank issued your tag.
+
+That issuer debits your linked account, texts you, and the answer flows back to the plaza.
+
+Read, check, price, route, debit. No cash, no card, and the toll is paid.
+
+Save this for your interview, and follow for part sixty-one.

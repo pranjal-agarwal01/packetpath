@@ -1,0 +1,17 @@
+{
+  "name": "sd48-quiz-sql-nosql",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "npx --yes hyperframes@0.8.112 preview",
+    "check": "npx --yes hyperframes@0.8.112 check",
+    "render": "npx --yes hyperframes@0.8.112 render",
+    "publish": "npx --yes hyperframes@0.8.112 publish"
+  },
+  "devDependencies": {
+    "@fontsource/geist": "5.3.0",
+    "@fontsource/geist-mono": "5.3.0",
+    "@hyperframes/core": "0.8.112",
+    "hyperframes": "0.8.112"
+  }
+}

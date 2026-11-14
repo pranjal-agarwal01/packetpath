@@ -1,0 +1,15 @@
+Don't call us, we'll call you. That's a webhook, and it stops polling.
+
+Without one, your app keeps asking a payment provider: is it done yet? Most answers are no.
+
+With a webhook, you register one URL of yours with the provider, just once.
+
+When something happens, like a payment succeeding, the provider sends a POST to that URL with the details.
+
+Your endpoint checks the signature, so it knows the call is real, and replies 200 quickly.
+
+No reply? The provider retries later, so the same event can arrive twice. Process each event ID once.
+
+Polling keeps asking. A webhook calls you when it happens. Don't call us, we'll call you.
+
+Save this for your interview, and follow for part sixty-five.

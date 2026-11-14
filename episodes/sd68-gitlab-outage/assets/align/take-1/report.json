@@ -1,0 +1,20 @@
+{
+  "script_words": 119,
+  "transcript_words": 118,
+  "match_ratio": 0.986,
+  "corrections": [
+    {
+      "heard": "31,",
+      "script": "31st,",
+      "at": 5.97
+    },
+    {
+      "heard": "But save",
+      "script": "What saved",
+      "at": 29.0
+    }
+  ],
+  "dropped_transcript_words": [],
+  "unheard_script_words": [],
+  "verdict": "ok"
+}

@@ -46,9 +46,14 @@ pinned to 0.8.112).
    - Lines 2–6 are 5 steps. Line 7 is the recap, echoing a hook word if it can.
    - Line 8 is "Save this for your interview, and follow for part N."
    - Every claim must hold up. Use no unverified numbers; a scenario number has to read as a scenario.
-3. **Voice**: ElevenLabs connector (`creative_generate_speech`), voice Todd `g14YnDYCsy3k7XLlcKlO`,
-   model `eleven_multilingual_v2`, 1 take (about 600 credits). Poll `creative_get_flow_run_status`, then curl
-   `content_url` to `assets/takes/take-1.mp3`. Then run:
+3. **Voice** (local only, user 2026-11-14; no ElevenLabs credits): Qwen3-TTS CustomVoice 1.7B, voice **Ryan**,
+   through a local Voicebox server. If `curl -s http://127.0.0.1:17599/health` doesn't answer, start one with a
+   scratch data dir (never the user's own library on 17493):
+   `cd "%APPDATA%/sh.voicebox.app/backends/cuda" && voicebox-server-cuda.exe --data-dir <scratch>/vbdata --port 17599`
+   (background). Then `python ../../tools/voice_local.py` from the episode folder writes `assets/takes/take-1.mp3`,
+   one take per line, cached per line (about 6 minutes per episode on the RTX 4060; runs queue on a lock). Respell
+   words the voice gets wrong in `say.json` (voice only; SCRIPT.md keeps the real words) and re-record that line
+   with `--only N`. Then run:
    `python tools/voice_timing.py assets/takes/take-1.mp3` (needs "match 100%") and
    `python tools/pace.py assets/takes/take-1.mp3`.
 4. **Panels**:
@@ -76,7 +81,7 @@ pinned to 0.8.112).
 
 ## Format rules (locked by the user)
 
-- About 45s (cap 90s), Todd voice with human pauses, the series 126 BPM beat (`assets/music.mp3`) under the voice.
+- About 45s (cap 90s), the local Ryan voice (Todd until Episode 40) with human pauses, the series 126 BPM beat (`assets/music.mp3`) under the voice.
 - Black and white wireframes, Geist / Geist Mono, a 5-stage strip, word-synced captions with underlined keywords.
 - Calm: one picture per step, at most 3 elements, revealed one at a time, no decorative motion.
 - Frame 1 is the cover. The header, strip and hook picture are on screen at t=0.

@@ -1,0 +1,649 @@
+{
+  "words": [
+    {
+      "text": "No",
+      "start": 0.18,
+      "end": 0.33
+    },
+    {
+      "text": "cash,",
+      "start": 0.33,
+      "end": 1.18
+    },
+    {
+      "text": "no",
+      "start": 1.21,
+      "end": 1.48
+    },
+    {
+      "text": "card,",
+      "start": 1.48,
+      "end": 2.18
+    },
+    {
+      "text": "no",
+      "start": 2.45,
+      "end": 2.61
+    },
+    {
+      "text": "stopping",
+      "start": 2.61,
+      "end": 3.65
+    },
+    {
+      "text": "to",
+      "start": 3.76,
+      "end": 3.97
+    },
+    {
+      "text": "pay.",
+      "start": 3.97,
+      "end": 4.58
+    },
+    {
+      "text": "Here's",
+      "start": 4.76,
+      "end": 5.11
+    },
+    {
+      "text": "how",
+      "start": 5.25,
+      "end": 5.39
+    },
+    {
+      "text": "your",
+      "start": 5.39,
+      "end": 5.74
+    },
+    {
+      "text": "FASTag",
+      "start": 5.78,
+      "end": 6.38
+    },
+    {
+      "text": "pays",
+      "start": 6.38,
+      "end": 6.64
+    },
+    {
+      "text": "the",
+      "start": 6.64,
+      "end": 7.03
+    },
+    {
+      "text": "toll.",
+      "start": 7.03,
+      "end": 7.6
+    },
+    {
+      "text": "A",
+      "start": 7.6,
+      "end": 7.86
+    },
+    {
+      "text": "passive",
+      "start": 7.86,
+      "end": 8.68
+    },
+    {
+      "text": "RFID",
+      "start": 8.82,
+      "end": 9.19
+    },
+    {
+      "text": "tag",
+      "start": 9.19,
+      "end": 9.57
+    },
+    {
+      "text": "sits",
+      "start": 9.57,
+      "end": 9.74
+    },
+    {
+      "text": "on",
+      "start": 10.13,
+      "end": 10.33
+    },
+    {
+      "text": "your",
+      "start": 10.33,
+      "end": 10.84
+    },
+    {
+      "text": "windshield.",
+      "start": 10.84,
+      "end": 12.18
+    },
+    {
+      "text": "The",
+      "start": 12.36,
+      "end": 12.46
+    },
+    {
+      "text": "lane's",
+      "start": 12.46,
+      "end": 13.01
+    },
+    {
+      "text": "reader",
+      "start": 13.01,
+      "end": 13.57
+    },
+    {
+      "text": "picks",
+      "start": 13.57,
+      "end": 14.04
+    },
+    {
+      "text": "up",
+      "start": 14.04,
+      "end": 14.2
+    },
+    {
+      "text": "its",
+      "start": 14.2,
+      "end": 14.28
+    },
+    {
+      "text": "tag",
+      "start": 14.63,
+      "end": 14.78
+    },
+    {
+      "text": "ID",
+      "start": 14.78,
+      "end": 15.02
+    },
+    {
+      "text": "as",
+      "start": 15.02,
+      "end": 15.2
+    },
+    {
+      "text": "you",
+      "start": 15.29,
+      "end": 15.57
+    },
+    {
+      "text": "roll",
+      "start": 15.57,
+      "end": 15.99
+    },
+    {
+      "text": "in.",
+      "start": 16.0,
+      "end": 16.56
+    },
+    {
+      "text": "The",
+      "start": 16.76,
+      "end": 16.78
+    },
+    {
+      "text": "lane",
+      "start": 16.78,
+      "end": 17.05
+    },
+    {
+      "text": "checks",
+      "start": 17.05,
+      "end": 17.46
+    },
+    {
+      "text": "it",
+      "start": 17.46,
+      "end": 17.58
+    },
+    {
+      "text": "against",
+      "start": 17.78,
+      "end": 18.07
+    },
+    {
+      "text": "a",
+      "start": 18.07,
+      "end": 18.13
+    },
+    {
+      "text": "synced",
+      "start": 18.13,
+      "end": 18.4
+    },
+    {
+      "text": "list",
+      "start": 18.4,
+      "end": 18.63
+    },
+    {
+      "text": "of",
+      "start": 18.72,
+      "end": 18.88
+    },
+    {
+      "text": "blocked",
+      "start": 19.03,
+      "end": 19.18
+    },
+    {
+      "text": "and",
+      "start": 19.18,
+      "end": 19.42
+    },
+    {
+      "text": "low-balance",
+      "start": 19.42,
+      "end": 20.09
+    },
+    {
+      "text": "tags,",
+      "start": 20.16,
+      "end": 20.67
+    },
+    {
+      "text": "so",
+      "start": 20.88,
+      "end": 20.9
+    },
+    {
+      "text": "a",
+      "start": 20.9,
+      "end": 21.0
+    },
+    {
+      "text": "bad",
+      "start": 21.0,
+      "end": 21.23
+    },
+    {
+      "text": "tag",
+      "start": 21.37,
+      "end": 21.61
+    },
+    {
+      "text": "is",
+      "start": 21.62,
+      "end": 21.7
+    },
+    {
+      "text": "caught",
+      "start": 21.9,
+      "end": 22.41
+    },
+    {
+      "text": "right",
+      "start": 22.44,
+      "end": 22.8
+    },
+    {
+      "text": "there.",
+      "start": 23.15,
+      "end": 23.72
+    },
+    {
+      "text": "The",
+      "start": 23.98,
+      "end": 24.03
+    },
+    {
+      "text": "plaza",
+      "start": 24.03,
+      "end": 24.33
+    },
+    {
+      "text": "sends",
+      "start": 24.46,
+      "end": 24.79
+    },
+    {
+      "text": "the",
+      "start": 24.79,
+      "end": 25.02
+    },
+    {
+      "text": "read",
+      "start": 25.02,
+      "end": 25.32
+    },
+    {
+      "text": "to",
+      "start": 25.32,
+      "end": 25.47
+    },
+    {
+      "text": "its",
+      "start": 25.47,
+      "end": 25.7
+    },
+    {
+      "text": "bank,",
+      "start": 25.7,
+      "end": 26.16
+    },
+    {
+      "text": "the",
+      "start": 26.25,
+      "end": 26.53
+    },
+    {
+      "text": "acquirer,",
+      "start": 26.53,
+      "end": 27.46
+    },
+    {
+      "text": "which",
+      "start": 27.64,
+      "end": 27.82
+    },
+    {
+      "text": "looks",
+      "start": 27.82,
+      "end": 28.16
+    },
+    {
+      "text": "up",
+      "start": 28.17,
+      "end": 28.32
+    },
+    {
+      "text": "your",
+      "start": 28.32,
+      "end": 28.6
+    },
+    {
+      "text": "vehicle",
+      "start": 28.66,
+      "end": 29.02
+    },
+    {
+      "text": "class",
+      "start": 29.12,
+      "end": 29.46
+    },
+    {
+      "text": "and",
+      "start": 29.46,
+      "end": 29.56
+    },
+    {
+      "text": "works",
+      "start": 29.91,
+      "end": 30.03
+    },
+    {
+      "text": "out",
+      "start": 30.03,
+      "end": 30.24
+    },
+    {
+      "text": "the",
+      "start": 30.24,
+      "end": 30.45
+    },
+    {
+      "text": "fare.",
+      "start": 30.45,
+      "end": 30.97
+    },
+    {
+      "text": "NPCI's",
+      "start": 31.18,
+      "end": 31.29
+    },
+    {
+      "text": "switch",
+      "start": 31.29,
+      "end": 31.73
+    },
+    {
+      "text": "then",
+      "start": 31.73,
+      "end": 32.0
+    },
+    {
+      "text": "routes",
+      "start": 32.2,
+      "end": 32.46
+    },
+    {
+      "text": "the",
+      "start": 32.46,
+      "end": 32.68
+    },
+    {
+      "text": "debit",
+      "start": 32.68,
+      "end": 33.05
+    },
+    {
+      "text": "to",
+      "start": 33.05,
+      "end": 33.1
+    },
+    {
+      "text": "whichever",
+      "start": 33.45,
+      "end": 33.86
+    },
+    {
+      "text": "bank",
+      "start": 33.86,
+      "end": 34.15
+    },
+    {
+      "text": "issued",
+      "start": 34.15,
+      "end": 34.51
+    },
+    {
+      "text": "your",
+      "start": 34.58,
+      "end": 34.88
+    },
+    {
+      "text": "tag.",
+      "start": 34.88,
+      "end": 35.38
+    },
+    {
+      "text": "That",
+      "start": 35.58,
+      "end": 35.7
+    },
+    {
+      "text": "issuer",
+      "start": 35.7,
+      "end": 36.37
+    },
+    {
+      "text": "debits",
+      "start": 36.37,
+      "end": 36.81
+    },
+    {
+      "text": "your",
+      "start": 36.81,
+      "end": 37.11
+    },
+    {
+      "text": "linked",
+      "start": 37.11,
+      "end": 37.46
+    },
+    {
+      "text": "account,",
+      "start": 37.85,
+      "end": 38.27
+    },
+    {
+      "text": "texts",
+      "start": 38.3,
+      "end": 38.91
+    },
+    {
+      "text": "you,",
+      "start": 38.98,
+      "end": 39.34
+    },
+    {
+      "text": "and",
+      "start": 39.52,
+      "end": 39.59
+    },
+    {
+      "text": "the",
+      "start": 39.59,
+      "end": 39.84
+    },
+    {
+      "text": "answer",
+      "start": 39.84,
+      "end": 40.33
+    },
+    {
+      "text": "flows",
+      "start": 40.54,
+      "end": 40.75
+    },
+    {
+      "text": "back",
+      "start": 40.75,
+      "end": 41.05
+    },
+    {
+      "text": "to",
+      "start": 41.1,
+      "end": 41.24
+    },
+    {
+      "text": "the",
+      "start": 41.24,
+      "end": 41.39
+    },
+    {
+      "text": "plaza.",
+      "start": 41.79,
+      "end": 42.18
+    },
+    {
+      "text": "Read,",
+      "start": 42.36,
+      "end": 42.71
+    },
+    {
+      "text": "check,",
+      "start": 42.85,
+      "end": 43.62
+    },
+    {
+      "text": "price,",
+      "start": 43.62,
+      "end": 44.28
+    },
+    {
+      "text": "route,",
+      "start": 44.63,
+      "end": 45.13
+    },
+    {
+      "text": "debit.",
+      "start": 45.13,
+      "end": 45.68
+    },
+    {
+      "text": "No",
+      "start": 45.86,
+      "end": 45.89
+    },
+    {
+      "text": "cash,",
+      "start": 45.89,
+      "end": 46.52
+    },
+    {
+      "text": "no",
+      "start": 46.52,
+      "end": 46.68
+    },
+    {
+      "text": "card,",
+      "start": 46.88,
+      "end": 47.36
+    },
+    {
+      "text": "and",
+      "start": 47.36,
+      "end": 47.67
+    },
+    {
+      "text": "the",
+      "start": 47.67,
+      "end": 47.78
+    },
+    {
+      "text": "toll",
+      "start": 48.13,
+      "end": 48.4
+    },
+    {
+      "text": "is",
+      "start": 48.4,
+      "end": 48.55
+    },
+    {
+      "text": "paid.",
+      "start": 48.6,
+      "end": 49.34
+    },
+    {
+      "text": "Save",
+      "start": 49.56,
+      "end": 49.69
+    },
+    {
+      "text": "this",
+      "start": 49.69,
+      "end": 49.91
+    },
+    {
+      "text": "for",
+      "start": 50.05,
+      "end": 50.23
+    },
+    {
+      "text": "your",
+      "start": 50.23,
+      "end": 50.53
+    },
+    {
+      "text": "interview,",
+      "start": 50.58,
+      "end": 51.23
+    },
+    {
+      "text": "and",
+      "start": 51.23,
+      "end": 51.43
+    },
+    {
+      "text": "follow",
+      "start": 51.83,
+      "end": 51.92
+    },
+    {
+      "text": "for",
+      "start": 51.92,
+      "end": 52.15
+    },
+    {
+      "text": "part",
+      "start": 52.15,
+      "end": 52.4
+    },
+    {
+      "text": "sixty-one.",
+      "start": 52.49,
+      "end": 53.18
+    }
+  ]
+}

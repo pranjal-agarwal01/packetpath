@@ -1,0 +1,30 @@
+{
+  "script_words": 113,
+  "transcript_words": 112,
+  "match_ratio": 0.986,
+  "corrections": [
+    {
+      "heard": "read.",
+      "script": "reach.",
+      "at": 10.22
+    },
+    {
+      "heard": "Qlets",
+      "script": "a queue lets",
+      "at": 25.09
+    },
+    {
+      "heard": "wait.",
+      "script": "waiting.",
+      "at": 29.48
+    }
+  ],
+  "dropped_transcript_words": [
+    {
+      "heard": "Mmmm.",
+      "at": 23.18
+    }
+  ],
+  "unheard_script_words": [],
+  "verdict": "ok"
+}

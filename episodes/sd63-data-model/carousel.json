@@ -1,0 +1,11 @@
+{
+  "title": "Sketch the data model",
+  "sheet": [
+    "Find the nouns: users, photos, likes, follows.",
+    "One table per noun: an ID, only needed fields.",
+    "One-to-many: photo stores user_id.",
+    "Many-to-many: its own table (follows).",
+    "Index for your reads: (user_id, created_at)."
+  ],
+  "takeaway": "NOUNS, TABLES, LINKS, READS"
+}

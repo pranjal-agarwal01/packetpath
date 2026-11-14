@@ -1,0 +1,12 @@
+{
+  "cover": "Your OTP never comes straight from the app.",
+  "title": "How an OTP SMS travels",
+  "sheet": [
+    "Random code, saved as a hash, short timer.",
+    "Server sends it to an SMS gateway.",
+    "Gateway hands it to the carrier's SMSC (SMPP).",
+    "SMSC delivers; phone off? It holds and retries.",
+    "Check hash and timer, then delete: works once."
+  ],
+  "takeaway": "TWO COMPANIES YOU NEVER SEE"
+}

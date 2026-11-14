@@ -1,0 +1,15 @@
+{
+  "script_words": 118,
+  "transcript_words": 118,
+  "match_ratio": 1.0,
+  "corrections": [
+    {
+      "heard": "N-A-T.",
+      "script": "NAT.",
+      "at": 45.52
+    }
+  ],
+  "dropped_transcript_words": [],
+  "unheard_script_words": [],
+  "verdict": "ok"
+}

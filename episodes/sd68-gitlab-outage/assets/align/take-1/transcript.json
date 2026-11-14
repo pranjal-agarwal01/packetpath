@@ -1,0 +1,710 @@
+[
+  {
+    "text": "One",
+    "start": 0.18,
+    "end": 0.23,
+    "id": "w0"
+  },
+  {
+    "text": "wrong",
+    "start": 0.23,
+    "end": 0.61,
+    "id": "w1"
+  },
+  {
+    "text": "command",
+    "start": 0.61,
+    "end": 1.15,
+    "id": "w2"
+  },
+  {
+    "text": "deleted",
+    "start": 1.15,
+    "end": 1.61,
+    "id": "w3"
+  },
+  {
+    "text": "GitLab's",
+    "start": 1.7,
+    "end": 2.3,
+    "id": "w4"
+  },
+  {
+    "text": "database.",
+    "start": 2.3,
+    "end": 3.03,
+    "id": "w5"
+  },
+  {
+    "text": "Your",
+    "start": 3.28,
+    "end": 3.36,
+    "id": "w6"
+  },
+  {
+    "text": "backups",
+    "start": 3.36,
+    "end": 3.81,
+    "id": "w7"
+  },
+  {
+    "text": "might",
+    "start": 3.81,
+    "end": 4.13,
+    "id": "w8"
+  },
+  {
+    "text": "not",
+    "start": 4.13,
+    "end": 4.32,
+    "id": "w9"
+  },
+  {
+    "text": "work",
+    "start": 4.32,
+    "end": 4.58,
+    "id": "w10"
+  },
+  {
+    "text": "either.",
+    "start": 4.58,
+    "end": 5.14,
+    "id": "w11"
+  },
+  {
+    "text": "January",
+    "start": 5.41,
+    "end": 5.93,
+    "id": "w12"
+  },
+  {
+    "text": "31,",
+    "start": 5.97,
+    "end": 6.8,
+    "id": "w13"
+  },
+  {
+    "text": "2017.",
+    "start": 6.88,
+    "end": 8.2,
+    "id": "w14"
+  },
+  {
+    "text": "Heavy",
+    "start": 8.4,
+    "end": 8.6,
+    "id": "w15"
+  },
+  {
+    "text": "spam",
+    "start": 8.6,
+    "end": 8.92,
+    "id": "w16"
+  },
+  {
+    "text": "load",
+    "start": 8.92,
+    "end": 9.24,
+    "id": "w17"
+  },
+  {
+    "text": "made",
+    "start": 9.24,
+    "end": 9.56,
+    "id": "w18"
+  },
+  {
+    "text": "GitLab's",
+    "start": 9.56,
+    "end": 10.18,
+    "id": "w19"
+  },
+  {
+    "text": "replica",
+    "start": 10.18,
+    "end": 10.76,
+    "id": "w20"
+  },
+  {
+    "text": "database",
+    "start": 10.76,
+    "end": 11.18,
+    "id": "w21"
+  },
+  {
+    "text": "fall",
+    "start": 11.42,
+    "end": 11.6,
+    "id": "w22"
+  },
+  {
+    "text": "behind",
+    "start": 11.6,
+    "end": 11.91,
+    "id": "w23"
+  },
+  {
+    "text": "the",
+    "start": 12.04,
+    "end": 12.21,
+    "id": "w24"
+  },
+  {
+    "text": "primary.",
+    "start": 12.21,
+    "end": 12.8,
+    "id": "w25"
+  },
+  {
+    "text": "To",
+    "start": 12.8,
+    "end": 13.02,
+    "id": "w26"
+  },
+  {
+    "text": "reset",
+    "start": 13.02,
+    "end": 13.38,
+    "id": "w27"
+  },
+  {
+    "text": "the",
+    "start": 13.38,
+    "end": 13.62,
+    "id": "w28"
+  },
+  {
+    "text": "replica,",
+    "start": 13.62,
+    "end": 14.4,
+    "id": "w29"
+  },
+  {
+    "text": "an",
+    "start": 14.4,
+    "end": 14.56,
+    "id": "w30"
+  },
+  {
+    "text": "engineer",
+    "start": 14.56,
+    "end": 15.21,
+    "id": "w31"
+  },
+  {
+    "text": "wiped",
+    "start": 15.21,
+    "end": 15.61,
+    "id": "w32"
+  },
+  {
+    "text": "its",
+    "start": 15.61,
+    "end": 15.83,
+    "id": "w33"
+  },
+  {
+    "text": "data",
+    "start": 16.02,
+    "end": 16.18,
+    "id": "w34"
+  },
+  {
+    "text": "folder,",
+    "start": 16.18,
+    "end": 16.87,
+    "id": "w35"
+  },
+  {
+    "text": "but",
+    "start": 16.87,
+    "end": 17.13,
+    "id": "w36"
+  },
+  {
+    "text": "on",
+    "start": 17.13,
+    "end": 17.26,
+    "id": "w37"
+  },
+  {
+    "text": "the",
+    "start": 17.36,
+    "end": 17.56,
+    "id": "w38"
+  },
+  {
+    "text": "primary,",
+    "start": 17.56,
+    "end": 18.36,
+    "id": "w39"
+  },
+  {
+    "text": "about",
+    "start": 18.36,
+    "end": 18.77,
+    "id": "w40"
+  },
+  {
+    "text": "300",
+    "start": 18.77,
+    "end": 19.43,
+    "id": "w41"
+  },
+  {
+    "text": "gigabytes,",
+    "start": 19.5,
+    "end": 20.36,
+    "id": "w42"
+  },
+  {
+    "text": "gone.",
+    "start": 20.4,
+    "end": 20.97,
+    "id": "w43"
+  },
+  {
+    "text": "The",
+    "start": 21.17,
+    "end": 21.21,
+    "id": "w44"
+  },
+  {
+    "text": "regular",
+    "start": 21.22,
+    "end": 21.71,
+    "id": "w45"
+  },
+  {
+    "text": "database",
+    "start": 21.71,
+    "end": 22.28,
+    "id": "w46"
+  },
+  {
+    "text": "dumps",
+    "start": 22.28,
+    "end": 22.61,
+    "id": "w47"
+  },
+  {
+    "text": "had",
+    "start": 22.7,
+    "end": 22.84,
+    "id": "w48"
+  },
+  {
+    "text": "been",
+    "start": 22.85,
+    "end": 23.12,
+    "id": "w49"
+  },
+  {
+    "text": "failing",
+    "start": 23.12,
+    "end": 23.62,
+    "id": "w50"
+  },
+  {
+    "text": "quietly.",
+    "start": 23.62,
+    "end": 24.4,
+    "id": "w51"
+  },
+  {
+    "text": "Wrong",
+    "start": 24.62,
+    "end": 24.96,
+    "id": "w52"
+  },
+  {
+    "text": "tool",
+    "start": 24.96,
+    "end": 25.41,
+    "id": "w53"
+  },
+  {
+    "text": "version,",
+    "start": 25.41,
+    "end": 26.35,
+    "id": "w54"
+  },
+  {
+    "text": "and",
+    "start": 26.35,
+    "end": 26.52,
+    "id": "w55"
+  },
+  {
+    "text": "the",
+    "start": 26.61,
+    "end": 26.79,
+    "id": "w56"
+  },
+  {
+    "text": "alert",
+    "start": 26.79,
+    "end": 27.16,
+    "id": "w57"
+  },
+  {
+    "text": "emails",
+    "start": 27.16,
+    "end": 27.62,
+    "id": "w58"
+  },
+  {
+    "text": "were",
+    "start": 27.62,
+    "end": 27.92,
+    "id": "w59"
+  },
+  {
+    "text": "rejected.",
+    "start": 27.92,
+    "end": 28.8,
+    "id": "w60"
+  },
+  {
+    "text": "But",
+    "start": 29,
+    "end": 29.14,
+    "id": "w61"
+  },
+  {
+    "text": "save",
+    "start": 29.14,
+    "end": 29.58,
+    "id": "w62"
+  },
+  {
+    "text": "them.",
+    "start": 29.59,
+    "end": 30.4,
+    "id": "w63"
+  },
+  {
+    "text": "A",
+    "start": 30.4,
+    "end": 30.61,
+    "id": "w64"
+  },
+  {
+    "text": "disk",
+    "start": 30.61,
+    "end": 30.85,
+    "id": "w65"
+  },
+  {
+    "text": "snapshot",
+    "start": 30.85,
+    "end": 31.58,
+    "id": "w66"
+  },
+  {
+    "text": "made",
+    "start": 31.58,
+    "end": 31.94,
+    "id": "w67"
+  },
+  {
+    "text": "six",
+    "start": 31.94,
+    "end": 32.18,
+    "id": "w68"
+  },
+  {
+    "text": "hours",
+    "start": 32.22,
+    "end": 32.66,
+    "id": "w69"
+  },
+  {
+    "text": "earlier",
+    "start": 32.66,
+    "end": 33.23,
+    "id": "w70"
+  },
+  {
+    "text": "for",
+    "start": 33.23,
+    "end": 33.58,
+    "id": "w71"
+  },
+  {
+    "text": "a",
+    "start": 33.58,
+    "end": 33.66,
+    "id": "w72"
+  },
+  {
+    "text": "staging",
+    "start": 33.66,
+    "end": 34.3,
+    "id": "w73"
+  },
+  {
+    "text": "copy.",
+    "start": 34.3,
+    "end": 35,
+    "id": "w74"
+  },
+  {
+    "text": "GitLab",
+    "start": 35.2,
+    "end": 35.72,
+    "id": "w75"
+  },
+  {
+    "text": "was",
+    "start": 35.72,
+    "end": 36.08,
+    "id": "w76"
+  },
+  {
+    "text": "down",
+    "start": 36.08,
+    "end": 36.56,
+    "id": "w77"
+  },
+  {
+    "text": "about",
+    "start": 36.56,
+    "end": 37.02,
+    "id": "w78"
+  },
+  {
+    "text": "18",
+    "start": 37.2,
+    "end": 37.84,
+    "id": "w79"
+  },
+  {
+    "text": "hours,",
+    "start": 38.18,
+    "end": 38.69,
+    "id": "w80"
+  },
+  {
+    "text": "and",
+    "start": 38.69,
+    "end": 38.97,
+    "id": "w81"
+  },
+  {
+    "text": "lost",
+    "start": 38.97,
+    "end": 39.35,
+    "id": "w82"
+  },
+  {
+    "text": "those",
+    "start": 39.35,
+    "end": 39.82,
+    "id": "w83"
+  },
+  {
+    "text": "six",
+    "start": 39.82,
+    "end": 39.95,
+    "id": "w84"
+  },
+  {
+    "text": "hours",
+    "start": 40.4,
+    "end": 40.59,
+    "id": "w85"
+  },
+  {
+    "text": "of",
+    "start": 40.59,
+    "end": 40.78,
+    "id": "w86"
+  },
+  {
+    "text": "data",
+    "start": 40.78,
+    "end": 41.2,
+    "id": "w87"
+  },
+  {
+    "text": "at",
+    "start": 41.2,
+    "end": 41.37,
+    "id": "w88"
+  },
+  {
+    "text": "least",
+    "start": 41.37,
+    "end": 41.63,
+    "id": "w89"
+  },
+  {
+    "text": "5,000",
+    "start": 42,
+    "end": 42.8,
+    "id": "w90"
+  },
+  {
+    "text": "projects.",
+    "start": 43.42,
+    "end": 44,
+    "id": "w91"
+  },
+  {
+    "text": "A",
+    "start": 44,
+    "end": 44.22,
+    "id": "w92"
+  },
+  {
+    "text": "backup",
+    "start": 44.22,
+    "end": 44.63,
+    "id": "w93"
+  },
+  {
+    "text": "you",
+    "start": 44.63,
+    "end": 44.9,
+    "id": "w94"
+  },
+  {
+    "text": "never",
+    "start": 44.9,
+    "end": 45.35,
+    "id": "w95"
+  },
+  {
+    "text": "restore",
+    "start": 45.35,
+    "end": 45.99,
+    "id": "w96"
+  },
+  {
+    "text": "is",
+    "start": 45.99,
+    "end": 46.12,
+    "id": "w97"
+  },
+  {
+    "text": "just",
+    "start": 46.21,
+    "end": 46.53,
+    "id": "w98"
+  },
+  {
+    "text": "a",
+    "start": 46.53,
+    "end": 46.62,
+    "id": "w99"
+  },
+  {
+    "text": "hope.",
+    "start": 46.62,
+    "end": 47.3,
+    "id": "w100"
+  },
+  {
+    "text": "Test",
+    "start": 47.48,
+    "end": 47.58,
+    "id": "w101"
+  },
+  {
+    "text": "the",
+    "start": 47.58,
+    "end": 47.79,
+    "id": "w102"
+  },
+  {
+    "text": "restore,",
+    "start": 47.79,
+    "end": 48.42,
+    "id": "w103"
+  },
+  {
+    "text": "not",
+    "start": 48.42,
+    "end": 48.63,
+    "id": "w104"
+  },
+  {
+    "text": "only",
+    "start": 48.63,
+    "end": 48.9,
+    "id": "w105"
+  },
+  {
+    "text": "the",
+    "start": 48.91,
+    "end": 49.08,
+    "id": "w106"
+  },
+  {
+    "text": "backup.",
+    "start": 49.12,
+    "end": 49.8,
+    "id": "w107"
+  },
+  {
+    "text": "Save",
+    "start": 49.98,
+    "end": 50.04,
+    "id": "w108"
+  },
+  {
+    "text": "this",
+    "start": 50.04,
+    "end": 50.28,
+    "id": "w109"
+  },
+  {
+    "text": "for",
+    "start": 50.28,
+    "end": 50.46,
+    "id": "w110"
+  },
+  {
+    "text": "your",
+    "start": 50.46,
+    "end": 50.7,
+    "id": "w111"
+  },
+  {
+    "text": "interview,",
+    "start": 50.7,
+    "end": 51.4,
+    "id": "w112"
+  },
+  {
+    "text": "and",
+    "start": 51.4,
+    "end": 51.63,
+    "id": "w113"
+  },
+  {
+    "text": "follow",
+    "start": 51.64,
+    "end": 52.13,
+    "id": "w114"
+  },
+  {
+    "text": "for",
+    "start": 52.13,
+    "end": 52.37,
+    "id": "w115"
+  },
+  {
+    "text": "part",
+    "start": 52.37,
+    "end": 52.66,
+    "id": "w116"
+  },
+  {
+    "text": "69.",
+    "start": 53.02,
+    "end": 53.3,
+    "id": "w117"
+  }
+]

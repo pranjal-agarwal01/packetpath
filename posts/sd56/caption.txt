@@ -1,0 +1,13 @@
+Stop drawing boxes first. In your system design interview, design the API before the database.
+
+1. Why? Right after requirements, the API is the contract between clients and your system: what they can ask for, and exactly what they get back.
+2. List the core calls. For a photo app I'd write POST /photos, GET /feed and POST /likes. That's enough.
+3. For each call, say what goes in and what comes out. GET /feed takes a user and a cursor, and it returns a page of posts plus the cursor for the next page.
+4. Now the hidden questions show up. How do you page? What if a like's sent twice? You'd have missed both.
+5. The calls tell you what to store and which reads must be fast. Then the boxes almost draw themselves.
+
+Calls, inputs, outputs, edge cases. API first, boxes second. It's the fastest way I know to look organised in a 45-minute round.
+
+Save it for your next interview. Part fifty-seven drops tomorrow.
+
+#systemdesign #api #interviewprep #backend #softwareengineering

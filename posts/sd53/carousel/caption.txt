@@ -1,0 +1,17 @@
+Your OTP never comes straight from the app. Usually two other companies touch it first.
+
+The generic flow, simplified:
+
+1. The server makes a random code (often 6 digits), keeps a hash of it, and starts a short timer, say 5 minutes.
+2. It sends the text to an SMS gateway, a company that connects apps to phone networks.
+3. The gateway hands it to your carrier's message center (the SMSC), usually over a protocol called SMPP (version 3.4 is the one you'll meet).
+4. The message center finds your phone and delivers it. Phone off? It holds the text and retries for a while.
+5. You type the code. The server checks the hash and the timer, then deletes it, so it only works once.
+
+I'd mention one detail if you're asked: big senders sometimes connect to carriers directly, but most apps you use go through a gateway. You'll never see it. It's there anyway.
+
+Code, gateway, carrier, phone, check.
+
+Cheat sheet: slide 7. Save it for your next interview.
+
+#systemdesign #softwareengineering #backend #sms #codinginterview

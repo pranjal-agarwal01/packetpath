@@ -1,0 +1,27 @@
+{
+  "cover": "Your card tap doesn't move money. It asks one question across four companies.",
+  "title": "How a card payment is approved",
+  "sheet": [
+    [
+      "TAP",
+      "terminal sends card + amount to the acquirer"
+    ],
+    [
+      "NETWORK",
+      "Visa, Mastercard or RuPay routes it"
+    ],
+    [
+      "ISSUER",
+      "your bank checks card, balance, fraud"
+    ],
+    [
+      "ANSWER",
+      "approve + hold, back the same way"
+    ],
+    [
+      "SETTLE",
+      "banks pay each other days later"
+    ]
+  ],
+  "takeaway": "APPROVAL NOW, MONEY LATER"
+}

@@ -1,0 +1,13 @@
+{
+  "title": "Authentication vs authorization",
+  "lines": {"5": "Logged in, but trying to delete someone else's post? You're *known,* *not* *allowed.* That's a *403.*",
+            "6": "No *valid* *login* at all is a *401,* even though it's confusingly named *Unauthorized.*"},
+  "sheet": [
+    ["WHO", "Authentication: password, code or passkey."],
+    ["TOKEN", "Proof checked, you get a session or token."],
+    ["WHAT", "Authorization: what may you do? Every request."],
+    ["403", "Known, but not allowed. Forbidden."],
+    ["401", "No valid login. Named Unauthorized, sadly."]
+  ],
+  "takeaway": "ALWAYS CHECK BOTH"
+}

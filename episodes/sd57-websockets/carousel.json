@@ -1,0 +1,12 @@
+{
+  "cover": "Don't poll your server every second. Open one line.",
+  "title": "WebSockets",
+  "sheet": [
+    "Polling: ask again and again, mostly for nothing.",
+    "Starts as HTTP with Upgrade: websocket.",
+    "Server: 101 Switching Protocols. Line stays open.",
+    "Either side sends any time. Server pushes news.",
+    "Each open line holds memory. Plan for many."
+  ],
+  "takeaway": "UPGRADE ONCE, LET THE SERVER TALK"
+}

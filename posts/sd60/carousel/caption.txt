@@ -1,0 +1,15 @@
+No cash, no card, no stopping to pay. Here's how your FASTag pays the toll, step by step.
+
+(NETC, from IHMCL's procedural guidelines, simplified. 4 parties: the Plaza, the Acquirer, NPCI and the Issuer.)
+
+1. Read: a passive RFID tag sits on your windshield, and the lane's reader grabs its tag ID as you roll in. No battery needed.
+2. Check: the lane compares it with a synced exception list of blocked and low-balance tags. Bad tags stop there.
+3. Price: the plaza sends the read to its own bank, the acquirer, which looks up your vehicle class in NPCI's mapper and works out the fare for it.
+4. Route: NPCI's NETC switch sends the debit to whichever bank issued your tag. That's the clever bit.
+5. Debit: your issuer takes the toll from your linked account, sends you an SMS, and the answer flows back through NPCI to the acquirer and the plaza.
+
+Read, check, price, route, debit. You never touched your wallet.
+
+Cheat sheet: slide 7. Save it for your next interview.
+
+#systemdesign #fastag #payments #india #softwareengineering

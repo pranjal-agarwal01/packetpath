@@ -1,0 +1,734 @@
+[
+  {
+    "text": "Never",
+    "start": 0.19,
+    "end": 0.35,
+    "id": "w0"
+  },
+  {
+    "text": "send",
+    "start": 0.35,
+    "end": 0.6,
+    "id": "w1"
+  },
+  {
+    "text": "a",
+    "start": 0.6,
+    "end": 0.72,
+    "id": "w2"
+  },
+  {
+    "text": "shared",
+    "start": 0.72,
+    "end": 1.12,
+    "id": "w3"
+  },
+  {
+    "text": "key",
+    "start": 1.12,
+    "end": 1.3,
+    "id": "w4"
+  },
+  {
+    "text": "in",
+    "start": 1.43,
+    "end": 1.47,
+    "id": "w5"
+  },
+  {
+    "text": "the",
+    "start": 1.47,
+    "end": 1.68,
+    "id": "w6"
+  },
+  {
+    "text": "open.",
+    "start": 1.68,
+    "end": 2.19,
+    "id": "w7"
+  },
+  {
+    "text": "HTTPS",
+    "start": 2.71,
+    "end": 3.13,
+    "id": "w8"
+  },
+  {
+    "text": "uses",
+    "start": 3.24,
+    "end": 3.77,
+    "id": "w9"
+  },
+  {
+    "text": "two",
+    "start": 3.77,
+    "end": 4.19,
+    "id": "w10"
+  },
+  {
+    "text": "kinds",
+    "start": 4.19,
+    "end": 4.67,
+    "id": "w11"
+  },
+  {
+    "text": "of",
+    "start": 4.87,
+    "end": 5.16,
+    "id": "w12"
+  },
+  {
+    "text": "encryption.",
+    "start": 5.3,
+    "end": 6.6,
+    "id": "w13"
+  },
+  {
+    "text": "Symmetric",
+    "start": 6.79,
+    "end": 7.52,
+    "id": "w14"
+  },
+  {
+    "text": "means",
+    "start": 7.56,
+    "end": 8.08,
+    "id": "w15"
+  },
+  {
+    "text": "one",
+    "start": 8.08,
+    "end": 8.41,
+    "id": "w16"
+  },
+  {
+    "text": "key",
+    "start": 8.41,
+    "end": 8.74,
+    "id": "w17"
+  },
+  {
+    "text": "locks",
+    "start": 8.74,
+    "end": 9.27,
+    "id": "w18"
+  },
+  {
+    "text": "and",
+    "start": 9.37,
+    "end": 9.63,
+    "id": "w19"
+  },
+  {
+    "text": "unlocks.",
+    "start": 9.63,
+    "end": 10.44,
+    "id": "w20"
+  },
+  {
+    "text": "It's",
+    "start": 10.59,
+    "end": 10.74,
+    "id": "w21"
+  },
+  {
+    "text": "fast,",
+    "start": 10.74,
+    "end": 11.2,
+    "id": "w22"
+  },
+  {
+    "text": "so",
+    "start": 11.2,
+    "end": 11.35,
+    "id": "w23"
+  },
+  {
+    "text": "it",
+    "start": 11.35,
+    "end": 11.49,
+    "id": "w24"
+  },
+  {
+    "text": "handles",
+    "start": 11.5,
+    "end": 12.04,
+    "id": "w25"
+  },
+  {
+    "text": "the",
+    "start": 12.04,
+    "end": 12.27,
+    "id": "w26"
+  },
+  {
+    "text": "bulk",
+    "start": 12.27,
+    "end": 12.58,
+    "id": "w27"
+  },
+  {
+    "text": "of",
+    "start": 12.58,
+    "end": 12.62,
+    "id": "w28"
+  },
+  {
+    "text": "your",
+    "start": 12.74,
+    "end": 13.04,
+    "id": "w29"
+  },
+  {
+    "text": "data.",
+    "start": 13.21,
+    "end": 13.63,
+    "id": "w30"
+  },
+  {
+    "text": "Here's",
+    "start": 13.83,
+    "end": 14.04,
+    "id": "w31"
+  },
+  {
+    "text": "the",
+    "start": 14.04,
+    "end": 14.24,
+    "id": "w32"
+  },
+  {
+    "text": "problem.",
+    "start": 14.24,
+    "end": 14.95,
+    "id": "w33"
+  },
+  {
+    "text": "Both",
+    "start": 15.15,
+    "end": 15.36,
+    "id": "w34"
+  },
+  {
+    "text": "sides",
+    "start": 15.36,
+    "end": 15.85,
+    "id": "w35"
+  },
+  {
+    "text": "need",
+    "start": 15.85,
+    "end": 16.25,
+    "id": "w36"
+  },
+  {
+    "text": "that",
+    "start": 16.39,
+    "end": 16.65,
+    "id": "w37"
+  },
+  {
+    "text": "same",
+    "start": 16.65,
+    "end": 17.04,
+    "id": "w38"
+  },
+  {
+    "text": "key.",
+    "start": 17.04,
+    "end": 17.36,
+    "id": "w39"
+  },
+  {
+    "text": "And",
+    "start": 17.55,
+    "end": 17.6,
+    "id": "w40"
+  },
+  {
+    "text": "anyone",
+    "start": 17.6,
+    "end": 17.96,
+    "id": "w41"
+  },
+  {
+    "text": "who",
+    "start": 18.07,
+    "end": 18.29,
+    "id": "w42"
+  },
+  {
+    "text": "sees",
+    "start": 18.32,
+    "end": 18.62,
+    "id": "w43"
+  },
+  {
+    "text": "it",
+    "start": 18.62,
+    "end": 18.66,
+    "id": "w44"
+  },
+  {
+    "text": "in",
+    "start": 18.79,
+    "end": 18.94,
+    "id": "w45"
+  },
+  {
+    "text": "transit",
+    "start": 18.94,
+    "end": 19.48,
+    "id": "w46"
+  },
+  {
+    "text": "can",
+    "start": 19.48,
+    "end": 19.64,
+    "id": "w47"
+  },
+  {
+    "text": "read",
+    "start": 19.77,
+    "end": 20.03,
+    "id": "w48"
+  },
+  {
+    "text": "everything.",
+    "start": 20.14,
+    "end": 21.1,
+    "id": "w49"
+  },
+  {
+    "text": "Asymmetric",
+    "start": 21.31,
+    "end": 22.35,
+    "id": "w50"
+  },
+  {
+    "text": "means",
+    "start": 22.35,
+    "end": 22.97,
+    "id": "w51"
+  },
+  {
+    "text": "a",
+    "start": 22.97,
+    "end": 23.01,
+    "id": "w52"
+  },
+  {
+    "text": "key",
+    "start": 23.08,
+    "end": 23.3,
+    "id": "w53"
+  },
+  {
+    "text": "pair.",
+    "start": 23.89,
+    "end": 24.36,
+    "id": "w54"
+  },
+  {
+    "text": "Anyone",
+    "start": 24.55,
+    "end": 24.81,
+    "id": "w55"
+  },
+  {
+    "text": "can",
+    "start": 24.81,
+    "end": 24.96,
+    "id": "w56"
+  },
+  {
+    "text": "lock",
+    "start": 25.08,
+    "end": 25.32,
+    "id": "w57"
+  },
+  {
+    "text": "with",
+    "start": 25.32,
+    "end": 25.63,
+    "id": "w58"
+  },
+  {
+    "text": "the",
+    "start": 25.63,
+    "end": 25.85,
+    "id": "w59"
+  },
+  {
+    "text": "public",
+    "start": 25.85,
+    "end": 26.25,
+    "id": "w60"
+  },
+  {
+    "text": "key.",
+    "start": 26.32,
+    "end": 26.78,
+    "id": "w61"
+  },
+  {
+    "text": "Only",
+    "start": 26.99,
+    "end": 27.13,
+    "id": "w62"
+  },
+  {
+    "text": "the",
+    "start": 27.13,
+    "end": 27.38,
+    "id": "w63"
+  },
+  {
+    "text": "private",
+    "start": 27.38,
+    "end": 27.97,
+    "id": "w64"
+  },
+  {
+    "text": "key",
+    "start": 27.97,
+    "end": 28.1,
+    "id": "w65"
+  },
+  {
+    "text": "unlocks.",
+    "start": 28.23,
+    "end": 28.98,
+    "id": "w66"
+  },
+  {
+    "text": "That",
+    "start": 29.27,
+    "end": 29.43,
+    "id": "w67"
+  },
+  {
+    "text": "solves",
+    "start": 29.43,
+    "end": 29.96,
+    "id": "w68"
+  },
+  {
+    "text": "sharing,",
+    "start": 29.96,
+    "end": 30.76,
+    "id": "w69"
+  },
+  {
+    "text": "but",
+    "start": 30.76,
+    "end": 30.97,
+    "id": "w70"
+  },
+  {
+    "text": "it's",
+    "start": 31.04,
+    "end": 31.26,
+    "id": "w71"
+  },
+  {
+    "text": "much",
+    "start": 31.31,
+    "end": 31.65,
+    "id": "w72"
+  },
+  {
+    "text": "slower,",
+    "start": 31.85,
+    "end": 32.2,
+    "id": "w73"
+  },
+  {
+    "text": "so",
+    "start": 32.38,
+    "end": 32.4,
+    "id": "w74"
+  },
+  {
+    "text": "it",
+    "start": 32.4,
+    "end": 32.6,
+    "id": "w75"
+  },
+  {
+    "text": "doesn't",
+    "start": 32.6,
+    "end": 33.31,
+    "id": "w76"
+  },
+  {
+    "text": "carry",
+    "start": 33.31,
+    "end": 33.82,
+    "id": "w77"
+  },
+  {
+    "text": "the",
+    "start": 33.82,
+    "end": 34.09,
+    "id": "w78"
+  },
+  {
+    "text": "bulk",
+    "start": 34.16,
+    "end": 34.38,
+    "id": "w79"
+  },
+  {
+    "text": "data.",
+    "start": 34.75,
+    "end": 35.28,
+    "id": "w80"
+  },
+  {
+    "text": "So,",
+    "start": 35.51,
+    "end": 35.92,
+    "id": "w81"
+  },
+  {
+    "text": "HTTPS",
+    "start": 36.04,
+    "end": 36.78,
+    "id": "w82"
+  },
+  {
+    "text": "uses",
+    "start": 36.78,
+    "end": 37.42,
+    "id": "w83"
+  },
+  {
+    "text": "both.",
+    "start": 37.42,
+    "end": 38.6,
+    "id": "w84"
+  },
+  {
+    "text": "Asymmetric",
+    "start": 38.75,
+    "end": 39.36,
+    "id": "w85"
+  },
+  {
+    "text": "math",
+    "start": 39.36,
+    "end": 39.66,
+    "id": "w86"
+  },
+  {
+    "text": "to",
+    "start": 39.66,
+    "end": 39.82,
+    "id": "w87"
+  },
+  {
+    "text": "agree",
+    "start": 39.82,
+    "end": 40.2,
+    "id": "w88"
+  },
+  {
+    "text": "on",
+    "start": 40.2,
+    "end": 40.35,
+    "id": "w89"
+  },
+  {
+    "text": "a",
+    "start": 40.35,
+    "end": 40.42,
+    "id": "w90"
+  },
+  {
+    "text": "shared",
+    "start": 40.42,
+    "end": 40.77,
+    "id": "w91"
+  },
+  {
+    "text": "key.",
+    "start": 40.86,
+    "end": 41.4,
+    "id": "w92"
+  },
+  {
+    "text": "Then",
+    "start": 41.59,
+    "end": 41.76,
+    "id": "w93"
+  },
+  {
+    "text": "symmetric",
+    "start": 41.76,
+    "end": 42.57,
+    "id": "w94"
+  },
+  {
+    "text": "for",
+    "start": 42.57,
+    "end": 42.84,
+    "id": "w95"
+  },
+  {
+    "text": "everything",
+    "start": 42.84,
+    "end": 43.55,
+    "id": "w96"
+  },
+  {
+    "text": "after.",
+    "start": 44.17,
+    "end": 44.48,
+    "id": "w97"
+  },
+  {
+    "text": "One",
+    "start": 44.67,
+    "end": 44.86,
+    "id": "w98"
+  },
+  {
+    "text": "key",
+    "start": 44.86,
+    "end": 45.24,
+    "id": "w99"
+  },
+  {
+    "text": "is",
+    "start": 45.24,
+    "end": 45.49,
+    "id": "w100"
+  },
+  {
+    "text": "fast.",
+    "start": 45.49,
+    "end": 46.37,
+    "id": "w101"
+  },
+  {
+    "text": "A",
+    "start": 46.37,
+    "end": 46.59,
+    "id": "w102"
+  },
+  {
+    "text": "key",
+    "start": 46.59,
+    "end": 46.8,
+    "id": "w103"
+  },
+  {
+    "text": "pair",
+    "start": 46.8,
+    "end": 47.18,
+    "id": "w104"
+  },
+  {
+    "text": "is",
+    "start": 47.18,
+    "end": 47.39,
+    "id": "w105"
+  },
+  {
+    "text": "safe",
+    "start": 47.39,
+    "end": 47.7,
+    "id": "w106"
+  },
+  {
+    "text": "to",
+    "start": 47.83,
+    "end": 47.98,
+    "id": "w107"
+  },
+  {
+    "text": "share.",
+    "start": 47.98,
+    "end": 48.59,
+    "id": "w108"
+  },
+  {
+    "text": "HTTPS",
+    "start": 48.99,
+    "end": 49.72,
+    "id": "w109"
+  },
+  {
+    "text": "uses",
+    "start": 49.83,
+    "end": 50.53,
+    "id": "w110"
+  },
+  {
+    "text": "both.",
+    "start": 50.53,
+    "end": 51.88,
+    "id": "w111"
+  },
+  {
+    "text": "Save",
+    "start": 52.07,
+    "end": 52.16,
+    "id": "w112"
+  },
+  {
+    "text": "this",
+    "start": 52.16,
+    "end": 52.44,
+    "id": "w113"
+  },
+  {
+    "text": "for",
+    "start": 52.44,
+    "end": 52.65,
+    "id": "w114"
+  },
+  {
+    "text": "your",
+    "start": 52.65,
+    "end": 52.93,
+    "id": "w115"
+  },
+  {
+    "text": "interview",
+    "start": 52.98,
+    "end": 53.6,
+    "id": "w116"
+  },
+  {
+    "text": "and",
+    "start": 53.6,
+    "end": 53.85,
+    "id": "w117"
+  },
+  {
+    "text": "follow",
+    "start": 53.85,
+    "end": 54.06,
+    "id": "w118"
+  },
+  {
+    "text": "for",
+    "start": 54.06,
+    "end": 54.65,
+    "id": "w119"
+  },
+  {
+    "text": "part",
+    "start": 54.65,
+    "end": 54.96,
+    "id": "w120"
+  },
+  {
+    "text": "66.",
+    "start": 55.02,
+    "end": 55.84,
+    "id": "w121"
+  }
+]

@@ -1,0 +1,15 @@
+Sessions or JWTs? Pick wrong, and your stolen token works until it expires.
+
+With a session, the server keeps your login. Your cookie holds only a random ID.
+
+On every request, the server looks that ID up. Delete it, and you're logged out instantly.
+
+A JWT carries the data itself: your user ID and an expiry time, signed by the server.
+
+The server just checks the signature. No lookup, so any server with the key can verify it.
+
+But it stays valid until it expires, so keep it short. And it's signed, not encrypted.
+
+Sessions revoke easily. A JWT skips the lookup. Pick what you need.
+
+Save this for your interview, and follow for part fifty-two.

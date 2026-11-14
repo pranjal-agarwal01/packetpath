@@ -1,0 +1,13 @@
+Quiz: 5 designs, one weak spot each. I'll give you a second to find every single point of failure before I say it.
+
+1. Two app servers behind one load balancer. It's the load balancer. If it dies, nothing gets in.
+2. Three web servers, one database, no replica. The database: lose it and everything you've built stops answering.
+3. Everything in one data center. One power or network outage takes it all down.
+4. Your domain on a single DNS provider. If it fails, lookups for your site start failing as the cached answers run out, and that can take a while to notice.
+5. Every login through a single auth server. Down? Nobody signs in.
+
+The rule I use: anything you only have one of can take you down. The fix is almost always a second one, somewhere else.
+
+Save it for your next interview. Part fifty-six drops tonight.
+
+#systemdesign #reliability #sre #devops #softwareengineering

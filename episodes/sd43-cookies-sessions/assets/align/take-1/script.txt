@@ -1,0 +1,15 @@
+Without one cookie, you'd log in on every single page. Here's how sessions work.
+
+HTTP is stateless. Each request arrives alone, with no memory of the last one.
+
+When you log in, the server creates a session: a random ID, with your account stored next to it.
+
+It sends that ID back in a Set-Cookie header, and your browser saves it.
+
+On every later request to that site, the browser sends the cookie back automatically.
+
+The server looks up the ID and finds you. Log out, and it deletes the session.
+
+Stateless requests, one cookie, one session lookup. That's how a site remembers you.
+
+Save this for your interview, and follow for part forty-four.

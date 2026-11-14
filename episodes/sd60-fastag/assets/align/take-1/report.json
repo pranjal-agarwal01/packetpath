@@ -1,0 +1,35 @@
+{
+  "script_words": 129,
+  "transcript_words": 132,
+  "match_ratio": 0.988,
+  "corrections": [
+    {
+      "heard": "fast tag",
+      "script": "FASTag",
+      "at": 5.78
+    },
+    {
+      "heard": "sync",
+      "script": "synced",
+      "at": 18.13
+    },
+    {
+      "heard": "load",
+      "script": "low-balance",
+      "at": 19.42
+    },
+    {
+      "heard": "NPCI",
+      "script": "NPCI's",
+      "at": 31.18
+    },
+    {
+      "heard": "issue word",
+      "script": "issuer",
+      "at": 35.7
+    }
+  ],
+  "dropped_transcript_words": [],
+  "unheard_script_words": [],
+  "verdict": "ok"
+}

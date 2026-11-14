@@ -1,0 +1,17 @@
+Never let a hot cache key expire on its own. Your database pays for it.
+
+The cache stampede, step by step:
+
+1. A popular item, say the homepage feed, sits in Redis or Memcached, so the database barely sees its traffic.
+2. Then its timer runs out. Every request in that moment misses.
+3. They all go to the database to rebuild the same value at once. That's the stampede.
+4. Fix one: a lock (Go calls this pattern singleflight). The first request rebuilds it. The rest wait or get the old value.
+5. Fix two: refresh hot keys just before they expire (there's a 2015 VLDB paper on doing it probabilistically), and add a bit of random jitter to expiry times so they don't all go at once.
+
+I've seen it called dog-piling too. Same problem, and you'll get asked about it right after you add a cache to any design in an interview.
+
+One key expires, everyone stampedes. Let one request rebuild, and refresh early.
+
+Cheat sheet: slide 7. Save it for your next interview.
+
+#systemdesign #caching #softwareengineering #backend #distributedsystems

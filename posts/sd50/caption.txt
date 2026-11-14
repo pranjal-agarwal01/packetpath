@@ -1,0 +1,15 @@
+Your phone, laptop and TV share one public IP address. Your router keeps one table that makes it work.
+
+1. IPv4 has only about 4.3 billion addresses, so your provider usually gives your router just one.
+2. Inside, each device gets a private address, like 192.168.1.8. It only works at home.
+3. Your laptop sends a request. The router swaps in its public address and a port, say 40001, and writes that swap in a table.
+4. The reply comes back to port 40001. The router looks it up and passes it to your laptop.
+5. No matching entry? Dropped. That's why, by default, a stranger on the internet can't open a connection to the laptop on your desk, even though it shares your router's address.
+
+That's NAT, or more exactly port translation. Port forwarding is just you adding a row to that table by hand.
+
+Private inside, one address outside, a table in between. You'll see it in every home network question.
+
+Save it for your next interview. Part fifty-one drops tomorrow.
+
+#systemdesign #networking #nat #softwareengineering #codinginterview

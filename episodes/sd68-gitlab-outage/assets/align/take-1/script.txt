@@ -1,0 +1,15 @@
+One wrong command deleted GitLab's database. Your backups might not work either.
+
+January 31st, 2017. Heavy spam load made GitLab's replica database fall behind the primary.
+
+To reset the replica, an engineer wiped its data folder, but on the primary. About 300 gigabytes, gone.
+
+The regular database dumps had been failing quietly: wrong tool version, and the alert emails were rejected.
+
+What saved them: a disk snapshot made six hours earlier, for a staging copy.
+
+GitLab was down about 18 hours, and lost those six hours of data, at least five thousand projects.
+
+A backup you never restore is just a hope. Test the restore, not only the backup.
+
+Save this for your interview, and follow for part sixty-nine.

@@ -1,0 +1,794 @@
+[
+  {
+    "text": "No",
+    "start": 0.18,
+    "end": 0.33,
+    "id": "w0"
+  },
+  {
+    "text": "cash,",
+    "start": 0.33,
+    "end": 1.18,
+    "id": "w1"
+  },
+  {
+    "text": "no",
+    "start": 1.21,
+    "end": 1.48,
+    "id": "w2"
+  },
+  {
+    "text": "card,",
+    "start": 1.48,
+    "end": 2.18,
+    "id": "w3"
+  },
+  {
+    "text": "no",
+    "start": 2.45,
+    "end": 2.61,
+    "id": "w4"
+  },
+  {
+    "text": "stopping",
+    "start": 2.61,
+    "end": 3.65,
+    "id": "w5"
+  },
+  {
+    "text": "to",
+    "start": 3.76,
+    "end": 3.97,
+    "id": "w6"
+  },
+  {
+    "text": "pay.",
+    "start": 3.97,
+    "end": 4.58,
+    "id": "w7"
+  },
+  {
+    "text": "Here's",
+    "start": 4.76,
+    "end": 5.11,
+    "id": "w8"
+  },
+  {
+    "text": "how",
+    "start": 5.25,
+    "end": 5.39,
+    "id": "w9"
+  },
+  {
+    "text": "your",
+    "start": 5.39,
+    "end": 5.74,
+    "id": "w10"
+  },
+  {
+    "text": "fast",
+    "start": 5.78,
+    "end": 6.11,
+    "id": "w11"
+  },
+  {
+    "text": "tag",
+    "start": 6.11,
+    "end": 6.38,
+    "id": "w12"
+  },
+  {
+    "text": "pays",
+    "start": 6.38,
+    "end": 6.64,
+    "id": "w13"
+  },
+  {
+    "text": "the",
+    "start": 6.64,
+    "end": 7.03,
+    "id": "w14"
+  },
+  {
+    "text": "toll.",
+    "start": 7.03,
+    "end": 7.6,
+    "id": "w15"
+  },
+  {
+    "text": "A",
+    "start": 7.6,
+    "end": 7.86,
+    "id": "w16"
+  },
+  {
+    "text": "passive",
+    "start": 7.86,
+    "end": 8.68,
+    "id": "w17"
+  },
+  {
+    "text": "RFID",
+    "start": 8.82,
+    "end": 9.19,
+    "id": "w18"
+  },
+  {
+    "text": "tag",
+    "start": 9.19,
+    "end": 9.57,
+    "id": "w19"
+  },
+  {
+    "text": "sits",
+    "start": 9.57,
+    "end": 9.74,
+    "id": "w20"
+  },
+  {
+    "text": "on",
+    "start": 10.13,
+    "end": 10.33,
+    "id": "w21"
+  },
+  {
+    "text": "your",
+    "start": 10.33,
+    "end": 10.84,
+    "id": "w22"
+  },
+  {
+    "text": "windshield.",
+    "start": 10.84,
+    "end": 12.18,
+    "id": "w23"
+  },
+  {
+    "text": "The",
+    "start": 12.36,
+    "end": 12.46,
+    "id": "w24"
+  },
+  {
+    "text": "lane's",
+    "start": 12.46,
+    "end": 13.01,
+    "id": "w25"
+  },
+  {
+    "text": "reader",
+    "start": 13.01,
+    "end": 13.57,
+    "id": "w26"
+  },
+  {
+    "text": "picks",
+    "start": 13.57,
+    "end": 14.04,
+    "id": "w27"
+  },
+  {
+    "text": "up",
+    "start": 14.04,
+    "end": 14.2,
+    "id": "w28"
+  },
+  {
+    "text": "its",
+    "start": 14.2,
+    "end": 14.28,
+    "id": "w29"
+  },
+  {
+    "text": "tag",
+    "start": 14.63,
+    "end": 14.78,
+    "id": "w30"
+  },
+  {
+    "text": "ID",
+    "start": 14.78,
+    "end": 15.02,
+    "id": "w31"
+  },
+  {
+    "text": "as",
+    "start": 15.02,
+    "end": 15.2,
+    "id": "w32"
+  },
+  {
+    "text": "you",
+    "start": 15.29,
+    "end": 15.57,
+    "id": "w33"
+  },
+  {
+    "text": "roll",
+    "start": 15.57,
+    "end": 15.99,
+    "id": "w34"
+  },
+  {
+    "text": "in.",
+    "start": 16,
+    "end": 16.56,
+    "id": "w35"
+  },
+  {
+    "text": "The",
+    "start": 16.76,
+    "end": 16.78,
+    "id": "w36"
+  },
+  {
+    "text": "lane",
+    "start": 16.78,
+    "end": 17.05,
+    "id": "w37"
+  },
+  {
+    "text": "checks",
+    "start": 17.05,
+    "end": 17.46,
+    "id": "w38"
+  },
+  {
+    "text": "it",
+    "start": 17.46,
+    "end": 17.58,
+    "id": "w39"
+  },
+  {
+    "text": "against",
+    "start": 17.78,
+    "end": 18.07,
+    "id": "w40"
+  },
+  {
+    "text": "a",
+    "start": 18.07,
+    "end": 18.13,
+    "id": "w41"
+  },
+  {
+    "text": "sync",
+    "start": 18.13,
+    "end": 18.4,
+    "id": "w42"
+  },
+  {
+    "text": "list",
+    "start": 18.4,
+    "end": 18.63,
+    "id": "w43"
+  },
+  {
+    "text": "of",
+    "start": 18.72,
+    "end": 18.88,
+    "id": "w44"
+  },
+  {
+    "text": "blocked",
+    "start": 19.03,
+    "end": 19.18,
+    "id": "w45"
+  },
+  {
+    "text": "and",
+    "start": 19.18,
+    "end": 19.42,
+    "id": "w46"
+  },
+  {
+    "text": "load",
+    "start": 19.42,
+    "end": 19.58,
+    "id": "w47"
+  },
+  {
+    "text": "balance",
+    "start": 19.58,
+    "end": 20.09,
+    "id": "w48"
+  },
+  {
+    "text": "tags.",
+    "start": 20.16,
+    "end": 20.67,
+    "id": "w49"
+  },
+  {
+    "text": "So",
+    "start": 20.88,
+    "end": 20.9,
+    "id": "w50"
+  },
+  {
+    "text": "a",
+    "start": 20.9,
+    "end": 21,
+    "id": "w51"
+  },
+  {
+    "text": "bad",
+    "start": 21,
+    "end": 21.23,
+    "id": "w52"
+  },
+  {
+    "text": "tag",
+    "start": 21.37,
+    "end": 21.61,
+    "id": "w53"
+  },
+  {
+    "text": "is",
+    "start": 21.62,
+    "end": 21.7,
+    "id": "w54"
+  },
+  {
+    "text": "caught",
+    "start": 21.9,
+    "end": 22.41,
+    "id": "w55"
+  },
+  {
+    "text": "right",
+    "start": 22.44,
+    "end": 22.8,
+    "id": "w56"
+  },
+  {
+    "text": "there.",
+    "start": 23.15,
+    "end": 23.72,
+    "id": "w57"
+  },
+  {
+    "text": "The",
+    "start": 23.98,
+    "end": 24.03,
+    "id": "w58"
+  },
+  {
+    "text": "plaza",
+    "start": 24.03,
+    "end": 24.33,
+    "id": "w59"
+  },
+  {
+    "text": "sends",
+    "start": 24.46,
+    "end": 24.79,
+    "id": "w60"
+  },
+  {
+    "text": "the",
+    "start": 24.79,
+    "end": 25.02,
+    "id": "w61"
+  },
+  {
+    "text": "read",
+    "start": 25.02,
+    "end": 25.32,
+    "id": "w62"
+  },
+  {
+    "text": "to",
+    "start": 25.32,
+    "end": 25.47,
+    "id": "w63"
+  },
+  {
+    "text": "its",
+    "start": 25.47,
+    "end": 25.7,
+    "id": "w64"
+  },
+  {
+    "text": "bank,",
+    "start": 25.7,
+    "end": 26.16,
+    "id": "w65"
+  },
+  {
+    "text": "the",
+    "start": 26.25,
+    "end": 26.53,
+    "id": "w66"
+  },
+  {
+    "text": "acquirer,",
+    "start": 26.53,
+    "end": 27.46,
+    "id": "w67"
+  },
+  {
+    "text": "which",
+    "start": 27.64,
+    "end": 27.82,
+    "id": "w68"
+  },
+  {
+    "text": "looks",
+    "start": 27.82,
+    "end": 28.16,
+    "id": "w69"
+  },
+  {
+    "text": "up",
+    "start": 28.17,
+    "end": 28.32,
+    "id": "w70"
+  },
+  {
+    "text": "your",
+    "start": 28.32,
+    "end": 28.6,
+    "id": "w71"
+  },
+  {
+    "text": "vehicle",
+    "start": 28.66,
+    "end": 29.02,
+    "id": "w72"
+  },
+  {
+    "text": "class",
+    "start": 29.12,
+    "end": 29.46,
+    "id": "w73"
+  },
+  {
+    "text": "and",
+    "start": 29.46,
+    "end": 29.56,
+    "id": "w74"
+  },
+  {
+    "text": "works",
+    "start": 29.91,
+    "end": 30.03,
+    "id": "w75"
+  },
+  {
+    "text": "out",
+    "start": 30.03,
+    "end": 30.24,
+    "id": "w76"
+  },
+  {
+    "text": "the",
+    "start": 30.24,
+    "end": 30.45,
+    "id": "w77"
+  },
+  {
+    "text": "fare.",
+    "start": 30.45,
+    "end": 30.97,
+    "id": "w78"
+  },
+  {
+    "text": "NPCI",
+    "start": 31.18,
+    "end": 31.29,
+    "id": "w79"
+  },
+  {
+    "text": "switch",
+    "start": 31.29,
+    "end": 31.73,
+    "id": "w80"
+  },
+  {
+    "text": "then",
+    "start": 31.73,
+    "end": 32,
+    "id": "w81"
+  },
+  {
+    "text": "routes",
+    "start": 32.2,
+    "end": 32.46,
+    "id": "w82"
+  },
+  {
+    "text": "the",
+    "start": 32.46,
+    "end": 32.68,
+    "id": "w83"
+  },
+  {
+    "text": "debit",
+    "start": 32.68,
+    "end": 33.05,
+    "id": "w84"
+  },
+  {
+    "text": "to",
+    "start": 33.05,
+    "end": 33.1,
+    "id": "w85"
+  },
+  {
+    "text": "whichever",
+    "start": 33.45,
+    "end": 33.86,
+    "id": "w86"
+  },
+  {
+    "text": "bank",
+    "start": 33.86,
+    "end": 34.15,
+    "id": "w87"
+  },
+  {
+    "text": "issued",
+    "start": 34.15,
+    "end": 34.51,
+    "id": "w88"
+  },
+  {
+    "text": "your",
+    "start": 34.58,
+    "end": 34.88,
+    "id": "w89"
+  },
+  {
+    "text": "tag.",
+    "start": 34.88,
+    "end": 35.38,
+    "id": "w90"
+  },
+  {
+    "text": "That",
+    "start": 35.58,
+    "end": 35.7,
+    "id": "w91"
+  },
+  {
+    "text": "issue",
+    "start": 35.7,
+    "end": 35.93,
+    "id": "w92"
+  },
+  {
+    "text": "word",
+    "start": 36.07,
+    "end": 36.37,
+    "id": "w93"
+  },
+  {
+    "text": "debits",
+    "start": 36.37,
+    "end": 36.81,
+    "id": "w94"
+  },
+  {
+    "text": "your",
+    "start": 36.81,
+    "end": 37.11,
+    "id": "w95"
+  },
+  {
+    "text": "linked",
+    "start": 37.11,
+    "end": 37.46,
+    "id": "w96"
+  },
+  {
+    "text": "account,",
+    "start": 37.85,
+    "end": 38.27,
+    "id": "w97"
+  },
+  {
+    "text": "texts",
+    "start": 38.3,
+    "end": 38.91,
+    "id": "w98"
+  },
+  {
+    "text": "you,",
+    "start": 38.98,
+    "end": 39.34,
+    "id": "w99"
+  },
+  {
+    "text": "and",
+    "start": 39.52,
+    "end": 39.59,
+    "id": "w100"
+  },
+  {
+    "text": "the",
+    "start": 39.59,
+    "end": 39.84,
+    "id": "w101"
+  },
+  {
+    "text": "answer",
+    "start": 39.84,
+    "end": 40.33,
+    "id": "w102"
+  },
+  {
+    "text": "flows",
+    "start": 40.54,
+    "end": 40.75,
+    "id": "w103"
+  },
+  {
+    "text": "back",
+    "start": 40.75,
+    "end": 41.05,
+    "id": "w104"
+  },
+  {
+    "text": "to",
+    "start": 41.1,
+    "end": 41.24,
+    "id": "w105"
+  },
+  {
+    "text": "the",
+    "start": 41.24,
+    "end": 41.39,
+    "id": "w106"
+  },
+  {
+    "text": "plaza.",
+    "start": 41.79,
+    "end": 42.18,
+    "id": "w107"
+  },
+  {
+    "text": "Read,",
+    "start": 42.36,
+    "end": 42.71,
+    "id": "w108"
+  },
+  {
+    "text": "check,",
+    "start": 42.85,
+    "end": 43.62,
+    "id": "w109"
+  },
+  {
+    "text": "price,",
+    "start": 43.62,
+    "end": 44.28,
+    "id": "w110"
+  },
+  {
+    "text": "route,",
+    "start": 44.63,
+    "end": 45.13,
+    "id": "w111"
+  },
+  {
+    "text": "debit.",
+    "start": 45.13,
+    "end": 45.68,
+    "id": "w112"
+  },
+  {
+    "text": "No",
+    "start": 45.86,
+    "end": 45.89,
+    "id": "w113"
+  },
+  {
+    "text": "cash,",
+    "start": 45.89,
+    "end": 46.52,
+    "id": "w114"
+  },
+  {
+    "text": "no",
+    "start": 46.52,
+    "end": 46.68,
+    "id": "w115"
+  },
+  {
+    "text": "card,",
+    "start": 46.88,
+    "end": 47.36,
+    "id": "w116"
+  },
+  {
+    "text": "and",
+    "start": 47.36,
+    "end": 47.67,
+    "id": "w117"
+  },
+  {
+    "text": "the",
+    "start": 47.67,
+    "end": 47.78,
+    "id": "w118"
+  },
+  {
+    "text": "toll",
+    "start": 48.13,
+    "end": 48.4,
+    "id": "w119"
+  },
+  {
+    "text": "is",
+    "start": 48.4,
+    "end": 48.55,
+    "id": "w120"
+  },
+  {
+    "text": "paid.",
+    "start": 48.6,
+    "end": 49.34,
+    "id": "w121"
+  },
+  {
+    "text": "Save",
+    "start": 49.56,
+    "end": 49.69,
+    "id": "w122"
+  },
+  {
+    "text": "this",
+    "start": 49.69,
+    "end": 49.91,
+    "id": "w123"
+  },
+  {
+    "text": "for",
+    "start": 50.05,
+    "end": 50.23,
+    "id": "w124"
+  },
+  {
+    "text": "your",
+    "start": 50.23,
+    "end": 50.53,
+    "id": "w125"
+  },
+  {
+    "text": "interview",
+    "start": 50.58,
+    "end": 51.23,
+    "id": "w126"
+  },
+  {
+    "text": "and",
+    "start": 51.23,
+    "end": 51.43,
+    "id": "w127"
+  },
+  {
+    "text": "follow",
+    "start": 51.83,
+    "end": 51.92,
+    "id": "w128"
+  },
+  {
+    "text": "for",
+    "start": 51.92,
+    "end": 52.15,
+    "id": "w129"
+  },
+  {
+    "text": "Part",
+    "start": 52.15,
+    "end": 52.4,
+    "id": "w130"
+  },
+  {
+    "text": "61.",
+    "start": 52.49,
+    "end": 53.18,
+    "id": "w131"
+  }
+]

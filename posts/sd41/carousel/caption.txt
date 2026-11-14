@@ -1,0 +1,15 @@
+Don't walk into a design interview without these five ideas. Our first month, on eight slides.
+
+Forty episodes in, I keep seeing the same five pieces show up in almost every answer, whether it's a URL shortener, WhatsApp or Netflix:
+
+1. DNS. Short version? It turns google.com into an address your computer can reach.
+2. A load balancer spreads requests across many servers, so no single one drowns.
+3. A cache keeps popular answers close. The second request is faster.
+4. A queue. One service hands off the work and moves on instead of waiting for the other one to finish.
+5. Sharding splits the data across machines. Replication copies it. Lose one machine, stay online.
+
+Find it, spread it, cache it, queue it, split it. That's it.
+
+Cheat sheet: slide 7. Save it for your next interview.
+
+#systemdesign #softwareengineering #codinginterview #backend #programming

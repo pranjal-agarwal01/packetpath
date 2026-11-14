@@ -1,0 +1,15 @@
+Don't build three notification systems for push, SMS and email. Build one.
+
+Every service calls one notification API with who, what, and which channels.
+
+The API checks the request, saves it, and drops one job per channel onto a queue.
+
+Each channel gets its own queue and its own workers: push, SMS, email.
+
+Each worker calls its provider: Apple or Google for push, an SMS gateway, an email service.
+
+If SMS gets slow, only the SMS queue backs up. Push and email keep flowing.
+
+One API, one queue per channel, one worker per provider. Build one, not three.
+
+Save this for your interview, and follow for part forty-six.

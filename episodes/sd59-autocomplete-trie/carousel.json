@@ -1,0 +1,13 @@
+{
+  "title": "Autocomplete, part 1: the trie",
+  "lines": {"2": "Autocomplete takes a *prefix,* like *\"ca\",* and returns the most *popular* words that *start* with it.",
+            "5": "To complete *\"ca\",* *walk* down *C,* then *A.* Every word *below* that node *starts* with *\"ca\".*"},
+  "sheet": [
+    "Prefix in, top suggestions out.",
+    "Scanning every word per keystroke is too slow.",
+    "Trie: one letter per node; prefixes shared.",
+    "Walk the prefix; all words below match it.",
+    "Cache the top suggestions at each node."
+  ],
+  "takeaway": "PREFIX IN, TOP SUGGESTIONS OUT"
+}

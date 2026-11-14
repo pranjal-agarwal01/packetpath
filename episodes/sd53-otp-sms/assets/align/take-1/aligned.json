@@ -1,0 +1,614 @@
+{
+  "words": [
+    {
+      "text": "Your",
+      "start": 0.18,
+      "end": 0.31
+    },
+    {
+      "text": "OTP",
+      "start": 0.4,
+      "end": 0.56
+    },
+    {
+      "text": "never",
+      "start": 0.56,
+      "end": 0.97
+    },
+    {
+      "text": "comes",
+      "start": 0.97,
+      "end": 1.38
+    },
+    {
+      "text": "straight",
+      "start": 1.38,
+      "end": 1.97
+    },
+    {
+      "text": "from",
+      "start": 2.07,
+      "end": 2.35
+    },
+    {
+      "text": "the",
+      "start": 2.35,
+      "end": 2.59
+    },
+    {
+      "text": "app.",
+      "start": 2.59,
+      "end": 3.12
+    },
+    {
+      "text": "Usually",
+      "start": 3.23,
+      "end": 3.88
+    },
+    {
+      "text": "two",
+      "start": 4.03,
+      "end": 4.29
+    },
+    {
+      "text": "other",
+      "start": 4.46,
+      "end": 4.72
+    },
+    {
+      "text": "companies",
+      "start": 4.72,
+      "end": 5.22
+    },
+    {
+      "text": "touch",
+      "start": 5.22,
+      "end": 5.5
+    },
+    {
+      "text": "it",
+      "start": 5.5,
+      "end": 5.61
+    },
+    {
+      "text": "first.",
+      "start": 5.61,
+      "end": 6.08
+    },
+    {
+      "text": "First,",
+      "start": 6.56,
+      "end": 6.69
+    },
+    {
+      "text": "the",
+      "start": 6.74,
+      "end": 6.87
+    },
+    {
+      "text": "server",
+      "start": 6.97,
+      "end": 7.48
+    },
+    {
+      "text": "makes",
+      "start": 7.48,
+      "end": 7.92
+    },
+    {
+      "text": "a",
+      "start": 7.92,
+      "end": 8.01
+    },
+    {
+      "text": "random",
+      "start": 8.01,
+      "end": 8.53
+    },
+    {
+      "text": "code,",
+      "start": 8.53,
+      "end": 9.12
+    },
+    {
+      "text": "saves",
+      "start": 9.12,
+      "end": 9.44
+    },
+    {
+      "text": "a",
+      "start": 9.5,
+      "end": 9.56
+    },
+    {
+      "text": "hash",
+      "start": 9.71,
+      "end": 9.85
+    },
+    {
+      "text": "of",
+      "start": 9.85,
+      "end": 10.0
+    },
+    {
+      "text": "it,",
+      "start": 10.0,
+      "end": 10.32
+    },
+    {
+      "text": "and",
+      "start": 10.32,
+      "end": 10.44
+    },
+    {
+      "text": "starts",
+      "start": 10.59,
+      "end": 11.13
+    },
+    {
+      "text": "a",
+      "start": 11.13,
+      "end": 11.22
+    },
+    {
+      "text": "short",
+      "start": 11.22,
+      "end": 11.67
+    },
+    {
+      "text": "timer.",
+      "start": 11.67,
+      "end": 12.4
+    },
+    {
+      "text": "It",
+      "start": 12.58,
+      "end": 12.59
+    },
+    {
+      "text": "sends",
+      "start": 12.6,
+      "end": 13.1
+    },
+    {
+      "text": "the",
+      "start": 13.1,
+      "end": 13.4
+    },
+    {
+      "text": "text",
+      "start": 13.4,
+      "end": 13.8
+    },
+    {
+      "text": "to",
+      "start": 13.8,
+      "end": 14.0
+    },
+    {
+      "text": "an",
+      "start": 14.0,
+      "end": 14.18
+    },
+    {
+      "text": "SMS",
+      "start": 14.19,
+      "end": 14.5
+    },
+    {
+      "text": "gateway,",
+      "start": 14.5,
+      "end": 15.42
+    },
+    {
+      "text": "a",
+      "start": 15.45,
+      "end": 15.51
+    },
+    {
+      "text": "company",
+      "start": 15.64,
+      "end": 16.0
+    },
+    {
+      "text": "that",
+      "start": 16.0,
+      "end": 16.28
+    },
+    {
+      "text": "connects",
+      "start": 16.28,
+      "end": 16.69
+    },
+    {
+      "text": "apps",
+      "start": 16.86,
+      "end": 17.12
+    },
+    {
+      "text": "to",
+      "start": 17.12,
+      "end": 17.26
+    },
+    {
+      "text": "phone",
+      "start": 17.28,
+      "end": 17.53
+    },
+    {
+      "text": "networks.",
+      "start": 17.53,
+      "end": 18.04
+    },
+    {
+      "text": "The",
+      "start": 18.04,
+      "end": 18.82
+    },
+    {
+      "text": "gateway",
+      "start": 18.82,
+      "end": 18.95
+    },
+    {
+      "text": "hands",
+      "start": 19.05,
+      "end": 19.4
+    },
+    {
+      "text": "it",
+      "start": 19.4,
+      "end": 19.57
+    },
+    {
+      "text": "to",
+      "start": 19.57,
+      "end": 19.74
+    },
+    {
+      "text": "your",
+      "start": 19.74,
+      "end": 20.09
+    },
+    {
+      "text": "carrier's",
+      "start": 20.09,
+      "end": 20.85
+    },
+    {
+      "text": "message",
+      "start": 20.93,
+      "end": 21.5
+    },
+    {
+      "text": "center,",
+      "start": 21.83,
+      "end": 22.08
+    },
+    {
+      "text": "usually",
+      "start": 22.26,
+      "end": 22.77
+    },
+    {
+      "text": "over",
+      "start": 22.77,
+      "end": 23.16
+    },
+    {
+      "text": "a",
+      "start": 23.16,
+      "end": 23.26
+    },
+    {
+      "text": "protocol",
+      "start": 23.26,
+      "end": 24.0
+    },
+    {
+      "text": "called",
+      "start": 24.01,
+      "end": 24.64
+    },
+    {
+      "text": "SMPP.",
+      "start": 24.64,
+      "end": 25.36
+    },
+    {
+      "text": "The",
+      "start": 25.54,
+      "end": 25.55
+    },
+    {
+      "text": "message",
+      "start": 25.56,
+      "end": 26.02
+    },
+    {
+      "text": "center",
+      "start": 26.02,
+      "end": 26.41
+    },
+    {
+      "text": "finds",
+      "start": 26.41,
+      "end": 26.74
+    },
+    {
+      "text": "your",
+      "start": 26.74,
+      "end": 27.0
+    },
+    {
+      "text": "phone",
+      "start": 27.0,
+      "end": 27.35
+    },
+    {
+      "text": "and",
+      "start": 27.35,
+      "end": 27.57
+    },
+    {
+      "text": "delivers",
+      "start": 27.64,
+      "end": 28.24
+    },
+    {
+      "text": "it.",
+      "start": 28.26,
+      "end": 28.72
+    },
+    {
+      "text": "If",
+      "start": 28.72,
+      "end": 28.91
+    },
+    {
+      "text": "your",
+      "start": 28.91,
+      "end": 29.2
+    },
+    {
+      "text": "phone",
+      "start": 29.2,
+      "end": 29.54
+    },
+    {
+      "text": "is",
+      "start": 29.62,
+      "end": 29.76
+    },
+    {
+      "text": "off,",
+      "start": 29.76,
+      "end": 30.16
+    },
+    {
+      "text": "it",
+      "start": 30.16,
+      "end": 30.32
+    },
+    {
+      "text": "holds",
+      "start": 30.32,
+      "end": 30.71
+    },
+    {
+      "text": "the",
+      "start": 30.71,
+      "end": 30.93
+    },
+    {
+      "text": "text",
+      "start": 31.02,
+      "end": 31.28
+    },
+    {
+      "text": "and",
+      "start": 31.28,
+      "end": 31.52
+    },
+    {
+      "text": "retries.",
+      "start": 31.52,
+      "end": 32.4
+    },
+    {
+      "text": "You",
+      "start": 32.58,
+      "end": 32.64
+    },
+    {
+      "text": "type",
+      "start": 32.64,
+      "end": 32.96
+    },
+    {
+      "text": "the",
+      "start": 32.96,
+      "end": 33.2
+    },
+    {
+      "text": "code.",
+      "start": 33.2,
+      "end": 33.68
+    },
+    {
+      "text": "The",
+      "start": 33.68,
+      "end": 33.88
+    },
+    {
+      "text": "server",
+      "start": 33.88,
+      "end": 34.29
+    },
+    {
+      "text": "checks",
+      "start": 34.29,
+      "end": 34.61
+    },
+    {
+      "text": "the",
+      "start": 34.7,
+      "end": 34.9
+    },
+    {
+      "text": "hash",
+      "start": 34.9,
+      "end": 35.2
+    },
+    {
+      "text": "and",
+      "start": 35.2,
+      "end": 35.28
+    },
+    {
+      "text": "the",
+      "start": 35.28,
+      "end": 35.64
+    },
+    {
+      "text": "timer,",
+      "start": 35.65,
+      "end": 36.28
+    },
+    {
+      "text": "then",
+      "start": 36.43,
+      "end": 36.6
+    },
+    {
+      "text": "deletes",
+      "start": 36.6,
+      "end": 37.0
+    },
+    {
+      "text": "it,",
+      "start": 37.04,
+      "end": 37.26
+    },
+    {
+      "text": "so",
+      "start": 37.3,
+      "end": 37.42
+    },
+    {
+      "text": "it",
+      "start": 37.47,
+      "end": 37.58
+    },
+    {
+      "text": "works",
+      "start": 37.58,
+      "end": 37.91
+    },
+    {
+      "text": "once.",
+      "start": 37.96,
+      "end": 38.48
+    },
+    {
+      "text": "Code,",
+      "start": 38.48,
+      "end": 39.22
+    },
+    {
+      "text": "gateway,",
+      "start": 39.22,
+      "end": 39.86
+    },
+    {
+      "text": "carrier,",
+      "start": 39.86,
+      "end": 40.69
+    },
+    {
+      "text": "phone,",
+      "start": 40.69,
+      "end": 41.36
+    },
+    {
+      "text": "check.",
+      "start": 41.36,
+      "end": 41.84
+    },
+    {
+      "text": "Two",
+      "start": 41.84,
+      "end": 42.06
+    },
+    {
+      "text": "companies",
+      "start": 42.28,
+      "end": 42.79
+    },
+    {
+      "text": "you",
+      "start": 42.79,
+      "end": 42.92
+    },
+    {
+      "text": "never",
+      "start": 43.07,
+      "end": 43.33
+    },
+    {
+      "text": "see.",
+      "start": 43.5,
+      "end": 43.9
+    },
+    {
+      "text": "Save",
+      "start": 44.1,
+      "end": 44.19
+    },
+    {
+      "text": "this",
+      "start": 44.19,
+      "end": 44.46
+    },
+    {
+      "text": "for",
+      "start": 44.46,
+      "end": 44.66
+    },
+    {
+      "text": "your",
+      "start": 44.66,
+      "end": 44.93
+    },
+    {
+      "text": "interview,",
+      "start": 44.93,
+      "end": 45.54
+    },
+    {
+      "text": "and",
+      "start": 45.54,
+      "end": 45.74
+    },
+    {
+      "text": "follow",
+      "start": 45.74,
+      "end": 46.13
+    },
+    {
+      "text": "for",
+      "start": 46.22,
+      "end": 46.35
+    },
+    {
+      "text": "part",
+      "start": 46.35,
+      "end": 46.62
+    },
+    {
+      "text": "fifty-four.",
+      "start": 46.62,
+      "end": 47.28
+    }
+  ]
+}

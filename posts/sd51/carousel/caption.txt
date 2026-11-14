@@ -1,0 +1,15 @@
+Sessions or JWTs? Pick wrong, and a stolen token keeps working until it expires.
+
+(Simplified, from RFC 7519 and OWASP's session and JWT cheat sheets.)
+
+1. With a session, the server keeps your login, and your cookie holds nothing but a random ID that means nothing on its own.
+2. Every request, the server looks that ID up. Delete it? Logged out.
+3. A JWT carries the data itself: your user ID and an expiry time, signed by the server.
+4. The server just checks the signature. No lookup at all, which is why any server holding the key can verify it without asking a shared store.
+5. But it stays valid until it expires. Keep it short. And it's signed, not encrypted, so anyone holding it can read what's inside.
+
+My rule of thumb: if you need to kick someone out right now, use sessions; if lots of servers must check logins on their own, use short-lived JWTs.
+
+Cheat sheet: slide 7. Save it for your next interview.
+
+#systemdesign #security #jwt #webdev #backend

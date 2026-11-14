@@ -1,0 +1,650 @@
+[
+  {
+    "text": "Don't",
+    "start": 0.18,
+    "end": 0.39,
+    "id": "w0"
+  },
+  {
+    "text": "guess",
+    "start": 0.53,
+    "end": 0.75,
+    "id": "w1"
+  },
+  {
+    "text": "storage",
+    "start": 0.85,
+    "end": 1.43,
+    "id": "w2"
+  },
+  {
+    "text": "for",
+    "start": 1.43,
+    "end": 1.68,
+    "id": "w3"
+  },
+  {
+    "text": "1",
+    "start": 1.68,
+    "end": 1.93,
+    "id": "w4"
+  },
+  {
+    "text": "million",
+    "start": 1.93,
+    "end": 2.52,
+    "id": "w5"
+  },
+  {
+    "text": "photos!",
+    "start": 2.52,
+    "end": 3.5,
+    "id": "w6"
+  },
+  {
+    "text": "Use",
+    "start": 3.68,
+    "end": 3.73,
+    "id": "w7"
+  },
+  {
+    "text": "this",
+    "start": 3.73,
+    "end": 3.89,
+    "id": "w8"
+  },
+  {
+    "text": "30-second",
+    "start": 4.03,
+    "end": 5.02,
+    "id": "w9"
+  },
+  {
+    "text": "method.",
+    "start": 5.08,
+    "end": 5.78,
+    "id": "w10"
+  },
+  {
+    "text": "Start",
+    "start": 6.04,
+    "end": 6.23,
+    "id": "w11"
+  },
+  {
+    "text": "with",
+    "start": 6.23,
+    "end": 6.52,
+    "id": "w12"
+  },
+  {
+    "text": "an",
+    "start": 6.52,
+    "end": 6.61,
+    "id": "w13"
+  },
+  {
+    "text": "assumption,",
+    "start": 6.71,
+    "end": 7.53,
+    "id": "w14"
+  },
+  {
+    "text": "said",
+    "start": 7.53,
+    "end": 7.82,
+    "id": "w15"
+  },
+  {
+    "text": "out",
+    "start": 7.82,
+    "end": 8.04,
+    "id": "w16"
+  },
+  {
+    "text": "loud.",
+    "start": 8.04,
+    "end": 8.55,
+    "id": "w17"
+  },
+  {
+    "text": "Each",
+    "start": 8.78,
+    "end": 8.91,
+    "id": "w18"
+  },
+  {
+    "text": "photo",
+    "start": 8.91,
+    "end": 9.3,
+    "id": "w19"
+  },
+  {
+    "text": "is",
+    "start": 9.3,
+    "end": 9.35,
+    "id": "w20"
+  },
+  {
+    "text": "about",
+    "start": 9.45,
+    "end": 9.84,
+    "id": "w21"
+  },
+  {
+    "text": "2",
+    "start": 9.84,
+    "end": 10.07,
+    "id": "w22"
+  },
+  {
+    "text": "megabytes.",
+    "start": 10.07,
+    "end": 10.88,
+    "id": "w23"
+  },
+  {
+    "text": "A",
+    "start": 10.88,
+    "end": 11.2,
+    "id": "w24"
+  },
+  {
+    "text": "million",
+    "start": 11.2,
+    "end": 11.77,
+    "id": "w25"
+  },
+  {
+    "text": "photos",
+    "start": 11.87,
+    "end": 12.49,
+    "id": "w26"
+  },
+  {
+    "text": "times",
+    "start": 12.49,
+    "end": 13.02,
+    "id": "w27"
+  },
+  {
+    "text": "2",
+    "start": 13.02,
+    "end": 13.3,
+    "id": "w28"
+  },
+  {
+    "text": "megabytes",
+    "start": 13.44,
+    "end": 14.02,
+    "id": "w29"
+  },
+  {
+    "text": "is",
+    "start": 14.3,
+    "end": 14.5,
+    "id": "w30"
+  },
+  {
+    "text": "2",
+    "start": 14.5,
+    "end": 14.81,
+    "id": "w31"
+  },
+  {
+    "text": "million",
+    "start": 14.95,
+    "end": 15.56,
+    "id": "w32"
+  },
+  {
+    "text": "megabytes.",
+    "start": 15.56,
+    "end": 16.87,
+    "id": "w33"
+  },
+  {
+    "text": "That's",
+    "start": 17.06,
+    "end": 17.45,
+    "id": "w34"
+  },
+  {
+    "text": "2",
+    "start": 17.45,
+    "end": 17.73,
+    "id": "w35"
+  },
+  {
+    "text": "terabytes.",
+    "start": 17.75,
+    "end": 18.92,
+    "id": "w36"
+  },
+  {
+    "text": "Add",
+    "start": 19.1,
+    "end": 19.15,
+    "id": "w37"
+  },
+  {
+    "text": "smaller",
+    "start": 19.15,
+    "end": 19.67,
+    "id": "w38"
+  },
+  {
+    "text": "versions",
+    "start": 19.77,
+    "end": 20.19,
+    "id": "w39"
+  },
+  {
+    "text": "for",
+    "start": 20.33,
+    "end": 20.56,
+    "id": "w40"
+  },
+  {
+    "text": "previews,",
+    "start": 20.56,
+    "end": 21.21,
+    "id": "w41"
+  },
+  {
+    "text": "say",
+    "start": 21.34,
+    "end": 21.57,
+    "id": "w42"
+  },
+  {
+    "text": "100",
+    "start": 21.57,
+    "end": 22.28,
+    "id": "w43"
+  },
+  {
+    "text": "kilobytes",
+    "start": 22.28,
+    "end": 22.97,
+    "id": "w44"
+  },
+  {
+    "text": "per",
+    "start": 22.97,
+    "end": 23.08,
+    "id": "w45"
+  },
+  {
+    "text": "photo,",
+    "start": 23.22,
+    "end": 23.82,
+    "id": "w46"
+  },
+  {
+    "text": "a",
+    "start": 23.82,
+    "end": 23.9,
+    "id": "w47"
+  },
+  {
+    "text": "tenth",
+    "start": 23.9,
+    "end": 24.4,
+    "id": "w48"
+  },
+  {
+    "text": "of",
+    "start": 24.4,
+    "end": 24.51,
+    "id": "w49"
+  },
+  {
+    "text": "a",
+    "start": 24.59,
+    "end": 24.65,
+    "id": "w50"
+  },
+  {
+    "text": "terabyte",
+    "start": 24.65,
+    "end": 25.4,
+    "id": "w51"
+  },
+  {
+    "text": "more.",
+    "start": 25.58,
+    "end": 26.32,
+    "id": "w52"
+  },
+  {
+    "text": "Metadata",
+    "start": 26.58,
+    "end": 27.46,
+    "id": "w53"
+  },
+  {
+    "text": "is",
+    "start": 27.46,
+    "end": 27.67,
+    "id": "w54"
+  },
+  {
+    "text": "tiny.",
+    "start": 27.82,
+    "end": 28.68,
+    "id": "w55"
+  },
+  {
+    "text": "A",
+    "start": 28.68,
+    "end": 28.86,
+    "id": "w56"
+  },
+  {
+    "text": "kilobyte",
+    "start": 28.86,
+    "end": 29.43,
+    "id": "w57"
+  },
+  {
+    "text": "per",
+    "start": 29.53,
+    "end": 29.8,
+    "id": "w58"
+  },
+  {
+    "text": "photo",
+    "start": 29.8,
+    "end": 30.28,
+    "id": "w59"
+  },
+  {
+    "text": "is",
+    "start": 30.28,
+    "end": 30.47,
+    "id": "w60"
+  },
+  {
+    "text": "just",
+    "start": 30.47,
+    "end": 30.84,
+    "id": "w61"
+  },
+  {
+    "text": "1",
+    "start": 30.84,
+    "end": 31.13,
+    "id": "w62"
+  },
+  {
+    "text": "gigabyte,",
+    "start": 31.13,
+    "end": 32.07,
+    "id": "w63"
+  },
+  {
+    "text": "so",
+    "start": 32.07,
+    "end": 32.18,
+    "id": "w64"
+  },
+  {
+    "text": "it",
+    "start": 32.29,
+    "end": 32.45,
+    "id": "w65"
+  },
+  {
+    "text": "barely",
+    "start": 32.45,
+    "end": 33.02,
+    "id": "w66"
+  },
+  {
+    "text": "moves",
+    "start": 33.02,
+    "end": 33.41,
+    "id": "w67"
+  },
+  {
+    "text": "the",
+    "start": 33.52,
+    "end": 33.65,
+    "id": "w68"
+  },
+  {
+    "text": "total.",
+    "start": 34.14,
+    "end": 34.64,
+    "id": "w69"
+  },
+  {
+    "text": "Keep",
+    "start": 34.82,
+    "end": 35.03,
+    "id": "w70"
+  },
+  {
+    "text": "3",
+    "start": 35.03,
+    "end": 35.32,
+    "id": "w71"
+  },
+  {
+    "text": "copies",
+    "start": 35.32,
+    "end": 35.9,
+    "id": "w72"
+  },
+  {
+    "text": "so",
+    "start": 35.91,
+    "end": 36.1,
+    "id": "w73"
+  },
+  {
+    "text": "1",
+    "start": 36.1,
+    "end": 36.39,
+    "id": "w74"
+  },
+  {
+    "text": "dead",
+    "start": 36.39,
+    "end": 36.77,
+    "id": "w75"
+  },
+  {
+    "text": "disk",
+    "start": 36.78,
+    "end": 37.17,
+    "id": "w76"
+  },
+  {
+    "text": "loses",
+    "start": 37.17,
+    "end": 37.37,
+    "id": "w77"
+  },
+  {
+    "text": "nothing.",
+    "start": 37.92,
+    "end": 38.68,
+    "id": "w78"
+  },
+  {
+    "text": "That",
+    "start": 38.86,
+    "end": 38.99,
+    "id": "w79"
+  },
+  {
+    "text": "brings",
+    "start": 38.99,
+    "end": 39.43,
+    "id": "w80"
+  },
+  {
+    "text": "you",
+    "start": 39.53,
+    "end": 39.61,
+    "id": "w81"
+  },
+  {
+    "text": "to",
+    "start": 39.7,
+    "end": 39.83,
+    "id": "w82"
+  },
+  {
+    "text": "about",
+    "start": 39.83,
+    "end": 40.2,
+    "id": "w83"
+  },
+  {
+    "text": "6",
+    "start": 40.26,
+    "end": 40.44,
+    "id": "w84"
+  },
+  {
+    "text": "terabytes.",
+    "start": 40.44,
+    "end": 41.37,
+    "id": "w85"
+  },
+  {
+    "text": "Assume",
+    "start": 41.58,
+    "end": 42.04,
+    "id": "w86"
+  },
+  {
+    "text": "multiply,",
+    "start": 42.04,
+    "end": 43.11,
+    "id": "w87"
+  },
+  {
+    "text": "add",
+    "start": 43.11,
+    "end": 43.43,
+    "id": "w88"
+  },
+  {
+    "text": "versions,",
+    "start": 43.43,
+    "end": 44.47,
+    "id": "w89"
+  },
+  {
+    "text": "add",
+    "start": 44.68,
+    "end": 44.82,
+    "id": "w90"
+  },
+  {
+    "text": "copies.",
+    "start": 44.82,
+    "end": 45.78,
+    "id": "w91"
+  },
+  {
+    "text": "A",
+    "start": 45.78,
+    "end": 46,
+    "id": "w92"
+  },
+  {
+    "text": "million",
+    "start": 46,
+    "end": 46.57,
+    "id": "w93"
+  },
+  {
+    "text": "photos",
+    "start": 46.67,
+    "end": 47.26,
+    "id": "w94"
+  },
+  {
+    "text": "about",
+    "start": 47.26,
+    "end": 47.78,
+    "id": "w95"
+  },
+  {
+    "text": "6",
+    "start": 47.78,
+    "end": 48.09,
+    "id": "w96"
+  },
+  {
+    "text": "terabytes.",
+    "start": 48.09,
+    "end": 49.35,
+    "id": "w97"
+  },
+  {
+    "text": "Save",
+    "start": 49.54,
+    "end": 49.66,
+    "id": "w98"
+  },
+  {
+    "text": "this",
+    "start": 49.66,
+    "end": 49.96,
+    "id": "w99"
+  },
+  {
+    "text": "for",
+    "start": 49.96,
+    "end": 50.11,
+    "id": "w100"
+  },
+  {
+    "text": "your",
+    "start": 50.21,
+    "end": 50.48,
+    "id": "w101"
+  },
+  {
+    "text": "interview",
+    "start": 50.48,
+    "end": 51.16,
+    "id": "w102"
+  },
+  {
+    "text": "and",
+    "start": 51.16,
+    "end": 51.38,
+    "id": "w103"
+  },
+  {
+    "text": "follow",
+    "start": 51.38,
+    "end": 51.83,
+    "id": "w104"
+  },
+  {
+    "text": "for",
+    "start": 51.83,
+    "end": 52.04,
+    "id": "w105"
+  },
+  {
+    "text": "part",
+    "start": 52.04,
+    "end": 52.35,
+    "id": "w106"
+  },
+  {
+    "text": "63!",
+    "start": 52.35,
+    "end": 52.88,
+    "id": "w107"
+  }
+]

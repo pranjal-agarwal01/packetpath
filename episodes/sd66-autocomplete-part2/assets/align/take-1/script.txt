@@ -1,0 +1,15 @@
+Don't search the trie on every keystroke. Autocomplete stores the top five answers.
+
+At every prefix node, keep its top five suggestions, so one lookup answers the box.
+
+Popularity comes from search logs. A batch job counts queries, say every hour, and rebuilds those lists.
+
+Keep the trie in memory, split across servers by prefix, with copies to share the load.
+
+Cache hot prefixes, even in the browser. Short prefixes repeat all day.
+
+And on the phone or browser, wait for a short pause in typing before asking, not every letter.
+
+Precompute, rebuild, split, cache, wait. Suggestions stay fresh and fast.
+
+Save this for your interview, and follow for part sixty-seven.

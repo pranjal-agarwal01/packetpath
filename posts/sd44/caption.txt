@@ -1,0 +1,13 @@
+Logged in doesn't mean allowed. Your app needs 2 checks, and they answer different questions.
+
+1. Authentication asks: who are you? You prove it with a password, a one-time code, or a passkey.
+2. Once the server's checked that proof, it gives you a session or a token, and that's how it knows it's you on every request after.
+3. Authorization asks something else. What are you allowed to do? It's checked on every request, not just at login.
+4. You're logged in, but you try to delete someone else's post. You're known. You're not allowed. That's a 403 Forbidden.
+5. No valid login at all gets a 401. I know, it's named Unauthorized. It really means unauthenticated, which has confused developers since the early days of HTTP.
+
+Authentication proves who you are. Authorization decides what you can do. Check both. Always.
+
+Save it for your next interview. Part forty-five drops tomorrow.
+
+#systemdesign #security #authentication #backend #softwareengineering

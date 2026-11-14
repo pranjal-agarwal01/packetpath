@@ -1,0 +1,15 @@
+Your server survives the outage. Then every client reconnects in the same second, and it goes down again.
+
+That's the thundering herd. I'd reach for 2 fixes, both in AWS's Builders' Library notes on jitter and load shedding.
+
+1. Many clients wait on one event. Here, it's your server coming back.
+2. It's up. They all rush in. Together.
+3. A server that just restarted has cold caches and no warm connections, so it can't serve all of them at once, requests start timing out, and it falls over again.
+4. Fix one: jitter. Each client waits a random delay before it reconnects, so arrivals spread out.
+5. Fix two: let traffic back in slowly. Start with a small share (load balancers call it slow start) and raise it as the server warms up.
+
+Same event, same second, same crash. Spread the herd out.
+
+Save it for your next interview. Part forty-eight drops tonight.
+
+#systemdesign #distributedsystems #sre #backend #softwareengineering

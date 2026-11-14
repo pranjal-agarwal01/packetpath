@@ -1,0 +1,534 @@
+{
+  "words": [
+    {
+      "text": "Never",
+      "start": 0.2,
+      "end": 0.4
+    },
+    {
+      "text": "do",
+      "start": 0.4,
+      "end": 0.56
+    },
+    {
+      "text": "byte",
+      "start": 0.56,
+      "end": 0.8
+    },
+    {
+      "text": "math",
+      "start": 0.9,
+      "end": 1.2
+    },
+    {
+      "text": "the",
+      "start": 1.2,
+      "end": 1.35
+    },
+    {
+      "text": "slow",
+      "start": 1.46,
+      "end": 1.76
+    },
+    {
+      "text": "way",
+      "start": 1.76,
+      "end": 2.0
+    },
+    {
+      "text": "in",
+      "start": 2.0,
+      "end": 2.09
+    },
+    {
+      "text": "an",
+      "start": 2.16,
+      "end": 2.32
+    },
+    {
+      "text": "interview.",
+      "start": 2.32,
+      "end": 3.32
+    },
+    {
+      "text": "Learn",
+      "start": 3.32,
+      "end": 3.73
+    },
+    {
+      "text": "four",
+      "start": 3.73,
+      "end": 3.98
+    },
+    {
+      "text": "jumps",
+      "start": 3.98,
+      "end": 4.36
+    },
+    {
+      "text": "instead.",
+      "start": 4.39,
+      "end": 5.0
+    },
+    {
+      "text": "Two",
+      "start": 5.2,
+      "end": 5.3
+    },
+    {
+      "text": "to",
+      "start": 5.3,
+      "end": 5.43
+    },
+    {
+      "text": "the",
+      "start": 5.49,
+      "end": 5.79
+    },
+    {
+      "text": "ten",
+      "start": 5.8,
+      "end": 6.35
+    },
+    {
+      "text": "is",
+      "start": 6.46,
+      "end": 6.59
+    },
+    {
+      "text": "about",
+      "start": 6.59,
+      "end": 7.08
+    },
+    {
+      "text": "a",
+      "start": 7.08,
+      "end": 7.18
+    },
+    {
+      "text": "thousand.",
+      "start": 7.18,
+      "end": 8.33
+    },
+    {
+      "text": "That's",
+      "start": 8.33,
+      "end": 8.99
+    },
+    {
+      "text": "a",
+      "start": 8.99,
+      "end": 9.1
+    },
+    {
+      "text": "kilobyte.",
+      "start": 9.1,
+      "end": 10.0
+    },
+    {
+      "text": "Every",
+      "start": 10.2,
+      "end": 10.51
+    },
+    {
+      "text": "ten",
+      "start": 10.51,
+      "end": 11.09
+    },
+    {
+      "text": "more",
+      "start": 11.13,
+      "end": 11.54
+    },
+    {
+      "text": "powers",
+      "start": 11.54,
+      "end": 12.09
+    },
+    {
+      "text": "of",
+      "start": 12.16,
+      "end": 12.35
+    },
+    {
+      "text": "two,",
+      "start": 12.42,
+      "end": 12.94
+    },
+    {
+      "text": "multiply",
+      "start": 13.22,
+      "end": 13.64
+    },
+    {
+      "text": "by",
+      "start": 13.64,
+      "end": 13.81
+    },
+    {
+      "text": "a",
+      "start": 13.81,
+      "end": 13.84
+    },
+    {
+      "text": "thousand",
+      "start": 13.94,
+      "end": 14.36
+    },
+    {
+      "text": "again:",
+      "start": 14.56,
+      "end": 15.0
+    },
+    {
+      "text": "megabyte,",
+      "start": 15.2,
+      "end": 16.08
+    },
+    {
+      "text": "gigabyte,",
+      "start": 16.08,
+      "end": 17.09
+    },
+    {
+      "text": "terabyte.",
+      "start": 17.17,
+      "end": 18.0
+    },
+    {
+      "text": "Know",
+      "start": 18.2,
+      "end": 18.5
+    },
+    {
+      "text": "your",
+      "start": 18.5,
+      "end": 19.0
+    },
+    {
+      "text": "sizes.",
+      "start": 19.0,
+      "end": 20.0
+    },
+    {
+      "text": "A",
+      "start": 20.0,
+      "end": 20.09
+    },
+    {
+      "text": "character",
+      "start": 20.09,
+      "end": 20.81
+    },
+    {
+      "text": "is",
+      "start": 20.81,
+      "end": 21.03
+    },
+    {
+      "text": "one",
+      "start": 21.24,
+      "end": 21.35
+    },
+    {
+      "text": "byte,",
+      "start": 21.35,
+      "end": 22.0
+    },
+    {
+      "text": "a",
+      "start": 22.0,
+      "end": 22.09
+    },
+    {
+      "text": "32-bit",
+      "start": 22.09,
+      "end": 22.8
+    },
+    {
+      "text": "int",
+      "start": 23.25,
+      "end": 23.26
+    },
+    {
+      "text": "is",
+      "start": 23.26,
+      "end": 23.44
+    },
+    {
+      "text": "four,",
+      "start": 23.44,
+      "end": 24.0
+    },
+    {
+      "text": "a",
+      "start": 24.0,
+      "end": 24.08
+    },
+    {
+      "text": "64-bit",
+      "start": 24.08,
+      "end": 24.78
+    },
+    {
+      "text": "number",
+      "start": 24.95,
+      "end": 25.32
+    },
+    {
+      "text": "is",
+      "start": 25.32,
+      "end": 25.45
+    },
+    {
+      "text": "eight.",
+      "start": 25.47,
+      "end": 26.0
+    },
+    {
+      "text": "Now",
+      "start": 26.0,
+      "end": 26.91
+    },
+    {
+      "text": "multiply.",
+      "start": 26.99,
+      "end": 29.0
+    },
+    {
+      "text": "A",
+      "start": 29.0,
+      "end": 29.2
+    },
+    {
+      "text": "million",
+      "start": 29.2,
+      "end": 29.75
+    },
+    {
+      "text": "users,",
+      "start": 29.75,
+      "end": 30.35
+    },
+    {
+      "text": "one",
+      "start": 30.46,
+      "end": 30.68
+    },
+    {
+      "text": "kilobyte",
+      "start": 30.68,
+      "end": 31.35
+    },
+    {
+      "text": "each,",
+      "start": 31.42,
+      "end": 31.97
+    },
+    {
+      "text": "is",
+      "start": 31.97,
+      "end": 32.15
+    },
+    {
+      "text": "about",
+      "start": 32.24,
+      "end": 32.5
+    },
+    {
+      "text": "one",
+      "start": 32.64,
+      "end": 32.87
+    },
+    {
+      "text": "gigabyte.",
+      "start": 32.94,
+      "end": 33.79
+    },
+    {
+      "text": "A",
+      "start": 33.79,
+      "end": 34.2
+    },
+    {
+      "text": "billion",
+      "start": 34.2,
+      "end": 34.77
+    },
+    {
+      "text": "rows",
+      "start": 34.77,
+      "end": 35.16
+    },
+    {
+      "text": "of",
+      "start": 35.16,
+      "end": 35.35
+    },
+    {
+      "text": "a",
+      "start": 35.35,
+      "end": 35.614
+    },
+    {
+      "text": "hundred",
+      "start": 35.614,
+      "end": 36.23
+    },
+    {
+      "text": "bytes",
+      "start": 36.23,
+      "end": 36.66
+    },
+    {
+      "text": "is",
+      "start": 36.71,
+      "end": 36.91
+    },
+    {
+      "text": "a",
+      "start": 37.22,
+      "end": 37.391
+    },
+    {
+      "text": "hundred",
+      "start": 37.391,
+      "end": 37.79
+    },
+    {
+      "text": "gigabytes.",
+      "start": 37.79,
+      "end": 38.79
+    },
+    {
+      "text": "That",
+      "start": 39.25,
+      "end": 39.4
+    },
+    {
+      "text": "fits",
+      "start": 39.4,
+      "end": 39.75
+    },
+    {
+      "text": "on",
+      "start": 39.83,
+      "end": 40.0
+    },
+    {
+      "text": "one",
+      "start": 40.0,
+      "end": 40.21
+    },
+    {
+      "text": "disk.",
+      "start": 40.31,
+      "end": 41.0
+    },
+    {
+      "text": "Thousand,",
+      "start": 41.2,
+      "end": 42.02
+    },
+    {
+      "text": "million,",
+      "start": 42.02,
+      "end": 42.93
+    },
+    {
+      "text": "billion,",
+      "start": 42.93,
+      "end": 43.83
+    },
+    {
+      "text": "trillion.",
+      "start": 43.84,
+      "end": 45.0
+    },
+    {
+      "text": "Four",
+      "start": 45.0,
+      "end": 45.27
+    },
+    {
+      "text": "jumps,",
+      "start": 45.27,
+      "end": 45.72
+    },
+    {
+      "text": "and",
+      "start": 45.72,
+      "end": 45.8
+    },
+    {
+      "text": "the",
+      "start": 46.25,
+      "end": 46.26
+    },
+    {
+      "text": "math",
+      "start": 46.26,
+      "end": 46.62
+    },
+    {
+      "text": "takes",
+      "start": 46.62,
+      "end": 47.07
+    },
+    {
+      "text": "seconds.",
+      "start": 47.07,
+      "end": 48.0
+    },
+    {
+      "text": "Save",
+      "start": 48.2,
+      "end": 48.34
+    },
+    {
+      "text": "this",
+      "start": 48.34,
+      "end": 48.68
+    },
+    {
+      "text": "for",
+      "start": 48.68,
+      "end": 48.94
+    },
+    {
+      "text": "your",
+      "start": 48.94,
+      "end": 49.28
+    },
+    {
+      "text": "interview,",
+      "start": 49.28,
+      "end": 50.06
+    },
+    {
+      "text": "and",
+      "start": 50.06,
+      "end": 50.32
+    },
+    {
+      "text": "follow",
+      "start": 50.32,
+      "end": 50.83
+    },
+    {
+      "text": "for",
+      "start": 50.83,
+      "end": 51.08
+    },
+    {
+      "text": "part",
+      "start": 51.22,
+      "end": 51.44
+    },
+    {
+      "text": "fifty.",
+      "start": 51.44,
+      "end": 52.0
+    }
+  ]
+}

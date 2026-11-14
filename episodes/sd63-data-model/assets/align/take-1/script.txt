@@ -1,0 +1,15 @@
+Before you draw servers, sketch your data model. Here's how, in four quick steps.
+
+One: find the nouns. For a photo app, that's users, photos, likes and follows.
+
+Two: each noun becomes a table, with an ID and only the fields you really need.
+
+Three: draw the links. One user has many photos, so each photo stores its user's ID.
+
+Many-to-many, like users following users, gets its own table: follower and followee.
+
+Four: ask how you'll read it. A profile loads photos by user and time, so index those two.
+
+Nouns, tables, links, reads. Now your servers have something to store.
+
+Save this for your interview, and follow for part sixty-four.
