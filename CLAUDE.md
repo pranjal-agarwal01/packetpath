@@ -267,6 +267,21 @@ stop and tell the user; don't work around it.
   time, with the upload, caption and date intact. Do that before each batch while it keeps happening. Don't open a
   new tab instead: a fresh Business Suite tab is the "Pranjal Agarwal" account again, and the user has to log in.
 
+- **Local voice batch** (2026-11-14, Episodes 41-68): Ryan takes run about 6-7 minutes per episode, one at a time on
+  the GPU, so record every take in one background loop in slot order and let workers finish the rest as takes land.
+  Ryan reads slower than Todd: films came out 49-62 s. Slips fixed through `say.json`: "UIDAI" (voice it from
+  "U-I-D-A-I"), "NPCI" ("NPC. It"), "dedupe" ("de-dupe"). A re-record with `--only N` gives identical audio unless the
+  line's text changes (the voice is deterministic per text and seed), so change the wording or the respelling. Don't
+  post while takes or renders run: Business Suite's tab freezes, and a frozen file_upload can land twice (16 photos);
+  the batch's 8-photo check stops before anything is scheduled.
+- **Business Suite in Hindi, new wordings** (2026-11-15): Chrome's translate showed the post composer's "Post it in" as
+  "इसमें पोस्ट करें" and the success dialog as "आपकी पोस्ट शेड्यूल की गई", so add both to the checks. The Scheduled list
+  shows each slot as "28 नवंबर 07:00 PM"; counting those lines is a quick check of a whole batch.
+- **YouTube time field** (2026-11-15): Studio writes the time with a narrow no-break space ("7:00 PM"), so match
+  it with `\s`, not a plain space. Typing "Nov 17, 2026" into the open date picker's text field and pressing Enter sets
+  the day reliably. The upload limit counts the last 24 hours: 10 uploads from 21:35 on 14 Nov blocked the next one
+  until about 21:35 on 15 Nov.
+
 ## Rules that travel with the folder
 
 - **Privacy:** never send this channel's code, footage, audio, screenshots or site captures to a hosted AI API
