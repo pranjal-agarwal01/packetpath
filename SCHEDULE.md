@@ -4,15 +4,9 @@ Every episode, when it goes out and where. Episodes 01-06 went out at 7:00 PM IS
 a day, at 9:00 AM and 7:00 PM IST (user, 2026-10-22). Claude updates this after each run. Details per episode are in
 `posts/sdNN/POSTED.md`.
 
-**Last scheduled day: Instagram Thu 12 Nov 2026 (7:00 PM), Episode 40; carousels Fri 13 Nov 2026 (1:00 PM),
-Episode 40's. YouTube: Tue 10 Nov 2026 (7:00 PM), Episode 36.** The run on 2026-11-05 made Episodes 27-40 (all
-rendered, captioned and in `posts/sdNN/`) for Fri 6 Nov to Thu 12 Nov, 9:00 AM and 7:00 PM IST, and scheduled all 14
-on Instagram (checked in Business Suite's Content → Scheduled).
-The six 3-5 Nov slots were skipped while ElevenLabs was out of credits, so every later target in TOPICS.md moved three
-days. Still to do:
+**Last scheduled day: Instagram Sat 28 Nov 2026 (7:00 PM), Episode 68; carousels Sun 29 Nov 2026 (1:00 PM), Episode 68's. YouTube: Tue 17 Nov 2026, 7:00 PM, Episode 46 (37-40 went up as catch-ups on 15-16 Nov).** The run on 2026-11-14/15 made Episodes 41-68 with the local Ryan voice (Qwen3-TTS through Voicebox; user, 2026-11-14: local voices only) for Sun 15 Nov to Sat 28 Nov, 9:00 AM and 7:00 PM IST, and scheduled all 28 reels and 28 carousels on Instagram (55 slots checked in Business Suite's Content → Scheduled on 15 Nov; Episode 41's reel had already gone out). The four 13-14 Nov slots were skipped, so every later target in TOPICS.md moved two days. Still to do:
 
-- **YouTube 37-40:** the unverified channel hit its 10-a-day upload limit after Episode 36 (uploads about 11:50-12:15
-  IST on 5 Nov). Upload them after about 12:15 IST on 6 Nov, or sooner after the channel's one-time verification.
+- **YouTube 47-68:** the unverified channel's 10-a-day upload limit. Upload them, earliest slot first, before each slot.
 
 **Carousels (Instagram only, 1:00 PM and 10:00 PM IST; user, 2026-11-05):** each is the twin of a reel that has
 already gone out, in the second carousel slot after it: a 9 AM reel's at 10 PM the same day, a 7 PM reel's at 1 PM
@@ -35,6 +29,34 @@ were backfilled the same day, so every reel of 6-12 Nov has one (checked in Cont
 | 38: Design a leaderboard | Thu 12 Nov 2026, 1:00 PM | Scheduled (Business Suite, Photo post, 8 slides) | Scheduled |
 | 39: How spam filters decide: SPF, DKIM and DMARC | Thu 12 Nov 2026, 10:00 PM | Scheduled (Business Suite, Photo post, 8 slides) | Scheduled |
 | 40: AWS S3 down for hours: one wrong input (Feb 28, 2017) | Fri 13 Nov 2026, 1:00 PM | Scheduled (Business Suite, Photo post, 8 slides) | Scheduled |
+| 41: Recap: the first month in 60 seconds | Sun 15 Nov 2026, 10:00 PM | Scheduled (Business Suite, Photo post, 8 slides) | Scheduled |
+| 42: Latency numbers every engineer should know | Mon 16 Nov 2026, 1:00 PM | Scheduled (Business Suite, Photo post, 8 slides) | Scheduled |
+| 43: Cookies and sessions: how a site remembers you | Mon 16 Nov 2026, 10:00 PM | Scheduled (Business Suite, Photo post, 8 slides) | Scheduled |
+| 44: Authentication vs authorization | Tue 17 Nov 2026, 1:00 PM | Scheduled (Business Suite, Photo post, 8 slides) | Scheduled |
+| 45: Design a notification system, part 1: one API, many channels | Tue 17 Nov 2026, 10:00 PM | Scheduled (Business Suite, Photo post, 8 slides) | Scheduled |
+| 46: How a card payment at a shop gets approved | Wed 18 Nov 2026, 1:00 PM | Scheduled (Business Suite, Photo post, 8 slides) | Scheduled |
+| 47: Pattern: Thundering herd | Wed 18 Nov 2026, 10:00 PM | Scheduled (Business Suite, Photo post, 8 slides) | Scheduled |
+| 48: Quiz: SQL or NoSQL? Five apps, you pick | Thu 19 Nov 2026, 1:00 PM | Scheduled (Business Suite, Photo post, 8 slides) | Scheduled |
+| 49: Powers of two and storage units, fast | Thu 19 Nov 2026, 10:00 PM | Scheduled (Business Suite, Photo post, 8 slides) | Scheduled |
+| 50: NAT: how your whole home shares one IP address | Fri 20 Nov 2026, 1:00 PM | Scheduled (Business Suite, Photo post, 8 slides) | Scheduled |
+| 51: Sessions vs JWTs | Fri 20 Nov 2026, 10:00 PM | Scheduled (Business Suite, Photo post, 8 slides) | Scheduled |
+| 52: Design a notification system, part 2: retries, dedupe, preferences | Sat 21 Nov 2026, 1:00 PM | Scheduled (Business Suite, Photo post, 8 slides) | Scheduled |
+| 53: How an OTP SMS reaches your phone | Sat 21 Nov 2026, 10:00 PM | Scheduled (Business Suite, Photo post, 8 slides) | Scheduled |
+| 54: Outage: Cloudflare's regex takes down the WAF (Jul 2, 2019) | Sun 22 Nov 2026, 1:00 PM | Scheduled (Business Suite, Photo post, 8 slides) | Scheduled |
+| 55: Quiz: spot the single point of failure | Sun 22 Nov 2026, 10:00 PM | Scheduled (Business Suite, Photo post, 8 slides) | Scheduled |
+| 56: Design the API first | Mon 23 Nov 2026, 1:00 PM | Scheduled (Business Suite, Photo post, 8 slides) | Scheduled |
+| 57: WebSockets: keeping a live line open | Mon 23 Nov 2026, 10:00 PM | Scheduled (Business Suite, Photo post, 8 slides) | Scheduled |
+| 58: Hashing vs encryption | Tue 24 Nov 2026, 1:00 PM | Scheduled (Business Suite, Photo post, 8 slides) | Scheduled |
+| 59: Design autocomplete, part 1: the trie | Tue 24 Nov 2026, 10:00 PM | Scheduled (Business Suite, Photo post, 8 slides) | Scheduled |
+| 60: How FASTag pays a toll | Wed 25 Nov 2026, 1:00 PM | Scheduled (Business Suite, Photo post, 8 slides) | Scheduled |
+| 61: Pattern: Cache stampede | Wed 25 Nov 2026, 10:00 PM | Scheduled (Business Suite, Photo post, 8 slides) | Scheduled |
+| 62: Estimate: storage for 1 million photos | Thu 26 Nov 2026, 1:00 PM | Scheduled (Business Suite, Photo post, 8 slides) | Scheduled |
+| 63: Sketch the data model | Thu 26 Nov 2026, 10:00 PM | Scheduled (Business Suite, Photo post, 8 slides) | Scheduled |
+| 64: Webhooks: don't call us, we'll call you | Fri 27 Nov 2026, 1:00 PM | Scheduled (Business Suite, Photo post, 8 slides) | Scheduled |
+| 65: Symmetric vs asymmetric encryption | Fri 27 Nov 2026, 10:00 PM | Scheduled (Business Suite, Photo post, 8 slides) | Scheduled |
+| 66: Design autocomplete, part 2: keeping suggestions fresh and fast | Sat 28 Nov 2026, 1:00 PM | Scheduled (Business Suite, Photo post, 8 slides) | Scheduled |
+| 67: How Aadhaar OTP verification works | Sat 28 Nov 2026, 10:00 PM | Scheduled (Business Suite, Photo post, 8 slides) | Scheduled |
+| 68: Outage: GitLab deletes a production database (Jan 31, 2017) | Sun 29 Nov 2026, 1:00 PM | Scheduled (Business Suite, Photo post, 8 slides) | Scheduled |
 
 | # | Topic | Goes live (IST) | Instagram (@packetpath1210) | YouTube Short | Status |
 |---|---|---|---|---|---|
@@ -78,3 +100,31 @@ were backfilled the same day, so every reel of 6-12 Nov has one (checked in Cont
 | 38 | Design a leaderboard | Wed 11 Nov 2026, 7:00 PM | Scheduled (Business Suite) | [YItpaeoNgFk](https://youtube.com/shorts/YItpaeoNgFk), Sun 15 Nov, 4:00 PM (catch-up) | Scheduled |
 | 39 | How spam filters decide: SPF, DKIM and DMARC | Thu 12 Nov 2026, 9:00 AM | Scheduled (Business Suite) | [dYUwTfo9A_4](https://youtube.com/shorts/dYUwTfo9A_4), Mon 16 Nov, 1:00 PM (catch-up) | Scheduled |
 | 40 | AWS S3 down for hours: one wrong input (Feb 28, 2017) | Thu 12 Nov 2026, 7:00 PM | Scheduled (Business Suite) | [RtSBEAH23Lg](https://youtube.com/shorts/RtSBEAH23Lg), Mon 16 Nov, 4:00 PM (catch-up) | Scheduled |
+| 41 | Recap: the first month in 60 seconds | Sun 15 Nov 2026, 9:00 AM | Posted Sun 15 Nov, 9:00 AM (Business Suite; link not recorded) | [ar7SJJ8-8sQ](https://youtube.com/shorts/ar7SJJ8-8sQ) | Instagram live; YouTube scheduled |
+| 42 | Latency numbers every engineer should know | Sun 15 Nov 2026, 7:00 PM | Scheduled (Business Suite) | [jXUKmYhGRL8](https://youtube.com/shorts/jXUKmYhGRL8) | Scheduled |
+| 43 | Cookies and sessions: how a site remembers you | Mon 16 Nov 2026, 9:00 AM | Scheduled (Business Suite) | [Hz6Tfb7t-f8](https://youtube.com/shorts/Hz6Tfb7t-f8) | Scheduled |
+| 44 | Authentication vs authorization | Mon 16 Nov 2026, 7:00 PM | Scheduled (Business Suite) | [F4W4iJVWGgg](https://youtube.com/shorts/F4W4iJVWGgg) | Scheduled |
+| 45 | Design a notification system, part 1: one API, many channels | Tue 17 Nov 2026, 9:00 AM | Scheduled (Business Suite) | [2en1sL8BseI](https://youtube.com/shorts/2en1sL8BseI) | Scheduled |
+| 46 | How a card payment at a shop gets approved | Tue 17 Nov 2026, 7:00 PM | Scheduled (Business Suite) | [z6FSIDer_x8](https://youtube.com/shorts/z6FSIDer_x8) | Scheduled |
+| 47 | Pattern: Thundering herd | Wed 18 Nov 2026, 9:00 AM | Scheduled (Business Suite) | Not uploaded yet (daily limit) | Instagram scheduled; YouTube waiting |
+| 48 | Quiz: SQL or NoSQL? Five apps, you pick | Wed 18 Nov 2026, 7:00 PM | Scheduled (Business Suite) | Not uploaded yet (daily limit) | Instagram scheduled; YouTube waiting |
+| 49 | Powers of two and storage units, fast | Thu 19 Nov 2026, 9:00 AM | Scheduled (Business Suite) | Not uploaded yet (daily limit) | Instagram scheduled; YouTube waiting |
+| 50 | NAT: how your whole home shares one IP address | Thu 19 Nov 2026, 7:00 PM | Scheduled (Business Suite) | Not uploaded yet (daily limit) | Instagram scheduled; YouTube waiting |
+| 51 | Sessions vs JWTs | Fri 20 Nov 2026, 9:00 AM | Scheduled (Business Suite) | Not uploaded yet (daily limit) | Instagram scheduled; YouTube waiting |
+| 52 | Design a notification system, part 2: retries, dedupe, preferences | Fri 20 Nov 2026, 7:00 PM | Scheduled (Business Suite) | Not uploaded yet (daily limit) | Instagram scheduled; YouTube waiting |
+| 53 | How an OTP SMS reaches your phone | Sat 21 Nov 2026, 9:00 AM | Scheduled (Business Suite) | Not uploaded yet (daily limit) | Instagram scheduled; YouTube waiting |
+| 54 | Outage: Cloudflare's regex takes down the WAF (Jul 2, 2019) | Sat 21 Nov 2026, 7:00 PM | Scheduled (Business Suite) | Not uploaded yet (daily limit) | Instagram scheduled; YouTube waiting |
+| 55 | Quiz: spot the single point of failure | Sun 22 Nov 2026, 9:00 AM | Scheduled (Business Suite) | Not uploaded yet (daily limit) | Instagram scheduled; YouTube waiting |
+| 56 | Design the API first | Sun 22 Nov 2026, 7:00 PM | Scheduled (Business Suite) | Not uploaded yet (daily limit) | Instagram scheduled; YouTube waiting |
+| 57 | WebSockets: keeping a live line open | Mon 23 Nov 2026, 9:00 AM | Scheduled (Business Suite) | Not uploaded yet (daily limit) | Instagram scheduled; YouTube waiting |
+| 58 | Hashing vs encryption | Mon 23 Nov 2026, 7:00 PM | Scheduled (Business Suite) | Not uploaded yet (daily limit) | Instagram scheduled; YouTube waiting |
+| 59 | Design autocomplete, part 1: the trie | Tue 24 Nov 2026, 9:00 AM | Scheduled (Business Suite) | Not uploaded yet (daily limit) | Instagram scheduled; YouTube waiting |
+| 60 | How FASTag pays a toll | Tue 24 Nov 2026, 7:00 PM | Scheduled (Business Suite) | Not uploaded yet (daily limit) | Instagram scheduled; YouTube waiting |
+| 61 | Pattern: Cache stampede | Wed 25 Nov 2026, 9:00 AM | Scheduled (Business Suite) | Not uploaded yet (daily limit) | Instagram scheduled; YouTube waiting |
+| 62 | Estimate: storage for 1 million photos | Wed 25 Nov 2026, 7:00 PM | Scheduled (Business Suite) | Not uploaded yet (daily limit) | Instagram scheduled; YouTube waiting |
+| 63 | Sketch the data model | Thu 26 Nov 2026, 9:00 AM | Scheduled (Business Suite) | Not uploaded yet (daily limit) | Instagram scheduled; YouTube waiting |
+| 64 | Webhooks: don't call us, we'll call you | Thu 26 Nov 2026, 7:00 PM | Scheduled (Business Suite) | Not uploaded yet (daily limit) | Instagram scheduled; YouTube waiting |
+| 65 | Symmetric vs asymmetric encryption | Fri 27 Nov 2026, 9:00 AM | Scheduled (Business Suite) | Not uploaded yet (daily limit) | Instagram scheduled; YouTube waiting |
+| 66 | Design autocomplete, part 2: keeping suggestions fresh and fast | Fri 27 Nov 2026, 7:00 PM | Scheduled (Business Suite) | Not uploaded yet (daily limit) | Instagram scheduled; YouTube waiting |
+| 67 | How Aadhaar OTP verification works | Sat 28 Nov 2026, 9:00 AM | Scheduled (Business Suite) | Not uploaded yet (daily limit) | Instagram scheduled; YouTube waiting |
+| 68 | Outage: GitLab deletes a production database (Jan 31, 2017) | Sat 28 Nov 2026, 7:00 PM | Scheduled (Business Suite) | Not uploaded yet (daily limit) | Instagram scheduled; YouTube waiting |
