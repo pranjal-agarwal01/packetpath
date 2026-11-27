@@ -17,9 +17,9 @@ import numpy as np
 
 PROJECT = Path(__file__).resolve().parent.parent
 SR = 44100
-LINE_GAP = 0.65      # between script lines (a new step)
-SENTENCE_GAP = 0.45  # after . ? ! inside a line
-COMMA_GAP = 0.2      # after , : ;
+LINE_GAP = 0.45      # between script lines (a new step); 0.65 until 2026-11-28
+SENTENCE_GAP = 0.30  # after . ? ! inside a line; 0.45 until 2026-11-28
+COMMA_GAP = 0.12     # after , : ;  0.2 until 2026-11-28
 SILENCE_DB = -38     # what counts as a real pause in the take
 FADE = 0.008
 VOICE_LUFS = -16

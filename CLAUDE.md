@@ -22,6 +22,9 @@ and YouTube Studio in the browser (2026-10-12).
   top of `SCHEDULE.md`; confirm it in the Business Suite Planner or YouTube Studio → Content → Shorts. Take topics
   from `TOPICS.md` in order. Don't ask anything along the way. Report once at the end with a table of dates and
   links, carousels included.
+  - **Carousels are paused for the batch of 29 Nov-5 Dec 2026** (user, 2026-11-28, from the analytics below): that
+    batch schedules 14 reels and 14 Shorts only. After it, compare reel reach with the 15-27 Nov numbers and ask the
+    user whether carousels come back.
 - **"GO"**: the same full flow for the next single episode (or the ones the user names).
 - No script or video approval is needed. Keep every quality gate below. Stop only for a real blocker
   (out of credits, a browser not connected, a click the safety check refuses, a fact you can't verify) and say
@@ -41,17 +44,25 @@ pinned to 0.8.112).
    `assets/voice.mp3`, `voice-paced.wav`, `timing.json` or `music-bed.mp3`. Keep `assets/music.mp3`, `beats.json`,
    `tick.wav`, `whoosh.wav` and `assets/vendor/`. Rename it in `package.json` and `meta.json`, then run `npm ci` in
    it (the lockfile pins HyperFrames 0.8.112).
-2. **Script** (`SCRIPT.md`): 8 lines, about 105–115 words.
-   - Line 1 is the hook. Score it with `python tools/ig/hookscore.py --hook "..."` and keep it at 70+ and true.
-   - Lines 2–6 are 5 steps. Line 7 is the recap, echoing a hook word if it can.
-   - Line 8 is "Save this for your interview, and follow for part N."
+2. **Script** (`SCRIPT.md`): 8 lines, **80–90 words** (user, 2026-11-28; it was 105–115 until Episode 68).
+   `python ../../tools/script_check.py` must say PASS before any voice is recorded.
+   - Line 1 is the hook: an everyday moment, a surprising fact or a number, like Episode 01's "You type google.com,
+     and hit enter. Half a second later, the page is there. But seven things just happened." Never open with
+     "Don't", "Never" or "Stop", and don't reuse the opening words of the two episodes before it (script_check
+     enforces both). `python tools/ig/hookscore.py --hook "..."` is advice only, with no score gate: it rewards
+     "Never/Don't" openers and scored Episode 01's hook 33.6.
+   - Lines 2–6 are 5 steps, one short sentence each where possible. Line 7 is the recap, echoing a hook word if it
+     can.
+   - Line 8 is "Save this, and follow for part N." (9 words at most).
    - Every claim must hold up. Use no unverified numbers; a scenario number has to read as a scenario.
 3. **Voice** (local only, user 2026-11-14; no ElevenLabs credits): Qwen3-TTS CustomVoice 1.7B, voice **Ryan**,
    through a local Voicebox server. If `curl -s http://127.0.0.1:17599/health` doesn't answer, start one with a
    scratch data dir (never the user's own library on 17493):
    `cd "%APPDATA%/sh.voicebox.app/backends/cuda" && voicebox-server-cuda.exe --data-dir <scratch>/vbdata --port 17599`
    (background). Then `python ../../tools/voice_local.py` from the episode folder writes `assets/takes/take-1.mp3`,
-   one take per line, cached per line (about 6 minutes per episode on the RTX 4060; runs queue on a lock). Respell
+   one take per line, cached per line (about 6 minutes per episode on the RTX 4060; runs queue on a lock). It
+   speeds the joined take up 10% without changing pitch (`--tempo 1.10`, the default since 2026-11-28), and
+   `pace.py`'s pause targets are shorter (0.45 s between lines, 0.30 s after a sentence, 0.12 s at a comma). Respell
    words the voice gets wrong in `say.json` (voice only; SCRIPT.md keeps the real words) and re-record that line
    with `--only N`. Then run:
    `python tools/voice_timing.py assets/takes/take-1.mp3` (needs "match 100%") and
@@ -66,7 +77,7 @@ pinned to 0.8.112).
    - Frame 0 must already be a cover: header, full strip, "THE QUESTION" tag and the hook picture. Nothing draws in.
    - Fix text overflowing cards and overlaps.
 6. **Render**: `hf render --quality delivery --fps 30 --workers 4 --output renders/packet-path-sdNN.mp4`.
-   Expect about 42–48s, 1080×1920, about −14 LUFS (±1.5), under 10 MB. Copy it to `posts/sdNN/` together with
+   Expect about 35–40s (over 42 s means the script is too long), 1080×1920, about −14 LUFS (±1.5), under 10 MB. Copy it to `posts/sdNN/` together with
    `first-frame.png`, `caption.txt` and `youtube-title.txt`.
 7. **Caption**: `python tools/ig/caption.py` must say READY, and `python tools/ig/detect.py` must say PASS.
    - At most 5 hashtags.
@@ -81,12 +92,32 @@ pinned to 0.8.112).
 
 ## Format rules (locked by the user)
 
-- About 45s (cap 90s), the local Ryan voice (Todd until Episode 40) with human pauses, the series 126 BPM beat (`assets/music.mp3`) under the voice.
+- About 35–40s (user, 2026-11-28; about 45s until Episode 68; cap 90s), the local Ryan voice (Todd until Episode 40) at 1.1× with human pauses, the series 126 BPM beat (`assets/music.mp3`) under the voice.
 - Black and white wireframes, Geist / Geist Mono, a 5-stage strip, word-synced captions with underlined keywords.
 - Calm: one picture per step, at most 3 elements, revealed one at a time, no decorative motion.
 - Frame 1 is the cover. The header, strip and hook picture are on screen at t=0.
 
-## Carousels (user, 2026-11-05)
+## What the numbers say (analytics of 2026-11-28)
+
+Read from Business Suite → Insights → Content (last 90 days) and YouTube Studio's advanced mode (lifetime).
+
+- **Episode 01 is the one hit:** 21,369 Instagram views, 751 saves, 241 shares and 309 of the account's ~593 follows.
+  It's about something everyone does (typing a URL), and its hook carries a number.
+- **Reach fell from 15 Nov.** Until then 28 of 39 reels reached about 1,000–2,400 views; of Episodes 41–66 only 41,
+  42 and 56 did, and the rest stopped at about 120–350. At the same time films grew from 41–49 s to 49–61 s, the
+  average Instagram play fell from about 9 s to 3–6 s, YouTube's "stayed to watch" for 41–46 fell to about 19%
+  (about 45% in October), and 15 of 26 hooks opened with "Don't/Never/Stop". The fixes above (shorter films,
+  hook rules, script_check) answer that; which change mattered most isn't proven yet.
+- **Topics, against the episodes around them:** X vs Y (1.4× on Instagram) and Design X (2.3× on YouTube; the rate
+  limiter is 3 of the top 6 Shorts) win; outages (about 0.4–0.5×), quizzes (0.4× on YouTube) and India payment flows
+  (UPI 0.1×, FASTag, OTP, card) lose. 9 AM and 7 PM perform the same.
+- **Carousels:** 41 posts, median 41 views, 5 saves and 0 follows in total.
+- **YouTube** gets 18% of its views from search, watched to 98%, so titles should be what people type ("TCP vs
+  UDP"). Its views fall to about 20–50 a day whenever uploads stop.
+
+Run the same reads again after each batch and add a line here.
+
+## Carousels (user, 2026-11-05; paused for 29 Nov-5 Dec 2026, see "packetpath" above)
 
 Every episode also goes out as an Instagram carousel (Instagram only), two a day at **1:00 PM and 10:00 PM IST**.
 The user picked the times on 2026-11-05, after the Episode 28 trial. "packetpath" and "GO" make and schedule each

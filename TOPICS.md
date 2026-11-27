@@ -115,6 +115,14 @@ systems, so each concept builds on the ones before.
 
 ## Weeks 7-12: episodes 57-98
 
+> **Reordered 2026-11-28 from the analytics** (CLAUDE.md, "What the numbers say"): episodes 069-084 lead with
+> "What happens when you ..." (Episode 01's format), X vs Y, Design X and interview skills. Outages, quizzes and
+> India payment flows were the weakest types, so fewer of them. Moved: 107 -> 070, 073 -> 071, 071 -> 072,
+> 072 -> 074, 070 -> 075, 080 -> 076, 079 -> 078, 077 -> 079, 078 -> 080, 093 -> 082, 084 -> 083, 074 -> 084,
+> 075 -> 093, 076 -> 095, 081 -> 102, 082 -> 107; 095 and 102 became 081 and 077 as "What happens when you ...";
+> 069 and 073 are new. Parked (no slot): "Quiz: what breaks first when traffic grows 10x?" and "Quiz: REST, GraphQL or gRPC? Three apps, you pick".
+
+
 | # | Target date | Type | Topic | Check facts against |
 |---|---|---|---|---|
 | 057 | Mon 23 Nov 2026, 9 AM | Concept | WebSockets: keeping a live line open | Made 2026-11-14 (posts/sd57), local Ryan voice; Instagram reel and carousel scheduled, YouTube waiting for the daily upload limit |
@@ -129,22 +137,22 @@ systems, so each concept builds on the ones before.
 | 066 | Fri 27 Nov 2026, 7 PM | Design | Design autocomplete, part 2: keeping suggestions fresh and fast | Made 2026-11-14 (posts/sd66), local Ryan voice; Instagram reel and carousel scheduled, YouTube waiting for the daily upload limit |
 | 067 | Sat 28 Nov 2026, 9 AM | Real app | How Aadhaar OTP verification works | Made 2026-11-14 (posts/sd67), local Ryan voice; Instagram reel and carousel scheduled, YouTube waiting for the daily upload limit |
 | 068 | Sat 28 Nov 2026, 7 PM | When it fails | Outage: GitLab deletes a production database (Jan 31, 2017) | Made 2026-11-14 (posts/sd68), local Ryan voice; Instagram reel and carousel scheduled, YouTube waiting for the daily upload limit |
-| 069 | Sun 29 Nov 2026, 9 AM | Quiz / recap | Quiz: what breaks first when traffic grows 10x? |  |
-| 070 | Sun 29 Nov 2026, 7 PM | Interview skills | Draw the high-level diagram |  |
-| 071 | Mon 30 Nov 2026, 9 AM | Concept | Database indexes: skipping the full table scan |  |
-| 072 | Mon 30 Nov 2026, 7 PM | This vs that | Polling vs long polling vs WebSockets vs SSE |  |
-| 073 | Tue 1 Dec 2026, 9 AM | Design | Design a news feed, part 1: posting and storing |  |
-| 074 | Tue 1 Dec 2026, 7 PM | Real app | How Uber maps the world in hexagons | Uber H3 (h3geo.org) |
-| 075 | Wed 2 Dec 2026, 9 AM | When it fails | Pattern: The expired TLS certificate |  |
-| 076 | Wed 2 Dec 2026, 7 PM | Quiz / recap | Recap: the whole network path in 60 seconds |  |
-| 077 | Thu 3 Dec 2026, 9 AM | Interview skills | Find the bottleneck |  |
-| 078 | Thu 3 Dec 2026, 7 PM | Concept | Transactions and ACID |  |
-| 079 | Fri 4 Dec 2026, 9 AM | This vs that | REST vs GraphQL |  |
-| 080 | Fri 4 Dec 2026, 7 PM | Design | Design a news feed, part 2: building the feed |  |
-| 081 | Sat 5 Dec 2026, 9 AM | Real app | How Instagram makes IDs across shards | Instagram Engineering, "Sharding & IDs at Instagram" |
-| 082 | Sat 5 Dec 2026, 7 PM | When it fails | Outage: A CrowdStrike update crashes Windows PCs (Jul 19, 2024) | CrowdStrike root cause analysis |
-| 083 | Sun 6 Dec 2026, 9 AM | Quiz / recap | Quiz: REST, GraphQL or gRPC? Three apps, you pick |  |
-| 084 | Sun 6 Dec 2026, 7 PM | Interview skills | Talking about trade-offs: "it depends", done right |  |
+| 069 | Sun 29 Nov 2026, 9 AM | Real app | What happens when you tap "Sign in with Google" | OAuth 2.0 (RFC 6749) and OpenID Connect Core 1.0; keep it to the redirect, code and token steps |
+| 070 | Sun 29 Nov 2026, 7 PM | This vs that | Monolith vs microservices |  |
+| 071 | Mon 30 Nov 2026, 9 AM | Design | Design a news feed, part 1: posting and storing |  |
+| 072 | Mon 30 Nov 2026, 7 PM | Concept | Database indexes: skipping the full table scan |  |
+| 073 | Tue 1 Dec 2026, 9 AM | Concept | What happens when you click "Forgot password" | OWASP Forgot Password Cheat Sheet (single-use, expiring token; same reply whether or not the account exists) |
+| 074 | Tue 1 Dec 2026, 7 PM | This vs that | Polling vs long polling vs WebSockets vs SSE |  |
+| 075 | Wed 2 Dec 2026, 9 AM | Interview skills | Draw the high-level diagram |  |
+| 076 | Wed 2 Dec 2026, 7 PM | Design | Design a news feed, part 2: building the feed |  |
+| 077 | Thu 3 Dec 2026, 9 AM | Real app | What happens when you join a video call: WebRTC, STUN, TURN | webrtc.org; RFC 8489 (STUN), RFC 8656 (TURN) |
+| 078 | Thu 3 Dec 2026, 7 PM | This vs that | REST vs GraphQL |  |
+| 079 | Fri 4 Dec 2026, 9 AM | Interview skills | Find the bottleneck |  |
+| 080 | Fri 4 Dec 2026, 7 PM | Concept | Transactions and ACID |  |
+| 081 | Sat 5 Dec 2026, 9 AM | Real app | What happens when you git push | Pro Git, chapter "Git Internals" (objects, refs, packfiles) |
+| 082 | Sat 5 Dec 2026, 7 PM | This vs that | Vertical vs horizontal scaling |  |
+| 083 | Sun 6 Dec 2026, 9 AM | Interview skills | Talking about trade-offs: "it depends", done right |  |
+| 084 | Sun 6 Dec 2026, 7 PM | Real app | How Uber maps the world in hexagons | Uber H3 (h3geo.org) |
 | 085 | Mon 7 Dec 2026, 9 AM | Concept | Leader-follower replication and replication lag |  |
 | 086 | Mon 7 Dec 2026, 7 PM | This vs that | REST vs gRPC |  |
 | 087 | Tue 8 Dec 2026, 9 AM | Design | Design a chat app, part 1: one-to-one delivery |  |
@@ -153,9 +161,9 @@ systems, so each concept builds on the ones before.
 | 090 | Wed 9 Dec 2026, 7 PM | Quiz / recap | Quiz: replication or sharding? Four problems, you pick |  |
 | 091 | Thu 10 Dec 2026, 9 AM | Interview skills | Mistake: jumping straight to microservices |  |
 | 092 | Thu 10 Dec 2026, 7 PM | Concept | Connection pooling |  |
-| 093 | Fri 11 Dec 2026, 9 AM | This vs that | Vertical vs horizontal scaling |  |
+| 093 | Fri 11 Dec 2026, 9 AM | When it fails | Pattern: The expired TLS certificate |  |
 | 094 | Fri 11 Dec 2026, 7 PM | Design | Design a chat app, part 2: group chats |  |
-| 095 | Sat 12 Dec 2026, 9 AM | Real app | How Git stores your code | Pro Git, chapter "Git Internals" |
+| 095 | Sat 12 Dec 2026, 9 AM | Quiz / recap | Recap: the whole network path in 60 seconds |  |
 | 096 | Sat 12 Dec 2026, 7 PM | When it fails | Outage: Fastly: one config change breaks big sites (Jun 8, 2021) | Fastly incident summary |
 | 097 | Sun 13 Dec 2026, 9 AM | Quiz / recap | Estimate: requests per second for 10 million daily users |  |
 | 098 | Sun 13 Dec 2026, 7 PM | Interview skills | Mistake: forgetting what happens when things fail |  |
@@ -167,12 +175,12 @@ systems, so each concept builds on the ones before.
 | 099 | Mon 14 Dec 2026, 9 AM | Concept | Write-ahead log: how a database survives a crash |  |
 | 100 | Mon 14 Dec 2026, 7 PM | This vs that | Stateless vs stateful services |  |
 | 101 | Tue 15 Dec 2026, 9 AM | Design | Design a chat app, part 3: online status and read receipts |  |
-| 102 | Tue 15 Dec 2026, 7 PM | Real app | How a video call connects: WebRTC, STUN, TURN | webrtc.org |
+| 102 | Tue 15 Dec 2026, 7 PM | Real app | How Instagram makes IDs across shards | Instagram Engineering, "Sharding & IDs at Instagram" |
 | 103 | Wed 16 Dec 2026, 9 AM | When it fails | Pattern: Split brain |  |
 | 104 | Wed 16 Dec 2026, 7 PM | Quiz / recap | Quiz: which load-balancing algorithm fits? |  |
 | 105 | Thu 17 Dec 2026, 9 AM | Interview skills | Mistake: over-engineering for 10 users |  |
 | 106 | Thu 17 Dec 2026, 7 PM | Concept | LSM trees: why some databases write so fast |  |
-| 107 | Fri 18 Dec 2026, 9 AM | This vs that | Monolith vs microservices |  |
+| 107 | Fri 18 Dec 2026, 9 AM | When it fails | Outage: A CrowdStrike update crashes Windows PCs (Jul 19, 2024) | CrowdStrike root cause analysis |
 | 108 | Fri 18 Dec 2026, 7 PM | Design | Design a web crawler, part 1: the crawl loop |  |
 | 109 | Sat 19 Dec 2026, 9 AM | Real app | How WhatsApp's end-to-end encryption works | WhatsApp encryption whitepaper, Signal Protocol docs |
 | 110 | Sat 19 Dec 2026, 7 PM | When it fails | Outage: GitHub's 43-second network split (Oct 21, 2018) | GitHub incident analysis |

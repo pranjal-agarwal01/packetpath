@@ -31,7 +31,7 @@ from pathlib import Path
 import numpy as np
 
 SR = 44100
-LINE_GAP = 0.40
+LINE_GAP = 0.30  # was 0.40 until 2026-11-28 (analytics: films had grown to 49-61 s)
 INSTRUCT = ("A calm, clear and engaging male tech teacher explaining one idea to a friend. Steady medium pace, "
             "warm and confident, natural emphasis on key words, no shouting, no sing-song.")
 
@@ -42,6 +42,8 @@ ap.add_argument("--seed", type=int, default=7)
 ap.add_argument("--only", default="", help="comma-separated 1-based line numbers to regenerate")
 ap.add_argument("--out", default="assets/takes/take-1.mp3")
 ap.add_argument("--instruct", default=INSTRUCT)
+ap.add_argument("--tempo", type=float, default=1.10,
+                help="speed the joined take up without changing pitch (ffmpeg atempo); 1.0 = as recorded")
 args = ap.parse_args()
 BASE = f"http://127.0.0.1:{args.port}"
 ENGINE = "qwen_custom_voice"
@@ -156,6 +158,8 @@ y = np.concatenate([np.zeros(int(0.15 * SR), dtype=np.float32)] + parts[:-1] + [
 y = (y / max(1e-6, np.abs(y).max()) * 0.9).astype(np.float32)
 out = project / args.out
 out.parent.mkdir(parents=True, exist_ok=True)
-subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "f32le", "-ar", str(SR), "-ac", "1", "-i", "-",
-                "-c:a", "libmp3lame", "-b:a", "192k", str(out)], input=y.tobytes(), check=True)
-print(f"{out.relative_to(project)}: {len(y) / SR:.1f} s from {len(lines)} lines ({args.voice}, Qwen3-TTS CustomVoice, local)")
+af = ["-af", f"atempo={args.tempo:.3f}"] if abs(args.tempo - 1) > 1e-3 else []
+subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "f32le", "-ar", str(SR), "-ac", "1", "-i", "-"] + af +
+               ["-c:a", "libmp3lame", "-b:a", "192k", str(out)], input=y.tobytes(), check=True)
+print(f"{out.relative_to(project)}: {len(y) / SR / args.tempo:.1f} s from {len(lines)} lines "
+      f"({args.voice}, Qwen3-TTS CustomVoice, local, tempo {args.tempo:g})")

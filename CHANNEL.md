@@ -26,12 +26,12 @@ with an everyday analogy per step and a recap you can save.
 
 ## The format (fixed for every episode)
 
-- 45-60s, hard cap 90s. ~100-110 spoken words, one short line per step; visuals carry detail.
+- 35-40s, hard cap 90s. 80-90 spoken words (user, 2026-11-28; 45-60s and ~100-115 words until Episode 68), one short line per step; visuals carry detail. `tools/script_check.py` checks it.
 - Black canvas, white wireframes, Geist + Geist Mono, persistent stage strip, step tag, readout.
-- Voice: local Qwen3-TTS CustomVoice "Ryan" through Voicebox (tools/voice_local.py; from Episode 41, user 2026-11-14), human pauses (tools/pace.py). Episodes 01-40 used ElevenLabs Todd (g14YnDYCsy3k7XLlcKlO).
+- Voice: local Qwen3-TTS CustomVoice "Ryan" through Voicebox (tools/voice_local.py; from Episode 41, user 2026-11-14), sped up 1.1x, human pauses (tools/pace.py). Episodes 01-40 used ElevenLabs Todd (g14YnDYCsy3k7XLlcKlO).
 - Music: one series beat, 126 BPM constant (reuse sd01 assets/music.mp3 so every reel sounds
   like the channel and costs no music credits).
-- Hook = the interview question; close = "Save this for your interview, and follow for part N."
+- Hook = an everyday moment, surprising fact or number that leads into the question (Episode 01 is the model); never a "Don't/Never/Stop" opener. Close = "Save this, and follow for part N." (from Episode 69; before that "Save this for your interview, and follow for part N.")
 - Header: "PACKET PATH · SYSTEM DESIGN NN".
 
 ## Visual calm rules (from the user's v3.1 note: "too many visuals ... for a human to understand")
