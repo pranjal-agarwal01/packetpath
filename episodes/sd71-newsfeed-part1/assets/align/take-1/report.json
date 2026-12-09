@@ -1,0 +1,20 @@
+{
+  "script_words": 88,
+  "transcript_words": 88,
+  "match_ratio": 0.986,
+  "corrections": [
+    {
+      "heard": "post a rose",
+      "script": "posts to rows.",
+      "at": 30.1
+    },
+    {
+      "heard": "rights",
+      "script": "writes",
+      "at": 31.26
+    }
+  ],
+  "dropped_transcript_words": [],
+  "unheard_script_words": [],
+  "verdict": "ok"
+}

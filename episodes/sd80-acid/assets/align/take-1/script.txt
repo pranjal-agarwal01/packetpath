@@ -1,0 +1,15 @@
+You send a friend 500 rupees, and the app crashes halfway. Your money is still safe.
+
+A transaction groups both steps: take from you, add to your friend.
+
+Atomic: both happen, or neither does. A crash rolls it back.
+
+Consistent: rules like no negative balance still hold after.
+
+Isolated: other transactions can't see it half done.
+
+Durable: once it says done, a crash can't undo it.
+
+All or nothing, rules kept, unseen, and saved. That's ACID.
+
+Save this, and follow for part eighty-one.

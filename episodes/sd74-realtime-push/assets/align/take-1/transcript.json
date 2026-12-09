@@ -1,0 +1,548 @@
+[
+  {
+    "text": "Your",
+    "start": 0.17,
+    "end": 0.27,
+    "id": "w0"
+  },
+  {
+    "text": "chat",
+    "start": 0.33,
+    "end": 0.54,
+    "id": "w1"
+  },
+  {
+    "text": "app",
+    "start": 0.54,
+    "end": 0.7,
+    "id": "w2"
+  },
+  {
+    "text": "shows",
+    "start": 0.99,
+    "end": 1.08,
+    "id": "w3"
+  },
+  {
+    "text": "a",
+    "start": 1.08,
+    "end": 1.14,
+    "id": "w4"
+  },
+  {
+    "text": "new",
+    "start": 1.14,
+    "end": 1.34,
+    "id": "w5"
+  },
+  {
+    "text": "message",
+    "start": 1.34,
+    "end": 1.82,
+    "id": "w6"
+  },
+  {
+    "text": "instantly.",
+    "start": 1.82,
+    "end": 2.66,
+    "id": "w7"
+  },
+  {
+    "text": "There",
+    "start": 2.68,
+    "end": 2.87,
+    "id": "w8"
+  },
+  {
+    "text": "are",
+    "start": 3,
+    "end": 3.15,
+    "id": "w9"
+  },
+  {
+    "text": "four",
+    "start": 3.15,
+    "end": 3.39,
+    "id": "w10"
+  },
+  {
+    "text": "ways",
+    "start": 3.39,
+    "end": 3.63,
+    "id": "w11"
+  },
+  {
+    "text": "to",
+    "start": 3.63,
+    "end": 3.71,
+    "id": "w12"
+  },
+  {
+    "text": "push",
+    "start": 3.73,
+    "end": 3.91,
+    "id": "w13"
+  },
+  {
+    "text": "it.",
+    "start": 3.91,
+    "end": 4.34,
+    "id": "w14"
+  },
+  {
+    "text": "Polling.",
+    "start": 4.34,
+    "end": 5.4,
+    "id": "w15"
+  },
+  {
+    "text": "The",
+    "start": 5.4,
+    "end": 5.68,
+    "id": "w16"
+  },
+  {
+    "text": "app",
+    "start": 5.68,
+    "end": 5.96,
+    "id": "w17"
+  },
+  {
+    "text": "asks",
+    "start": 5.96,
+    "end": 6.34,
+    "id": "w18"
+  },
+  {
+    "text": "every",
+    "start": 6.34,
+    "end": 6.45,
+    "id": "w19"
+  },
+  {
+    "text": "few",
+    "start": 6.84,
+    "end": 7.03,
+    "id": "w20"
+  },
+  {
+    "text": "seconds.",
+    "start": 7.16,
+    "end": 8.07,
+    "id": "w21"
+  },
+  {
+    "text": "Most",
+    "start": 8.38,
+    "end": 8.42,
+    "id": "w22"
+  },
+  {
+    "text": "answers",
+    "start": 8.43,
+    "end": 8.86,
+    "id": "w23"
+  },
+  {
+    "text": "are",
+    "start": 9.02,
+    "end": 9.26,
+    "id": "w24"
+  },
+  {
+    "text": "empty.",
+    "start": 9.41,
+    "end": 10,
+    "id": "w25"
+  },
+  {
+    "text": "Long",
+    "start": 10.17,
+    "end": 10.25,
+    "id": "w26"
+  },
+  {
+    "text": "polling.",
+    "start": 10.25,
+    "end": 10.7,
+    "id": "w27"
+  },
+  {
+    "text": "The",
+    "start": 10.98,
+    "end": 11.06,
+    "id": "w28"
+  },
+  {
+    "text": "server",
+    "start": 11.06,
+    "end": 11.41,
+    "id": "w29"
+  },
+  {
+    "text": "holds",
+    "start": 11.41,
+    "end": 11.7,
+    "id": "w30"
+  },
+  {
+    "text": "the",
+    "start": 11.7,
+    "end": 11.88,
+    "id": "w31"
+  },
+  {
+    "text": "request",
+    "start": 11.88,
+    "end": 12.26,
+    "id": "w32"
+  },
+  {
+    "text": "open",
+    "start": 12.26,
+    "end": 12.41,
+    "id": "w33"
+  },
+  {
+    "text": "until",
+    "start": 12.68,
+    "end": 12.82,
+    "id": "w34"
+  },
+  {
+    "text": "there's",
+    "start": 12.82,
+    "end": 13.17,
+    "id": "w35"
+  },
+  {
+    "text": "news,",
+    "start": 13.23,
+    "end": 13.67,
+    "id": "w36"
+  },
+  {
+    "text": "then",
+    "start": 13.67,
+    "end": 13.91,
+    "id": "w37"
+  },
+  {
+    "text": "replies.",
+    "start": 14.23,
+    "end": 14.71,
+    "id": "w38"
+  },
+  {
+    "text": "Server",
+    "start": 14.97,
+    "end": 15.25,
+    "id": "w39"
+  },
+  {
+    "text": "sent",
+    "start": 15.25,
+    "end": 15.5,
+    "id": "w40"
+  },
+  {
+    "text": "events.",
+    "start": 15.79,
+    "end": 16.24,
+    "id": "w41"
+  },
+  {
+    "text": "One",
+    "start": 16.24,
+    "end": 16.48,
+    "id": "w42"
+  },
+  {
+    "text": "open",
+    "start": 16.48,
+    "end": 16.77,
+    "id": "w43"
+  },
+  {
+    "text": "response",
+    "start": 16.81,
+    "end": 17.09,
+    "id": "w44"
+  },
+  {
+    "text": "and",
+    "start": 17.48,
+    "end": 17.63,
+    "id": "w45"
+  },
+  {
+    "text": "the",
+    "start": 17.63,
+    "end": 17.82,
+    "id": "w46"
+  },
+  {
+    "text": "server",
+    "start": 17.82,
+    "end": 18.2,
+    "id": "w47"
+  },
+  {
+    "text": "streams",
+    "start": 18.2,
+    "end": 18.64,
+    "id": "w48"
+  },
+  {
+    "text": "updates",
+    "start": 18.64,
+    "end": 19.08,
+    "id": "w49"
+  },
+  {
+    "text": "down",
+    "start": 19.09,
+    "end": 19.33,
+    "id": "w50"
+  },
+  {
+    "text": "it.",
+    "start": 19.33,
+    "end": 19.62,
+    "id": "w51"
+  },
+  {
+    "text": "Web",
+    "start": 19.85,
+    "end": 19.95,
+    "id": "w52"
+  },
+  {
+    "text": "sockets.",
+    "start": 20,
+    "end": 20.88,
+    "id": "w53"
+  },
+  {
+    "text": "One",
+    "start": 20.88,
+    "end": 21.07,
+    "id": "w54"
+  },
+  {
+    "text": "connection.",
+    "start": 21.07,
+    "end": 21.92,
+    "id": "w55"
+  },
+  {
+    "text": "Both",
+    "start": 21.92,
+    "end": 22.02,
+    "id": "w56"
+  },
+  {
+    "text": "sides",
+    "start": 22.36,
+    "end": 22.55,
+    "id": "w57"
+  },
+  {
+    "text": "send",
+    "start": 22.68,
+    "end": 22.96,
+    "id": "w58"
+  },
+  {
+    "text": "any",
+    "start": 22.96,
+    "end": 23.2,
+    "id": "w59"
+  },
+  {
+    "text": "time.",
+    "start": 23.27,
+    "end": 23.92,
+    "id": "w60"
+  },
+  {
+    "text": "Best",
+    "start": 23.92,
+    "end": 24.29,
+    "id": "w61"
+  },
+  {
+    "text": "for",
+    "start": 24.29,
+    "end": 24.49,
+    "id": "w62"
+  },
+  {
+    "text": "chat",
+    "start": 24.85,
+    "end": 24.94,
+    "id": "w63"
+  },
+  {
+    "text": "and",
+    "start": 24.94,
+    "end": 25.22,
+    "id": "w64"
+  },
+  {
+    "text": "games.",
+    "start": 25.22,
+    "end": 25.88,
+    "id": "w65"
+  },
+  {
+    "text": "Pick",
+    "start": 26.17,
+    "end": 26.36,
+    "id": "w66"
+  },
+  {
+    "text": "the",
+    "start": 26.37,
+    "end": 26.63,
+    "id": "w67"
+  },
+  {
+    "text": "simplest",
+    "start": 26.63,
+    "end": 27.36,
+    "id": "w68"
+  },
+  {
+    "text": "that",
+    "start": 27.36,
+    "end": 27.72,
+    "id": "w69"
+  },
+  {
+    "text": "fits.",
+    "start": 27.72,
+    "end": 28.28,
+    "id": "w70"
+  },
+  {
+    "text": "One-way",
+    "start": 28.35,
+    "end": 28.87,
+    "id": "w71"
+  },
+  {
+    "text": "updates,",
+    "start": 29,
+    "end": 29.8,
+    "id": "w72"
+  },
+  {
+    "text": "SSE,",
+    "start": 29.8,
+    "end": 30.32,
+    "id": "w73"
+  },
+  {
+    "text": "two-way,",
+    "start": 30.32,
+    "end": 31.17,
+    "id": "w74"
+  },
+  {
+    "text": "web",
+    "start": 31.25,
+    "end": 31.58,
+    "id": "w75"
+  },
+  {
+    "text": "sockets.",
+    "start": 31.58,
+    "end": 32.48,
+    "id": "w76"
+  },
+  {
+    "text": "Ask,",
+    "start": 32.65,
+    "end": 32.96,
+    "id": "w77"
+  },
+  {
+    "text": "wait,",
+    "start": 32.96,
+    "end": 33.54,
+    "id": "w78"
+  },
+  {
+    "text": "stream,",
+    "start": 33.54,
+    "end": 34.31,
+    "id": "w79"
+  },
+  {
+    "text": "or",
+    "start": 34.31,
+    "end": 34.44,
+    "id": "w80"
+  },
+  {
+    "text": "talk",
+    "start": 34.49,
+    "end": 34.76,
+    "id": "w81"
+  },
+  {
+    "text": "both",
+    "start": 35.16,
+    "end": 35.28,
+    "id": "w82"
+  },
+  {
+    "text": "ways.",
+    "start": 35.28,
+    "end": 36,
+    "id": "w83"
+  },
+  {
+    "text": "Save",
+    "start": 36,
+    "end": 36.32,
+    "id": "w84"
+  },
+  {
+    "text": "this",
+    "start": 36.32,
+    "end": 36.42,
+    "id": "w85"
+  },
+  {
+    "text": "and",
+    "start": 36.71,
+    "end": 36.88,
+    "id": "w86"
+  },
+  {
+    "text": "follow",
+    "start": 36.88,
+    "end": 37.17,
+    "id": "w87"
+  },
+  {
+    "text": "for",
+    "start": 37.34,
+    "end": 37.58,
+    "id": "w88"
+  },
+  {
+    "text": "part",
+    "start": 37.73,
+    "end": 37.84,
+    "id": "w89"
+  },
+  {
+    "text": "75.",
+    "start": 37.93,
+    "end": 38.63,
+    "id": "w90"
+  }
+]

@@ -1,0 +1,15 @@
+A celebrity with 50 million followers posts once. Whose feed gets it, and when?
+
+(Part 2 of designing a news feed. Simplified, no single company's system.)
+
+1. Fan-out on write: when you post, your post's ID is copied into every follower's precomputed feed list.
+2. Reads get fast. Opening your feed is one fetch of a list that's already built.
+3. The catch: a celebrity post would mean millions of writes at once, for one post.
+4. Fan-out on read: posts from huge accounts aren't pushed. They're pulled in and merged when you open the app.
+5. So big feeds often mix both. Push for most accounts, pull for celebrities.
+
+Here's how I'd say it in an interview: precompute for most people, merge for the famous few.
+
+Save it for your next interview. Part seventy-seven drops tomorrow.
+
+#systemdesign #newsfeed #softwareengineering #backend #codinginterview

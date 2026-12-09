@@ -1,0 +1,13 @@
+Your chat app shows a new message the moment it's sent. There are 4 ways to push it there. They're not equal.
+
+1. Polling: the app asks "anything new?" every few seconds. Easy to build. But most of those answers come back empty, and every one of them still costs a request.
+2. Long polling: the server holds your request open until there's news, then replies, and the app asks again.
+3. Server-sent events: one long-lived response. The server streams updates down it. One way only.
+4. WebSockets: a single connection where both sides can send whenever they like, which is why chat apps and multiplayer games love it.
+5. Pick: I'd go with the simplest one that fits. One-way updates? SSE. Two-way? WebSockets.
+
+Ask, wait, stream, or talk both ways.
+
+Save it for your next interview. Part seventy-five drops tomorrow.
+
+#systemdesign #websockets #webdev #backend #softwareengineering

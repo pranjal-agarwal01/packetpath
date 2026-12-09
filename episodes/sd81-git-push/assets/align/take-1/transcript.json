@@ -1,0 +1,548 @@
+[
+  {
+    "text": "You",
+    "start": 0.15,
+    "end": 0.26,
+    "id": "w0"
+  },
+  {
+    "text": "type",
+    "start": 0.3,
+    "end": 0.52,
+    "id": "w1"
+  },
+  {
+    "text": "git",
+    "start": 0.66,
+    "end": 0.94,
+    "id": "w2"
+  },
+  {
+    "text": "push",
+    "start": 0.94,
+    "end": 1.24,
+    "id": "w3"
+  },
+  {
+    "text": "and",
+    "start": 1.43,
+    "end": 1.59,
+    "id": "w4"
+  },
+  {
+    "text": "your",
+    "start": 1.59,
+    "end": 1.92,
+    "id": "w5"
+  },
+  {
+    "text": "work",
+    "start": 1.92,
+    "end": 2.25,
+    "id": "w6"
+  },
+  {
+    "text": "is",
+    "start": 2.25,
+    "end": 2.41,
+    "id": "w7"
+  },
+  {
+    "text": "on",
+    "start": 2.41,
+    "end": 2.57,
+    "id": "w8"
+  },
+  {
+    "text": "GitHub,",
+    "start": 2.57,
+    "end": 3.19,
+    "id": "w9"
+  },
+  {
+    "text": "five",
+    "start": 3.35,
+    "end": 3.49,
+    "id": "w10"
+  },
+  {
+    "text": "things",
+    "start": 3.49,
+    "end": 3.81,
+    "id": "w11"
+  },
+  {
+    "text": "just",
+    "start": 3.95,
+    "end": 4.21,
+    "id": "w12"
+  },
+  {
+    "text": "happened.",
+    "start": 4.21,
+    "end": 4.8,
+    "id": "w13"
+  },
+  {
+    "text": "Your",
+    "start": 4.95,
+    "end": 5.06,
+    "id": "w14"
+  },
+  {
+    "text": "commits,",
+    "start": 5.1,
+    "end": 5.74,
+    "id": "w15"
+  },
+  {
+    "text": "folders",
+    "start": 5.74,
+    "end": 6.25,
+    "id": "w16"
+  },
+  {
+    "text": "and",
+    "start": 6.25,
+    "end": 6.47,
+    "id": "w17"
+  },
+  {
+    "text": "files",
+    "start": 6.47,
+    "end": 6.8,
+    "id": "w18"
+  },
+  {
+    "text": "are",
+    "start": 6.9,
+    "end": 7.05,
+    "id": "w19"
+  },
+  {
+    "text": "objects,",
+    "start": 7.05,
+    "end": 7.71,
+    "id": "w20"
+  },
+  {
+    "text": "each",
+    "start": 7.72,
+    "end": 7.98,
+    "id": "w21"
+  },
+  {
+    "text": "named",
+    "start": 8.15,
+    "end": 8.33,
+    "id": "w22"
+  },
+  {
+    "text": "by",
+    "start": 8.45,
+    "end": 8.47,
+    "id": "w23"
+  },
+  {
+    "text": "a",
+    "start": 8.47,
+    "end": 8.54,
+    "id": "w24"
+  },
+  {
+    "text": "hash",
+    "start": 8.54,
+    "end": 8.81,
+    "id": "w25"
+  },
+  {
+    "text": "of",
+    "start": 8.81,
+    "end": 8.91,
+    "id": "w26"
+  },
+  {
+    "text": "its",
+    "start": 8.95,
+    "end": 9.15,
+    "id": "w27"
+  },
+  {
+    "text": "content.",
+    "start": 9.21,
+    "end": 9.91,
+    "id": "w28"
+  },
+  {
+    "text": "Git",
+    "start": 10.07,
+    "end": 10.16,
+    "id": "w29"
+  },
+  {
+    "text": "asks",
+    "start": 10.16,
+    "end": 10.44,
+    "id": "w30"
+  },
+  {
+    "text": "the",
+    "start": 10.55,
+    "end": 10.68,
+    "id": "w31"
+  },
+  {
+    "text": "server",
+    "start": 10.78,
+    "end": 11.16,
+    "id": "w32"
+  },
+  {
+    "text": "which",
+    "start": 11.35,
+    "end": 11.61,
+    "id": "w33"
+  },
+  {
+    "text": "commit",
+    "start": 11.61,
+    "end": 12.1,
+    "id": "w34"
+  },
+  {
+    "text": "each",
+    "start": 12.1,
+    "end": 12.36,
+    "id": "w35"
+  },
+  {
+    "text": "branch",
+    "start": 12.46,
+    "end": 12.85,
+    "id": "w36"
+  },
+  {
+    "text": "points",
+    "start": 12.91,
+    "end": 13.4,
+    "id": "w37"
+  },
+  {
+    "text": "to.",
+    "start": 13.4,
+    "end": 13.6,
+    "id": "w38"
+  },
+  {
+    "text": "It",
+    "start": 13.6,
+    "end": 13.75,
+    "id": "w39"
+  },
+  {
+    "text": "works",
+    "start": 13.75,
+    "end": 13.99,
+    "id": "w40"
+  },
+  {
+    "text": "out",
+    "start": 13.99,
+    "end": 14.12,
+    "id": "w41"
+  },
+  {
+    "text": "which",
+    "start": 14.26,
+    "end": 14.36,
+    "id": "w42"
+  },
+  {
+    "text": "objects",
+    "start": 14.46,
+    "end": 14.84,
+    "id": "w43"
+  },
+  {
+    "text": "the",
+    "start": 14.84,
+    "end": 15.03,
+    "id": "w44"
+  },
+  {
+    "text": "server",
+    "start": 15.03,
+    "end": 15.35,
+    "id": "w45"
+  },
+  {
+    "text": "is",
+    "start": 15.36,
+    "end": 15.46,
+    "id": "w46"
+  },
+  {
+    "text": "missing.",
+    "start": 15.46,
+    "end": 16.04,
+    "id": "w47"
+  },
+  {
+    "text": "It",
+    "start": 16.04,
+    "end": 17.28,
+    "id": "w48"
+  },
+  {
+    "text": "compresses",
+    "start": 17.28,
+    "end": 17.7,
+    "id": "w49"
+  },
+  {
+    "text": "just",
+    "start": 17.7,
+    "end": 18.24,
+    "id": "w50"
+  },
+  {
+    "text": "those",
+    "start": 18.24,
+    "end": 18.91,
+    "id": "w51"
+  },
+  {
+    "text": "into",
+    "start": 18.91,
+    "end": 19.45,
+    "id": "w52"
+  },
+  {
+    "text": "one",
+    "start": 19.45,
+    "end": 19.85,
+    "id": "w53"
+  },
+  {
+    "text": "pack",
+    "start": 19.85,
+    "end": 20.27,
+    "id": "w54"
+  },
+  {
+    "text": "file",
+    "start": 20.63,
+    "end": 20.96,
+    "id": "w55"
+  },
+  {
+    "text": "and",
+    "start": 20.96,
+    "end": 21.22,
+    "id": "w56"
+  },
+  {
+    "text": "sends",
+    "start": 21.22,
+    "end": 21.63,
+    "id": "w57"
+  },
+  {
+    "text": "it.",
+    "start": 21.69,
+    "end": 21.94,
+    "id": "w58"
+  },
+  {
+    "text": "Then",
+    "start": 22.31,
+    "end": 22.42,
+    "id": "w59"
+  },
+  {
+    "text": "the",
+    "start": 22.46,
+    "end": 22.65,
+    "id": "w60"
+  },
+  {
+    "text": "server",
+    "start": 22.65,
+    "end": 23.08,
+    "id": "w61"
+  },
+  {
+    "text": "moves",
+    "start": 23.08,
+    "end": 23.4,
+    "id": "w62"
+  },
+  {
+    "text": "its",
+    "start": 23.59,
+    "end": 23.64,
+    "id": "w63"
+  },
+  {
+    "text": "branch",
+    "start": 23.64,
+    "end": 24.07,
+    "id": "w64"
+  },
+  {
+    "text": "to",
+    "start": 24.07,
+    "end": 24.09,
+    "id": "w65"
+  },
+  {
+    "text": "your",
+    "start": 24.26,
+    "end": 24.49,
+    "id": "w66"
+  },
+  {
+    "text": "commit",
+    "start": 24.49,
+    "end": 24.96,
+    "id": "w67"
+  },
+  {
+    "text": "if",
+    "start": 24.96,
+    "end": 25.09,
+    "id": "w68"
+  },
+  {
+    "text": "yours",
+    "start": 25.09,
+    "end": 25.51,
+    "id": "w69"
+  },
+  {
+    "text": "builds",
+    "start": 25.51,
+    "end": 25.87,
+    "id": "w70"
+  },
+  {
+    "text": "on",
+    "start": 25.87,
+    "end": 26.01,
+    "id": "w71"
+  },
+  {
+    "text": "its",
+    "start": 26.01,
+    "end": 26.22,
+    "id": "w72"
+  },
+  {
+    "text": "latest.",
+    "start": 26.22,
+    "end": 26.82,
+    "id": "w73"
+  },
+  {
+    "text": "Only",
+    "start": 27.03,
+    "end": 27.22,
+    "id": "w74"
+  },
+  {
+    "text": "the",
+    "start": 27.22,
+    "end": 27.4,
+    "id": "w75"
+  },
+  {
+    "text": "missing",
+    "start": 27.51,
+    "end": 28.07,
+    "id": "w76"
+  },
+  {
+    "text": "objects",
+    "start": 28.08,
+    "end": 28.67,
+    "id": "w77"
+  },
+  {
+    "text": "travel,",
+    "start": 28.67,
+    "end": 29.32,
+    "id": "w78"
+  },
+  {
+    "text": "that's",
+    "start": 29.42,
+    "end": 29.81,
+    "id": "w79"
+  },
+  {
+    "text": "why",
+    "start": 29.87,
+    "end": 30.1,
+    "id": "w80"
+  },
+  {
+    "text": "pushes",
+    "start": 30.23,
+    "end": 30.62,
+    "id": "w81"
+  },
+  {
+    "text": "are",
+    "start": 30.62,
+    "end": 30.87,
+    "id": "w82"
+  },
+  {
+    "text": "fast.",
+    "start": 30.87,
+    "end": 31.45,
+    "id": "w83"
+  },
+  {
+    "text": "Save",
+    "start": 31.67,
+    "end": 31.86,
+    "id": "w84"
+  },
+  {
+    "text": "this",
+    "start": 31.87,
+    "end": 32.22,
+    "id": "w85"
+  },
+  {
+    "text": "and",
+    "start": 32.22,
+    "end": 32.48,
+    "id": "w86"
+  },
+  {
+    "text": "follow",
+    "start": 32.48,
+    "end": 33,
+    "id": "w87"
+  },
+  {
+    "text": "for",
+    "start": 33,
+    "end": 33.26,
+    "id": "w88"
+  },
+  {
+    "text": "part",
+    "start": 33.27,
+    "end": 33.45,
+    "id": "w89"
+  },
+  {
+    "text": "82.",
+    "start": 33.62,
+    "end": 34.16,
+    "id": "w90"
+  }
+]

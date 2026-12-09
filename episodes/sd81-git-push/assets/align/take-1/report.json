@@ -1,0 +1,15 @@
+{
+  "script_words": 90,
+  "transcript_words": 91,
+  "match_ratio": 1.0,
+  "corrections": [
+    {
+      "heard": "pack file",
+      "script": "packfile,",
+      "at": 19.85
+    }
+  ],
+  "dropped_transcript_words": [],
+  "unheard_script_words": [],
+  "verdict": "ok"
+}

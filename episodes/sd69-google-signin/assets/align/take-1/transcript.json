@@ -1,0 +1,530 @@
+[
+  {
+    "text": "You",
+    "start": 0.15,
+    "end": 0.24,
+    "id": "w0"
+  },
+  {
+    "text": "tap",
+    "start": 0.24,
+    "end": 0.48,
+    "id": "w1"
+  },
+  {
+    "text": "Sign",
+    "start": 0.48,
+    "end": 0.79,
+    "id": "w2"
+  },
+  {
+    "text": "In",
+    "start": 0.79,
+    "end": 0.95,
+    "id": "w3"
+  },
+  {
+    "text": "with",
+    "start": 0.95,
+    "end": 1.26,
+    "id": "w4"
+  },
+  {
+    "text": "Google,",
+    "start": 1.26,
+    "end": 1.88,
+    "id": "w5"
+  },
+  {
+    "text": "and",
+    "start": 1.88,
+    "end": 2.06,
+    "id": "w6"
+  },
+  {
+    "text": "you're",
+    "start": 2.07,
+    "end": 2.41,
+    "id": "w7"
+  },
+  {
+    "text": "in.",
+    "start": 2.41,
+    "end": 2.74,
+    "id": "w8"
+  },
+  {
+    "text": "Five",
+    "start": 2.88,
+    "end": 3.02,
+    "id": "w9"
+  },
+  {
+    "text": "steps",
+    "start": 3.07,
+    "end": 3.37,
+    "id": "w10"
+  },
+  {
+    "text": "just",
+    "start": 3.37,
+    "end": 3.64,
+    "id": "w11"
+  },
+  {
+    "text": "happen.",
+    "start": 3.64,
+    "end": 4.08,
+    "id": "w12"
+  },
+  {
+    "text": "The",
+    "start": 4.23,
+    "end": 4.28,
+    "id": "w13"
+  },
+  {
+    "text": "app",
+    "start": 4.28,
+    "end": 4.48,
+    "id": "w14"
+  },
+  {
+    "text": "sends",
+    "start": 4.48,
+    "end": 4.81,
+    "id": "w15"
+  },
+  {
+    "text": "your",
+    "start": 4.81,
+    "end": 5.08,
+    "id": "w16"
+  },
+  {
+    "text": "browser",
+    "start": 5.08,
+    "end": 5.54,
+    "id": "w17"
+  },
+  {
+    "text": "to",
+    "start": 5.54,
+    "end": 5.56,
+    "id": "w18"
+  },
+  {
+    "text": "Google,",
+    "start": 5.95,
+    "end": 6.24,
+    "id": "w19"
+  },
+  {
+    "text": "saying",
+    "start": 6.24,
+    "end": 6.51,
+    "id": "w20"
+  },
+  {
+    "text": "which",
+    "start": 6.96,
+    "end": 7.03,
+    "id": "w21"
+  },
+  {
+    "text": "app",
+    "start": 7.03,
+    "end": 7.21,
+    "id": "w22"
+  },
+  {
+    "text": "it",
+    "start": 7.25,
+    "end": 7.36,
+    "id": "w23"
+  },
+  {
+    "text": "is.",
+    "start": 7.44,
+    "end": 7.76,
+    "id": "w24"
+  },
+  {
+    "text": "You",
+    "start": 7.91,
+    "end": 7.98,
+    "id": "w25"
+  },
+  {
+    "text": "log",
+    "start": 7.98,
+    "end": 8.2,
+    "id": "w26"
+  },
+  {
+    "text": "in",
+    "start": 8.2,
+    "end": 8.24,
+    "id": "w27"
+  },
+  {
+    "text": "on",
+    "start": 8.38,
+    "end": 8.5,
+    "id": "w28"
+  },
+  {
+    "text": "Google's",
+    "start": 8.5,
+    "end": 9.1,
+    "id": "w29"
+  },
+  {
+    "text": "page",
+    "start": 9.1,
+    "end": 9.24,
+    "id": "w30"
+  },
+  {
+    "text": "so",
+    "start": 9.24,
+    "end": 9.63,
+    "id": "w31"
+  },
+  {
+    "text": "the",
+    "start": 9.63,
+    "end": 9.77,
+    "id": "w32"
+  },
+  {
+    "text": "app",
+    "start": 9.77,
+    "end": 9.99,
+    "id": "w33"
+  },
+  {
+    "text": "never",
+    "start": 9.99,
+    "end": 10.19,
+    "id": "w34"
+  },
+  {
+    "text": "sees",
+    "start": 10.64,
+    "end": 10.66,
+    "id": "w35"
+  },
+  {
+    "text": "your",
+    "start": 10.66,
+    "end": 10.96,
+    "id": "w36"
+  },
+  {
+    "text": "password.",
+    "start": 10.96,
+    "end": 11.68,
+    "id": "w37"
+  },
+  {
+    "text": "Google",
+    "start": 12,
+    "end": 12.24,
+    "id": "w38"
+  },
+  {
+    "text": "sends",
+    "start": 12.24,
+    "end": 12.57,
+    "id": "w39"
+  },
+  {
+    "text": "you",
+    "start": 12.57,
+    "end": 12.77,
+    "id": "w40"
+  },
+  {
+    "text": "back",
+    "start": 12.77,
+    "end": 13.03,
+    "id": "w41"
+  },
+  {
+    "text": "with",
+    "start": 13.03,
+    "end": 13.29,
+    "id": "w42"
+  },
+  {
+    "text": "a",
+    "start": 13.29,
+    "end": 13.31,
+    "id": "w43"
+  },
+  {
+    "text": "one-time",
+    "start": 13.55,
+    "end": 13.87,
+    "id": "w44"
+  },
+  {
+    "text": "code.",
+    "start": 13.91,
+    "end": 14.27,
+    "id": "w45"
+  },
+  {
+    "text": "The",
+    "start": 14.55,
+    "end": 14.59,
+    "id": "w46"
+  },
+  {
+    "text": "app's",
+    "start": 14.59,
+    "end": 14.88,
+    "id": "w47"
+  },
+  {
+    "text": "server",
+    "start": 15.04,
+    "end": 15.28,
+    "id": "w48"
+  },
+  {
+    "text": "trades",
+    "start": 15.28,
+    "end": 15.66,
+    "id": "w49"
+  },
+  {
+    "text": "that",
+    "start": 15.66,
+    "end": 15.86,
+    "id": "w50"
+  },
+  {
+    "text": "code,",
+    "start": 16.16,
+    "end": 16.32,
+    "id": "w51"
+  },
+  {
+    "text": "plus",
+    "start": 16.32,
+    "end": 16.66,
+    "id": "w52"
+  },
+  {
+    "text": "its",
+    "start": 16.66,
+    "end": 16.82,
+    "id": "w53"
+  },
+  {
+    "text": "secret",
+    "start": 17.28,
+    "end": 17.42,
+    "id": "w54"
+  },
+  {
+    "text": "for",
+    "start": 17.42,
+    "end": 17.67,
+    "id": "w55"
+  },
+  {
+    "text": "tokens.",
+    "start": 17.67,
+    "end": 18.32,
+    "id": "w56"
+  },
+  {
+    "text": "Google",
+    "start": 18.64,
+    "end": 18.96,
+    "id": "w57"
+  },
+  {
+    "text": "signs",
+    "start": 19.1,
+    "end": 19.5,
+    "id": "w58"
+  },
+  {
+    "text": "the",
+    "start": 19.5,
+    "end": 19.77,
+    "id": "w59"
+  },
+  {
+    "text": "ID",
+    "start": 19.77,
+    "end": 19.94,
+    "id": "w60"
+  },
+  {
+    "text": "token,",
+    "start": 19.95,
+    "end": 20.64,
+    "id": "w61"
+  },
+  {
+    "text": "which",
+    "start": 20.64,
+    "end": 20.91,
+    "id": "w62"
+  },
+  {
+    "text": "says",
+    "start": 21.36,
+    "end": 21.49,
+    "id": "w63"
+  },
+  {
+    "text": "who",
+    "start": 21.49,
+    "end": 21.76,
+    "id": "w64"
+  },
+  {
+    "text": "you",
+    "start": 21.84,
+    "end": 22.05,
+    "id": "w65"
+  },
+  {
+    "text": "are.",
+    "start": 22.05,
+    "end": 22.4,
+    "id": "w66"
+  },
+  {
+    "text": "The",
+    "start": 22.71,
+    "end": 22.78,
+    "id": "w67"
+  },
+  {
+    "text": "app",
+    "start": 22.93,
+    "end": 23.17,
+    "id": "w68"
+  },
+  {
+    "text": "checks",
+    "start": 23.26,
+    "end": 23.81,
+    "id": "w69"
+  },
+  {
+    "text": "it.",
+    "start": 23.81,
+    "end": 24.21,
+    "id": "w70"
+  },
+  {
+    "text": "No",
+    "start": 24.47,
+    "end": 24.53,
+    "id": "w71"
+  },
+  {
+    "text": "password",
+    "start": 24.53,
+    "end": 25.34,
+    "id": "w72"
+  },
+  {
+    "text": "shared.",
+    "start": 25.42,
+    "end": 26.3,
+    "id": "w73"
+  },
+  {
+    "text": "The",
+    "start": 26.3,
+    "end": 26.6,
+    "id": "w74"
+  },
+  {
+    "text": "app",
+    "start": 26.6,
+    "end": 26.75,
+    "id": "w75"
+  },
+  {
+    "text": "just",
+    "start": 27.2,
+    "end": 27.3,
+    "id": "w76"
+  },
+  {
+    "text": "trusts",
+    "start": 27.3,
+    "end": 27.88,
+    "id": "w77"
+  },
+  {
+    "text": "Google's",
+    "start": 27.92,
+    "end": 28.62,
+    "id": "w78"
+  },
+  {
+    "text": "signed",
+    "start": 28.77,
+    "end": 29.01,
+    "id": "w79"
+  },
+  {
+    "text": "answer.",
+    "start": 29.1,
+    "end": 29.59,
+    "id": "w80"
+  },
+  {
+    "text": "Save",
+    "start": 30.16,
+    "end": 30.28,
+    "id": "w81"
+  },
+  {
+    "text": "this",
+    "start": 30.32,
+    "end": 30.48,
+    "id": "w82"
+  },
+  {
+    "text": "and",
+    "start": 30.62,
+    "end": 30.8,
+    "id": "w83"
+  },
+  {
+    "text": "follow",
+    "start": 30.8,
+    "end": 31.24,
+    "id": "w84"
+  },
+  {
+    "text": "for",
+    "start": 31.24,
+    "end": 31.46,
+    "id": "w85"
+  },
+  {
+    "text": "part",
+    "start": 31.46,
+    "end": 31.49,
+    "id": "w86"
+  },
+  {
+    "text": "70.",
+    "start": 31.87,
+    "end": 32.24,
+    "id": "w87"
+  }
+]

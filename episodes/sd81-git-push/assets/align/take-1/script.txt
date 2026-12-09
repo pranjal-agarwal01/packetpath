@@ -1,0 +1,15 @@
+You type git push, and your work is on GitHub. Five things just happened.
+
+Your commits, folders and files are objects, each named by a hash of its content.
+
+Git asks the server which commit each branch points to.
+
+It works out which objects the server is missing.
+
+It compresses just those into one packfile, and sends it.
+
+Then the server moves its branch to your commit, if yours builds on its latest.
+
+Only the missing objects travel. That's why pushes are fast.
+
+Save this, and follow for part eighty-two.

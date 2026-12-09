@@ -1,0 +1,15 @@
+A celebrity with fifty million followers posts once. Whose feed gets it, and when?
+
+With fan-out on write, your new post's ID is copied into every follower's feed.
+
+Reading a feed is then fast: just fetch that ready-made list.
+
+But a celebrity post means millions of writes at once.
+
+With fan-out on read, celebrity posts are merged in when you open the app.
+
+So big feeds often mix both: push for most, pull for celebrities.
+
+Precompute for most, merge for the famous.
+
+Save this, and follow for part seventy-seven.

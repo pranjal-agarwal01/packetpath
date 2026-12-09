@@ -1,0 +1,15 @@
+{
+  "script_words": 83,
+  "transcript_words": 84,
+  "match_ratio": 0.995,
+  "corrections": [
+    {
+      "heard": "on scene",
+      "script": "unseen,",
+      "at": 29.04
+    }
+  ],
+  "dropped_transcript_words": [],
+  "unheard_script_words": [],
+  "verdict": "ok"
+}

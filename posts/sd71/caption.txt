@@ -1,0 +1,13 @@
+You post a photo and your friends see it in seconds. Part one of designing a news feed: where your post actually lives.
+
+1. Upload: the photo goes straight to object storage (think S3). Not the database.
+2. API: one call. Create post, with your caption and the photo's link.
+3. Row: the post service saves one small row with the ID, the author, the caption and the time, and nothing that grows when you get popular.
+4. ID: it sorts by time (Snowflake-style, like Part 31). Newest first is free.
+5. Graph: a separate follows table knows who should see your post. Getting it into their feeds is part two.
+
+Media to storage, posts to rows. Small writes stay fast. I'd draw exactly this in an interview before I'd even mention the feed, because every later choice depends on it.
+
+Save it for your next interview. Part seventy-two drops tonight.
+
+#systemdesign #newsfeed #databases #backend #softwareengineering

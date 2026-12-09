@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+  <head><meta charset="UTF-8"></head>
+  <body>
+    <template>
+      <style>
+        @font-face { font-family: "Geist"; src: url("fonts/Geist-400.woff2") format("woff2"); font-weight: 400; }
+@font-face { font-family: "Geist"; src: url("fonts/Geist-500.woff2") format("woff2"); font-weight: 500; }
+@font-face { font-family: "Geist"; src: url("fonts/Geist-600.woff2") format("woff2"); font-weight: 600; }
+@font-face { font-family: "Geist"; src: url("fonts/Geist-700.woff2") format("woff2"); font-weight: 700; }
+@font-face { font-family: "Geist Mono"; src: url("fonts/GeistMono-400.woff2") format("woff2"); font-weight: 400; }
+@font-face { font-family: "Geist Mono"; src: url("fonts/GeistMono-500.woff2") format("woff2"); font-weight: 500; }
+@font-face { font-family: "Geist Mono"; src: url("fonts/GeistMono-600.woff2") format("woff2"); font-weight: 600; }
+
+        #root { position: absolute; inset: 0; font-family: "Geist", sans-serif; }
+        #cap-layer { position: absolute; inset: 0; }
+        .cap-group { position: absolute; left: 60px; right: 60px; top: 244px; text-align: center;
+          font: 500 54px/1.2 "Geist", sans-serif; letter-spacing: -0.012em; color: #8c8c8a; }
+        .cap-w { display: inline-block; position: relative; margin: 0 0.12em; will-change: transform, opacity, filter; }
+        .cap-w.k { color: #f2f2f0; font-weight: 600; }
+        .cap-u { position: absolute; left: 0; right: 0; bottom: -2px; height: 4px; background: #f2f2f0; border-radius: 2px; }
+      </style>
+
+      <div id="root" data-composition-id="captions" data-width="1080" data-height="1920"><div id="cap-layer"></div></div>
+
+      <script>
+        var CAPS = {"total": 37.29, "groups": [[{"w": "Your", "s": 0.348, "e": 0.686, "k": false}, {"w": "design", "s": 0.686, "e": 1.148, "k": false}, {"w": "works", "s": 1.148, "e": 1.548, "k": false}, {"w": "for", "s": 1.548, "e": 1.825, "k": false}, {"w": "a", "s": 1.825, "e": 1.978, "k": false}, {"w": "thousand", "s": 1.978, "e": 2.563, "k": true}, {"w": "users.", "s": 2.563, "e": 2.963, "k": false}], [{"w": "At", "s": 3.233, "e": 3.247, "k": false}, {"w": "a", "s": 3.356, "e": 3.526, "k": false}, {"w": "million,", "s": 3.526, "e": 4.103, "k": true}, {"w": "something", "s": 4.313, "e": 4.901, "k": false}, {"w": "breaks", "s": 4.901, "e": 5.32, "k": true}, {"w": "first.", "s": 5.32, "e": 5.684, "k": true}], [{"w": "Find", "s": 5.985, "e": 6.303, "k": true}, {"w": "it.", "s": 6.303, "e": 6.505, "k": false}], [{"w": "Pick", "s": 6.955, "e": 7.251, "k": false}, {"w": "one", "s": 7.251, "e": 7.494, "k": true}, {"w": "request,", "s": 7.494, "e": 7.953, "k": true}, {"w": "and", "s": 7.953, "e": 8.196, "k": false}, {"w": "follow", "s": 8.196, "e": 8.601, "k": true}, {"w": "it", "s": 8.601, "e": 8.79, "k": false}, {"w": "through", "s": 8.885, "e": 9.154, "k": false}, {"w": "every", "s": 9.241, "e": 9.722, "k": true}, {"w": "box.", "s": 9.722, "e": 10.056, "k": true}], [{"w": "Put", "s": 10.506, "e": 10.756, "k": false}, {"w": "a", "s": 10.756, "e": 10.895, "k": false}, {"w": "rough", "s": 10.895, "e": 11.256, "k": true}, {"w": "number", "s": 11.256, "e": 11.673, "k": true}, {"w": "on", "s": 11.673, "e": 11.868, "k": false}, {"w": "each:", "s": 11.868, "e": 12.174, "k": false}], [{"w": "requests", "s": 12.434, "e": 13.027, "k": true}, {"w": "per", "s": 13.027, "e": 13.308, "k": false}, {"w": "second,", "s": 13.308, "e": 13.776, "k": true}, {"w": "or", "s": 14.038, "e": 14.4, "k": false}, {"w": "data", "s": 14.524, "e": 15.031, "k": true}, {"w": "per", "s": 15.129, "e": 15.408, "k": false}, {"w": "day.", "s": 15.408, "e": 15.687, "k": true}], [{"w": "Compare", "s": 16.138, "e": 16.641, "k": true}, {"w": "each", "s": 16.735, "e": 16.995, "k": false}, {"w": "with", "s": 16.995, "e": 17.254, "k": false}, {"w": "what", "s": 17.254, "e": 17.513, "k": false}, {"w": "one", "s": 17.513, "e": 17.725, "k": true}, {"w": "machine", "s": 17.725, "e": 18.126, "k": true}, {"w": "can", "s": 18.126, "e": 18.338, "k": false}, {"w": "handle.", "s": 18.338, "e": 18.692, "k": true}], [{"w": "The", "s": 19.141, "e": 19.369, "k": false}, {"w": "first", "s": 19.369, "e": 19.697, "k": true}, {"w": "box", "s": 19.697, "e": 19.924, "k": false}, {"w": "over", "s": 19.924, "e": 20.202, "k": false}, {"w": "its", "s": 20.202, "e": 20.429, "k": false}, {"w": "limit", "s": 20.429, "e": 20.758, "k": true}, {"w": "is", "s": 20.758, "e": 20.934, "k": false}, {"w": "the", "s": 20.934, "e": 21.162, "k": false}, {"w": "bottleneck.", "s": 21.162, "e": 21.742, "k": true}], [{"w": "Often", "s": 22.169, "e": 22.561, "k": false}, {"w": "the", "s": 22.561, "e": 22.832, "k": false}, {"w": "database.", "s": 22.832, "e": 23.405, "k": true}], [{"w": "Fix", "s": 23.856, "e": 24.065, "k": true}, {"w": "it,", "s": 24.065, "e": 24.227, "k": false}, {"w": "with", "s": 24.554, "e": 24.841, "k": false}, {"w": "a", "s": 24.841, "e": 24.971, "k": false}, {"w": "cache,", "s": 24.971, "e": 25.31, "k": true}, {"w": "replicas", "s": 25.435, "e": 25.861, "k": true}, {"w": "or", "s": 25.861, "e": 26.018, "k": false}, {"w": "sharding,", "s": 26.018, "e": 26.445, "k": true}], [{"w": "then", "s": 26.445, "e": 26.691, "k": false}, {"w": "look", "s": 27.051, "e": 27.283, "k": false}, {"w": "for", "s": 27.283, "e": 27.473, "k": false}, {"w": "the", "s": 27.473, "e": 27.663, "k": false}, {"w": "next", "s": 27.663, "e": 27.895, "k": true}, {"w": "one.", "s": 27.895, "e": 28.085, "k": false}], [{"w": "Follow", "s": 28.535, "e": 28.933, "k": true}, {"w": "the", "s": 28.933, "e": 29.172, "k": false}, {"w": "request,", "s": 29.172, "e": 29.623, "k": false}, {"w": "count,", "s": 29.829, "e": 30.191, "k": true}], [{"w": "and", "s": 30.487, "e": 30.91, "k": false}, {"w": "fix", "s": 30.91, "e": 31.333, "k": true}, {"w": "the", "s": 31.476, "e": 31.583, "k": false}, {"w": "first", "s": 31.737, "e": 32.062, "k": true}, {"w": "thing", "s": 32.169, "e": 32.515, "k": false}, {"w": "that", "s": 32.515, "e": 32.808, "k": false}, {"w": "breaks.", "s": 32.808, "e": 33.207, "k": true}], [{"w": "Save", "s": 33.657, "e": 33.944, "k": true}, {"w": "this,", "s": 33.944, "e": 34.231, "k": false}, {"w": "and", "s": 34.231, "e": 34.466, "k": false}, {"w": "follow", "s": 34.668, "e": 35.065, "k": true}, {"w": "for", "s": 35.065, "e": 35.304, "k": false}, {"w": "part", "s": 35.304, "e": 35.595, "k": true}, {"w": "eighty.", "s": 35.595, "e": 35.992, "k": true}]]};
+        (function () {
+          var root = document.getElementById("cap-layer");
+          var tl = gsap.timeline({ paused: true });
+          var groups = CAPS.groups, gate = 0;
+          groups.forEach(function (grp, gi) {
+            var box = document.createElement("div");
+            box.className = "cap-group";
+            box.id = "cap-" + gi;
+            root.appendChild(box);
+            grp.forEach(function (w, wi) {
+              var span = document.createElement("span");
+              span.className = "cap-w" + (w.k ? " k" : "");
+              span.textContent = w.w;
+              box.appendChild(span);
+              if (wi < grp.length - 1) box.appendChild(document.createTextNode(" "));
+              var t = Math.max(0, w.s - 0.05, gate);
+              tl.fromTo(span, { opacity: 0, y: 6 },
+                { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, t);
+              if (w.k) {
+                var u = document.createElement("span");
+                u.className = "cap-u";
+                span.appendChild(u);
+                tl.fromTo(u, { scaleX: 0, transformOrigin: "0% 50%" },
+                  { scaleX: 1, duration: 0.32, ease: "power3.out" }, t + 0.08);
+              }
+            });
+            var next = groups[gi + 1];
+            if (next) {
+              var out = Math.max(grp[grp.length - 1].e + 0.02, next[0].s - 0.26);
+              tl.fromTo(box, { opacity: 1, filter: "blur(0px)" },
+                { opacity: 0, filter: "blur(8px)", duration: 0.16, ease: "power2.in", immediateRender: false }, out);
+              gate = out + 0.17;
+            }
+          });
+          window.__timelines["captions"] = tl;
+        })();
+      </script>
+    </template>
+  </body>
+</html>

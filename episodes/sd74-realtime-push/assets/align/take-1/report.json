@@ -1,0 +1,25 @@
+{
+  "script_words": 87,
+  "transcript_words": 91,
+  "match_ratio": 1.0,
+  "corrections": [
+    {
+      "heard": "Web sockets.",
+      "script": "WebSockets:",
+      "at": 19.85
+    },
+    {
+      "heard": "any time.",
+      "script": "anytime.",
+      "at": 22.96
+    },
+    {
+      "heard": "web sockets.",
+      "script": "WebSockets.",
+      "at": 31.25
+    }
+  ],
+  "dropped_transcript_words": [],
+  "unheard_script_words": [],
+  "verdict": "ok"
+}

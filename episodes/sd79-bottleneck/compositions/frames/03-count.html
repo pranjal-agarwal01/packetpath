@@ -1,0 +1,132 @@
+<!doctype html>
+<html>
+  <head><meta charset="UTF-8" /></head>
+  <body>
+    <template>
+      <style>
+        @font-face { font-family: "Geist"; src: url("fonts/Geist-400.woff2") format("woff2"); font-weight: 400; }
+@font-face { font-family: "Geist"; src: url("fonts/Geist-500.woff2") format("woff2"); font-weight: 500; }
+@font-face { font-family: "Geist"; src: url("fonts/Geist-600.woff2") format("woff2"); font-weight: 600; }
+@font-face { font-family: "Geist"; src: url("fonts/Geist-700.woff2") format("woff2"); font-weight: 700; }
+@font-face { font-family: "Geist Mono"; src: url("fonts/GeistMono-400.woff2") format("woff2"); font-weight: 400; }
+@font-face { font-family: "Geist Mono"; src: url("fonts/GeistMono-500.woff2") format("woff2"); font-weight: 500; }
+@font-face { font-family: "Geist Mono"; src: url("fonts/GeistMono-600.woff2") format("woff2"); font-weight: 600; }
+
+        .pw { position: absolute; inset: 0; will-change: opacity, filter; }
+.pw svg { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; overflow: visible; }
+.edge { stroke: #9a9a98; stroke-width: 2.4; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+.edge-back { stroke: #3c3c3a; stroke-width: 1.8; fill: none; }
+.hi .edge { stroke: #f2f2f0; stroke-width: 3; }
+.hi .edge-back { stroke: #6a6a68; }
+.face { fill: #0b0b0b; stroke: none; }
+.solid { stroke: none; }
+.solid-y { fill: #f2f2f0; }
+.solid-x { fill: #b9b9b7; }
+.solid-z { fill: #d8d8d6; }
+.solid-edge { stroke: #050505; stroke-width: 1.2; fill: none; }
+.ln { stroke: #8c8c8a; stroke-width: 2.4; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+.ln-dim { stroke: #3c3c3a; stroke-width: 2; fill: none; stroke-linecap: round; }
+.ln-fg { stroke: #f2f2f0; stroke-width: 3; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+.dash { stroke: #8c8c8a; stroke-width: 2.4; stroke-dasharray: 2 10; stroke-linecap: round; fill: none; }
+.card { fill: #0b0b0b; stroke: #8c8c8a; stroke-width: 2.4; }
+.card-fg { fill: #0b0b0b; stroke: #f2f2f0; stroke-width: 2.6; }
+.fg { fill: #f2f2f0; }
+.bgfill { fill: #050505; }
+.mono { font: 400 30px "Geist Mono", monospace; fill: #8c8c8a; letter-spacing: 0.02em; }
+.mono-fg { font: 500 30px "Geist Mono", monospace; fill: #f2f2f0; letter-spacing: 0.02em; }
+.lab { font: 500 28px "Geist Mono", monospace; fill: #8c8c8a; letter-spacing: 0.1em; }
+.lab-fg { font: 500 28px "Geist Mono", monospace; fill: #f2f2f0; letter-spacing: 0.1em; }
+.pill { fill: #f2f2f0; }
+.pill-o { fill: #050505; stroke: #f2f2f0; stroke-width: 2.4; }
+.pill-t { font: 500 28px "Geist Mono", monospace; fill: #050505; letter-spacing: 0.04em; }
+.pill-ot { font: 500 28px "Geist Mono", monospace; fill: #f2f2f0; letter-spacing: 0.04em; }
+.sans { font-family: "Geist", sans-serif; fill: #f2f2f0; }
+.mid { text-anchor: middle; }
+.end { text-anchor: end; }
+.usr { fill: #f2f2f0; }
+.dead .edge { stroke: #6e6e6c; stroke-dasharray: 7 9; }
+.dead .edge-back { stroke: #2a2a28; stroke-dasharray: 5 9; }
+.ping { fill: none; stroke: #f2f2f0; stroke-width: 3; }
+.chk-c { fill: #f2f2f0; }
+.chk-m { stroke: #050505; stroke-width: 3.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+.x-c { fill: #050505; stroke: #8c8c8a; stroke-width: 2.4; }
+.x-m { stroke: #f2f2f0; stroke-width: 3.4; fill: none; stroke-linecap: round; }
+.dotf { fill: #8c8c8a; }
+.txtl { stroke: #5e5e5c; stroke-width: 6; stroke-linecap: round; fill: none; }
+.cyl { fill: #0b0b0b; stroke: #9a9a98; stroke-width: 2.4; }
+.cyl-top { fill: #0b0b0b; stroke: #9a9a98; stroke-width: 2.4; }
+.cyl-band { fill: none; stroke: #4a4a48; stroke-width: 2; }
+.bar-t { stroke: #2a2a28; stroke-width: 18; stroke-linecap: round; fill: none; }
+.bar-f { stroke: #f2f2f0; stroke-width: 18; stroke-linecap: round; fill: none; }
+.ring { fill: none; stroke: #f2f2f0; stroke-width: 4; }
+.ring-t { fill: none; stroke: #2a2a28; stroke-width: 4; }
+.bkt { fill: #0b0b0b; stroke: #c9c9c7; stroke-width: 3; stroke-linejoin: round; }
+.bkt-rim { stroke: #f2f2f0; stroke-width: 4; stroke-linecap: round; fill: none; }
+.tok { fill: #f2f2f0; }
+.tok-in { fill: none; stroke: #050505; stroke-width: 3; }
+.usr-h { fill: none; stroke: #f2f2f0; stroke-width: 3; }
+.usr-b { fill: none; stroke: #f2f2f0; stroke-width: 3; stroke-linecap: round; }
+.q-c { fill: #050505; stroke: #f2f2f0; stroke-width: 2.6; }
+.q-t { font: 600 32px "Geist Mono", monospace; fill: #f2f2f0; text-anchor: middle; }
+.doc { fill: #f2f2f0; stroke: none; }
+.doc-l { stroke: #050505; stroke-width: 2.6; stroke-linecap: round; fill: none; }
+.k-dash { fill: #0b0b0b; stroke: #8c8c8a; stroke-width: 2.4; stroke-dasharray: 10 9; }
+.k-cyl-on { stroke: #f2f2f0; stroke-width: 3; }
+.k-usr-d { fill: none; stroke: #6e6e6c; stroke-width: 3; stroke-linecap: round; }
+.k-cloud { fill: #0b0b0b; stroke: #f2f2f0; stroke-width: 3; stroke-linejoin: round; }
+.k-pg { fill: #0b0b0b; stroke: #8c8c8a; stroke-width: 2.4; stroke-linejoin: round; }
+.k-pg-on { fill: #0b0b0b; stroke: #f2f2f0; stroke-width: 2.8; stroke-linejoin: round; }
+.k-l { stroke: #4a4a48; stroke-width: 6; stroke-linecap: round; fill: none; }
+.k-l-on { stroke: #b9b9b7; stroke-width: 6; stroke-linecap: round; fill: none; }
+.k-env { fill: #0b0b0b; stroke: #8c8c8a; stroke-width: 2.6; stroke-linejoin: round; }
+.k-env-on { fill: #0b0b0b; stroke: #f2f2f0; stroke-width: 3; stroke-linejoin: round; }
+.k-flap { fill: none; stroke: #8c8c8a; stroke-width: 2.6; stroke-linejoin: round; }
+.k-flap-on { fill: none; stroke: #f2f2f0; stroke-width: 3; stroke-linejoin: round; }
+.k-lock { fill: #f2f2f0; }
+.k-shk { fill: none; stroke: #f2f2f0; stroke-width: 6; stroke-linecap: round; }
+.k-hole { fill: #050505; }
+.k-key { fill: none; stroke: #f2f2f0; stroke-width: 5; stroke-linecap: round; }
+.k-key-d { fill: none; stroke: #6e6e6c; stroke-width: 5; stroke-linecap: round; }
+.k-strike { stroke: #f2f2f0; stroke-width: 4; stroke-linecap: round; fill: none; }
+.k-big { font: 600 96px "Geist Mono", monospace; fill: #f2f2f0; text-anchor: middle; letter-spacing: 0.02em; }
+.k-num { font: 600 56px "Geist Mono", monospace; fill: #f2f2f0; text-anchor: middle; }
+.k-num-d { font: 600 56px "Geist Mono", monospace; fill: #5e5e5c; text-anchor: middle; }
+.k-code { font: 500 32px "Geist Mono", monospace; fill: #f2f2f0; letter-spacing: 0.01em; }
+.k-code-d { font: 400 32px "Geist Mono", monospace; fill: #8c8c8a; letter-spacing: 0.01em; }
+.sm { font-size: 24px; }
+
+.s3-ring { fill: none; stroke: #f2f2f0; stroke-width: 3; stroke-dasharray: 8 7; }
+.s3-floor { stroke: #f2f2f0; stroke-width: 4; stroke-dasharray: 10 8; fill: none; }
+
+        #root { position: absolute; inset: 0; }
+      </style>
+      <div id="root" data-composition-id="f03-count" data-width="1080" data-height="1920">
+        <div id="f03-count-pw" class="pw"><svg id="f03-count-svg" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg"></svg></div>
+      </div>
+      <script>
+        var G = (function () { var NS = "http://www.w3.org/2000/svg"; function el(tag, attrs, parent) { var n = document.createElementNS(NS, tag); for (var k in attrs) n.setAttribute(k, attrs[k]); if (parent) parent.appendChild(n); return n; } function persp(o) { var cy = Math.cos(o.yaw), sy = Math.sin(o.yaw), cp = Math.cos(o.pitch), sp = Math.sin(o.pitch); return function (p) { var x = p[0] * cy + p[2] * sy, z = -p[0] * sy + p[2] * cy, y = p[1]; var y2 = y * cp - z * sp, z2 = y * sp + z * cp; var s = o.f / (o.dist - z2); return [o.cx + x * s, o.cy - y2 * s, -z2]; }; } function iso(o) { var yaw = o.yaw == null ? -0.6 : o.yaw, pitch = o.pitch == null ? 0.5 : o.pitch; var cy = Math.cos(yaw), sy = Math.sin(yaw), cp = Math.cos(pitch), sp = Math.sin(pitch); return function (p) { var x = p[0] * cy + p[2] * sy, z = -p[0] * sy + p[2] * cy, y = p[1]; var y2 = y * cp - z * sp, z2 = y * sp + z * cp; return [o.ox + x * o.k, o.oy - y2 * o.k, -z2]; }; } function box(project, at, size) { var V = []; for (var i = 0; i < 2; i++) for (var j = 0; j < 2; j++) for (var k = 0; k < 2; k++) V.push(project([at[0] + i * size[0], at[1] + j * size[1], at[2] + k * size[2]])); var far = 0; for (var n = 1; n < 8; n++) if (V[n][2] > V[far][2]) far = n; var front = [], back = []; for (var a = 0; a < 8; a++) for (var b = a + 1; b < 8; b++) { var d = a ^ b; if (d !== 1 && d !== 2 && d !== 4) continue; (a === far || b === far ? back : front).push([V[a], V[b]]); } var faces = []; [[4, "x"], [2, "y"], [1, "z"]].forEach(function (ax) { [0, 1].forEach(function (side) { var idx = []; for (var q = 0; q < 8; q++) if (((q & ax[0]) ? 1 : 0) === side) idx.push(q); if (idx.indexOf(far) !== -1) return; var o = idx.slice().sort(function (p, r) { return p - r; }); var ring = [o[0], o[1], o[3], o[2]]; faces.push({ axis: ax[1], side: side, pts: ring.map(function (q) { return V[q]; }) }); }); }); return { v: V, front: front, back: back, faces: faces }; } function seg(edges) { return edges.map(function (e) { return "M" + e[0][0].toFixed(1) + " " + e[0][1].toFixed(1) + "L" + e[1][0].toFixed(1) + " " + e[1][1].toFixed(1); }).join(""); } function poly(pts) { return "M" + pts.map(function (p) { return p[0].toFixed(1) + " " + p[1].toFixed(1); }).join("L") + "Z"; } function wire(g, B, o) { o = o || {}; el("path", { d: seg(B.back), class: "edge-back" }, g); if (o.fill) B.faces.forEach(function (f) { el("path", { d: poly(f.pts), class: "face face-" + f.axis }, g); }); el("path", { d: seg(B.front), class: "edge" }, g); return g; } function solid(g, B) { B.faces.forEach(function (f) { el("path", { d: poly(f.pts), class: "solid solid-" + f.axis }, g); }); el("path", { d: seg(B.front), class: "solid-edge" }, g); return g; } function rnd(i) { var x = Math.sin(i * 127.1 + 311.7) * 43758.5453; return x - Math.floor(x); } function pill(parent, x, y, text, o) { o = o || {}; var size = o.size || 28, track = o.track == null ? 0.04 : o.track; var w = text.length * size * (0.6 + track) + 2 * (o.pad || 16), h = o.h || 48; var x0 = o.align === "mid" ? x - w / 2 : o.align === "end" ? x - w : x; var g = el("g", {}, parent); el("rect", { x: x0, y: y - h / 2, width: w, height: h, rx: 7, class: o.outline ? "pill-o" : "pill" }, g); var t = el("text", { x: x0 + (o.pad || 16), y: y + size * 0.36, class: o.outline ? "pill-ot" : "pill-t" }, g); if (o.size) t.setAttribute("style", "font-size:" + size + "px"); t.textContent = text; g.w = w; return g; } function draw(tl, node, at, dur, ease) { var len = node.getTotalLength(); tl.fromTo(node, { attr: { "stroke-dasharray": len + " " + len, "stroke-dashoffset": len } }, { attr: { "stroke-dashoffset": 0 }, duration: dur || 0.5, ease: ease || "power2.inOut" }, at); return len; } function seam(tl, wrap, cues, kind) { if (!cues.first) tl.fromTo(wrap, { opacity: 0, filter: "blur(6px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.45, ease: "power2.out" }, 0.02); if (!cues.last) tl.fromTo(wrap, { opacity: 1, filter: "blur(0px)" }, { opacity: 0, filter: "blur(6px)", duration: 0.3, ease: "power2.in", immediateRender: false }, cues.out - 0.32); } function punches() {} function bubble(parent, x, y, text, o) { o = o || {}; var size = o.size || 30, w = text.length * size * 0.6 + 40, h = size + 30; var x0 = o.align === "end" ? x - w : o.align === "mid" ? x - w / 2 : x; var g = el("g", {}, parent); var tx = o.tail === "right" ? x0 + w - 34 : o.tail === "mid" ? x0 + w / 2 - 8 : x0 + 26; el("path", { d: "M" + tx + " " + (y + h / 2 - 2) + "l8 18l10 -18z", class: o.outline ? "pill-o" : "pill" }, g); el("rect", { x: x0, y: y - h / 2, width: w, height: h, rx: h / 2, class: o.outline ? "pill-o" : "pill" }, g); var t = el("text", { x: x0 + 20, y: y + size * 0.36, class: o.outline ? "pill-ot" : "pill-t" }, g); t.setAttribute("style", "font-size:" + size + "px"); t.textContent = text; return g; } function arrowHead(parent, x, y, ang, cls) { var a = 16, s = 0.5; var d = "M" + (x - a * Math.cos(ang - s)).toFixed(1) + " " + (y - a * Math.sin(ang - s)).toFixed(1) + "L" + x.toFixed(1) + " " + y.toFixed(1) + "L" + (x - a * Math.cos(ang + s)).toFixed(1) + " " + (y - a * Math.sin(ang + s)).toFixed(1); return el("path", { d: d, class: cls || "ln-fg" }, parent); } return { el: el, persp: persp, iso: iso, box: box, wire: wire, solid: solid, seg: seg, poly: poly, rnd: rnd, pill: pill, draw: draw, seam: seam, arrowHead: arrowHead, punches: punches, bubble: bubble }; })();
+        var K = (function () { var el = G.el; function at(t) { return Math.max(0.05, t); } function seg(parent, a, b, cls) { return el("path", { d: "M" + a[0] + " " + a[1] + "L" + b[0] + " " + b[1], class: cls || "ln" }, parent); } function arrow(parent, a, b, cls) { var g = el("g", {}, parent); g.line = seg(g, a, b, cls || "ln-fg"); g.head = G.arrowHead(g, b[0], b[1], Math.atan2(b[1] - a[1], b[0] - a[0]), cls || "ln-fg"); return g; } function txt(parent, x, y, s, cls, size) { var t = el("text", { x: x, y: y, class: cls || "lab-fg mid" }, parent); if (size) t.setAttribute("style", "font-size:" + size + "px"); t.textContent = s; return t; } function card(parent, cx, cy, w, h, title, o) { o = o || {}; var g = el("g", {}, parent); g.box = el("rect", { x: cx - w / 2, y: cy - h / 2, width: w, height: h, rx: o.rx == null ? 14 : o.rx, class: o.dash ? "k-dash" : o.lit ? "card-fg" : "card" }, g); if (title) g.t = txt(g, cx, cy + (o.size || 28) * 0.36, title, o.cls || (o.lit ? "lab-fg mid" : "lab mid"), o.size); return g; } function sheet(parent, x0, y0, w, rows, o) { o = o || {}; var lh = o.lh || 52, pad = o.pad || 30, h = pad * 2 + rows.length * lh - 18; var g = el("g", {}, parent); g.box = el("rect", { x: x0, y: y0, width: w, height: h, rx: 14, class: o.dim ? "card" : "card-fg" }, g); g.rows = rows.map(function (r, i) { var t = el("text", { x: x0 + pad, y: y0 + pad + 22 + i * lh, class: r.c || "k-code" }, g); t.textContent = r.t; return t; }); g.h = h; return g; } function server(parent, x, y, s, label) { var g = el("g", {}, parent), B = G.box(G.iso({ ox: x, oy: y + s * 0.45, k: 1 }), [-s / 2, 0, -s / 2], [s, s, s]); G.wire(el("g", {}, g), B, { fill: true }); g.hi = el("g", { class: "hi", opacity: 0 }, g); G.wire(g.hi, B, { fill: true }); if (label) g.lab = txt(g, x, y + s * 0.78 + 46, label, "lab-fg mid"); return g; } function db(parent, cx, y, rx, h, label, lit) { var ry = Math.round(rx * 0.32), g = el("g", {}, parent), c = lit ? " k-cyl-on" : ""; el("path", { d: "M" + (cx - rx) + " " + y + "V" + (y + h) + "A" + rx + " " + ry + " 0 0 0 " + (cx + rx) + " " + (y + h) + "V" + y + "Z", class: "cyl" + c }, g); [h / 3, 2 * h / 3].forEach(function (d) { el("path", { d: "M" + (cx - rx) + " " + (y + d) + "A" + rx + " " + ry + " 0 0 0 " + (cx + rx) + " " + (y + d), class: "cyl-band" }, g); }); el("ellipse", { cx: cx, cy: y, rx: rx, ry: ry, class: "cyl-top" + c }, g); if (label) g.lab = txt(g, cx, y + h + ry + 46, label, "lab-fg mid"); return g; } function browser(parent, cx, cy, w, h, label) { var g = el("g", {}, parent), x0 = cx - w / 2, y0 = cy - h / 2; el("rect", { x: x0, y: y0, width: w, height: h, rx: 12, class: "card-fg" }, g); el("path", { d: "M" + x0 + " " + (y0 + 34) + "H" + (x0 + w), class: "ln" }, g); [0, 1, 2].forEach(function (k) { el("circle", { cx: x0 + 22 + k * 20, cy: y0 + 17, r: 5, class: "dotf" }, g); }); if (label) g.lab = txt(g, cx, y0 + h + 46, label, "lab-fg mid"); return g; } function phone(parent, x, y, label, s) { s = s || 1; var g = el("g", {}, parent), w = 96 * s, h = 160 * s; el("rect", { x: x - w / 2, y: y - h / 2, width: w, height: h, rx: 16 * s, class: "card-fg" }, g); el("path", { d: "M" + (x - 16 * s) + " " + (y + h / 2 - 18 * s) + "H" + (x + 16 * s), class: "ln" }, g); if (label) g.lab = txt(g, x, y + h / 2 + 46, label, "lab-fg mid"); return g; } function laptop(parent, x, y, label, s) { s = s || 1; var g = el("g", {}, parent); el("rect", { x: x - 75 * s, y: y - 52 * s, width: 150 * s, height: 96 * s, rx: 8, class: "card-fg" }, g); el("path", { d: "M" + (x - 98 * s) + " " + (y + 56 * s) + "H" + (x + 98 * s) + "L" + (x + 84 * s) + " " + (y + 44 * s) + "H" + (x - 84 * s) + "Z", class: "card-fg" }, g); if (label) g.lab = txt(g, x, y + 56 * s + 48, label, "lab-fg mid"); return g; } function person(parent, x, y, s, dim) { s = s || 1; var g = el("g", {}, parent), c = dim ? "k-usr-d" : "usr-h"; el("circle", { cx: x, cy: y - 46 * s, r: 24 * s, class: c }, g); el("path", { d: "M" + (x - 46 * s) + " " + (y + 58 * s) + "V" + (y + 34 * s) + "Q" + (x - 46 * s) + " " + (y - 8 * s) + " " + x + " " + (y - 8 * s) + "Q" + (x + 46 * s) + " " + (y - 8 * s) + " " + (x + 46 * s) + " " + (y + 34 * s) + "V" + (y + 58 * s), class: dim ? "k-usr-d" : "usr-b" }, g); return g; } function cloud(parent, cx, cy, label, s) { s = s || 1; var d = "M" + (cx - 95 * s) + " " + (cy + 35 * s) + "H" + (cx + 95 * s) + "A" + 40 * s + " " + 40 * s + " 0 0 0 " + (cx + 62 * s) + " " + (cy - 18 * s) + "A" + 54 * s + " " + 54 * s + " 0 0 0 " + (cx - 30 * s) + " " + (cy - 36 * s) + "A" + 46 * s + " " + 46 * s + " 0 0 0 " + (cx - 95 * s) + " " + (cy + 35 * s) + "Z"; var g = el("g", {}, parent); el("path", { d: d, class: "k-cloud" }, g); if (label) g.lab = txt(g, cx, cy + 35 * s + 46, label, "lab-fg mid"); return g; } function page(parent, cx, cy, o) { o = o || {}; var w = o.w || 110, h = o.h || 140, f = 26, x0 = cx - w / 2, y0 = cy - h / 2, x1 = cx + w / 2, y1 = cy + h / 2; var g = el("g", {}, parent), c = o.lit ? "k-pg-on" : "k-pg"; el("path", { d: "M" + x0 + " " + y0 + "H" + (x1 - f) + "L" + x1 + " " + (y0 + f) + "V" + y1 + "H" + x0 + "Z", class: c }, g); el("path", { d: "M" + (x1 - f) + " " + y0 + "V" + (y0 + f) + "H" + x1, class: c }, g); [0.6, 0.85, 0.7, 0.45].forEach(function (k, i) { var yy = y0 + 46 + i * 22; if (yy < y1 - 14) el("path", { d: "M" + (x0 + 18) + " " + yy + "H" + (x0 + 18 + (w - 36) * k).toFixed(1), class: o.lit ? "k-l-on" : "k-l" }, g); }); return g; } function envelope(parent, cx, cy, w, lit) { var h = Math.round(w * 0.64), x0 = cx - w / 2, y0 = cy - h / 2, g = el("g", {}, parent); el("rect", { x: x0, y: y0, width: w, height: h, rx: 8, class: lit ? "k-env-on" : "k-env" }, g); el("path", { d: "M" + (x0 + 6) + " " + (y0 + 8) + "L" + cx + " " + (cy + h * 0.12) + "L" + (x0 + w - 6) + " " + (y0 + 8), class: lit ? "k-flap-on" : "k-flap" }, g); return g; } function lock(parent, cx, cy, s) { s = s || 1; var g = el("g", {}, parent), w = 64 * s, h = 52 * s, top = cy - h / 2; el("path", { d: "M" + (cx - 20 * s) + " " + top + "V" + (top - 16 * s) + "A" + 20 * s + " " + 20 * s + " 0 0 1 " + (cx + 20 * s) + " " + (top - 16 * s) + "V" + top, class: "k-shk" }, g); el("rect", { x: cx - w / 2, y: top, width: w, height: h, rx: 8 * s, class: "k-lock" }, g); el("circle", { cx: cx, cy: cy - 2 * s, r: 6 * s, class: "k-hole" }, g); return g; } function key(parent, cx, cy, s, dim) { s = s || 1; var g = el("g", {}, parent), c = dim ? "k-key-d" : "k-key"; el("circle", { cx: cx - 30 * s, cy: cy, r: 16 * s, class: c }, g); el("path", { d: "M" + (cx - 14 * s) + " " + cy + "H" + (cx + 40 * s) + "M" + (cx + 26 * s) + " " + cy + "V" + (cy + 13 * s) + "M" + (cx + 38 * s) + " " + cy + "V" + (cy + 10 * s), class: c }, g); return g; } function check(parent, x, y, r) { r = r || 20; var k = r / 20, g = el("g", { transform: "translate(" + x + " " + y + ")" }, parent), i = el("g", {}, g); el("circle", { r: r, class: "chk-c" }, i); el("path", { d: "M" + (-8 * k) + " " + (0.5 * k) + "L" + (-2.5 * k) + " " + (6.5 * k) + "L" + (8.5 * k) + " " + (-6 * k), class: "chk-m" }, i); return i; } function cross(parent, x, y, r) { r = r || 18; var a = Math.round(r * 0.4), g = el("g", { transform: "translate(" + x + " " + y + ")" }, parent), i = el("g", {}, g); el("circle", { r: r, class: "x-c" }, i); el("path", { d: "M" + (-a) + " " + (-a) + "L" + a + " " + a + "M" + a + " " + (-a) + "L" + (-a) + " " + a, class: "x-m" }, i); return i; } function qmark(parent, x, y, r) { r = r || 26; var g = el("g", { transform: "translate(" + x + " " + y + ")" }, parent), i = el("g", {}, g); el("circle", { r: r, class: "q-c" }, i); el("text", { x: 0, y: 11, class: "q-t" }, i).textContent = "?"; return i; } function meter(parent, x0, y, w, frac) { var g = el("g", {}, parent); el("path", { d: "M" + x0 + " " + y + "H" + (x0 + w), class: "bar-t" }, g); g.fill = el("path", { d: "M" + x0 + " " + y + "H" + (x0 + w * frac).toFixed(1), class: "bar-f" }, g); return g; } function packet(parent, s) { s = s || 20; var g = el("g", { opacity: 0 }, parent); G.solid(g, G.box(G.iso({ ox: 0, oy: s / 2, k: 1 }), [-s / 2, 0, -s / 2], [s, s, s])); return g; } function travel(tl, node, a, b, t, d) { t = at(t); tl.fromTo(node, { x: a[0], y: a[1], opacity: 0 }, { opacity: 1, duration: 0.08, immediateRender: false }, t); tl.fromTo(node, { x: a[0], y: a[1] }, { x: b[0], y: b[1], duration: d, ease: "power1.inOut", immediateRender: false }, t); tl.fromTo(node, { opacity: 1 }, { opacity: 0, duration: 0.1, immediateRender: false }, t + d - 0.06); return t + d; } function drawArrow(tl, a, t, d) { t = at(t); d = d || 0.4; G.draw(tl, a.line, t, d); tl.fromTo(a.head, { opacity: 0 }, { opacity: 1, duration: 0.12 }, t + d - 0.08); } function reveal(tl, node, t, d) { tl.fromTo(node, { opacity: 0 }, { opacity: 1, duration: d || 0.3, ease: "power2.out" }, at(t)); } function fade(tl, node, t, a, b, d) { tl.fromTo(node, { opacity: a }, { opacity: b, duration: d || 0.3, ease: "power2.out", immediateRender: false }, at(t)); } function pop(tl, node, t) { tl.fromTo(node, { opacity: 0, y: 10 }, { opacity: 1, y: 0, duration: 0.35, ease: "power3.out" }, at(t)); } function popIn(tl, node, t) { tl.fromTo(node, { opacity: 0, scale: 0.4, transformOrigin: "50% 50%" }, { opacity: 1, scale: 1, duration: 0.35, ease: "back.out(2)" }, at(t)); } function punch(tl, node, t, s) { s = s || 1.08; t = at(t); tl.fromTo(node, { scale: 1, transformOrigin: "50% 50%" }, { scale: s, duration: 0.15, ease: "power2.out", immediateRender: false }, t); tl.fromTo(node, { scale: s, transformOrigin: "50% 50%" }, { scale: 1, duration: 0.3, ease: "power2.out", immediateRender: false }, t + 0.15); } function light(tl, g, t) { fade(tl, g.hi, t, 0, 1, 0.3); } function strike(tl, parent, x0, x1, y, t) { var l = el("path", { d: "M" + x0 + " " + y + "H" + x1, class: "k-strike" }, parent); G.draw(tl, l, at(t), 0.3); return l; } return { el: el, at: at, seg: seg, arrow: arrow, txt: txt, card: card, sheet: sheet, server: server, db: db, browser: browser, phone: phone, laptop: laptop, person: person, cloud: cloud, page: page, envelope: envelope, lock: lock, key: key, check: check, cross: cross, qmark: qmark, meter: meter, packet: packet, travel: travel, drawArrow: drawArrow, reveal: reveal, fade: fade, pop: pop, popIn: popIn, punch: punch, light: light, strike: strike }; })(); var BN = (function () { var el = G.el; var X = [240, 540, 840], NAMES = ["LB", "APP", "DATABASE"]; function chain(parent, y, lit) { var g = el("g", {}, parent); X.forEach(function (x, i) { K.card(g, x, y, i === 2 ? 220 : 180, 96, NAMES[i], { lit: lit === undefined || lit === i, size: 28 }); }); K.arrow(g, [334, y], [446, y], "ln"); K.arrow(g, [634, y], [726, y], "ln"); return g; } return { X: X, chain: chain }; })();
+        var CUES = {"in": 0.0, "out": 5.632, "dur": 5.732, "xf": 0.1, "last": false, "first": false, "rough": 0.669, "rough_e": 1.03, "number": 1.03, "number_e": 1.447, "requests": 2.208, "requests_e": 2.801, "data": 4.298, "data_e": 4.805, "day": 5.182, "day_e": 5.461, "line_end": 5.461};
+        (function () {
+          // Put a rough number on each: requests per second, or data per day.
+          var C = CUES, el = G.el;
+          var svg = document.getElementById("f03-count-svg");
+          var tl = gsap.timeline({ paused: true });
+
+          var ch = BN.chain(svg, 1110);
+          var nums = el("g", {}, svg);
+          K.txt(nums, 240, 1220, "5K REQ/S", "lab-fg mid sm");
+          K.txt(nums, 540, 1220, "5K REQ/S", "lab-fg mid sm");
+          K.txt(nums, 840, 1220, "15K QUERIES/S", "lab-fg mid sm");
+          K.pop(tl, nums, C.requests - 0.15);
+          var d = G.pill(svg, 840, 1300, "+ 50 GB / DAY", { align: "mid", size: 26, h: 46, outline: true });
+          K.pop(tl, d, C.data - 0.15);
+          K.reveal(tl, K.txt(svg, 540, 1430, "EXAMPLE NUMBERS, ROUGH IS FINE", "lab mid sm"), C.rough - 0.1);
+
+          G.seam(tl, document.getElementById("f03-count-pw"), C);
+          window.__timelines["f03-count"] = tl;
+        })();
+      </script>
+    </template>
+  </body>
+</html>

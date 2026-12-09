@@ -1,0 +1,15 @@
+Your chat app shows a new message instantly. There are four ways to push it.
+
+Polling: the app asks every few seconds. Most answers are empty.
+
+Long polling: the server holds the request open until there's news, then replies.
+
+Server-sent events: one open response, and the server streams updates down it.
+
+WebSockets: one connection, both sides send anytime. Best for chat and games.
+
+Pick the simplest that fits: one-way updates, SSE; two-way, WebSockets.
+
+Ask, wait, stream, or talk both ways.
+
+Save this, and follow for part seventy-five.

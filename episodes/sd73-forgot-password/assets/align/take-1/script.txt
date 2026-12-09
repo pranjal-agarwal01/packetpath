@@ -1,0 +1,15 @@
+You click Forgot password, and a link lands in your inbox. Five rules keep it safe.
+
+First, the site gives the same reply whether or not your account exists.
+
+It creates a long random token that nobody can guess.
+
+It emails you a link that carries that token.
+
+The token works once, and expires after a short time.
+
+After the reset, it emails you that your password changed.
+
+Same reply, random token, one use. That's a safe reset.
+
+Save this, and follow for part seventy-four.

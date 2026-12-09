@@ -1,0 +1,15 @@
+You post a photo, and friends see it in seconds. Part one: where it's stored.
+
+The photo uploads straight to object storage, not the database.
+
+The app then calls create post, with your caption and the photo's link.
+
+The post service saves one small row: ID, author, caption, time.
+
+The ID sorts by time, so newest first is cheap.
+
+A follows table knows who should see it. Delivery is part two.
+
+Media to storage, posts to rows. Small writes stay fast.
+
+Save this, and follow for part seventy-two.

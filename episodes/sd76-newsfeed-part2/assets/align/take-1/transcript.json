@@ -1,0 +1,554 @@
+[
+  {
+    "text": "A",
+    "start": 0.07,
+    "end": 0.14,
+    "id": "w0"
+  },
+  {
+    "text": "celebrity",
+    "start": 0.14,
+    "end": 0.72,
+    "id": "w1"
+  },
+  {
+    "text": "with",
+    "start": 0.72,
+    "end": 0.91,
+    "id": "w2"
+  },
+  {
+    "text": "50",
+    "start": 1.12,
+    "end": 1.44,
+    "id": "w3"
+  },
+  {
+    "text": "million",
+    "start": 1.44,
+    "end": 1.95,
+    "id": "w4"
+  },
+  {
+    "text": "followers",
+    "start": 1.95,
+    "end": 2.6,
+    "id": "w5"
+  },
+  {
+    "text": "posts",
+    "start": 2.6,
+    "end": 2.96,
+    "id": "w6"
+  },
+  {
+    "text": "once,",
+    "start": 2.96,
+    "end": 3.43,
+    "id": "w7"
+  },
+  {
+    "text": "whose",
+    "start": 3.43,
+    "end": 3.8,
+    "id": "w8"
+  },
+  {
+    "text": "feed",
+    "start": 3.8,
+    "end": 4.1,
+    "id": "w9"
+  },
+  {
+    "text": "gets",
+    "start": 4.1,
+    "end": 4.39,
+    "id": "w10"
+  },
+  {
+    "text": "it,",
+    "start": 4.39,
+    "end": 4.72,
+    "id": "w11"
+  },
+  {
+    "text": "and",
+    "start": 4.75,
+    "end": 5.12,
+    "id": "w12"
+  },
+  {
+    "text": "when.",
+    "start": 5.12,
+    "end": 5.88,
+    "id": "w13"
+  },
+  {
+    "text": "With",
+    "start": 6.02,
+    "end": 6.21,
+    "id": "w14"
+  },
+  {
+    "text": "fan",
+    "start": 6.21,
+    "end": 6.45,
+    "id": "w15"
+  },
+  {
+    "text": "out",
+    "start": 6.49,
+    "end": 6.69,
+    "id": "w16"
+  },
+  {
+    "text": "on",
+    "start": 6.69,
+    "end": 6.79,
+    "id": "w17"
+  },
+  {
+    "text": "write,",
+    "start": 7,
+    "end": 7.42,
+    "id": "w18"
+  },
+  {
+    "text": "your",
+    "start": 7.42,
+    "end": 7.75,
+    "id": "w19"
+  },
+  {
+    "text": "new",
+    "start": 7.75,
+    "end": 7.97,
+    "id": "w20"
+  },
+  {
+    "text": "posts",
+    "start": 8.1,
+    "end": 8.4,
+    "id": "w21"
+  },
+  {
+    "text": "ID",
+    "start": 8.4,
+    "end": 8.56,
+    "id": "w22"
+  },
+  {
+    "text": "is",
+    "start": 8.56,
+    "end": 8.67,
+    "id": "w23"
+  },
+  {
+    "text": "copied",
+    "start": 8.72,
+    "end": 8.88,
+    "id": "w24"
+  },
+  {
+    "text": "into",
+    "start": 9.26,
+    "end": 9.54,
+    "id": "w25"
+  },
+  {
+    "text": "every",
+    "start": 9.67,
+    "end": 9.95,
+    "id": "w26"
+  },
+  {
+    "text": "followers",
+    "start": 9.95,
+    "end": 10.69,
+    "id": "w27"
+  },
+  {
+    "text": "feed.",
+    "start": 10.69,
+    "end": 11.29,
+    "id": "w28"
+  },
+  {
+    "text": "Reading",
+    "start": 11.58,
+    "end": 11.97,
+    "id": "w29"
+  },
+  {
+    "text": "a",
+    "start": 11.97,
+    "end": 12.01,
+    "id": "w30"
+  },
+  {
+    "text": "feed",
+    "start": 12.05,
+    "end": 12.34,
+    "id": "w31"
+  },
+  {
+    "text": "is",
+    "start": 12.34,
+    "end": 12.35,
+    "id": "w32"
+  },
+  {
+    "text": "then",
+    "start": 12.56,
+    "end": 12.79,
+    "id": "w33"
+  },
+  {
+    "text": "fast,",
+    "start": 12.79,
+    "end": 13.24,
+    "id": "w34"
+  },
+  {
+    "text": "just",
+    "start": 13.24,
+    "end": 13.53,
+    "id": "w35"
+  },
+  {
+    "text": "fetch",
+    "start": 13.54,
+    "end": 13.83,
+    "id": "w36"
+  },
+  {
+    "text": "that",
+    "start": 13.94,
+    "end": 14.22,
+    "id": "w37"
+  },
+  {
+    "text": "ready",
+    "start": 14.22,
+    "end": 14.41,
+    "id": "w38"
+  },
+  {
+    "text": "made",
+    "start": 14.82,
+    "end": 14.9,
+    "id": "w39"
+  },
+  {
+    "text": "list.",
+    "start": 14.9,
+    "end": 15.44,
+    "id": "w40"
+  },
+  {
+    "text": "But",
+    "start": 15.62,
+    "end": 15.7,
+    "id": "w41"
+  },
+  {
+    "text": "a",
+    "start": 15.7,
+    "end": 15.77,
+    "id": "w42"
+  },
+  {
+    "text": "celebrity",
+    "start": 15.77,
+    "end": 16.39,
+    "id": "w43"
+  },
+  {
+    "text": "post",
+    "start": 16.59,
+    "end": 16.65,
+    "id": "w44"
+  },
+  {
+    "text": "means",
+    "start": 16.77,
+    "end": 17.09,
+    "id": "w45"
+  },
+  {
+    "text": "millions",
+    "start": 17.09,
+    "end": 17.57,
+    "id": "w46"
+  },
+  {
+    "text": "of",
+    "start": 17.7,
+    "end": 17.82,
+    "id": "w47"
+  },
+  {
+    "text": "writes",
+    "start": 17.82,
+    "end": 18.26,
+    "id": "w48"
+  },
+  {
+    "text": "at",
+    "start": 18.26,
+    "end": 18.4,
+    "id": "w49"
+  },
+  {
+    "text": "once.",
+    "start": 18.4,
+    "end": 18.98,
+    "id": "w50"
+  },
+  {
+    "text": "With",
+    "start": 19.12,
+    "end": 19.29,
+    "id": "w51"
+  },
+  {
+    "text": "fan",
+    "start": 19.29,
+    "end": 19.52,
+    "id": "w52"
+  },
+  {
+    "text": "out",
+    "start": 19.52,
+    "end": 19.75,
+    "id": "w53"
+  },
+  {
+    "text": "on",
+    "start": 19.75,
+    "end": 19.89,
+    "id": "w54"
+  },
+  {
+    "text": "read,",
+    "start": 20.09,
+    "end": 20.36,
+    "id": "w55"
+  },
+  {
+    "text": "celebrity",
+    "start": 20.36,
+    "end": 21.05,
+    "id": "w56"
+  },
+  {
+    "text": "posts",
+    "start": 21.05,
+    "end": 21.37,
+    "id": "w57"
+  },
+  {
+    "text": "are",
+    "start": 21.49,
+    "end": 21.66,
+    "id": "w58"
+  },
+  {
+    "text": "merged",
+    "start": 21.66,
+    "end": 21.95,
+    "id": "w59"
+  },
+  {
+    "text": "in",
+    "start": 22.1,
+    "end": 22.27,
+    "id": "w60"
+  },
+  {
+    "text": "when",
+    "start": 22.36,
+    "end": 22.58,
+    "id": "w61"
+  },
+  {
+    "text": "you",
+    "start": 22.77,
+    "end": 22.81,
+    "id": "w62"
+  },
+  {
+    "text": "open",
+    "start": 22.81,
+    "end": 23.12,
+    "id": "w63"
+  },
+  {
+    "text": "the",
+    "start": 23.12,
+    "end": 23.35,
+    "id": "w64"
+  },
+  {
+    "text": "app.",
+    "start": 23.35,
+    "end": 23.88,
+    "id": "w65"
+  },
+  {
+    "text": "So",
+    "start": 23.88,
+    "end": 24.02,
+    "id": "w66"
+  },
+  {
+    "text": "big",
+    "start": 24.02,
+    "end": 24.23,
+    "id": "w67"
+  },
+  {
+    "text": "feeds",
+    "start": 24.23,
+    "end": 24.59,
+    "id": "w68"
+  },
+  {
+    "text": "often",
+    "start": 24.59,
+    "end": 24.79,
+    "id": "w69"
+  },
+  {
+    "text": "mix",
+    "start": 24.99,
+    "end": 25.05,
+    "id": "w70"
+  },
+  {
+    "text": "both,",
+    "start": 25.17,
+    "end": 25.54,
+    "id": "w71"
+  },
+  {
+    "text": "push",
+    "start": 25.67,
+    "end": 25.88,
+    "id": "w72"
+  },
+  {
+    "text": "for",
+    "start": 25.88,
+    "end": 25.97,
+    "id": "w73"
+  },
+  {
+    "text": "most,",
+    "start": 26.1,
+    "end": 26.52,
+    "id": "w74"
+  },
+  {
+    "text": "pull",
+    "start": 26.52,
+    "end": 26.8,
+    "id": "w75"
+  },
+  {
+    "text": "for",
+    "start": 26.8,
+    "end": 27.01,
+    "id": "w76"
+  },
+  {
+    "text": "celebrities.",
+    "start": 27.26,
+    "end": 28.05,
+    "id": "w77"
+  },
+  {
+    "text": "Precompute",
+    "start": 28.26,
+    "end": 29.03,
+    "id": "w78"
+  },
+  {
+    "text": "for",
+    "start": 29.24,
+    "end": 29.42,
+    "id": "w79"
+  },
+  {
+    "text": "most,",
+    "start": 29.42,
+    "end": 30.03,
+    "id": "w80"
+  },
+  {
+    "text": "merge",
+    "start": 30.03,
+    "end": 30.51,
+    "id": "w81"
+  },
+  {
+    "text": "for",
+    "start": 30.63,
+    "end": 30.84,
+    "id": "w82"
+  },
+  {
+    "text": "the",
+    "start": 30.84,
+    "end": 31.09,
+    "id": "w83"
+  },
+  {
+    "text": "famous.",
+    "start": 31.5,
+    "end": 32.11,
+    "id": "w84"
+  },
+  {
+    "text": "Save",
+    "start": 32.26,
+    "end": 32.44,
+    "id": "w85"
+  },
+  {
+    "text": "this",
+    "start": 32.44,
+    "end": 32.76,
+    "id": "w86"
+  },
+  {
+    "text": "and",
+    "start": 32.76,
+    "end": 33,
+    "id": "w87"
+  },
+  {
+    "text": "follow",
+    "start": 33,
+    "end": 33.47,
+    "id": "w88"
+  },
+  {
+    "text": "for",
+    "start": 33.47,
+    "end": 33.71,
+    "id": "w89"
+  },
+  {
+    "text": "part",
+    "start": 33.71,
+    "end": 34.03,
+    "id": "w90"
+  },
+  {
+    "text": "77.",
+    "start": 34.03,
+    "end": 34.56,
+    "id": "w91"
+  }
+]

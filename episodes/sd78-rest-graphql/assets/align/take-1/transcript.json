@@ -1,0 +1,506 @@
+[
+  {
+    "text": "Your",
+    "start": 0.16,
+    "end": 0.26,
+    "id": "w0"
+  },
+  {
+    "text": "app's",
+    "start": 0.26,
+    "end": 0.53,
+    "id": "w1"
+  },
+  {
+    "text": "home",
+    "start": 0.64,
+    "end": 0.84,
+    "id": "w2"
+  },
+  {
+    "text": "screen",
+    "start": 0.84,
+    "end": 1.23,
+    "id": "w3"
+  },
+  {
+    "text": "needs",
+    "start": 1.23,
+    "end": 1.53,
+    "id": "w4"
+  },
+  {
+    "text": "data",
+    "start": 1.61,
+    "end": 1.84,
+    "id": "w5"
+  },
+  {
+    "text": "from",
+    "start": 1.84,
+    "end": 2.09,
+    "id": "w6"
+  },
+  {
+    "text": "five",
+    "start": 2.22,
+    "end": 2.6,
+    "id": "w7"
+  },
+  {
+    "text": "places.",
+    "start": 2.6,
+    "end": 3.29,
+    "id": "w8"
+  },
+  {
+    "text": "Rest",
+    "start": 3.46,
+    "end": 3.58,
+    "id": "w9"
+  },
+  {
+    "text": "makes",
+    "start": 3.66,
+    "end": 3.99,
+    "id": "w10"
+  },
+  {
+    "text": "five",
+    "start": 4.07,
+    "end": 4.41,
+    "id": "w11"
+  },
+  {
+    "text": "calls.",
+    "start": 4.41,
+    "end": 5.12,
+    "id": "w12"
+  },
+  {
+    "text": "GraphQL",
+    "start": 5.28,
+    "end": 5.77,
+    "id": "w13"
+  },
+  {
+    "text": "makes",
+    "start": 5.8,
+    "end": 6.27,
+    "id": "w14"
+  },
+  {
+    "text": "one.",
+    "start": 6.27,
+    "end": 6.88,
+    "id": "w15"
+  },
+  {
+    "text": "Rest",
+    "start": 7.04,
+    "end": 7.16,
+    "id": "w16"
+  },
+  {
+    "text": "gives",
+    "start": 7.24,
+    "end": 7.57,
+    "id": "w17"
+  },
+  {
+    "text": "each",
+    "start": 7.65,
+    "end": 7.9,
+    "id": "w18"
+  },
+  {
+    "text": "resource",
+    "start": 7.97,
+    "end": 8.63,
+    "id": "w19"
+  },
+  {
+    "text": "its",
+    "start": 8.63,
+    "end": 8.77,
+    "id": "w20"
+  },
+  {
+    "text": "own",
+    "start": 8.88,
+    "end": 9.13,
+    "id": "w21"
+  },
+  {
+    "text": "URL.",
+    "start": 9.13,
+    "end": 9.48,
+    "id": "w22"
+  },
+  {
+    "text": "Users,",
+    "start": 9.64,
+    "end": 10.13,
+    "id": "w23"
+  },
+  {
+    "text": "posts,",
+    "start": 10.13,
+    "end": 10.78,
+    "id": "w24"
+  },
+  {
+    "text": "comments.",
+    "start": 10.78,
+    "end": 11.84,
+    "id": "w25"
+  },
+  {
+    "text": "Each",
+    "start": 12,
+    "end": 12.24,
+    "id": "w26"
+  },
+  {
+    "text": "returns",
+    "start": 12.24,
+    "end": 12.95,
+    "id": "w27"
+  },
+  {
+    "text": "a",
+    "start": 12.95,
+    "end": 13.05,
+    "id": "w28"
+  },
+  {
+    "text": "fixed",
+    "start": 13.05,
+    "end": 13.56,
+    "id": "w29"
+  },
+  {
+    "text": "shape.",
+    "start": 13.56,
+    "end": 14.4,
+    "id": "w30"
+  },
+  {
+    "text": "Often",
+    "start": 14.56,
+    "end": 15.1,
+    "id": "w31"
+  },
+  {
+    "text": "too",
+    "start": 15.17,
+    "end": 15.54,
+    "id": "w32"
+  },
+  {
+    "text": "much",
+    "start": 15.54,
+    "end": 16.12,
+    "id": "w33"
+  },
+  {
+    "text": "or",
+    "start": 16.12,
+    "end": 16.29,
+    "id": "w34"
+  },
+  {
+    "text": "too",
+    "start": 16.4,
+    "end": 16.68,
+    "id": "w35"
+  },
+  {
+    "text": "little.",
+    "start": 16.68,
+    "end": 17.56,
+    "id": "w36"
+  },
+  {
+    "text": "GraphQL",
+    "start": 17.88,
+    "end": 18.41,
+    "id": "w37"
+  },
+  {
+    "text": "has",
+    "start": 18.49,
+    "end": 18.82,
+    "id": "w38"
+  },
+  {
+    "text": "one",
+    "start": 18.82,
+    "end": 19.15,
+    "id": "w39"
+  },
+  {
+    "text": "endpoint.",
+    "start": 19.15,
+    "end": 20.4,
+    "id": "w40"
+  },
+  {
+    "text": "You",
+    "start": 20.56,
+    "end": 20.64,
+    "id": "w41"
+  },
+  {
+    "text": "ask",
+    "start": 20.64,
+    "end": 20.88,
+    "id": "w42"
+  },
+  {
+    "text": "for",
+    "start": 20.88,
+    "end": 21.09,
+    "id": "w43"
+  },
+  {
+    "text": "exactly",
+    "start": 21.17,
+    "end": 21.67,
+    "id": "w44"
+  },
+  {
+    "text": "the",
+    "start": 21.67,
+    "end": 21.91,
+    "id": "w45"
+  },
+  {
+    "text": "fields",
+    "start": 21.91,
+    "end": 22.29,
+    "id": "w46"
+  },
+  {
+    "text": "you",
+    "start": 22.4,
+    "end": 22.49,
+    "id": "w47"
+  },
+  {
+    "text": "want.",
+    "start": 22.62,
+    "end": 23.19,
+    "id": "w48"
+  },
+  {
+    "text": "The",
+    "start": 23.36,
+    "end": 23.44,
+    "id": "w49"
+  },
+  {
+    "text": "server",
+    "start": 23.44,
+    "end": 23.9,
+    "id": "w50"
+  },
+  {
+    "text": "returns",
+    "start": 23.97,
+    "end": 24.46,
+    "id": "w51"
+  },
+  {
+    "text": "that",
+    "start": 24.46,
+    "end": 24.73,
+    "id": "w52"
+  },
+  {
+    "text": "shape.",
+    "start": 24.81,
+    "end": 25.44,
+    "id": "w53"
+  },
+  {
+    "text": "Nothing",
+    "start": 25.6,
+    "end": 26.13,
+    "id": "w54"
+  },
+  {
+    "text": "extra",
+    "start": 26.13,
+    "end": 26.62,
+    "id": "w55"
+  },
+  {
+    "text": "in",
+    "start": 26.62,
+    "end": 26.81,
+    "id": "w56"
+  },
+  {
+    "text": "one",
+    "start": 26.81,
+    "end": 27.1,
+    "id": "w57"
+  },
+  {
+    "text": "round",
+    "start": 27.1,
+    "end": 27.53,
+    "id": "w58"
+  },
+  {
+    "text": "trip.",
+    "start": 27.66,
+    "end": 28.29,
+    "id": "w59"
+  },
+  {
+    "text": "The",
+    "start": 28.48,
+    "end": 28.6,
+    "id": "w60"
+  },
+  {
+    "text": "cost,",
+    "start": 28.68,
+    "end": 29.19,
+    "id": "w61"
+  },
+  {
+    "text": "caching",
+    "start": 29.19,
+    "end": 29.85,
+    "id": "w62"
+  },
+  {
+    "text": "gets",
+    "start": 29.93,
+    "end": 30.21,
+    "id": "w63"
+  },
+  {
+    "text": "harder,",
+    "start": 30.32,
+    "end": 31,
+    "id": "w64"
+  },
+  {
+    "text": "and",
+    "start": 31,
+    "end": 31.17,
+    "id": "w65"
+  },
+  {
+    "text": "one",
+    "start": 31.19,
+    "end": 31.4,
+    "id": "w66"
+  },
+  {
+    "text": "heavy",
+    "start": 31.4,
+    "end": 31.75,
+    "id": "w67"
+  },
+  {
+    "text": "query",
+    "start": 31.75,
+    "end": 32,
+    "id": "w68"
+  },
+  {
+    "text": "can",
+    "start": 32.08,
+    "end": 32.24,
+    "id": "w69"
+  },
+  {
+    "text": "hurt.",
+    "start": 32.24,
+    "end": 32.63,
+    "id": "w70"
+  },
+  {
+    "text": "Rest",
+    "start": 32.88,
+    "end": 33,
+    "id": "w71"
+  },
+  {
+    "text": "is",
+    "start": 33.08,
+    "end": 33.2,
+    "id": "w72"
+  },
+  {
+    "text": "simple.",
+    "start": 33.2,
+    "end": 33.92,
+    "id": "w73"
+  },
+  {
+    "text": "GraphQL",
+    "start": 33.92,
+    "end": 34.61,
+    "id": "w74"
+  },
+  {
+    "text": "is",
+    "start": 34.72,
+    "end": 34.95,
+    "id": "w75"
+  },
+  {
+    "text": "precise.",
+    "start": 34.95,
+    "end": 35.79,
+    "id": "w76"
+  },
+  {
+    "text": "Save",
+    "start": 36.28,
+    "end": 36.4,
+    "id": "w77"
+  },
+  {
+    "text": "this",
+    "start": 36.48,
+    "end": 36.76,
+    "id": "w78"
+  },
+  {
+    "text": "and",
+    "start": 36.76,
+    "end": 37,
+    "id": "w79"
+  },
+  {
+    "text": "follow",
+    "start": 37,
+    "end": 37.49,
+    "id": "w80"
+  },
+  {
+    "text": "for",
+    "start": 37.49,
+    "end": 37.65,
+    "id": "w81"
+  },
+  {
+    "text": "part",
+    "start": 37.73,
+    "end": 38.01,
+    "id": "w82"
+  },
+  {
+    "text": "79.",
+    "start": 38.12,
+    "end": 38.82,
+    "id": "w83"
+  }
+]

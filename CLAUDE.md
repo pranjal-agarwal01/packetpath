@@ -22,9 +22,10 @@ and YouTube Studio in the browser (2026-10-12).
   top of `SCHEDULE.md`; confirm it in the Business Suite Planner or YouTube Studio → Content → Shorts. Take topics
   from `TOPICS.md` in order. Don't ask anything along the way. Report once at the end with a table of dates and
   links, carousels included.
-  - **Carousels are paused for the batch of 29 Nov-5 Dec 2026** (user, 2026-11-28, from the analytics below): that
-    batch schedules 14 reels and 14 Shorts only. After it, compare reel reach with the 15-27 Nov numbers and ask the
-    user whether carousels come back.
+  - **Carousels are paused for one batch** (user, 2026-11-28, from the analytics below). It was meant for 29 Nov-5 Dec,
+    but nothing was made then, so the paused batch is Episodes 69-82 (10-16 Dec 2026): 14 reels and 14 Shorts only.
+    After 16 Dec, compare reel reach with the 15-27 Nov numbers and ask the user whether carousels come back. Until
+    they answer, the next batch also has none.
 - **"GO"**: the same full flow for the next single episode (or the ones the user names).
 - No script or video approval is needed. Keep every quality gate below. Stop only for a real blocker
   (out of credits, a browser not connected, a click the safety check refuses, a fact you can't verify) and say
@@ -188,6 +189,9 @@ Frame 1 is the cover. (Since late October the composer has an optional thumbnail
    Enter (the zone is GMT+05:30) → Schedule.
 4. Read the shorts link from the "Video scheduled" dialog.
 
+`python tools/yt_upload_batch.py NN "Dec 15, 2026" "9:00 AM" <tabId>` prints all of this as one browser_batch, with a
+check that stops before Schedule if the date or time didn't take. It scheduled 69-78 on 2026-12-10.
+
 These browsers and logins may also manage other channels' pages (Jobreach, for one). Browsers and logins can be
 shared; targets can't. Before each upload:
 - **Instagram:** check that Business Suite's "Share here" says **packetpath1210**.
@@ -312,6 +316,21 @@ stop and tell the user; don't work around it.
   it with `\s`, not a plain space. Typing "Nov 17, 2026" into the open date picker's text field and pressing Enter sets
   the day reliably. The upload limit counts the last 24 hours: 10 uploads from 21:35 on 14 Nov blocked the next one
   until about 21:35 on 15 Nov.
+- **Batch of 2026-12-09/10** (Episodes 69-82, made in one evening):
+  - Four sub-agents built panels, renders and captions in parallel, 3-4 episodes each, while one background loop
+    recorded every voice in slot order. Voices took about 7 minutes per episode and renders followed as they landed;
+    all 14 were ready in about 2 hours. A worker's `--only` re-record waits behind the loop on the GPU lock.
+  - Voice slips fixed through script words or `say.json`: "change" → "chain" (wrote "update"), "store it" → "stored"
+    (wrote "keep it"), "Polling" → "Pauling" (`"Polling": "Poling"`), "fan-out" → "stand out" (`"fan-out": "fann out"`,
+    and "With" in front of the line), "read" → "red" (`"read": "reed"`), "a cache" → "the cache" (`"cache": "cash"`),
+    "ACID" → "acidide" (`"ACID": "acid"`).
+  - The Instagram Chrome profile had disconnected by the time posting started. The user reconnected it, and it showed
+    up under a new name ("Nexus"), still with deviceId 685b5ce6. Studio was on the Jobreach channel again, so it went
+    through `youtube.com/channel_switcher` first.
+  - YouTube's schedule date picker opened above the field once instead of below it, so a click at fixed coordinates
+    typed into nothing. `tools/yt_upload_batch.py` finds the date and time inputs by script instead.
+  - In Business Suite the "pp video file input" ref changed between composer loads (ref_153, ref_172, ref_166), so
+    run `find` first and pass its ref to `file_upload`. Don't put a guessed ref in the same batch.
 
 ## Rules that travel with the folder
 

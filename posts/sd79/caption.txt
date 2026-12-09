@@ -1,0 +1,13 @@
+Your design works for 1,000 users. At 1,000,000, one box breaks first. Here's how I'd find it in an interview.
+
+1. Trace: pick one request and follow it through every box, from the load balancer to the app servers and all the way down to the database.
+2. Count: put a rough number on each. Requests per second, or data per day. Rough is fine.
+3. Limit: compare each number with what one machine can handle.
+4. Find: the first box over its limit is the bottleneck. Often? The database.
+5. Fix: add a cache, read replicas or sharding, and then go looking for the next one, because once you fix one bottleneck there's always another waiting behind it.
+
+Follow the request, count, and fix the first thing that breaks. That's it.
+
+Save it for your next interview. Part eighty drops tonight.
+
+#systemdesign #systemdesigninterview #scalability #softwareengineering #backend

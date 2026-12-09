@@ -1,0 +1,15 @@
+Finding one user in ten million rows can mean reading every row. An index fixes that.
+
+Without one, the database scans the whole table, row by row.
+
+An index is a sorted copy of a column, pointing to each row.
+
+Most databases keep it as a B-tree, a wide, shallow tree.
+
+So even ten million rows are only a few levels deep.
+
+The cost: every write updates the index too, and it takes space.
+
+Index the columns you search by, not every column.
+
+Save this, and follow for part seventy-three.

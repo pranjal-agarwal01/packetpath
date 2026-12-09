@@ -1,0 +1,13 @@
+You type git push, and your work shows up on GitHub. Five things just happened. Fast.
+
+1. Objects: your commits, folders (trees) and files (blobs) are all objects, and each one's named by a hash of its own content.
+2. Ask: Git asks the server which commit each branch points to.
+3. Diff: it works out which objects the server doesn't have yet.
+4. Pack: it compresses just those into one packfile and sends it.
+5. Update: the server moves its branch to your commit, but only if yours builds on its latest. If it doesn't, you'll see "rejected" and you'll need to pull first.
+
+Only the missing objects travel. That's why I can push to a huge repo and it's done in seconds.
+
+Save it for your next interview. Part eighty-two drops tonight.
+
+#git #github #systemdesign #softwareengineering #developers

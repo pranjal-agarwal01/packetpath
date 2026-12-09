@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+  <head><meta charset="UTF-8"></head>
+  <body>
+    <template>
+      <style>
+        @font-face { font-family: "Geist"; src: url("fonts/Geist-400.woff2") format("woff2"); font-weight: 400; }
+@font-face { font-family: "Geist"; src: url("fonts/Geist-500.woff2") format("woff2"); font-weight: 500; }
+@font-face { font-family: "Geist"; src: url("fonts/Geist-600.woff2") format("woff2"); font-weight: 600; }
+@font-face { font-family: "Geist"; src: url("fonts/Geist-700.woff2") format("woff2"); font-weight: 700; }
+@font-face { font-family: "Geist Mono"; src: url("fonts/GeistMono-400.woff2") format("woff2"); font-weight: 400; }
+@font-face { font-family: "Geist Mono"; src: url("fonts/GeistMono-500.woff2") format("woff2"); font-weight: 500; }
+@font-face { font-family: "Geist Mono"; src: url("fonts/GeistMono-600.woff2") format("woff2"); font-weight: 600; }
+
+        #root { position: absolute; inset: 0; font-family: "Geist", sans-serif; }
+        #cap-layer { position: absolute; inset: 0; }
+        .cap-group { position: absolute; left: 60px; right: 60px; top: 244px; text-align: center;
+          font: 500 54px/1.2 "Geist", sans-serif; letter-spacing: -0.012em; color: #8c8c8a; }
+        .cap-w { display: inline-block; position: relative; margin: 0 0.12em; will-change: transform, opacity, filter; }
+        .cap-w.k { color: #f2f2f0; font-weight: 600; }
+        .cap-u { position: absolute; left: 0; right: 0; bottom: -2px; height: 4px; background: #f2f2f0; border-radius: 2px; }
+      </style>
+
+      <div id="root" data-composition-id="captions" data-width="1080" data-height="1920"><div id="cap-layer"></div></div>
+
+      <script>
+        var CAPS = {"total": 37.04, "groups": [[{"w": "A", "s": 0.345, "e": 0.473, "k": false}, {"w": "celebrity", "s": 0.473, "e": 1.011, "k": true}, {"w": "with", "s": 1.011, "e": 1.293, "k": false}, {"w": "fifty", "s": 1.293, "e": 1.626, "k": true}, {"w": "million", "s": 1.626, "e": 2.061, "k": true}, {"w": "followers", "s": 2.061, "e": 2.599, "k": true}, {"w": "posts", "s": 2.599, "e": 2.932, "k": false}, {"w": "once.", "s": 2.932, "e": 3.214, "k": true}], [{"w": "Whose", "s": 3.584, "e": 3.917, "k": false}, {"w": "feed", "s": 3.917, "e": 4.198, "k": false}, {"w": "gets", "s": 4.198, "e": 4.479, "k": false}, {"w": "it,", "s": 4.479, "e": 4.658, "k": false}, {"w": "and", "s": 4.951, "e": 5.264, "k": false}, {"w": "when?", "s": 5.264, "e": 5.647, "k": false}], [{"w": "With", "s": 6.097, "e": 6.444, "k": false}, {"w": "fan-out", "s": 6.444, "e": 6.918, "k": true}, {"w": "on", "s": 6.918, "e": 7.139, "k": false}, {"w": "write,", "s": 7.139, "e": 7.55, "k": true}], [{"w": "your", "s": 7.841, "e": 8.14, "k": false}, {"w": "new", "s": 8.14, "e": 8.383, "k": false}, {"w": "post's", "s": 8.383, "e": 8.736, "k": false}, {"w": "ID", "s": 8.736, "e": 9.077, "k": false}, {"w": "is", "s": 9.077, "e": 9.267, "k": false}, {"w": "copied", "s": 9.267, "e": 9.674, "k": true}, {"w": "into", "s": 9.674, "e": 9.972, "k": false}, {"w": "every", "s": 9.972, "e": 10.324, "k": true}, {"w": "follower's", "s": 10.324, "e": 10.893, "k": false}, {"w": "feed.", "s": 10.893, "e": 11.191, "k": true}], [{"w": "Reading", "s": 11.641, "e": 12.15, "k": false}, {"w": "a", "s": 12.15, "e": 12.299, "k": false}, {"w": "feed", "s": 12.299, "e": 12.628, "k": false}, {"w": "is", "s": 12.628, "e": 12.838, "k": false}, {"w": "then", "s": 12.838, "e": 13.166, "k": false}, {"w": "fast:", "s": 13.166, "e": 13.495, "k": true}], [{"w": "just", "s": 13.665, "e": 13.974, "k": false}, {"w": "fetch", "s": 13.974, "e": 14.339, "k": true}, {"w": "that", "s": 14.339, "e": 14.648, "k": false}, {"w": "ready-made", "s": 14.648, "e": 15.238, "k": true}, {"w": "list.", "s": 15.238, "e": 15.547, "k": true}], [{"w": "But", "s": 15.997, "e": 16.177, "k": false}, {"w": "a", "s": 16.177, "e": 16.277, "k": false}, {"w": "celebrity", "s": 16.277, "e": 16.698, "k": true}, {"w": "post", "s": 16.784, "e": 17.1, "k": false}, {"w": "means", "s": 17.1, "e": 17.474, "k": false}, {"w": "millions", "s": 17.474, "e": 18.02, "k": true}, {"w": "of", "s": 18.02, "e": 18.221, "k": false}, {"w": "writes", "s": 18.221, "e": 18.652, "k": true}, {"w": "at", "s": 18.652, "e": 18.853, "k": false}, {"w": "once.", "s": 18.853, "e": 19.17, "k": false}], [{"w": "With", "s": 19.62, "e": 19.899, "k": false}, {"w": "fan-out", "s": 19.899, "e": 20.28, "k": true}, {"w": "on", "s": 20.28, "e": 20.458, "k": false}, {"w": "read,", "s": 20.458, "e": 20.738, "k": true}], [{"w": "celebrity", "s": 20.738, "e": 21.271, "k": false}, {"w": "posts", "s": 21.376, "e": 21.765, "k": false}, {"w": "are", "s": 21.765, "e": 22.034, "k": false}, {"w": "merged", "s": 22.034, "e": 22.483, "k": true}, {"w": "in", "s": 22.483, "e": 22.693, "k": false}, {"w": "when", "s": 22.693, "e": 23.022, "k": false}, {"w": "you", "s": 23.022, "e": 23.291, "k": false}, {"w": "open", "s": 23.291, "e": 23.62, "k": true}, {"w": "the", "s": 23.62, "e": 23.889, "k": false}, {"w": "app.", "s": 23.889, "e": 24.159, "k": false}], [{"w": "So", "s": 24.609, "e": 24.843, "k": false}, {"w": "big", "s": 24.843, "e": 25.144, "k": false}, {"w": "feeds", "s": 25.327, "e": 25.733, "k": false}, {"w": "often", "s": 25.733, "e": 26.14, "k": false}, {"w": "mix", "s": 26.14, "e": 26.421, "k": true}, {"w": "both:", "s": 26.421, "e": 26.765, "k": true}], [{"w": "push", "s": 26.885, "e": 27.145, "k": true}, {"w": "for", "s": 27.145, "e": 27.357, "k": false}, {"w": "most,", "s": 27.357, "e": 27.617, "k": false}, {"w": "pull", "s": 27.737, "e": 27.957, "k": true}, {"w": "for", "s": 27.957, "e": 28.137, "k": false}, {"w": "celebrities.", "s": 28.137, "e": 28.638, "k": true}], [{"w": "Precompute", "s": 29.088, "e": 30.417, "k": true}, {"w": "for", "s": 30.527, "e": 30.533, "k": false}, {"w": "most,", "s": 30.704, "e": 30.711, "k": true}, {"w": "merge", "s": 30.813, "e": 30.824, "k": true}, {"w": "for", "s": 30.904, "e": 31.604, "k": false}, {"w": "the", "s": 31.769, "e": 32.173, "k": false}, {"w": "famous.", "s": 32.173, "e": 32.847, "k": true}], [{"w": "Save", "s": 33.297, "e": 33.581, "k": true}, {"w": "this,", "s": 33.581, "e": 33.865, "k": false}, {"w": "and", "s": 33.914, "e": 34.146, "k": false}, {"w": "follow", "s": 34.146, "e": 34.533, "k": true}, {"w": "for", "s": 34.533, "e": 34.765, "k": false}, {"w": "part", "s": 34.765, "e": 35.049, "k": true}, {"w": "seventy-seven.", "s": 35.049, "e": 35.745, "k": true}]]};
+        (function () {
+          var root = document.getElementById("cap-layer");
+          var tl = gsap.timeline({ paused: true });
+          var groups = CAPS.groups, gate = 0;
+          groups.forEach(function (grp, gi) {
+            var box = document.createElement("div");
+            box.className = "cap-group";
+            box.id = "cap-" + gi;
+            root.appendChild(box);
+            grp.forEach(function (w, wi) {
+              var span = document.createElement("span");
+              span.className = "cap-w" + (w.k ? " k" : "");
+              span.textContent = w.w;
+              box.appendChild(span);
+              if (wi < grp.length - 1) box.appendChild(document.createTextNode(" "));
+              var t = Math.max(0, w.s - 0.05, gate);
+              tl.fromTo(span, { opacity: 0, y: 6 },
+                { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, t);
+              if (w.k) {
+                var u = document.createElement("span");
+                u.className = "cap-u";
+                span.appendChild(u);
+                tl.fromTo(u, { scaleX: 0, transformOrigin: "0% 50%" },
+                  { scaleX: 1, duration: 0.32, ease: "power3.out" }, t + 0.08);
+              }
+            });
+            var next = groups[gi + 1];
+            if (next) {
+              var out = Math.max(grp[grp.length - 1].e + 0.02, next[0].s - 0.26);
+              tl.fromTo(box, { opacity: 1, filter: "blur(0px)" },
+                { opacity: 0, filter: "blur(8px)", duration: 0.16, ease: "power2.in", immediateRender: false }, out);
+              gate = out + 0.17;
+            }
+          });
+          window.__timelines["captions"] = tl;
+        })();
+      </script>
+    </template>
+  </body>
+</html>

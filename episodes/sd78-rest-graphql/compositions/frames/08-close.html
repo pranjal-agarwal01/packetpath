@@ -1,0 +1,146 @@
+<!doctype html>
+<html>
+  <head><meta charset="UTF-8" /></head>
+  <body>
+    <template>
+      <style>
+        @font-face { font-family: "Geist"; src: url("fonts/Geist-400.woff2") format("woff2"); font-weight: 400; }
+@font-face { font-family: "Geist"; src: url("fonts/Geist-500.woff2") format("woff2"); font-weight: 500; }
+@font-face { font-family: "Geist"; src: url("fonts/Geist-600.woff2") format("woff2"); font-weight: 600; }
+@font-face { font-family: "Geist"; src: url("fonts/Geist-700.woff2") format("woff2"); font-weight: 700; }
+@font-face { font-family: "Geist Mono"; src: url("fonts/GeistMono-400.woff2") format("woff2"); font-weight: 400; }
+@font-face { font-family: "Geist Mono"; src: url("fonts/GeistMono-500.woff2") format("woff2"); font-weight: 500; }
+@font-face { font-family: "Geist Mono"; src: url("fonts/GeistMono-600.woff2") format("woff2"); font-weight: 600; }
+
+        .pw { position: absolute; inset: 0; will-change: opacity, filter; }
+.pw svg { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; overflow: visible; }
+.edge { stroke: #9a9a98; stroke-width: 2.4; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+.edge-back { stroke: #3c3c3a; stroke-width: 1.8; fill: none; }
+.hi .edge { stroke: #f2f2f0; stroke-width: 3; }
+.hi .edge-back { stroke: #6a6a68; }
+.face { fill: #0b0b0b; stroke: none; }
+.solid { stroke: none; }
+.solid-y { fill: #f2f2f0; }
+.solid-x { fill: #b9b9b7; }
+.solid-z { fill: #d8d8d6; }
+.solid-edge { stroke: #050505; stroke-width: 1.2; fill: none; }
+.ln { stroke: #8c8c8a; stroke-width: 2.4; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+.ln-dim { stroke: #3c3c3a; stroke-width: 2; fill: none; stroke-linecap: round; }
+.ln-fg { stroke: #f2f2f0; stroke-width: 3; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+.dash { stroke: #8c8c8a; stroke-width: 2.4; stroke-dasharray: 2 10; stroke-linecap: round; fill: none; }
+.card { fill: #0b0b0b; stroke: #8c8c8a; stroke-width: 2.4; }
+.card-fg { fill: #0b0b0b; stroke: #f2f2f0; stroke-width: 2.6; }
+.fg { fill: #f2f2f0; }
+.bgfill { fill: #050505; }
+.mono { font: 400 30px "Geist Mono", monospace; fill: #8c8c8a; letter-spacing: 0.02em; }
+.mono-fg { font: 500 30px "Geist Mono", monospace; fill: #f2f2f0; letter-spacing: 0.02em; }
+.lab { font: 500 28px "Geist Mono", monospace; fill: #8c8c8a; letter-spacing: 0.1em; }
+.lab-fg { font: 500 28px "Geist Mono", monospace; fill: #f2f2f0; letter-spacing: 0.1em; }
+.pill { fill: #f2f2f0; }
+.pill-o { fill: #050505; stroke: #f2f2f0; stroke-width: 2.4; }
+.pill-t { font: 500 28px "Geist Mono", monospace; fill: #050505; letter-spacing: 0.04em; }
+.pill-ot { font: 500 28px "Geist Mono", monospace; fill: #f2f2f0; letter-spacing: 0.04em; }
+.sans { font-family: "Geist", sans-serif; fill: #f2f2f0; }
+.mid { text-anchor: middle; }
+.end { text-anchor: end; }
+.usr { fill: #f2f2f0; }
+.dead .edge { stroke: #6e6e6c; stroke-dasharray: 7 9; }
+.dead .edge-back { stroke: #2a2a28; stroke-dasharray: 5 9; }
+.ping { fill: none; stroke: #f2f2f0; stroke-width: 3; }
+.chk-c { fill: #f2f2f0; }
+.chk-m { stroke: #050505; stroke-width: 3.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+.x-c { fill: #050505; stroke: #8c8c8a; stroke-width: 2.4; }
+.x-m { stroke: #f2f2f0; stroke-width: 3.4; fill: none; stroke-linecap: round; }
+.dotf { fill: #8c8c8a; }
+.txtl { stroke: #5e5e5c; stroke-width: 6; stroke-linecap: round; fill: none; }
+.cyl { fill: #0b0b0b; stroke: #9a9a98; stroke-width: 2.4; }
+.cyl-top { fill: #0b0b0b; stroke: #9a9a98; stroke-width: 2.4; }
+.cyl-band { fill: none; stroke: #4a4a48; stroke-width: 2; }
+.bar-t { stroke: #2a2a28; stroke-width: 18; stroke-linecap: round; fill: none; }
+.bar-f { stroke: #f2f2f0; stroke-width: 18; stroke-linecap: round; fill: none; }
+.ring { fill: none; stroke: #f2f2f0; stroke-width: 4; }
+.ring-t { fill: none; stroke: #2a2a28; stroke-width: 4; }
+.bkt { fill: #0b0b0b; stroke: #c9c9c7; stroke-width: 3; stroke-linejoin: round; }
+.bkt-rim { stroke: #f2f2f0; stroke-width: 4; stroke-linecap: round; fill: none; }
+.tok { fill: #f2f2f0; }
+.tok-in { fill: none; stroke: #050505; stroke-width: 3; }
+.usr-h { fill: none; stroke: #f2f2f0; stroke-width: 3; }
+.usr-b { fill: none; stroke: #f2f2f0; stroke-width: 3; stroke-linecap: round; }
+.q-c { fill: #050505; stroke: #f2f2f0; stroke-width: 2.6; }
+.q-t { font: 600 32px "Geist Mono", monospace; fill: #f2f2f0; text-anchor: middle; }
+.doc { fill: #f2f2f0; stroke: none; }
+.doc-l { stroke: #050505; stroke-width: 2.6; stroke-linecap: round; fill: none; }
+.k-dash { fill: #0b0b0b; stroke: #8c8c8a; stroke-width: 2.4; stroke-dasharray: 10 9; }
+.k-cyl-on { stroke: #f2f2f0; stroke-width: 3; }
+.k-usr-d { fill: none; stroke: #6e6e6c; stroke-width: 3; stroke-linecap: round; }
+.k-cloud { fill: #0b0b0b; stroke: #f2f2f0; stroke-width: 3; stroke-linejoin: round; }
+.k-pg { fill: #0b0b0b; stroke: #8c8c8a; stroke-width: 2.4; stroke-linejoin: round; }
+.k-pg-on { fill: #0b0b0b; stroke: #f2f2f0; stroke-width: 2.8; stroke-linejoin: round; }
+.k-l { stroke: #4a4a48; stroke-width: 6; stroke-linecap: round; fill: none; }
+.k-l-on { stroke: #b9b9b7; stroke-width: 6; stroke-linecap: round; fill: none; }
+.k-env { fill: #0b0b0b; stroke: #8c8c8a; stroke-width: 2.6; stroke-linejoin: round; }
+.k-env-on { fill: #0b0b0b; stroke: #f2f2f0; stroke-width: 3; stroke-linejoin: round; }
+.k-flap { fill: none; stroke: #8c8c8a; stroke-width: 2.6; stroke-linejoin: round; }
+.k-flap-on { fill: none; stroke: #f2f2f0; stroke-width: 3; stroke-linejoin: round; }
+.k-lock { fill: #f2f2f0; }
+.k-shk { fill: none; stroke: #f2f2f0; stroke-width: 6; stroke-linecap: round; }
+.k-hole { fill: #050505; }
+.k-key { fill: none; stroke: #f2f2f0; stroke-width: 5; stroke-linecap: round; }
+.k-key-d { fill: none; stroke: #6e6e6c; stroke-width: 5; stroke-linecap: round; }
+.k-strike { stroke: #f2f2f0; stroke-width: 4; stroke-linecap: round; fill: none; }
+.k-big { font: 600 96px "Geist Mono", monospace; fill: #f2f2f0; text-anchor: middle; letter-spacing: 0.02em; }
+.k-num { font: 600 56px "Geist Mono", monospace; fill: #f2f2f0; text-anchor: middle; }
+.k-num-d { font: 600 56px "Geist Mono", monospace; fill: #5e5e5c; text-anchor: middle; }
+.k-code { font: 500 32px "Geist Mono", monospace; fill: #f2f2f0; letter-spacing: 0.01em; }
+.k-code-d { font: 400 32px "Geist Mono", monospace; fill: #8c8c8a; letter-spacing: 0.01em; }
+.sm { font-size: 24px; }
+
+.s3-ring { fill: none; stroke: #f2f2f0; stroke-width: 3; stroke-dasharray: 8 7; }
+.s3-floor { stroke: #f2f2f0; stroke-width: 4; stroke-dasharray: 10 8; fill: none; }
+
+        #root { position: absolute; inset: 0; }
+        .bm { stroke: #f2f2f0; stroke-width: 5; stroke-linejoin: round; fill: none; }
+        .bm-fill { fill: #f2f2f0; }
+        .say { font: 600 64px "Geist", sans-serif; fill: #f2f2f0; letter-spacing: -0.02em; text-anchor: middle; }
+        .sub { font: 400 32px "Geist Mono", monospace; fill: #8c8c8a; letter-spacing: 0.04em; text-anchor: middle; }
+        .ripple { fill: none; stroke: #f2f2f0; stroke-width: 2; }
+      </style>
+      <div id="root" data-composition-id="f08-close" data-width="1080" data-height="1920">
+        <div id="f08-close-pw" class="pw"><svg id="f08-close-svg" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg"></svg></div>
+      </div>
+      <script>
+        var G = (function () { var NS = "http://www.w3.org/2000/svg"; function el(tag, attrs, parent) { var n = document.createElementNS(NS, tag); for (var k in attrs) n.setAttribute(k, attrs[k]); if (parent) parent.appendChild(n); return n; } function persp(o) { var cy = Math.cos(o.yaw), sy = Math.sin(o.yaw), cp = Math.cos(o.pitch), sp = Math.sin(o.pitch); return function (p) { var x = p[0] * cy + p[2] * sy, z = -p[0] * sy + p[2] * cy, y = p[1]; var y2 = y * cp - z * sp, z2 = y * sp + z * cp; var s = o.f / (o.dist - z2); return [o.cx + x * s, o.cy - y2 * s, -z2]; }; } function iso(o) { var yaw = o.yaw == null ? -0.6 : o.yaw, pitch = o.pitch == null ? 0.5 : o.pitch; var cy = Math.cos(yaw), sy = Math.sin(yaw), cp = Math.cos(pitch), sp = Math.sin(pitch); return function (p) { var x = p[0] * cy + p[2] * sy, z = -p[0] * sy + p[2] * cy, y = p[1]; var y2 = y * cp - z * sp, z2 = y * sp + z * cp; return [o.ox + x * o.k, o.oy - y2 * o.k, -z2]; }; } function box(project, at, size) { var V = []; for (var i = 0; i < 2; i++) for (var j = 0; j < 2; j++) for (var k = 0; k < 2; k++) V.push(project([at[0] + i * size[0], at[1] + j * size[1], at[2] + k * size[2]])); var far = 0; for (var n = 1; n < 8; n++) if (V[n][2] > V[far][2]) far = n; var front = [], back = []; for (var a = 0; a < 8; a++) for (var b = a + 1; b < 8; b++) { var d = a ^ b; if (d !== 1 && d !== 2 && d !== 4) continue; (a === far || b === far ? back : front).push([V[a], V[b]]); } var faces = []; [[4, "x"], [2, "y"], [1, "z"]].forEach(function (ax) { [0, 1].forEach(function (side) { var idx = []; for (var q = 0; q < 8; q++) if (((q & ax[0]) ? 1 : 0) === side) idx.push(q); if (idx.indexOf(far) !== -1) return; var o = idx.slice().sort(function (p, r) { return p - r; }); var ring = [o[0], o[1], o[3], o[2]]; faces.push({ axis: ax[1], side: side, pts: ring.map(function (q) { return V[q]; }) }); }); }); return { v: V, front: front, back: back, faces: faces }; } function seg(edges) { return edges.map(function (e) { return "M" + e[0][0].toFixed(1) + " " + e[0][1].toFixed(1) + "L" + e[1][0].toFixed(1) + " " + e[1][1].toFixed(1); }).join(""); } function poly(pts) { return "M" + pts.map(function (p) { return p[0].toFixed(1) + " " + p[1].toFixed(1); }).join("L") + "Z"; } function wire(g, B, o) { o = o || {}; el("path", { d: seg(B.back), class: "edge-back" }, g); if (o.fill) B.faces.forEach(function (f) { el("path", { d: poly(f.pts), class: "face face-" + f.axis }, g); }); el("path", { d: seg(B.front), class: "edge" }, g); return g; } function solid(g, B) { B.faces.forEach(function (f) { el("path", { d: poly(f.pts), class: "solid solid-" + f.axis }, g); }); el("path", { d: seg(B.front), class: "solid-edge" }, g); return g; } function rnd(i) { var x = Math.sin(i * 127.1 + 311.7) * 43758.5453; return x - Math.floor(x); } function pill(parent, x, y, text, o) { o = o || {}; var size = o.size || 28, track = o.track == null ? 0.04 : o.track; var w = text.length * size * (0.6 + track) + 2 * (o.pad || 16), h = o.h || 48; var x0 = o.align === "mid" ? x - w / 2 : o.align === "end" ? x - w : x; var g = el("g", {}, parent); el("rect", { x: x0, y: y - h / 2, width: w, height: h, rx: 7, class: o.outline ? "pill-o" : "pill" }, g); var t = el("text", { x: x0 + (o.pad || 16), y: y + size * 0.36, class: o.outline ? "pill-ot" : "pill-t" }, g); if (o.size) t.setAttribute("style", "font-size:" + size + "px"); t.textContent = text; g.w = w; return g; } function draw(tl, node, at, dur, ease) { var len = node.getTotalLength(); tl.fromTo(node, { attr: { "stroke-dasharray": len + " " + len, "stroke-dashoffset": len } }, { attr: { "stroke-dashoffset": 0 }, duration: dur || 0.5, ease: ease || "power2.inOut" }, at); return len; } function seam(tl, wrap, cues, kind) { if (!cues.first) tl.fromTo(wrap, { opacity: 0, filter: "blur(6px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.45, ease: "power2.out" }, 0.02); if (!cues.last) tl.fromTo(wrap, { opacity: 1, filter: "blur(0px)" }, { opacity: 0, filter: "blur(6px)", duration: 0.3, ease: "power2.in", immediateRender: false }, cues.out - 0.32); } function punches() {} function bubble(parent, x, y, text, o) { o = o || {}; var size = o.size || 30, w = text.length * size * 0.6 + 40, h = size + 30; var x0 = o.align === "end" ? x - w : o.align === "mid" ? x - w / 2 : x; var g = el("g", {}, parent); var tx = o.tail === "right" ? x0 + w - 34 : o.tail === "mid" ? x0 + w / 2 - 8 : x0 + 26; el("path", { d: "M" + tx + " " + (y + h / 2 - 2) + "l8 18l10 -18z", class: o.outline ? "pill-o" : "pill" }, g); el("rect", { x: x0, y: y - h / 2, width: w, height: h, rx: h / 2, class: o.outline ? "pill-o" : "pill" }, g); var t = el("text", { x: x0 + 20, y: y + size * 0.36, class: o.outline ? "pill-ot" : "pill-t" }, g); t.setAttribute("style", "font-size:" + size + "px"); t.textContent = text; return g; } function arrowHead(parent, x, y, ang, cls) { var a = 16, s = 0.5; var d = "M" + (x - a * Math.cos(ang - s)).toFixed(1) + " " + (y - a * Math.sin(ang - s)).toFixed(1) + "L" + x.toFixed(1) + " " + y.toFixed(1) + "L" + (x - a * Math.cos(ang + s)).toFixed(1) + " " + (y - a * Math.sin(ang + s)).toFixed(1); return el("path", { d: d, class: cls || "ln-fg" }, parent); } return { el: el, persp: persp, iso: iso, box: box, wire: wire, solid: solid, seg: seg, poly: poly, rnd: rnd, pill: pill, draw: draw, seam: seam, arrowHead: arrowHead, punches: punches, bubble: bubble }; })();
+        var CUES = {"in": 0.0, "out": 4.09, "dur": 4.09, "xf": 0.1, "last": true, "first": false, "save": 0.202, "save_e": 0.555, "interview": 0.555, "interview_e": 0.908, "follow": 1.29, "follow_e": 1.665, "n79": 2.165, "n79_e": 2.79, "line_end": 2.79};
+        (function () {
+          var C = CUES, el = G.el;
+          var svg = document.getElementById("f08-close-svg");
+          var tl = gsap.timeline({ paused: true });
+
+          // a bookmark that fills on "save"
+          var bm = el("g", {}, svg);
+          var shape = "M480 1010H600V1180L540 1140L480 1180Z";
+          var fill = el("path", { d: shape, class: "bm-fill", opacity: 0 }, bm);
+          el("path", { d: shape, class: "bm" }, bm);
+          var rip = el("circle", { cx: 540, cy: 1095, r: 40, class: "ripple", opacity: 0 }, svg);
+          var say = el("text", { x: 540, y: 1290, class: "say" }, svg);
+          say.textContent = "Save this.";
+          var sub = el("text", { x: 540, y: 1342, class: "sub" }, svg);
+          sub.textContent = "for your next interview";
+
+          tl.fromTo(bm, { opacity: 0, scale: 0.6, svgOrigin: "540 1095" }, { opacity: 1, scale: 1, duration: 0.4, ease: "back.out(2)" }, 0.05);
+          tl.fromTo(fill, { opacity: 0 }, { opacity: 1, duration: 0.12 }, C.save);
+          tl.fromTo(say, { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.35, ease: "power3.out" }, C.save + 0.05);
+          tl.fromTo(sub, { opacity: 0 }, { opacity: 1, duration: 0.3 }, C.interview - 0.1);
+
+          // follow for part seventy-nine
+          var next = G.pill(svg, 540, 1450, "FOLLOW FOR PART 79 →", { align: "mid", size: 32 });
+          tl.fromTo(next, { opacity: 0, y: 24, scale: 0.8, transformOrigin: "50% 50%" }, { opacity: 1, y: 0, scale: 1, duration: 0.45, ease: "back.out(2)" }, C.follow - 0.05);
+
+          G.punches(tl, svg, [C.follow]);
+          G.seam(tl, document.getElementById("f08-close-pw"), C, "pop");
+          window.__timelines["f08-close"] = tl;
+        })();
+      </script>
+    </template>
+  </body>
+</html>

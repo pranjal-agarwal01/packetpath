@@ -1,0 +1,13 @@
+Finding one user in 10,000,000 rows? Without help, you're reading every single row. An index fixes that.
+
+1. Scan: without an index, the database reads the whole table, row by row.
+2. Sorted: an index is a sorted copy of a column, and each entry points back to its row.
+3. B-tree: most databases store it as a B-tree. It's wide and shallow, so you don't climb far. It's the default index in PostgreSQL and in MySQL's InnoDB.
+4. Depth: so even ten million rows sit only a few levels deep. A lookup is a few hops, not a full scan.
+5. Cost: every insert and update you make has to update the index too, and it eats disk space.
+
+Index the columns you search by. Not every column. That's the rule I'd follow, and I'd say why.
+
+Save it for your next interview. Part seventy-three drops tomorrow.
+
+#systemdesign #databases #sql #backend #softwareengineering

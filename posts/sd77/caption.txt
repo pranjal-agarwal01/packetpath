@@ -1,0 +1,15 @@
+You join a video call. Often, your video goes straight to the other person, with no server in between.
+
+(Simplified, from webrtc.org and the STUN and TURN RFCs.)
+
+1. Signaling: before any video flows, both apps swap connection details through the call's own signaling server, and WebRTC leaves that part entirely to the app.
+2. The router problem: behind your home router, your laptop only knows its private address. Not the public one.
+3. STUN: so it asks. A STUN server replies with the address the internet sees.
+4. Peer to peer: the two sides try to connect directly.
+5. TURN: blocked by a firewall? Then a TURN server relays the video between you.
+
+I love how short the rule is. Direct when it can, relayed when it must. (Group calls often add media servers, but that's another episode.)
+
+Save it for your next interview. Part seventy-eight drops tonight.
+
+#systemdesign #webrtc #networking #softwareengineering #backend

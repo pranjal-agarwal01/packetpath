@@ -1,0 +1,20 @@
+{
+  "script_words": 90,
+  "transcript_words": 90,
+  "match_ratio": 0.996,
+  "corrections": [
+    {
+      "heard": "call",
+      "script": "call's",
+      "at": 9.11
+    },
+    {
+      "heard": "stunned",
+      "script": "STUN",
+      "at": 15.03
+    }
+  ],
+  "dropped_transcript_words": [],
+  "unheard_script_words": [],
+  "verdict": "ok"
+}

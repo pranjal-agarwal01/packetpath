@@ -1,0 +1,15 @@
+{
+  "script_words": 87,
+  "transcript_words": 88,
+  "match_ratio": 1.0,
+  "corrections": [
+    {
+      "heard": "code base,",
+      "script": "codebase,",
+      "at": 8.38
+    }
+  ],
+  "dropped_transcript_words": [],
+  "unheard_script_words": [],
+  "verdict": "ok"
+}

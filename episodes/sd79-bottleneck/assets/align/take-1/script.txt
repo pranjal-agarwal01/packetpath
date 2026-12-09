@@ -1,0 +1,15 @@
+Your design works for a thousand users. At a million, something breaks first. Find it.
+
+Pick one request, and follow it through every box.
+
+Put a rough number on each: requests per second, or data per day.
+
+Compare each with what one machine can handle.
+
+The first box over its limit is the bottleneck. Often the database.
+
+Fix it, with a cache, replicas or sharding, then look for the next one.
+
+Follow the request, count, and fix the first thing that breaks.
+
+Save this, and follow for part eighty.

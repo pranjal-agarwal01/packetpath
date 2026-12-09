@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+  <head><meta charset="UTF-8"></head>
+  <body>
+    <template>
+      <style>
+        @font-face { font-family: "Geist"; src: url("fonts/Geist-400.woff2") format("woff2"); font-weight: 400; }
+@font-face { font-family: "Geist"; src: url("fonts/Geist-500.woff2") format("woff2"); font-weight: 500; }
+@font-face { font-family: "Geist"; src: url("fonts/Geist-600.woff2") format("woff2"); font-weight: 600; }
+@font-face { font-family: "Geist"; src: url("fonts/Geist-700.woff2") format("woff2"); font-weight: 700; }
+@font-face { font-family: "Geist Mono"; src: url("fonts/GeistMono-400.woff2") format("woff2"); font-weight: 400; }
+@font-face { font-family: "Geist Mono"; src: url("fonts/GeistMono-500.woff2") format("woff2"); font-weight: 500; }
+@font-face { font-family: "Geist Mono"; src: url("fonts/GeistMono-600.woff2") format("woff2"); font-weight: 600; }
+
+        #root { position: absolute; inset: 0; font-family: "Geist", sans-serif; }
+        #cap-layer { position: absolute; inset: 0; }
+        .cap-group { position: absolute; left: 60px; right: 60px; top: 244px; text-align: center;
+          font: 500 54px/1.2 "Geist", sans-serif; letter-spacing: -0.012em; color: #8c8c8a; }
+        .cap-w { display: inline-block; position: relative; margin: 0 0.12em; will-change: transform, opacity, filter; }
+        .cap-w.k { color: #f2f2f0; font-weight: 600; }
+        .cap-u { position: absolute; left: 0; right: 0; bottom: -2px; height: 4px; background: #f2f2f0; border-radius: 2px; }
+      </style>
+
+      <div id="root" data-composition-id="captions" data-width="1080" data-height="1920"><div id="cap-layer"></div></div>
+
+      <script>
+        var CAPS = {"total": 36.74, "groups": [[{"w": "You", "s": 0.354, "e": 0.607, "k": false}, {"w": "type", "s": 0.607, "e": 0.917, "k": false}, {"w": "git", "s": 0.917, "e": 1.17, "k": true}, {"w": "push,", "s": 1.17, "e": 1.48, "k": true}, {"w": "and", "s": 1.633, "e": 1.899, "k": false}, {"w": "your", "s": 1.899, "e": 2.225, "k": false}, {"w": "work", "s": 2.305, "e": 2.562, "k": false}, {"w": "is", "s": 2.562, "e": 2.726, "k": false}, {"w": "on", "s": 2.726, "e": 2.89, "k": false}, {"w": "GitHub.", "s": 2.89, "e": 3.241, "k": true}], [{"w": "Five", "s": 3.541, "e": 3.817, "k": true}, {"w": "things", "s": 3.817, "e": 4.194, "k": false}, {"w": "just", "s": 4.194, "e": 4.47, "k": false}, {"w": "happened.", "s": 4.47, "e": 4.948, "k": false}], [{"w": "Your", "s": 5.398, "e": 5.673, "k": false}, {"w": "commits,", "s": 5.673, "e": 6.098, "k": true}, {"w": "folders", "s": 6.227, "e": 6.678, "k": true}, {"w": "and", "s": 6.678, "e": 6.918, "k": false}, {"w": "files", "s": 6.918, "e": 7.263, "k": true}, {"w": "are", "s": 7.263, "e": 7.503, "k": false}, {"w": "objects,", "s": 7.503, "e": 7.954, "k": true}], [{"w": "each", "s": 8.153, "e": 8.418, "k": false}, {"w": "named", "s": 8.418, "e": 8.732, "k": false}, {"w": "by", "s": 8.732, "e": 8.9, "k": false}, {"w": "a", "s": 8.9, "e": 9.021, "k": false}, {"w": "hash", "s": 9.021, "e": 9.286, "k": true}, {"w": "of", "s": 9.286, "e": 9.455, "k": false}, {"w": "its", "s": 9.455, "e": 9.672, "k": false}, {"w": "content.", "s": 9.672, "e": 10.082, "k": true}], [{"w": "Git", "s": 10.531, "e": 10.796, "k": false}, {"w": "asks", "s": 10.971, "e": 11.263, "k": true}, {"w": "the", "s": 11.263, "e": 11.501, "k": false}, {"w": "server", "s": 11.501, "e": 11.898, "k": true}, {"w": "which", "s": 11.898, "e": 12.243, "k": false}, {"w": "commit", "s": 12.243, "e": 12.64, "k": true}, {"w": "each", "s": 12.731, "e": 13.019, "k": false}, {"w": "branch", "s": 13.019, "e": 13.413, "k": true}, {"w": "points", "s": 13.413, "e": 13.806, "k": false}, {"w": "to.", "s": 13.806, "e": 13.99, "k": false}], [{"w": "It", "s": 14.44, "e": 14.596, "k": false}, {"w": "works", "s": 14.596, "e": 14.884, "k": false}, {"w": "out", "s": 14.884, "e": 15.084, "k": false}, {"w": "which", "s": 15.084, "e": 15.373, "k": false}, {"w": "objects", "s": 15.373, "e": 15.75, "k": true}, {"w": "the", "s": 15.75, "e": 15.95, "k": false}, {"w": "server", "s": 15.95, "e": 16.283, "k": true}, {"w": "is", "s": 16.283, "e": 16.439, "k": false}, {"w": "missing.", "s": 16.439, "e": 16.816, "k": true}], [{"w": "It", "s": 17.267, "e": 17.788, "k": false}, {"w": "compresses", "s": 18.113, "e": 18.985, "k": true}, {"w": "just", "s": 18.985, "e": 19.402, "k": false}, {"w": "those", "s": 19.402, "e": 19.895, "k": false}, {"w": "into", "s": 19.895, "e": 20.312, "k": false}, {"w": "one", "s": 20.312, "e": 20.654, "k": false}, {"w": "packfile,", "s": 20.654, "e": 21.374, "k": true}, {"w": "and", "s": 21.823, "e": 22.068, "k": false}, {"w": "sends", "s": 22.068, "e": 22.42, "k": true}, {"w": "it.", "s": 22.42, "e": 22.61, "k": false}], [{"w": "Then", "s": 23.06, "e": 23.279, "k": false}, {"w": "the", "s": 23.279, "e": 23.459, "k": false}, {"w": "server", "s": 23.677, "e": 24.028, "k": true}, {"w": "moves", "s": 24.028, "e": 24.332, "k": false}, {"w": "its", "s": 24.332, "e": 24.543, "k": false}, {"w": "branch", "s": 24.625, "e": 24.962, "k": true}, {"w": "to", "s": 24.962, "e": 25.119, "k": false}, {"w": "your", "s": 25.119, "e": 25.366, "k": false}, {"w": "commit,", "s": 25.366, "e": 25.703, "k": true}], [{"w": "if", "s": 25.79, "e": 25.791, "k": false}, {"w": "yours", "s": 25.945, "e": 26.359, "k": false}, {"w": "builds", "s": 26.439, "e": 26.776, "k": true}, {"w": "on", "s": 26.776, "e": 26.933, "k": false}, {"w": "its", "s": 26.933, "e": 27.134, "k": false}, {"w": "latest.", "s": 27.134, "e": 27.471, "k": true}], [{"w": "Only", "s": 27.921, "e": 28.268, "k": true}, {"w": "the", "s": 28.268, "e": 28.553, "k": false}, {"w": "missing", "s": 28.553, "e": 29.09, "k": true}, {"w": "objects", "s": 29.09, "e": 29.626, "k": true}, {"w": "travel.", "s": 29.626, "e": 30.1, "k": true}], [{"w": "That's", "s": 30.4, "e": 30.822, "k": false}, {"w": "why", "s": 30.822, "e": 31.115, "k": false}, {"w": "pushes", "s": 31.228, "e": 31.68, "k": false}, {"w": "are", "s": 31.68, "e": 31.951, "k": false}, {"w": "fast.", "s": 31.951, "e": 32.283, "k": true}], [{"w": "Save", "s": 32.733, "e": 33.076, "k": true}, {"w": "this,", "s": 33.076, "e": 33.418, "k": false}, {"w": "and", "s": 33.418, "e": 33.699, "k": false}, {"w": "follow", "s": 33.699, "e": 34.166, "k": true}, {"w": "for", "s": 34.166, "e": 34.447, "k": false}, {"w": "part", "s": 34.447, "e": 34.79, "k": true}, {"w": "eighty-two.", "s": 34.79, "e": 35.444, "k": true}]]};
+        (function () {
+          var root = document.getElementById("cap-layer");
+          var tl = gsap.timeline({ paused: true });
+          var groups = CAPS.groups, gate = 0;
+          groups.forEach(function (grp, gi) {
+            var box = document.createElement("div");
+            box.className = "cap-group";
+            box.id = "cap-" + gi;
+            root.appendChild(box);
+            grp.forEach(function (w, wi) {
+              var span = document.createElement("span");
+              span.className = "cap-w" + (w.k ? " k" : "");
+              span.textContent = w.w;
+              box.appendChild(span);
+              if (wi < grp.length - 1) box.appendChild(document.createTextNode(" "));
+              var t = Math.max(0, w.s - 0.05, gate);
+              tl.fromTo(span, { opacity: 0, y: 6 },
+                { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, t);
+              if (w.k) {
+                var u = document.createElement("span");
+                u.className = "cap-u";
+                span.appendChild(u);
+                tl.fromTo(u, { scaleX: 0, transformOrigin: "0% 50%" },
+                  { scaleX: 1, duration: 0.32, ease: "power3.out" }, t + 0.08);
+              }
+            });
+            var next = groups[gi + 1];
+            if (next) {
+              var out = Math.max(grp[grp.length - 1].e + 0.02, next[0].s - 0.26);
+              tl.fromTo(box, { opacity: 1, filter: "blur(0px)" },
+                { opacity: 0, filter: "blur(8px)", duration: 0.16, ease: "power2.in", immediateRender: false }, out);
+              gate = out + 0.17;
+            }
+          });
+          window.__timelines["captions"] = tl;
+        })();
+      </script>
+    </template>
+  </body>
+</html>

@@ -1,0 +1,15 @@
+Ten minutes into a design interview, you need one diagram. Draw these five boxes first.
+
+Start with the client: the phone or browser making the request.
+
+Then a load balancer, spreading traffic across stateless app servers.
+
+Behind them, the database, the one place the data really lives.
+
+Add a cache in front of it for the hot reads.
+
+Then trace one request through every box, out loud.
+
+Five boxes, one request. Details come after.
+
+Save this, and follow for part seventy-six.

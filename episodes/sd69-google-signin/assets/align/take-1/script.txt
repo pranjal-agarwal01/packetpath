@@ -1,0 +1,15 @@
+You tap Sign in with Google, and you're in. Five steps just happened.
+
+The app sends your browser to Google, saying which app it is.
+
+You log in on Google's page, so the app never sees your password.
+
+Google sends you back with a one-time code.
+
+The app's server trades that code, plus its secret, for tokens.
+
+Google signs the ID token, which says who you are. The app checks it.
+
+No password shared. The app just trusts Google's signed answer.
+
+Save this, and follow for part seventy.

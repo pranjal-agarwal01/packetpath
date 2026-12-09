@@ -1,0 +1,38 @@
+<!doctype html>
+<html>
+  <head><meta charset="UTF-8" /></head>
+  <body>
+    <template>
+      <style>
+        /*__CSS__*/
+        /*__PANEL__*/
+        #root { position: absolute; inset: 0; }
+      </style>
+      <div id="root" data-composition-id="__ID__" data-width="1080" data-height="1920">
+        <div id="__ID__-pw" class="pw"><svg id="__ID__-svg" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg"></svg></div>
+      </div>
+      <script>
+        /*__LIB__*/
+        /*__SCENE__*/
+        /*__CUES__*/
+        (function () {
+          // Pick one request, and follow it through every box.
+          var C = CUES, el = G.el;
+          var svg = document.getElementById("__ID__-svg");
+          var tl = gsap.timeline({ paused: true });
+
+          var ch = BN.chain(svg, 1180);
+          K.pop(tl, ch, C.pick - 0.2);
+          var pk = K.packet(svg, 22);
+          var t = K.travel(tl, pk, [120, 1110], [440, 1110], C.follow - 0.1, 0.55);
+          K.travel(tl, pk, [440, 1110], [740, 1110], t, 0.55);
+          K.travel(tl, pk, [740, 1110], [900, 1110], t + 0.55, 0.45);
+          K.pop(tl, G.pill(svg, 540, 1380, "ONE REQUEST, EVERY BOX", { align: "mid", size: 28, h: 50, outline: true }), C.box - 0.15);
+
+          G.seam(tl, document.getElementById("__ID__-pw"), C);
+          window.__timelines["__ID__"] = tl;
+        })();
+      </script>
+    </template>
+  </body>
+</html>

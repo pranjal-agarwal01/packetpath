@@ -1,0 +1,424 @@
+{
+  "words": [
+    {
+      "text": "Your",
+      "start": 0.16,
+      "end": 0.26
+    },
+    {
+      "text": "app's",
+      "start": 0.26,
+      "end": 0.53
+    },
+    {
+      "text": "home",
+      "start": 0.64,
+      "end": 0.84
+    },
+    {
+      "text": "screen",
+      "start": 0.84,
+      "end": 1.23
+    },
+    {
+      "text": "needs",
+      "start": 1.23,
+      "end": 1.53
+    },
+    {
+      "text": "data",
+      "start": 1.61,
+      "end": 1.84
+    },
+    {
+      "text": "from",
+      "start": 1.84,
+      "end": 2.09
+    },
+    {
+      "text": "five",
+      "start": 2.22,
+      "end": 2.6
+    },
+    {
+      "text": "places.",
+      "start": 2.6,
+      "end": 3.29
+    },
+    {
+      "text": "REST",
+      "start": 3.46,
+      "end": 3.58
+    },
+    {
+      "text": "makes",
+      "start": 3.66,
+      "end": 3.99
+    },
+    {
+      "text": "five",
+      "start": 4.07,
+      "end": 4.41
+    },
+    {
+      "text": "calls.",
+      "start": 4.41,
+      "end": 5.12
+    },
+    {
+      "text": "GraphQL",
+      "start": 5.28,
+      "end": 5.77
+    },
+    {
+      "text": "makes",
+      "start": 5.8,
+      "end": 6.27
+    },
+    {
+      "text": "one.",
+      "start": 6.27,
+      "end": 6.88
+    },
+    {
+      "text": "REST",
+      "start": 7.04,
+      "end": 7.16
+    },
+    {
+      "text": "gives",
+      "start": 7.24,
+      "end": 7.57
+    },
+    {
+      "text": "each",
+      "start": 7.65,
+      "end": 7.9
+    },
+    {
+      "text": "resource",
+      "start": 7.97,
+      "end": 8.63
+    },
+    {
+      "text": "its",
+      "start": 8.63,
+      "end": 8.77
+    },
+    {
+      "text": "own",
+      "start": 8.88,
+      "end": 9.13
+    },
+    {
+      "text": "URL:",
+      "start": 9.13,
+      "end": 9.48
+    },
+    {
+      "text": "users,",
+      "start": 9.64,
+      "end": 10.13
+    },
+    {
+      "text": "posts,",
+      "start": 10.13,
+      "end": 10.78
+    },
+    {
+      "text": "comments.",
+      "start": 10.78,
+      "end": 11.84
+    },
+    {
+      "text": "Each",
+      "start": 12.0,
+      "end": 12.24
+    },
+    {
+      "text": "returns",
+      "start": 12.24,
+      "end": 12.95
+    },
+    {
+      "text": "a",
+      "start": 12.95,
+      "end": 13.05
+    },
+    {
+      "text": "fixed",
+      "start": 13.05,
+      "end": 13.56
+    },
+    {
+      "text": "shape:",
+      "start": 13.56,
+      "end": 14.4
+    },
+    {
+      "text": "often",
+      "start": 14.56,
+      "end": 15.1
+    },
+    {
+      "text": "too",
+      "start": 15.17,
+      "end": 15.54
+    },
+    {
+      "text": "much,",
+      "start": 15.54,
+      "end": 16.12
+    },
+    {
+      "text": "or",
+      "start": 16.12,
+      "end": 16.29
+    },
+    {
+      "text": "too",
+      "start": 16.4,
+      "end": 16.68
+    },
+    {
+      "text": "little.",
+      "start": 16.68,
+      "end": 17.56
+    },
+    {
+      "text": "GraphQL",
+      "start": 17.88,
+      "end": 18.41
+    },
+    {
+      "text": "has",
+      "start": 18.49,
+      "end": 18.82
+    },
+    {
+      "text": "one",
+      "start": 18.82,
+      "end": 19.15
+    },
+    {
+      "text": "endpoint.",
+      "start": 19.15,
+      "end": 20.4
+    },
+    {
+      "text": "You",
+      "start": 20.56,
+      "end": 20.64
+    },
+    {
+      "text": "ask",
+      "start": 20.64,
+      "end": 20.88
+    },
+    {
+      "text": "for",
+      "start": 20.88,
+      "end": 21.09
+    },
+    {
+      "text": "exactly",
+      "start": 21.17,
+      "end": 21.67
+    },
+    {
+      "text": "the",
+      "start": 21.67,
+      "end": 21.91
+    },
+    {
+      "text": "fields",
+      "start": 21.91,
+      "end": 22.29
+    },
+    {
+      "text": "you",
+      "start": 22.4,
+      "end": 22.49
+    },
+    {
+      "text": "want.",
+      "start": 22.62,
+      "end": 23.19
+    },
+    {
+      "text": "The",
+      "start": 23.36,
+      "end": 23.44
+    },
+    {
+      "text": "server",
+      "start": 23.44,
+      "end": 23.9
+    },
+    {
+      "text": "returns",
+      "start": 23.97,
+      "end": 24.46
+    },
+    {
+      "text": "that",
+      "start": 24.46,
+      "end": 24.73
+    },
+    {
+      "text": "shape,",
+      "start": 24.81,
+      "end": 25.44
+    },
+    {
+      "text": "nothing",
+      "start": 25.6,
+      "end": 26.13
+    },
+    {
+      "text": "extra,",
+      "start": 26.13,
+      "end": 26.62
+    },
+    {
+      "text": "in",
+      "start": 26.62,
+      "end": 26.81
+    },
+    {
+      "text": "one",
+      "start": 26.81,
+      "end": 27.1
+    },
+    {
+      "text": "round",
+      "start": 27.1,
+      "end": 27.53
+    },
+    {
+      "text": "trip.",
+      "start": 27.66,
+      "end": 28.29
+    },
+    {
+      "text": "The",
+      "start": 28.48,
+      "end": 28.6
+    },
+    {
+      "text": "cost:",
+      "start": 28.68,
+      "end": 29.19
+    },
+    {
+      "text": "caching",
+      "start": 29.19,
+      "end": 29.85
+    },
+    {
+      "text": "gets",
+      "start": 29.93,
+      "end": 30.21
+    },
+    {
+      "text": "harder,",
+      "start": 30.32,
+      "end": 31.0
+    },
+    {
+      "text": "and",
+      "start": 31.0,
+      "end": 31.17
+    },
+    {
+      "text": "one",
+      "start": 31.19,
+      "end": 31.4
+    },
+    {
+      "text": "heavy",
+      "start": 31.4,
+      "end": 31.75
+    },
+    {
+      "text": "query",
+      "start": 31.75,
+      "end": 32.0
+    },
+    {
+      "text": "can",
+      "start": 32.08,
+      "end": 32.24
+    },
+    {
+      "text": "hurt.",
+      "start": 32.24,
+      "end": 32.63
+    },
+    {
+      "text": "REST",
+      "start": 32.88,
+      "end": 33.0
+    },
+    {
+      "text": "is",
+      "start": 33.08,
+      "end": 33.2
+    },
+    {
+      "text": "simple.",
+      "start": 33.2,
+      "end": 33.92
+    },
+    {
+      "text": "GraphQL",
+      "start": 33.92,
+      "end": 34.61
+    },
+    {
+      "text": "is",
+      "start": 34.72,
+      "end": 34.95
+    },
+    {
+      "text": "precise.",
+      "start": 34.95,
+      "end": 35.79
+    },
+    {
+      "text": "Save",
+      "start": 36.28,
+      "end": 36.4
+    },
+    {
+      "text": "this,",
+      "start": 36.48,
+      "end": 36.76
+    },
+    {
+      "text": "and",
+      "start": 36.76,
+      "end": 37.0
+    },
+    {
+      "text": "follow",
+      "start": 37.0,
+      "end": 37.49
+    },
+    {
+      "text": "for",
+      "start": 37.49,
+      "end": 37.65
+    },
+    {
+      "text": "part",
+      "start": 37.73,
+      "end": 38.01
+    },
+    {
+      "text": "seventy-nine.",
+      "start": 38.12,
+      "end": 38.82
+    }
+  ]
+}

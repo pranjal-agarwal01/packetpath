@@ -1,0 +1,14 @@
+You send a friend 500 rupees and the app crashes halfway. Your money's still safe. Why?
+
+A transaction groups both steps (take 500 from you, add 500 to your friend) and then four promises hold, which is what the letters A, C, I and D stand for.
+
+1. Atomic: both steps happen, or neither does. A crash rolls it back.
+2. Consistent: rules like "no negative balance" still hold after.
+3. Isolated: other transactions can't see it half done, so they only ever see the money before the transfer or after it.
+4. Durable: once it says done, it's on disk. Crash all you like.
+
+All or nothing, rules kept, unseen, saved. I'd bring those four up in any interview where money moves, because the interviewer is usually waiting to hear them.
+
+Save it for your next interview. Part eighty-one drops tomorrow.
+
+#systemdesign #databases #acid #sql #softwareengineering

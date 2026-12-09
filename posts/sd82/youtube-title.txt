@@ -1,0 +1,1 @@
+Vertical vs Horizontal Scaling | System Design 82

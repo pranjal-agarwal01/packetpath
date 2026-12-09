@@ -1,0 +1,15 @@
+Your app slows down at ten thousand users. You can buy a bigger server, or more servers.
+
+Vertical: a bigger machine, more CPU and memory. No code changes.
+
+But there's a ceiling, and it's still one machine that can fail.
+
+Horizontal: more machines behind a load balancer, sharing the traffic.
+
+Far more room, and one can fail safely, but servers should be stateless.
+
+A common path: scale up first, then out when one box isn't enough.
+
+Up is simpler. Out goes further.
+
+Save this, and follow for part eighty-three.

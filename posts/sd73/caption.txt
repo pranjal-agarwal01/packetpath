@@ -1,0 +1,15 @@
+You click "Forgot password" and a link lands in your inbox. Simple? Behind it sit 5 rules that keep the reset safe.
+
+(From the OWASP Forgot Password Cheat Sheet.)
+
+1. Same reply: the site says the same thing whether or not the account exists, so nobody can use the form to check who has an account there. Sneaky, and it matters.
+2. Token: it makes a long random token. Too long to guess.
+3. Link: it emails you a link, and the token rides inside it.
+4. Once: the token works one time, then it's dead. It also expires after a short while, even if nobody ever clicks it.
+5. Notify: after the reset, you get an email saying your password changed. Wasn't you? Now you know.
+
+Same reply, random token, one use. That's the bar I'd hold any reset flow to.
+
+Save it for your next interview. Part seventy-four drops tonight.
+
+#systemdesign #security #owasp #webdev #softwareengineering

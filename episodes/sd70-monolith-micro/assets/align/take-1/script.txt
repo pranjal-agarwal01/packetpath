@@ -1,0 +1,15 @@
+Netflix began as one big program. Now it's hundreds of services. Which should you build?
+
+A monolith is one codebase, one deploy. Simple to debug.
+
+But every update ships everything, and you scale it all together.
+
+Microservices split by feature. Each owns its data and deploys alone.
+
+The cost: network calls that fail, and far more to run.
+
+Start with one. Split a piece out when it truly needs to.
+
+One app until it hurts. Then split, piece by piece.
+
+Save this, and follow for part seventy-one.

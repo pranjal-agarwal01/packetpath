@@ -2,9 +2,9 @@
 
 The first 300 episodes, in posting order. Episodes 001-006 went out one a day at 7 PM (12-17 Oct
 2026). From Fri 23 Oct 2026 it's two reels a day, at 9 AM and 7 PM IST (user, 2026-10-22), so
-episode 007 is the 9 AM post on 23 Oct and episode 300 lands on Mon 22 Mar 2027, 7 PM (both 30 Oct 2026 slots were skipped, so
+episode 007 is the 9 AM post on 23 Oct and episode 300 lands on Sun 4 Apr 2027, 7 PM (both 30 Oct 2026 slots were skipped, so
 episodes 021 onward moved one day on 2026-10-30; the six 3-5 Nov 2026 slots were skipped too, so
-episodes 027 onward moved three more days on 2026-11-05; the four 13-14 Nov 2026 slots were skipped, so episodes 041 onward moved two more days on 2026-11-15). The dates are
+episodes 027 onward moved three more days on 2026-11-05; the four 13-14 Nov 2026 slots were skipped, so episodes 041 onward moved two more days on 2026-11-15; the 22 slots of 29 Nov-9 Dec 2026 were skipped, so episodes 069 onward moved 11 more days on 2026-12-10). The dates are
 targets: if a slot is skipped, everything after it moves by one slot.
 
 ## How to use this list
@@ -137,263 +137,263 @@ systems, so each concept builds on the ones before.
 | 066 | Fri 27 Nov 2026, 7 PM | Design | Design autocomplete, part 2: keeping suggestions fresh and fast | Made 2026-11-14 (posts/sd66), local Ryan voice; Instagram reel and carousel scheduled, YouTube waiting for the daily upload limit |
 | 067 | Sat 28 Nov 2026, 9 AM | Real app | How Aadhaar OTP verification works | Made 2026-11-14 (posts/sd67), local Ryan voice; Instagram reel and carousel scheduled, YouTube waiting for the daily upload limit |
 | 068 | Sat 28 Nov 2026, 7 PM | When it fails | Outage: GitLab deletes a production database (Jan 31, 2017) | Made 2026-11-14 (posts/sd68), local Ryan voice; Instagram reel and carousel scheduled, YouTube waiting for the daily upload limit |
-| 069 | Sun 29 Nov 2026, 9 AM | Real app | What happens when you tap "Sign in with Google" | OAuth 2.0 (RFC 6749) and OpenID Connect Core 1.0; keep it to the redirect, code and token steps |
-| 070 | Sun 29 Nov 2026, 7 PM | This vs that | Monolith vs microservices |  |
-| 071 | Mon 30 Nov 2026, 9 AM | Design | Design a news feed, part 1: posting and storing |  |
-| 072 | Mon 30 Nov 2026, 7 PM | Concept | Database indexes: skipping the full table scan |  |
-| 073 | Tue 1 Dec 2026, 9 AM | Concept | What happens when you click "Forgot password" | OWASP Forgot Password Cheat Sheet (single-use, expiring token; same reply whether or not the account exists) |
-| 074 | Tue 1 Dec 2026, 7 PM | This vs that | Polling vs long polling vs WebSockets vs SSE |  |
-| 075 | Wed 2 Dec 2026, 9 AM | Interview skills | Draw the high-level diagram |  |
-| 076 | Wed 2 Dec 2026, 7 PM | Design | Design a news feed, part 2: building the feed |  |
-| 077 | Thu 3 Dec 2026, 9 AM | Real app | What happens when you join a video call: WebRTC, STUN, TURN | webrtc.org; RFC 8489 (STUN), RFC 8656 (TURN) |
-| 078 | Thu 3 Dec 2026, 7 PM | This vs that | REST vs GraphQL |  |
-| 079 | Fri 4 Dec 2026, 9 AM | Interview skills | Find the bottleneck |  |
-| 080 | Fri 4 Dec 2026, 7 PM | Concept | Transactions and ACID |  |
-| 081 | Sat 5 Dec 2026, 9 AM | Real app | What happens when you git push | Pro Git, chapter "Git Internals" (objects, refs, packfiles) |
-| 082 | Sat 5 Dec 2026, 7 PM | This vs that | Vertical vs horizontal scaling |  |
-| 083 | Sun 6 Dec 2026, 9 AM | Interview skills | Talking about trade-offs: "it depends", done right |  |
-| 084 | Sun 6 Dec 2026, 7 PM | Real app | How Uber maps the world in hexagons | Uber H3 (h3geo.org) |
-| 085 | Mon 7 Dec 2026, 9 AM | Concept | Leader-follower replication and replication lag |  |
-| 086 | Mon 7 Dec 2026, 7 PM | This vs that | REST vs gRPC |  |
-| 087 | Tue 8 Dec 2026, 9 AM | Design | Design a chat app, part 1: one-to-one delivery |  |
-| 088 | Tue 8 Dec 2026, 7 PM | Real app | How Stripe stops double charges | Stripe blog on idempotency keys |
-| 089 | Wed 9 Dec 2026, 9 AM | When it fails | Pattern: DNS TTL: why a fix takes hours to reach everyone |  |
-| 090 | Wed 9 Dec 2026, 7 PM | Quiz / recap | Quiz: replication or sharding? Four problems, you pick |  |
-| 091 | Thu 10 Dec 2026, 9 AM | Interview skills | Mistake: jumping straight to microservices |  |
-| 092 | Thu 10 Dec 2026, 7 PM | Concept | Connection pooling |  |
-| 093 | Fri 11 Dec 2026, 9 AM | When it fails | Pattern: The expired TLS certificate |  |
-| 094 | Fri 11 Dec 2026, 7 PM | Design | Design a chat app, part 2: group chats |  |
-| 095 | Sat 12 Dec 2026, 9 AM | Quiz / recap | Recap: the whole network path in 60 seconds |  |
-| 096 | Sat 12 Dec 2026, 7 PM | When it fails | Outage: Fastly: one config change breaks big sites (Jun 8, 2021) | Fastly incident summary |
-| 097 | Sun 13 Dec 2026, 9 AM | Quiz / recap | Estimate: requests per second for 10 million daily users |  |
-| 098 | Sun 13 Dec 2026, 7 PM | Interview skills | Mistake: forgetting what happens when things fail |  |
+| 069 | Thu 10 Dec 2026, 9 AM | Real app | What happens when you tap "Sign in with Google" | OAuth 2.0 (RFC 6749) and OpenID Connect Core 1.0; keep it to the redirect, code and token steps; Made 2026-12-09 (posts/sd69), local Ryan voice; Instagram reel scheduled, YouTube scheduled |
+| 070 | Thu 10 Dec 2026, 7 PM | This vs that | Monolith vs microservices | Made 2026-12-09 (posts/sd70), local Ryan voice; Instagram reel scheduled, YouTube scheduled |
+| 071 | Fri 11 Dec 2026, 9 AM | Design | Design a news feed, part 1: posting and storing | Made 2026-12-09 (posts/sd71), local Ryan voice; Instagram reel scheduled, YouTube scheduled |
+| 072 | Fri 11 Dec 2026, 7 PM | Concept | Database indexes: skipping the full table scan | Made 2026-12-09 (posts/sd72), local Ryan voice; Instagram reel scheduled, YouTube scheduled |
+| 073 | Sat 12 Dec 2026, 9 AM | Concept | What happens when you click "Forgot password" | OWASP Forgot Password Cheat Sheet (single-use, expiring token; same reply whether or not the account exists); Made 2026-12-09 (posts/sd73), local Ryan voice; Instagram reel scheduled, YouTube scheduled |
+| 074 | Sat 12 Dec 2026, 7 PM | This vs that | Polling vs long polling vs WebSockets vs SSE | Made 2026-12-09 (posts/sd74), local Ryan voice; Instagram reel scheduled, YouTube scheduled |
+| 075 | Sun 13 Dec 2026, 9 AM | Interview skills | Draw the high-level diagram | Made 2026-12-09 (posts/sd75), local Ryan voice; Instagram reel scheduled, YouTube scheduled |
+| 076 | Sun 13 Dec 2026, 7 PM | Design | Design a news feed, part 2: building the feed | Made 2026-12-09 (posts/sd76), local Ryan voice; Instagram reel scheduled, YouTube scheduled |
+| 077 | Mon 14 Dec 2026, 9 AM | Real app | What happens when you join a video call: WebRTC, STUN, TURN | webrtc.org; RFC 8489 (STUN), RFC 8656 (TURN); Made 2026-12-09 (posts/sd77), local Ryan voice; Instagram reel scheduled, YouTube scheduled |
+| 078 | Mon 14 Dec 2026, 7 PM | This vs that | REST vs GraphQL | Made 2026-12-09 (posts/sd78), local Ryan voice; Instagram reel scheduled, YouTube scheduled |
+| 079 | Tue 15 Dec 2026, 9 AM | Interview skills | Find the bottleneck | Made 2026-12-09 (posts/sd79), local Ryan voice; Instagram reel scheduled, YouTube waiting for the daily upload limit |
+| 080 | Tue 15 Dec 2026, 7 PM | Concept | Transactions and ACID | Made 2026-12-09 (posts/sd80), local Ryan voice; Instagram reel scheduled, YouTube waiting for the daily upload limit |
+| 081 | Wed 16 Dec 2026, 9 AM | Real app | What happens when you git push | Pro Git, chapter "Git Internals" (objects, refs, packfiles); Made 2026-12-09 (posts/sd81), local Ryan voice; Instagram reel scheduled, YouTube waiting for the daily upload limit |
+| 082 | Wed 16 Dec 2026, 7 PM | This vs that | Vertical vs horizontal scaling | Made 2026-12-09 (posts/sd82), local Ryan voice; Instagram reel scheduled, YouTube waiting for the daily upload limit |
+| 083 | Thu 17 Dec 2026, 9 AM | Interview skills | Talking about trade-offs: "it depends", done right |  |
+| 084 | Thu 17 Dec 2026, 7 PM | Real app | How Uber maps the world in hexagons | Uber H3 (h3geo.org) |
+| 085 | Fri 18 Dec 2026, 9 AM | Concept | Leader-follower replication and replication lag |  |
+| 086 | Fri 18 Dec 2026, 7 PM | This vs that | REST vs gRPC |  |
+| 087 | Sat 19 Dec 2026, 9 AM | Design | Design a chat app, part 1: one-to-one delivery |  |
+| 088 | Sat 19 Dec 2026, 7 PM | Real app | How Stripe stops double charges | Stripe blog on idempotency keys |
+| 089 | Sun 20 Dec 2026, 9 AM | When it fails | Pattern: DNS TTL: why a fix takes hours to reach everyone |  |
+| 090 | Sun 20 Dec 2026, 7 PM | Quiz / recap | Quiz: replication or sharding? Four problems, you pick |  |
+| 091 | Mon 21 Dec 2026, 9 AM | Interview skills | Mistake: jumping straight to microservices |  |
+| 092 | Mon 21 Dec 2026, 7 PM | Concept | Connection pooling |  |
+| 093 | Tue 22 Dec 2026, 9 AM | When it fails | Pattern: The expired TLS certificate |  |
+| 094 | Tue 22 Dec 2026, 7 PM | Design | Design a chat app, part 2: group chats |  |
+| 095 | Wed 23 Dec 2026, 9 AM | Quiz / recap | Recap: the whole network path in 60 seconds |  |
+| 096 | Wed 23 Dec 2026, 7 PM | When it fails | Outage: Fastly: one config change breaks big sites (Jun 8, 2021) | Fastly incident summary |
+| 097 | Thu 24 Dec 2026, 9 AM | Quiz / recap | Estimate: requests per second for 10 million daily users |  |
+| 098 | Thu 24 Dec 2026, 7 PM | Interview skills | Mistake: forgetting what happens when things fail |  |
 
 ## Weeks 13-18: episodes 99-140
 
 | # | Target date | Type | Topic | Check facts against |
 |---|---|---|---|---|
-| 099 | Mon 14 Dec 2026, 9 AM | Concept | Write-ahead log: how a database survives a crash |  |
-| 100 | Mon 14 Dec 2026, 7 PM | This vs that | Stateless vs stateful services |  |
-| 101 | Tue 15 Dec 2026, 9 AM | Design | Design a chat app, part 3: online status and read receipts |  |
-| 102 | Tue 15 Dec 2026, 7 PM | Real app | How Instagram makes IDs across shards | Instagram Engineering, "Sharding & IDs at Instagram" |
-| 103 | Wed 16 Dec 2026, 9 AM | When it fails | Pattern: Split brain |  |
-| 104 | Wed 16 Dec 2026, 7 PM | Quiz / recap | Quiz: which load-balancing algorithm fits? |  |
-| 105 | Thu 17 Dec 2026, 9 AM | Interview skills | Mistake: over-engineering for 10 users |  |
-| 106 | Thu 17 Dec 2026, 7 PM | Concept | LSM trees: why some databases write so fast |  |
-| 107 | Fri 18 Dec 2026, 9 AM | When it fails | Outage: A CrowdStrike update crashes Windows PCs (Jul 19, 2024) | CrowdStrike root cause analysis |
-| 108 | Fri 18 Dec 2026, 7 PM | Design | Design a web crawler, part 1: the crawl loop |  |
-| 109 | Sat 19 Dec 2026, 9 AM | Real app | How WhatsApp's end-to-end encryption works | WhatsApp encryption whitepaper, Signal Protocol docs |
-| 110 | Sat 19 Dec 2026, 7 PM | When it fails | Outage: GitHub's 43-second network split (Oct 21, 2018) | GitHub incident analysis |
-| 111 | Sun 20 Dec 2026, 9 AM | Quiz / recap | Recap: databases in 60 seconds |  |
-| 112 | Sun 20 Dec 2026, 7 PM | Interview skills | Answering "what if traffic grows 10x?" |  |
-| 113 | Mon 21 Dec 2026, 9 AM | Concept | MVCC: readers and writers that don't block each other |  |
-| 114 | Mon 21 Dec 2026, 7 PM | This vs that | Sync vs async calls |  |
-| 115 | Tue 22 Dec 2026, 9 AM | Design | Design a web crawler, part 2: politeness and duplicates |  |
-| 116 | Tue 22 Dec 2026, 7 PM | Real app | How Let's Encrypt issues a certificate | ACME, RFC 8555 |
-| 117 | Wed 23 Dec 2026, 9 AM | When it fails | Pattern: The bad deploy, and the rollback that saves you |  |
-| 118 | Wed 23 Dec 2026, 7 PM | Quiz / recap | Quiz: which index speeds up this query? |  |
-| 119 | Thu 24 Dec 2026, 9 AM | Interview skills | When you get a design you've never seen |  |
-| 120 | Thu 24 Dec 2026, 7 PM | Concept | Isolation levels: dirty reads and phantom reads |  |
-| 121 | Fri 25 Dec 2026, 9 AM | This vs that | Push vs pull |  |
-| 122 | Fri 25 Dec 2026, 7 PM | Design | Design "restaurants near me", part 1: indexing locations |  |
-| 123 | Sat 26 Dec 2026, 9 AM | Real app | How 1.1.1.1 answers from a nearby city (anycast) | Cloudflare blog |
-| 124 | Sat 26 Dec 2026, 7 PM | When it fails | Outage: Knight Capital's 45-minute meltdown (Aug 1, 2012) | SEC order on Knight Capital (2013) |
-| 125 | Sun 27 Dec 2026, 9 AM | Quiz / recap | Quiz: queue or direct call? |  |
-| 126 | Sun 27 Dec 2026, 7 PM | Interview skills | How to pick a database in an interview |  |
-| 127 | Mon 28 Dec 2026, 9 AM | Concept | Bloom filters: "definitely not" in a few bits |  |
-| 128 | Mon 28 Dec 2026, 7 PM | This vs that | Redis vs Memcached |  |
-| 129 | Tue 29 Dec 2026, 9 AM | Design | Design "restaurants near me", part 2: queries at scale |  |
-| 130 | Tue 29 Dec 2026, 7 PM | Real app | How Discord stores its messages | Discord blog, "How Discord Stores Trillions of Messages" (2023) |
-| 131 | Wed 30 Dec 2026, 9 AM | When it fails | Pattern: Hot partition |  |
-| 132 | Wed 30 Dec 2026, 7 PM | Quiz / recap | Estimate: bandwidth for one 1080p stream |  |
-| 133 | Thu 31 Dec 2026, 9 AM | Interview skills | How to explain your caching choices |  |
-| 134 | Thu 31 Dec 2026, 7 PM | Concept | LRU: which cache entry gets kicked out |  |
-| 135 | Fri 1 Jan 2027, 9 AM | This vs that | Round robin vs least connections |  |
-| 136 | Fri 1 Jan 2027, 7 PM | Design | Design file sync, part 1: chunks and hashes |  |
-| 137 | Sat 2 Jan 2027, 9 AM | Real app | How Dropbox stores files | Dropbox Tech blog (Magic Pocket) |
-| 138 | Sat 2 Jan 2027, 7 PM | When it fails | Outage: Slack's first day back after the holidays (Jan 4, 2021) | Slack Engineering postmortem |
-| 139 | Sun 3 Jan 2027, 9 AM | Quiz / recap | Quiz: which cache pattern fits? |  |
-| 140 | Sun 3 Jan 2027, 7 PM | Interview skills | How to discuss consistency without hand-waving |  |
+| 099 | Fri 25 Dec 2026, 9 AM | Concept | Write-ahead log: how a database survives a crash |  |
+| 100 | Fri 25 Dec 2026, 7 PM | This vs that | Stateless vs stateful services |  |
+| 101 | Sat 26 Dec 2026, 9 AM | Design | Design a chat app, part 3: online status and read receipts |  |
+| 102 | Sat 26 Dec 2026, 7 PM | Real app | How Instagram makes IDs across shards | Instagram Engineering, "Sharding & IDs at Instagram" |
+| 103 | Sun 27 Dec 2026, 9 AM | When it fails | Pattern: Split brain |  |
+| 104 | Sun 27 Dec 2026, 7 PM | Quiz / recap | Quiz: which load-balancing algorithm fits? |  |
+| 105 | Mon 28 Dec 2026, 9 AM | Interview skills | Mistake: over-engineering for 10 users |  |
+| 106 | Mon 28 Dec 2026, 7 PM | Concept | LSM trees: why some databases write so fast |  |
+| 107 | Tue 29 Dec 2026, 9 AM | When it fails | Outage: A CrowdStrike update crashes Windows PCs (Jul 19, 2024) | CrowdStrike root cause analysis |
+| 108 | Tue 29 Dec 2026, 7 PM | Design | Design a web crawler, part 1: the crawl loop |  |
+| 109 | Wed 30 Dec 2026, 9 AM | Real app | How WhatsApp's end-to-end encryption works | WhatsApp encryption whitepaper, Signal Protocol docs |
+| 110 | Wed 30 Dec 2026, 7 PM | When it fails | Outage: GitHub's 43-second network split (Oct 21, 2018) | GitHub incident analysis |
+| 111 | Thu 31 Dec 2026, 9 AM | Quiz / recap | Recap: databases in 60 seconds |  |
+| 112 | Thu 31 Dec 2026, 7 PM | Interview skills | Answering "what if traffic grows 10x?" |  |
+| 113 | Fri 1 Jan 2027, 9 AM | Concept | MVCC: readers and writers that don't block each other |  |
+| 114 | Fri 1 Jan 2027, 7 PM | This vs that | Sync vs async calls |  |
+| 115 | Sat 2 Jan 2027, 9 AM | Design | Design a web crawler, part 2: politeness and duplicates |  |
+| 116 | Sat 2 Jan 2027, 7 PM | Real app | How Let's Encrypt issues a certificate | ACME, RFC 8555 |
+| 117 | Sun 3 Jan 2027, 9 AM | When it fails | Pattern: The bad deploy, and the rollback that saves you |  |
+| 118 | Sun 3 Jan 2027, 7 PM | Quiz / recap | Quiz: which index speeds up this query? |  |
+| 119 | Mon 4 Jan 2027, 9 AM | Interview skills | When you get a design you've never seen |  |
+| 120 | Mon 4 Jan 2027, 7 PM | Concept | Isolation levels: dirty reads and phantom reads |  |
+| 121 | Tue 5 Jan 2027, 9 AM | This vs that | Push vs pull |  |
+| 122 | Tue 5 Jan 2027, 7 PM | Design | Design "restaurants near me", part 1: indexing locations |  |
+| 123 | Wed 6 Jan 2027, 9 AM | Real app | How 1.1.1.1 answers from a nearby city (anycast) | Cloudflare blog |
+| 124 | Wed 6 Jan 2027, 7 PM | When it fails | Outage: Knight Capital's 45-minute meltdown (Aug 1, 2012) | SEC order on Knight Capital (2013) |
+| 125 | Thu 7 Jan 2027, 9 AM | Quiz / recap | Quiz: queue or direct call? |  |
+| 126 | Thu 7 Jan 2027, 7 PM | Interview skills | How to pick a database in an interview |  |
+| 127 | Fri 8 Jan 2027, 9 AM | Concept | Bloom filters: "definitely not" in a few bits |  |
+| 128 | Fri 8 Jan 2027, 7 PM | This vs that | Redis vs Memcached |  |
+| 129 | Sat 9 Jan 2027, 9 AM | Design | Design "restaurants near me", part 2: queries at scale |  |
+| 130 | Sat 9 Jan 2027, 7 PM | Real app | How Discord stores its messages | Discord blog, "How Discord Stores Trillions of Messages" (2023) |
+| 131 | Sun 10 Jan 2027, 9 AM | When it fails | Pattern: Hot partition |  |
+| 132 | Sun 10 Jan 2027, 7 PM | Quiz / recap | Estimate: bandwidth for one 1080p stream |  |
+| 133 | Mon 11 Jan 2027, 9 AM | Interview skills | How to explain your caching choices |  |
+| 134 | Mon 11 Jan 2027, 7 PM | Concept | LRU: which cache entry gets kicked out |  |
+| 135 | Tue 12 Jan 2027, 9 AM | This vs that | Round robin vs least connections |  |
+| 136 | Tue 12 Jan 2027, 7 PM | Design | Design file sync, part 1: chunks and hashes |  |
+| 137 | Wed 13 Jan 2027, 9 AM | Real app | How Dropbox stores files | Dropbox Tech blog (Magic Pocket) |
+| 138 | Wed 13 Jan 2027, 7 PM | When it fails | Outage: Slack's first day back after the holidays (Jan 4, 2021) | Slack Engineering postmortem |
+| 139 | Thu 14 Jan 2027, 9 AM | Quiz / recap | Quiz: which cache pattern fits? |  |
+| 140 | Thu 14 Jan 2027, 7 PM | Interview skills | How to discuss consistency without hand-waving |  |
 
 ## Weeks 19-24: episodes 141-182
 
 | # | Target date | Type | Topic | Check facts against |
 |---|---|---|---|---|
-| 141 | Mon 4 Jan 2027, 9 AM | Concept | Cache invalidation: TTLs, and why it's hard |  |
-| 142 | Mon 4 Jan 2027, 7 PM | This vs that | L4 vs L7 load balancing |  |
-| 143 | Tue 5 Jan 2027, 9 AM | Design | Design file sync, part 2: syncing changes and conflicts |  |
-| 144 | Tue 5 Jan 2027, 7 PM | Real app | How Twitter built your timeline (as of 2012) | "Timelines at Scale" talk, 2012 |
-| 145 | Wed 6 Jan 2027, 9 AM | When it fails | Pattern: The poison message |  |
-| 146 | Wed 6 Jan 2027, 7 PM | Quiz / recap | Recap: caching in 60 seconds |  |
-| 147 | Thu 7 Jan 2027, 9 AM | Interview skills | Bringing up monitoring and alerts |  |
-| 148 | Thu 7 Jan 2027, 7 PM | Concept | Idempotency keys |  |
-| 149 | Fri 8 Jan 2027, 9 AM | This vs that | Cache-aside vs write-through vs write-back |  |
-| 150 | Fri 8 Jan 2027, 7 PM | Design | Design video streaming, part 1: upload and transcoding |  |
-| 151 | Sat 9 Jan 2027, 9 AM | Real app | How Google Docs merges two people typing | Operational transformation; Google Drive blog (2010) |
-| 152 | Sat 9 Jan 2027, 7 PM | When it fails | Outage: Google sign-in goes down (Dec 14, 2020) | Google Cloud incident report |
-| 153 | Sun 10 Jan 2027, 9 AM | Quiz / recap | Quiz: idempotent or not? Five API calls |  |
-| 154 | Sun 10 Jan 2027, 7 PM | Interview skills | Covering security in two minutes |  |
-| 155 | Mon 11 Jan 2027, 9 AM | Concept | Retries, exponential backoff and jitter |  |
-| 156 | Mon 11 Jan 2027, 7 PM | This vs that | B-tree vs LSM tree |  |
-| 157 | Tue 12 Jan 2027, 9 AM | Design | Design video streaming, part 2: storage and CDN |  |
-| 158 | Tue 12 Jan 2027, 7 PM | Real app | How Figma does multiplayer | Figma blog, "How Figma's multiplayer technology works" |
-| 159 | Wed 13 Jan 2027, 9 AM | When it fails | Pattern: Connection pool exhaustion |  |
-| 160 | Wed 13 Jan 2027, 7 PM | Quiz / recap | Quiz: retry storm, thundering herd or cascade? |  |
-| 161 | Thu 14 Jan 2027, 9 AM | Interview skills | The 60-second answer: design a URL shortener |  |
-| 162 | Thu 14 Jan 2027, 7 PM | Concept | Timeouts: the number everyone forgets to set |  |
-| 163 | Fri 15 Jan 2027, 9 AM | This vs that | Row store vs column store |  |
-| 164 | Fri 15 Jan 2027, 7 PM | Design | Design video streaming, part 3: adaptive playback |  |
-| 165 | Sat 16 Jan 2027, 9 AM | Real app | How Tinder finds people nearby | Tinder Tech blog on geosharding |
-| 166 | Sat 16 Jan 2027, 7 PM | When it fails | Outage: Roblox is down for 73 hours (Oct 2021) | Roblox engineering postmortem |
-| 167 | Sun 17 Jan 2027, 9 AM | Quiz / recap | Estimate: servers for 100,000 requests a second |  |
-| 168 | Sun 17 Jan 2027, 7 PM | Interview skills | The 60-second answer: design a chat app |  |
-| 169 | Mon 18 Jan 2027, 9 AM | Concept | Circuit breakers |  |
-| 170 | Mon 18 Jan 2027, 7 PM | This vs that | Normalization vs denormalization |  |
-| 171 | Tue 19 Jan 2027, 9 AM | Design | Design ticket booking for a rush, part 1: holding a seat |  |
-| 172 | Tue 19 Jan 2027, 7 PM | Real app | How Pinterest sharded MySQL | Pinterest Engineering, "Sharding Pinterest" |
-| 173 | Wed 20 Jan 2027, 9 AM | When it fails | Pattern: Memory leak: the slow death |  |
-| 174 | Wed 20 Jan 2027, 7 PM | Quiz / recap | Quiz: which delivery guarantee does this feature need? |  |
-| 175 | Thu 21 Jan 2027, 9 AM | Interview skills | The 60-second answer: design a news feed |  |
-| 176 | Thu 21 Jan 2027, 7 PM | Concept | Backpressure |  |
-| 177 | Fri 22 Jan 2027, 9 AM | This vs that | Auto-increment IDs vs UUIDs |  |
-| 178 | Fri 22 Jan 2027, 7 PM | Design | Design ticket booking for a rush, part 2: a virtual waiting room |  |
-| 179 | Sat 23 Jan 2027, 9 AM | Real app | How Facebook scaled memcache | "Scaling Memcache at Facebook" (NSDI 2013) |
-| 180 | Sat 23 Jan 2027, 7 PM | When it fails | Outage: Akamai Edge DNS outage (Jul 22, 2021) | Akamai incident summary |
-| 181 | Sun 24 Jan 2027, 9 AM | Quiz / recap | Recap: reliability patterns in 60 seconds |  |
-| 182 | Sun 24 Jan 2027, 7 PM | Interview skills | The 60-second answer: design a rate limiter |  |
+| 141 | Fri 15 Jan 2027, 9 AM | Concept | Cache invalidation: TTLs, and why it's hard |  |
+| 142 | Fri 15 Jan 2027, 7 PM | This vs that | L4 vs L7 load balancing |  |
+| 143 | Sat 16 Jan 2027, 9 AM | Design | Design file sync, part 2: syncing changes and conflicts |  |
+| 144 | Sat 16 Jan 2027, 7 PM | Real app | How Twitter built your timeline (as of 2012) | "Timelines at Scale" talk, 2012 |
+| 145 | Sun 17 Jan 2027, 9 AM | When it fails | Pattern: The poison message |  |
+| 146 | Sun 17 Jan 2027, 7 PM | Quiz / recap | Recap: caching in 60 seconds |  |
+| 147 | Mon 18 Jan 2027, 9 AM | Interview skills | Bringing up monitoring and alerts |  |
+| 148 | Mon 18 Jan 2027, 7 PM | Concept | Idempotency keys |  |
+| 149 | Tue 19 Jan 2027, 9 AM | This vs that | Cache-aside vs write-through vs write-back |  |
+| 150 | Tue 19 Jan 2027, 7 PM | Design | Design video streaming, part 1: upload and transcoding |  |
+| 151 | Wed 20 Jan 2027, 9 AM | Real app | How Google Docs merges two people typing | Operational transformation; Google Drive blog (2010) |
+| 152 | Wed 20 Jan 2027, 7 PM | When it fails | Outage: Google sign-in goes down (Dec 14, 2020) | Google Cloud incident report |
+| 153 | Thu 21 Jan 2027, 9 AM | Quiz / recap | Quiz: idempotent or not? Five API calls |  |
+| 154 | Thu 21 Jan 2027, 7 PM | Interview skills | Covering security in two minutes |  |
+| 155 | Fri 22 Jan 2027, 9 AM | Concept | Retries, exponential backoff and jitter |  |
+| 156 | Fri 22 Jan 2027, 7 PM | This vs that | B-tree vs LSM tree |  |
+| 157 | Sat 23 Jan 2027, 9 AM | Design | Design video streaming, part 2: storage and CDN |  |
+| 158 | Sat 23 Jan 2027, 7 PM | Real app | How Figma does multiplayer | Figma blog, "How Figma's multiplayer technology works" |
+| 159 | Sun 24 Jan 2027, 9 AM | When it fails | Pattern: Connection pool exhaustion |  |
+| 160 | Sun 24 Jan 2027, 7 PM | Quiz / recap | Quiz: retry storm, thundering herd or cascade? |  |
+| 161 | Mon 25 Jan 2027, 9 AM | Interview skills | The 60-second answer: design a URL shortener |  |
+| 162 | Mon 25 Jan 2027, 7 PM | Concept | Timeouts: the number everyone forgets to set |  |
+| 163 | Tue 26 Jan 2027, 9 AM | This vs that | Row store vs column store |  |
+| 164 | Tue 26 Jan 2027, 7 PM | Design | Design video streaming, part 3: adaptive playback |  |
+| 165 | Wed 27 Jan 2027, 9 AM | Real app | How Tinder finds people nearby | Tinder Tech blog on geosharding |
+| 166 | Wed 27 Jan 2027, 7 PM | When it fails | Outage: Roblox is down for 73 hours (Oct 2021) | Roblox engineering postmortem |
+| 167 | Thu 28 Jan 2027, 9 AM | Quiz / recap | Estimate: servers for 100,000 requests a second |  |
+| 168 | Thu 28 Jan 2027, 7 PM | Interview skills | The 60-second answer: design a chat app |  |
+| 169 | Fri 29 Jan 2027, 9 AM | Concept | Circuit breakers |  |
+| 170 | Fri 29 Jan 2027, 7 PM | This vs that | Normalization vs denormalization |  |
+| 171 | Sat 30 Jan 2027, 9 AM | Design | Design ticket booking for a rush, part 1: holding a seat |  |
+| 172 | Sat 30 Jan 2027, 7 PM | Real app | How Pinterest sharded MySQL | Pinterest Engineering, "Sharding Pinterest" |
+| 173 | Sun 31 Jan 2027, 9 AM | When it fails | Pattern: Memory leak: the slow death |  |
+| 174 | Sun 31 Jan 2027, 7 PM | Quiz / recap | Quiz: which delivery guarantee does this feature need? |  |
+| 175 | Mon 1 Feb 2027, 9 AM | Interview skills | The 60-second answer: design a news feed |  |
+| 176 | Mon 1 Feb 2027, 7 PM | Concept | Backpressure |  |
+| 177 | Tue 2 Feb 2027, 9 AM | This vs that | Auto-increment IDs vs UUIDs |  |
+| 178 | Tue 2 Feb 2027, 7 PM | Design | Design ticket booking for a rush, part 2: a virtual waiting room |  |
+| 179 | Wed 3 Feb 2027, 9 AM | Real app | How Facebook scaled memcache | "Scaling Memcache at Facebook" (NSDI 2013) |
+| 180 | Wed 3 Feb 2027, 7 PM | When it fails | Outage: Akamai Edge DNS outage (Jul 22, 2021) | Akamai incident summary |
+| 181 | Thu 4 Feb 2027, 9 AM | Quiz / recap | Recap: reliability patterns in 60 seconds |  |
+| 182 | Thu 4 Feb 2027, 7 PM | Interview skills | The 60-second answer: design a rate limiter |  |
 
 ## Weeks 25-30: episodes 183-224
 
 | # | Target date | Type | Topic | Check facts against |
 |---|---|---|---|---|
-| 183 | Mon 25 Jan 2027, 9 AM | Concept | Pub/sub: one message, many listeners |  |
-| 184 | Mon 25 Jan 2027, 7 PM | This vs that | Optimistic vs pessimistic locking |  |
-| 185 | Tue 26 Jan 2027, 9 AM | Design | Design a distributed cache, part 1: spreading the keys |  |
-| 186 | Tue 26 Jan 2027, 7 PM | Real app | How Facebook stores the social graph | "TAO" (USENIX ATC 2013) |
-| 187 | Wed 27 Jan 2027, 9 AM | When it fails | Pattern: Disk full |  |
-| 188 | Wed 27 Jan 2027, 7 PM | Quiz / recap | Quiz: what does this design give up during a network split? |  |
-| 189 | Thu 28 Jan 2027, 9 AM | Interview skills | A junior answer vs a senior answer |  |
-| 190 | Thu 28 Jan 2027, 7 PM | Concept | Kafka: topics, partitions and offsets |  |
-| 191 | Fri 29 Jan 2027, 9 AM | This vs that | Batch vs stream processing |  |
-| 192 | Fri 29 Jan 2027, 7 PM | Design | Design a distributed cache, part 2: hot keys and failures |  |
-| 193 | Sat 30 Jan 2027, 9 AM | Real app | How Amazon kept the shopping cart always on | "Dynamo" paper (SOSP 2007) |
-| 194 | Sat 30 Jan 2027, 7 PM | When it fails | Outage: Google Cloud network congestion (Jun 2, 2019) | Google Cloud incident report |
-| 195 | Sun 31 Jan 2027, 9 AM | Quiz / recap | Quiz: strong or eventual consistency? Five features |  |
-| 196 | Sun 31 Jan 2027, 7 PM | Interview skills | Follow-up questions interviewers love |  |
-| 197 | Mon 1 Feb 2027, 9 AM | Concept | Consumer groups: how Kafka shares the work |  |
-| 198 | Mon 1 Feb 2027, 7 PM | This vs that | Message queue vs event stream |  |
-| 199 | Tue 2 Feb 2027, 9 AM | Design | Design a key-value store, part 1: API and partitioning |  |
-| 200 | Tue 2 Feb 2027, 7 PM | Real app | How LinkedIn built Kafka | Jay Kreps, "The Log" (2013) |
-| 201 | Wed 3 Feb 2027, 9 AM | When it fails | Pattern: Noisy neighbour |  |
-| 202 | Wed 3 Feb 2027, 7 PM | Quiz / recap | Estimate: a chat app's message storage after one year |  |
-| 203 | Thu 4 Feb 2027, 9 AM | Interview skills | How to recover when you get stuck |  |
-| 204 | Thu 4 Feb 2027, 7 PM | Concept | CAP theorem: what you give up during a network split |  |
-| 205 | Fri 5 Feb 2027, 9 AM | This vs that | At-most-once vs at-least-once vs exactly-once |  |
-| 206 | Fri 5 Feb 2027, 7 PM | Design | Design a key-value store, part 2: replication and quorums |  |
-| 207 | Sat 6 Feb 2027, 9 AM | Real app | How Slack delivers messages in real time | Slack Engineering blog |
-| 208 | Sat 6 Feb 2027, 7 PM | When it fails | Outage: Salesforce and a DNS change (May 11, 2021) | Salesforce root cause statement |
-| 209 | Sun 7 Feb 2027, 9 AM | Quiz / recap | Quiz: what's wrong with this rate limiter? |  |
-| 210 | Sun 7 Feb 2027, 7 PM | Interview skills | Using the whiteboard well |  |
-| 211 | Mon 8 Feb 2027, 9 AM | Concept | Eventual consistency: why a like count jumps around |  |
-| 212 | Mon 8 Feb 2027, 7 PM | This vs that | Choreography vs orchestration |  |
-| 213 | Tue 9 Feb 2027, 9 AM | Design | Design a key-value store, part 3: repair and failure detection |  |
-| 214 | Tue 9 Feb 2027, 7 PM | Real app | How a trading app streams live prices | Zerodha Kite Connect WebSocket docs |
-| 215 | Wed 10 Feb 2027, 9 AM | When it fails | Pattern: Race condition: two people book the same seat |  |
-| 216 | Wed 10 Feb 2027, 7 PM | Quiz / recap | Recap: queues, streams and pub/sub in 60 seconds |  |
-| 217 | Thu 11 Feb 2027, 9 AM | Interview skills | What interviewers listen for |  |
-| 218 | Thu 11 Feb 2027, 7 PM | Concept | Quorums: N, R and W |  |
-| 219 | Fri 12 Feb 2027, 9 AM | This vs that | Strong vs eventual consistency |  |
-| 220 | Fri 12 Feb 2027, 7 PM | Design | Design ride hailing, part 1: drivers' live locations |  |
-| 221 | Sat 13 Feb 2027, 9 AM | Real app | How a streaming app gets ready for a cricket final | Disney+ Hotstar tech blog and public talks |
-| 222 | Sat 13 Feb 2027, 7 PM | When it fails | Outage: Atlassian deletes customer sites (Apr 2022) | Atlassian post-incident review |
-| 223 | Sun 14 Feb 2027, 9 AM | Quiz / recap | Quiz: which isolation level prevents this bug? |  |
-| 224 | Sun 14 Feb 2027, 7 PM | Interview skills | A 4-week system design study plan |  |
+| 183 | Fri 5 Feb 2027, 9 AM | Concept | Pub/sub: one message, many listeners |  |
+| 184 | Fri 5 Feb 2027, 7 PM | This vs that | Optimistic vs pessimistic locking |  |
+| 185 | Sat 6 Feb 2027, 9 AM | Design | Design a distributed cache, part 1: spreading the keys |  |
+| 186 | Sat 6 Feb 2027, 7 PM | Real app | How Facebook stores the social graph | "TAO" (USENIX ATC 2013) |
+| 187 | Sun 7 Feb 2027, 9 AM | When it fails | Pattern: Disk full |  |
+| 188 | Sun 7 Feb 2027, 7 PM | Quiz / recap | Quiz: what does this design give up during a network split? |  |
+| 189 | Mon 8 Feb 2027, 9 AM | Interview skills | A junior answer vs a senior answer |  |
+| 190 | Mon 8 Feb 2027, 7 PM | Concept | Kafka: topics, partitions and offsets |  |
+| 191 | Tue 9 Feb 2027, 9 AM | This vs that | Batch vs stream processing |  |
+| 192 | Tue 9 Feb 2027, 7 PM | Design | Design a distributed cache, part 2: hot keys and failures |  |
+| 193 | Wed 10 Feb 2027, 9 AM | Real app | How Amazon kept the shopping cart always on | "Dynamo" paper (SOSP 2007) |
+| 194 | Wed 10 Feb 2027, 7 PM | When it fails | Outage: Google Cloud network congestion (Jun 2, 2019) | Google Cloud incident report |
+| 195 | Thu 11 Feb 2027, 9 AM | Quiz / recap | Quiz: strong or eventual consistency? Five features |  |
+| 196 | Thu 11 Feb 2027, 7 PM | Interview skills | Follow-up questions interviewers love |  |
+| 197 | Fri 12 Feb 2027, 9 AM | Concept | Consumer groups: how Kafka shares the work |  |
+| 198 | Fri 12 Feb 2027, 7 PM | This vs that | Message queue vs event stream |  |
+| 199 | Sat 13 Feb 2027, 9 AM | Design | Design a key-value store, part 1: API and partitioning |  |
+| 200 | Sat 13 Feb 2027, 7 PM | Real app | How LinkedIn built Kafka | Jay Kreps, "The Log" (2013) |
+| 201 | Sun 14 Feb 2027, 9 AM | When it fails | Pattern: Noisy neighbour |  |
+| 202 | Sun 14 Feb 2027, 7 PM | Quiz / recap | Estimate: a chat app's message storage after one year |  |
+| 203 | Mon 15 Feb 2027, 9 AM | Interview skills | How to recover when you get stuck |  |
+| 204 | Mon 15 Feb 2027, 7 PM | Concept | CAP theorem: what you give up during a network split |  |
+| 205 | Tue 16 Feb 2027, 9 AM | This vs that | At-most-once vs at-least-once vs exactly-once |  |
+| 206 | Tue 16 Feb 2027, 7 PM | Design | Design a key-value store, part 2: replication and quorums |  |
+| 207 | Wed 17 Feb 2027, 9 AM | Real app | How Slack delivers messages in real time | Slack Engineering blog |
+| 208 | Wed 17 Feb 2027, 7 PM | When it fails | Outage: Salesforce and a DNS change (May 11, 2021) | Salesforce root cause statement |
+| 209 | Thu 18 Feb 2027, 9 AM | Quiz / recap | Quiz: what's wrong with this rate limiter? |  |
+| 210 | Thu 18 Feb 2027, 7 PM | Interview skills | Using the whiteboard well |  |
+| 211 | Fri 19 Feb 2027, 9 AM | Concept | Eventual consistency: why a like count jumps around |  |
+| 212 | Fri 19 Feb 2027, 7 PM | This vs that | Choreography vs orchestration |  |
+| 213 | Sat 20 Feb 2027, 9 AM | Design | Design a key-value store, part 3: repair and failure detection |  |
+| 214 | Sat 20 Feb 2027, 7 PM | Real app | How a trading app streams live prices | Zerodha Kite Connect WebSocket docs |
+| 215 | Sun 21 Feb 2027, 9 AM | When it fails | Pattern: Race condition: two people book the same seat |  |
+| 216 | Sun 21 Feb 2027, 7 PM | Quiz / recap | Recap: queues, streams and pub/sub in 60 seconds |  |
+| 217 | Mon 22 Feb 2027, 9 AM | Interview skills | What interviewers listen for |  |
+| 218 | Mon 22 Feb 2027, 7 PM | Concept | Quorums: N, R and W |  |
+| 219 | Tue 23 Feb 2027, 9 AM | This vs that | Strong vs eventual consistency |  |
+| 220 | Tue 23 Feb 2027, 7 PM | Design | Design ride hailing, part 1: drivers' live locations |  |
+| 221 | Wed 24 Feb 2027, 9 AM | Real app | How a streaming app gets ready for a cricket final | Disney+ Hotstar tech blog and public talks |
+| 222 | Wed 24 Feb 2027, 7 PM | When it fails | Outage: Atlassian deletes customer sites (Apr 2022) | Atlassian post-incident review |
+| 223 | Thu 25 Feb 2027, 9 AM | Quiz / recap | Quiz: which isolation level prevents this bug? |  |
+| 224 | Thu 25 Feb 2027, 7 PM | Interview skills | A 4-week system design study plan |  |
 
 ## Weeks 31-36: episodes 225-266
 
 | # | Target date | Type | Topic | Check facts against |
 |---|---|---|---|---|
-| 225 | Mon 15 Feb 2027, 9 AM | Concept | Leader election and heartbeats |  |
-| 226 | Mon 15 Feb 2027, 7 PM | This vs that | Leader-follower vs leaderless replication |  |
-| 227 | Tue 16 Feb 2027, 9 AM | Design | Design ride hailing, part 2: matching a rider to a driver |  |
-| 228 | Tue 16 Feb 2027, 7 PM | Real app | How a food app assigns your delivery partner (simplified) | Swiggy Bytes (Swiggy tech blog) |
-| 229 | Wed 17 Feb 2027, 9 AM | When it fails | Pattern: Deadlock |  |
-| 230 | Wed 17 Feb 2027, 7 PM | Quiz / recap | Quiz: pick the partition key |  |
-| 231 | Thu 18 Feb 2027, 9 AM | Interview skills | Books and resources worth your time |  |
-| 232 | Thu 18 Feb 2027, 7 PM | Concept | Raft: how servers agree on one log |  |
-| 233 | Fri 19 Feb 2027, 9 AM | This vs that | Range vs hash partitioning |  |
-| 234 | Fri 19 Feb 2027, 7 PM | Design | Design ride hailing, part 3: trip state and surge pricing |  |
-| 235 | Sat 20 Feb 2027, 9 AM | Real app | How Google Maps predicts your ETA | DeepMind blog on traffic prediction (2020) |
-| 236 | Sat 20 Feb 2027, 7 PM | When it fails | Outage: The 2012 leap second (Jun 30, 2012) | Public reports from affected sites and the Linux kernel fix |
-| 237 | Sun 21 Feb 2027, 9 AM | Quiz / recap | Estimate: cache size for the hottest 20% of data |  |
-| 238 | Sun 21 Feb 2027, 7 PM | Interview skills | Reading engineering blogs for interview prep |  |
-| 239 | Mon 22 Feb 2027, 9 AM | Concept | Clock skew: why timestamps lie |  |
-| 240 | Mon 22 Feb 2027, 7 PM | This vs that | OLTP vs OLAP |  |
-| 241 | Tue 23 Feb 2027, 9 AM | Design | Design a collaborative editor, part 1: why edits collide |  |
-| 242 | Tue 23 Feb 2027, 7 PM | Real app | How Shopify survives flash sales | Shopify Engineering blog |
-| 243 | Wed 24 Feb 2027, 9 AM | When it fails | Pattern: N+1 queries |  |
-| 244 | Wed 24 Feb 2027, 7 PM | Quiz / recap | Quiz: find the race condition |  |
-| 245 | Thu 25 Feb 2027, 9 AM | Interview skills | Writing a design doc at work |  |
-| 246 | Thu 25 Feb 2027, 7 PM | Concept | Lamport clocks: ordering events without a shared clock |  |
-| 247 | Fri 26 Feb 2027, 9 AM | This vs that | Containers vs virtual machines |  |
-| 248 | Fri 26 Feb 2027, 7 PM | Design | Design a collaborative editor, part 2: OT and CRDTs |  |
-| 249 | Sat 27 Feb 2027, 9 AM | Real app | Why Prime Video moved a service back to a monolith | Prime Video Tech blog (2023) |
-| 250 | Sat 27 Feb 2027, 7 PM | When it fails | Outage: Cloudflare's leap second bug (Jan 1, 2017) | Cloudflare blog postmortem |
-| 251 | Sun 28 Feb 2027, 9 AM | Quiz / recap | Recap: distributed systems in 60 seconds |  |
-| 252 | Sun 28 Feb 2027, 7 PM | Interview skills | Mistake: ignoring how big the data is |  |
-| 253 | Mon 1 Mar 2027, 9 AM | Concept | Two-phase commit |  |
-| 254 | Mon 1 Mar 2027, 7 PM | This vs that | Blue-green vs canary deployments |  |
-| 255 | Tue 2 Mar 2027, 9 AM | Design | Design a metrics system, part 1: collecting time series |  |
-| 256 | Tue 2 Mar 2027, 7 PM | Real app | How Wikipedia serves the world | Wikimedia infrastructure docs (wikitech) |
-| 257 | Wed 3 Mar 2027, 9 AM | When it fails | Pattern: Head-of-line blocking |  |
-| 258 | Wed 3 Mar 2027, 7 PM | Quiz / recap | Quiz: guess the outage from three clues |  |
-| 259 | Thu 4 Mar 2027, 9 AM | Interview skills | Cost is a requirement too |  |
-| 260 | Thu 4 Mar 2027, 7 PM | Concept | The saga pattern |  |
-| 261 | Fri 5 Mar 2027, 9 AM | This vs that | Logs vs metrics vs traces |  |
-| 262 | Fri 5 Mar 2027, 7 PM | Design | Design a metrics system, part 2: alerts |  |
-| 263 | Sat 6 Mar 2027, 9 AM | Real app | How Cloudflare stops a DDoS attack | Cloudflare blog |
-| 264 | Sat 6 Mar 2027, 7 PM | When it fails | Outage: Cloudflare's data-center config change (Jun 21, 2022) | Cloudflare blog postmortem |
-| 265 | Sun 7 Mar 2027, 9 AM | Quiz / recap | Quiz: monolith or microservices for this team? |  |
-| 266 | Sun 7 Mar 2027, 7 PM | Interview skills | Designing for phones on flaky networks |  |
+| 225 | Fri 26 Feb 2027, 9 AM | Concept | Leader election and heartbeats |  |
+| 226 | Fri 26 Feb 2027, 7 PM | This vs that | Leader-follower vs leaderless replication |  |
+| 227 | Sat 27 Feb 2027, 9 AM | Design | Design ride hailing, part 2: matching a rider to a driver |  |
+| 228 | Sat 27 Feb 2027, 7 PM | Real app | How a food app assigns your delivery partner (simplified) | Swiggy Bytes (Swiggy tech blog) |
+| 229 | Sun 28 Feb 2027, 9 AM | When it fails | Pattern: Deadlock |  |
+| 230 | Sun 28 Feb 2027, 7 PM | Quiz / recap | Quiz: pick the partition key |  |
+| 231 | Mon 1 Mar 2027, 9 AM | Interview skills | Books and resources worth your time |  |
+| 232 | Mon 1 Mar 2027, 7 PM | Concept | Raft: how servers agree on one log |  |
+| 233 | Tue 2 Mar 2027, 9 AM | This vs that | Range vs hash partitioning |  |
+| 234 | Tue 2 Mar 2027, 7 PM | Design | Design ride hailing, part 3: trip state and surge pricing |  |
+| 235 | Wed 3 Mar 2027, 9 AM | Real app | How Google Maps predicts your ETA | DeepMind blog on traffic prediction (2020) |
+| 236 | Wed 3 Mar 2027, 7 PM | When it fails | Outage: The 2012 leap second (Jun 30, 2012) | Public reports from affected sites and the Linux kernel fix |
+| 237 | Thu 4 Mar 2027, 9 AM | Quiz / recap | Estimate: cache size for the hottest 20% of data |  |
+| 238 | Thu 4 Mar 2027, 7 PM | Interview skills | Reading engineering blogs for interview prep |  |
+| 239 | Fri 5 Mar 2027, 9 AM | Concept | Clock skew: why timestamps lie |  |
+| 240 | Fri 5 Mar 2027, 7 PM | This vs that | OLTP vs OLAP |  |
+| 241 | Sat 6 Mar 2027, 9 AM | Design | Design a collaborative editor, part 1: why edits collide |  |
+| 242 | Sat 6 Mar 2027, 7 PM | Real app | How Shopify survives flash sales | Shopify Engineering blog |
+| 243 | Sun 7 Mar 2027, 9 AM | When it fails | Pattern: N+1 queries |  |
+| 244 | Sun 7 Mar 2027, 7 PM | Quiz / recap | Quiz: find the race condition |  |
+| 245 | Mon 8 Mar 2027, 9 AM | Interview skills | Writing a design doc at work |  |
+| 246 | Mon 8 Mar 2027, 7 PM | Concept | Lamport clocks: ordering events without a shared clock |  |
+| 247 | Tue 9 Mar 2027, 9 AM | This vs that | Containers vs virtual machines |  |
+| 248 | Tue 9 Mar 2027, 7 PM | Design | Design a collaborative editor, part 2: OT and CRDTs |  |
+| 249 | Wed 10 Mar 2027, 9 AM | Real app | Why Prime Video moved a service back to a monolith | Prime Video Tech blog (2023) |
+| 250 | Wed 10 Mar 2027, 7 PM | When it fails | Outage: Cloudflare's leap second bug (Jan 1, 2017) | Cloudflare blog postmortem |
+| 251 | Thu 11 Mar 2027, 9 AM | Quiz / recap | Recap: distributed systems in 60 seconds |  |
+| 252 | Thu 11 Mar 2027, 7 PM | Interview skills | Mistake: ignoring how big the data is |  |
+| 253 | Fri 12 Mar 2027, 9 AM | Concept | Two-phase commit |  |
+| 254 | Fri 12 Mar 2027, 7 PM | This vs that | Blue-green vs canary deployments |  |
+| 255 | Sat 13 Mar 2027, 9 AM | Design | Design a metrics system, part 1: collecting time series |  |
+| 256 | Sat 13 Mar 2027, 7 PM | Real app | How Wikipedia serves the world | Wikimedia infrastructure docs (wikitech) |
+| 257 | Sun 14 Mar 2027, 9 AM | When it fails | Pattern: Head-of-line blocking |  |
+| 258 | Sun 14 Mar 2027, 7 PM | Quiz / recap | Quiz: guess the outage from three clues |  |
+| 259 | Mon 15 Mar 2027, 9 AM | Interview skills | Cost is a requirement too |  |
+| 260 | Mon 15 Mar 2027, 7 PM | Concept | The saga pattern |  |
+| 261 | Tue 16 Mar 2027, 9 AM | This vs that | Logs vs metrics vs traces |  |
+| 262 | Tue 16 Mar 2027, 7 PM | Design | Design a metrics system, part 2: alerts |  |
+| 263 | Wed 17 Mar 2027, 9 AM | Real app | How Cloudflare stops a DDoS attack | Cloudflare blog |
+| 264 | Wed 17 Mar 2027, 7 PM | When it fails | Outage: Cloudflare's data-center config change (Jun 21, 2022) | Cloudflare blog postmortem |
+| 265 | Thu 18 Mar 2027, 9 AM | Quiz / recap | Quiz: monolith or microservices for this team? |  |
+| 266 | Thu 18 Mar 2027, 7 PM | Interview skills | Designing for phones on flaky networks |  |
 
 ## Weeks 37-41: episodes 267-300
 
 | # | Target date | Type | Topic | Check facts against |
 |---|---|---|---|---|
-| 267 | Mon 8 Mar 2027, 9 AM | Concept | The outbox pattern |  |
-| 268 | Mon 8 Mar 2027, 7 PM | This vs that | SLA vs SLO vs SLI |  |
-| 269 | Tue 9 Mar 2027, 9 AM | Design | Design a search engine, part 1: the inverted index |  |
-| 270 | Tue 9 Mar 2027, 7 PM | Real app | How Flipkart gets ready for Big Billion Days (simplified) | Flipkart Tech blog |
-| 271 | Wed 10 Mar 2027, 9 AM | When it fails | Pattern: The unsafe database migration |  |
-| 272 | Wed 10 Mar 2027, 7 PM | Quiz / recap | Estimate: a year of server logs |  |
-| 273 | Thu 11 Mar 2027, 9 AM | Interview skills | How to talk about multi-region |  |
-| 274 | Thu 11 Mar 2027, 7 PM | Concept | Event sourcing |  |
-| 275 | Fri 12 Mar 2027, 9 AM | This vs that | Serverless vs servers |  |
-| 276 | Fri 12 Mar 2027, 7 PM | Design | Design a search engine, part 2: ranking and serving |  |
-| 277 | Sat 13 Mar 2027, 9 AM | Real app | How Kubernetes restarts a crashed app | Kubernetes documentation |
-| 278 | Sat 13 Mar 2027, 7 PM | When it fails | Outage: Azure's leap day certificate bug (Feb 29, 2012) | Microsoft Azure blog summary |
-| 279 | Sun 14 Mar 2027, 9 AM | Quiz / recap | Quiz: spot three mistakes in this interview answer |  |
-| 280 | Sun 14 Mar 2027, 7 PM | Interview skills | How to talk about migrations and rollouts |  |
-| 281 | Mon 15 Mar 2027, 9 AM | Concept | CQRS |  |
-| 282 | Mon 15 Mar 2027, 7 PM | This vs that | Full-text search vs SQL LIKE |  |
-| 283 | Tue 16 Mar 2027, 9 AM | Design | Design a payment system, part 1: the ledger |  |
-| 284 | Tue 16 Mar 2027, 7 PM | Real app | How a chatbot streams its answer word by word | Server-sent events; AI provider streaming API docs |
-| 285 | Wed 17 Mar 2027, 9 AM | When it fails | Pattern: Load shedding: failing on purpose |  |
-| 286 | Wed 17 Mar 2027, 7 PM | Quiz / recap | Recap: the classic designs in 60 seconds |  |
-| 287 | Thu 18 Mar 2027, 9 AM | Interview skills | A full design answer in 90 seconds: notifications |  |
-| 288 | Thu 18 Mar 2027, 7 PM | Concept | Service discovery |  |
-| 289 | Fri 19 Mar 2027, 9 AM | This vs that | Geohash vs quadtree |  |
-| 290 | Fri 19 Mar 2027, 7 PM | Design | Design a payment system, part 2: idempotency and retries |  |
-| 291 | Sat 20 Mar 2027, 9 AM | Real app | How "search by meaning" works: embeddings and vector search | pgvector or FAISS documentation |
-| 292 | Sat 20 Mar 2027, 7 PM | When it fails | Outage: Optus goes down across Australia (Nov 8, 2023) | Optus statement and the Senate inquiry |
-| 293 | Sun 21 Mar 2027, 9 AM | Quiz / recap | Quiz: Redis, Kafka, Postgres, S3 or Elasticsearch? Pick the tool |  |
-| 294 | Sun 21 Mar 2027, 7 PM | Interview skills | What to do in the last 5 minutes |  |
-| 295 | Mon 22 Mar 2027, 9 AM | Concept | API gateway |  |
-| 296 | Mon 22 Mar 2027, 7 PM | This vs that | Fan-out on write vs fan-out on read |  |
-| 297 | Tue 23 Mar 2027, 9 AM | Design | Design a payment system, part 3: reconciliation |  |
-| 298 | Tue 23 Mar 2027, 7 PM | Real app | How AI servers answer many people at once: batching and the KV cache | vLLM paper (PagedAttention, 2023) |
-| 299 | Wed 24 Mar 2027, 9 AM | When it fails | Outage: AWS us-east-1 and DynamoDB DNS (Oct 20, 2025) | AWS post-event summary |
-| 300 | Wed 24 Mar 2027, 7 PM | Quiz / recap | Episode 300: the whole map in 60 seconds |  |
+| 267 | Fri 19 Mar 2027, 9 AM | Concept | The outbox pattern |  |
+| 268 | Fri 19 Mar 2027, 7 PM | This vs that | SLA vs SLO vs SLI |  |
+| 269 | Sat 20 Mar 2027, 9 AM | Design | Design a search engine, part 1: the inverted index |  |
+| 270 | Sat 20 Mar 2027, 7 PM | Real app | How Flipkart gets ready for Big Billion Days (simplified) | Flipkart Tech blog |
+| 271 | Sun 21 Mar 2027, 9 AM | When it fails | Pattern: The unsafe database migration |  |
+| 272 | Sun 21 Mar 2027, 7 PM | Quiz / recap | Estimate: a year of server logs |  |
+| 273 | Mon 22 Mar 2027, 9 AM | Interview skills | How to talk about multi-region |  |
+| 274 | Mon 22 Mar 2027, 7 PM | Concept | Event sourcing |  |
+| 275 | Tue 23 Mar 2027, 9 AM | This vs that | Serverless vs servers |  |
+| 276 | Tue 23 Mar 2027, 7 PM | Design | Design a search engine, part 2: ranking and serving |  |
+| 277 | Wed 24 Mar 2027, 9 AM | Real app | How Kubernetes restarts a crashed app | Kubernetes documentation |
+| 278 | Wed 24 Mar 2027, 7 PM | When it fails | Outage: Azure's leap day certificate bug (Feb 29, 2012) | Microsoft Azure blog summary |
+| 279 | Thu 25 Mar 2027, 9 AM | Quiz / recap | Quiz: spot three mistakes in this interview answer |  |
+| 280 | Thu 25 Mar 2027, 7 PM | Interview skills | How to talk about migrations and rollouts |  |
+| 281 | Fri 26 Mar 2027, 9 AM | Concept | CQRS |  |
+| 282 | Fri 26 Mar 2027, 7 PM | This vs that | Full-text search vs SQL LIKE |  |
+| 283 | Sat 27 Mar 2027, 9 AM | Design | Design a payment system, part 1: the ledger |  |
+| 284 | Sat 27 Mar 2027, 7 PM | Real app | How a chatbot streams its answer word by word | Server-sent events; AI provider streaming API docs |
+| 285 | Sun 28 Mar 2027, 9 AM | When it fails | Pattern: Load shedding: failing on purpose |  |
+| 286 | Sun 28 Mar 2027, 7 PM | Quiz / recap | Recap: the classic designs in 60 seconds |  |
+| 287 | Mon 29 Mar 2027, 9 AM | Interview skills | A full design answer in 90 seconds: notifications |  |
+| 288 | Mon 29 Mar 2027, 7 PM | Concept | Service discovery |  |
+| 289 | Tue 30 Mar 2027, 9 AM | This vs that | Geohash vs quadtree |  |
+| 290 | Tue 30 Mar 2027, 7 PM | Design | Design a payment system, part 2: idempotency and retries |  |
+| 291 | Wed 31 Mar 2027, 9 AM | Real app | How "search by meaning" works: embeddings and vector search | pgvector or FAISS documentation |
+| 292 | Wed 31 Mar 2027, 7 PM | When it fails | Outage: Optus goes down across Australia (Nov 8, 2023) | Optus statement and the Senate inquiry |
+| 293 | Thu 1 Apr 2027, 9 AM | Quiz / recap | Quiz: Redis, Kafka, Postgres, S3 or Elasticsearch? Pick the tool |  |
+| 294 | Thu 1 Apr 2027, 7 PM | Interview skills | What to do in the last 5 minutes |  |
+| 295 | Fri 2 Apr 2027, 9 AM | Concept | API gateway |  |
+| 296 | Fri 2 Apr 2027, 7 PM | This vs that | Fan-out on write vs fan-out on read |  |
+| 297 | Sat 3 Apr 2027, 9 AM | Design | Design a payment system, part 3: reconciliation |  |
+| 298 | Sat 3 Apr 2027, 7 PM | Real app | How AI servers answer many people at once: batching and the KV cache | vLLM paper (PagedAttention, 2023) |
+| 299 | Sun 4 Apr 2027, 9 AM | When it fails | Outage: AWS us-east-1 and DynamoDB DNS (Oct 20, 2025) | AWS post-event summary |
+| 300 | Sun 4 Apr 2027, 7 PM | Quiz / recap | Episode 300: the whole map in 60 seconds |  |
 
 ## After 300
 

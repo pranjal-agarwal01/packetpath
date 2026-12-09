@@ -1,0 +1,13 @@
+Your app slows down at 10,000 users. Do you buy a bigger server, or more servers? Here's the trade-off.
+
+1. Vertical (scale up): a bigger machine, more CPU and memory. No code changes.
+2. The ceiling: there's a biggest machine you can buy, and it's still one machine that can fail.
+3. Horizontal (scale out): more machines behind a load balancer, sharing the traffic.
+4. The trade-off: far more room, and one can fail safely. But your servers should be stateless, so any of them can take any request.
+5. A common path: scale up first, then out when one box isn't enough.
+
+Up is simpler. Out goes further. I'd say both in an interview, and when I'd switch.
+
+Save it for your next interview. Part eighty-three drops tomorrow.
+
+#systemdesign #scalability #cloudcomputing #backend #softwareengineering

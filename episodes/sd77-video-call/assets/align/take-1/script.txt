@@ -1,0 +1,15 @@
+You join a video call. Often, your video goes straight to theirs, no server between.
+
+First, both apps swap connection details through the call's signaling server.
+
+But behind a home router, your laptop doesn't know its public address.
+
+A STUN server tells it: here's the address the internet sees.
+
+With those addresses, the two try to connect directly, peer to peer.
+
+If firewalls block that, a TURN server relays the video between you.
+
+Direct when it can, relayed when it must. That's WebRTC.
+
+Save this, and follow for part seventy-eight.

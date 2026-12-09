@@ -1,0 +1,15 @@
+You tap "Sign in with Google" and you're in. No new password. Here's what just happened, in five steps.
+
+(OAuth 2.0 with OpenID Connect, simplified.)
+
+1. Redirect: the app sends your browser to Google with its client ID, so Google knows which app is asking.
+2. Login: you type your password on Google's own page. The app never sees it.
+3. Code: Google sends you back to the app with a one-time code. It's short-lived and works once.
+4. Swap: the app's server sends that code, plus its own secret, straight to Google and gets tokens back.
+5. Verify: the ID token is signed by Google and says who you are. The app checks the signature, then starts your session.
+
+No password shared. The app just trusts Google's signed answer. That's the part I'd explain first in an interview.
+
+Save it for your next interview. Part seventy drops tonight.
+
+#systemdesign #oauth #authentication #webdevelopment #softwareengineering

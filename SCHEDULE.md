@@ -4,9 +4,11 @@ Every episode, when it goes out and where. Episodes 01-06 went out at 7:00 PM IS
 a day, at 9:00 AM and 7:00 PM IST (user, 2026-10-22). Claude updates this after each run. Details per episode are in
 `posts/sdNN/POSTED.md`.
 
-**Last scheduled day: Instagram Sat 28 Nov 2026 (7:00 PM), Episode 68; carousels Sun 29 Nov 2026 (1:00 PM), Episode 68's. YouTube: Tue 17 Nov 2026, 7:00 PM, Episode 46 (37-40 went up as catch-ups on 15-16 Nov).** The run on 2026-11-14/15 made Episodes 41-68 with the local Ryan voice (Qwen3-TTS through Voicebox; user, 2026-11-14: local voices only) for Sun 15 Nov to Sat 28 Nov, 9:00 AM and 7:00 PM IST, and scheduled all 28 reels and 28 carousels on Instagram (55 slots checked in Business Suite's Content → Scheduled on 15 Nov; Episode 41's reel had already gone out). The four 13-14 Nov slots were skipped, so every later target in TOPICS.md moved two days. Still to do:
+**Last scheduled day: Instagram Wed 16 Dec 2026 (7:00 PM), Episode 82. YouTube: Mon 14 Dec 2026, 7:00 PM, Episode 78.** The run on 2026-12-09/10 made Episodes 69-82 (local Ryan voice, 80-90 word scripts, 35-42 s films) for Thu 10 Dec to Wed 16 Dec, 9:00 AM and 7:00 PM IST, and scheduled all 14 reels on Instagram (14 slots checked in Content → Scheduled on 10 Dec) and Shorts 69-78 on YouTube (checked in Content → Shorts). No carousels this batch: the 28 Nov pause covered the next batch, and that batch is this one. Nothing went out between Sun 29 Nov and Wed 9 Dec: the 22 slots in between were skipped, so every later target in TOPICS.md moved 11 days. Still to do:
 
-- **YouTube 47-68:** the unverified channel's 10-a-day upload limit. Upload them, earliest slot first, before each slot.
+- **YouTube 79-82:** the 10-a-day upload limit. Upload them after about 00:45 on Fri 11 Dec, before their 15-16 Dec slots.
+- **YouTube 47-68** were never uploaded, and their slots have passed. Whether to post them as catch-ups is the user's call.
+- **Carousels:** compare reel reach for 10-16 Dec with 15-27 Nov, then ask the user whether carousels come back.
 
 **Carousels (Instagram only, 1:00 PM and 10:00 PM IST; user, 2026-11-05):** each is the twin of a reel that has
 already gone out, in the second carousel slot after it: a 9 AM reel's at 10 PM the same day, a 7 PM reel's at 1 PM
@@ -128,3 +130,17 @@ were backfilled the same day, so every reel of 6-12 Nov has one (checked in Cont
 | 66 | Design autocomplete, part 2: keeping suggestions fresh and fast | Fri 27 Nov 2026, 7:00 PM | Scheduled (Business Suite) | Not uploaded yet (daily limit) | Instagram scheduled; YouTube waiting |
 | 67 | How Aadhaar OTP verification works | Sat 28 Nov 2026, 9:00 AM | Scheduled (Business Suite) | Not uploaded yet (daily limit) | Instagram scheduled; YouTube waiting |
 | 68 | Outage: GitLab deletes a production database (Jan 31, 2017) | Sat 28 Nov 2026, 7:00 PM | Scheduled (Business Suite) | Not uploaded yet (daily limit) | Instagram scheduled; YouTube waiting |
+| 69 | What happens when you tap "Sign in with Google" | Thu 10 Dec 2026, 9:00 AM | Scheduled (Business Suite) | [FjWSSZKvqFk](https://youtube.com/shorts/FjWSSZKvqFk) | Scheduled |
+| 70 | Monolith vs microservices | Thu 10 Dec 2026, 7:00 PM | Scheduled (Business Suite) | [y-zKj4Z3lyU](https://youtube.com/shorts/y-zKj4Z3lyU) | Scheduled |
+| 71 | Design a news feed, part 1: posting and storing | Fri 11 Dec 2026, 9:00 AM | Scheduled (Business Suite) | [tg39S6vF6Eo](https://youtube.com/shorts/tg39S6vF6Eo) | Scheduled |
+| 72 | Database indexes: skipping the full table scan | Fri 11 Dec 2026, 7:00 PM | Scheduled (Business Suite) | [xnZ5eMXixc8](https://youtube.com/shorts/xnZ5eMXixc8) | Scheduled |
+| 73 | What happens when you click "Forgot password" | Sat 12 Dec 2026, 9:00 AM | Scheduled (Business Suite) | [lbaSx_Ydv6c](https://youtube.com/shorts/lbaSx_Ydv6c) | Scheduled |
+| 74 | Polling vs long polling vs WebSockets vs SSE | Sat 12 Dec 2026, 7:00 PM | Scheduled (Business Suite) | [cP1XYqRmQGc](https://youtube.com/shorts/cP1XYqRmQGc) | Scheduled |
+| 75 | Interview skills: draw the high-level diagram | Sun 13 Dec 2026, 9:00 AM | Scheduled (Business Suite) | [QhrCSeDqaZE](https://youtube.com/shorts/QhrCSeDqaZE) | Scheduled |
+| 76 | Design a news feed, part 2: building the feed | Sun 13 Dec 2026, 7:00 PM | Scheduled (Business Suite) | [F5GbQHxWjt4](https://youtube.com/shorts/F5GbQHxWjt4) | Scheduled |
+| 77 | What happens when you join a video call: WebRTC, STUN, TURN | Mon 14 Dec 2026, 9:00 AM | Scheduled (Business Suite) | [AoWwsbFH77Q](https://youtube.com/shorts/AoWwsbFH77Q) | Scheduled |
+| 78 | REST vs GraphQL | Mon 14 Dec 2026, 7:00 PM | Scheduled (Business Suite) | [mVsNKq52GAk](https://youtube.com/shorts/mVsNKq52GAk) | Scheduled |
+| 79 | Interview skills: find the bottleneck | Tue 15 Dec 2026, 9:00 AM | Scheduled (Business Suite) | Not uploaded yet (daily limit; after about 00:45 on Fri 11 Dec) | Instagram scheduled; YouTube waiting |
+| 80 | Transactions and ACID | Tue 15 Dec 2026, 7:00 PM | Scheduled (Business Suite) | Not uploaded yet (daily limit; after about 00:45 on Fri 11 Dec) | Instagram scheduled; YouTube waiting |
+| 81 | What happens when you git push | Wed 16 Dec 2026, 9:00 AM | Scheduled (Business Suite) | Not uploaded yet (daily limit; after about 00:45 on Fri 11 Dec) | Instagram scheduled; YouTube waiting |
+| 82 | Vertical vs horizontal scaling | Wed 16 Dec 2026, 7:00 PM | Scheduled (Business Suite) | Not uploaded yet (daily limit; after about 00:45 on Fri 11 Dec) | Instagram scheduled; YouTube waiting |

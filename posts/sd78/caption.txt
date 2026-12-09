@@ -1,0 +1,13 @@
+Your app's home screen needs data from five places. REST makes five calls. GraphQL can make one.
+
+1. REST gives each resource its own URL: users, posts, comments.
+2. Each endpoint returns a fixed shape. You often get too much, or too little and have to call again.
+3. GraphQL has one endpoint. Your query names exactly the fields you want.
+4. The server returns that shape, nothing extra, in one round trip.
+5. The cost: plain HTTP caching by URL gets harder, and one heavy query can hurt the server, so you limit depth and cost.
+
+My take: REST is simple. GraphQL is precise. Pick by what your clients need.
+
+Save it for your next interview. Part seventy-nine drops tomorrow.
+
+#systemdesign #graphql #restapi #api #softwareengineering

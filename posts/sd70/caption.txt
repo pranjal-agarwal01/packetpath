@@ -1,0 +1,13 @@
+Netflix once ran as one big program. Today it's hundreds of services. Here's how I'd pick yours.
+
+1. Monolith: one codebase, one deploy. It's simple to build, test and debug.
+2. Limit: every change ships the whole app, and you scale everything together, even the parts that are idle.
+3. Microservices: split by feature. Each service owns its own data and deploys on its own.
+4. Cost: calls between services cross the network, and they fail. You also run far more things.
+5. Rule: start with one app. Split a piece out when it truly needs to, like when one team or one load outgrows it.
+
+My take: one app until it hurts. Then split, piece by piece.
+
+Save it for your next interview. Part seventy-one drops tomorrow.
+
+#systemdesign #microservices #softwarearchitecture #backend #softwareengineering

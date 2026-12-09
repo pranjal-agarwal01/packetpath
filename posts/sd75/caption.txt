@@ -1,0 +1,13 @@
+Ten minutes into a system design interview, you need one diagram on the board. Start with these 5 boxes. Then talk.
+
+1. Client: the phone or browser that makes the request.
+2. Load balancer and app servers: I spread traffic across stateless servers, so any one of them can answer any request and you can add more when it gets busy.
+3. Database: the one place the data really lives.
+4. Cache: it goes in front of the database. Hot reads only.
+5. Trace: walk one request through every box, out loud. You'll spot what's missing.
+
+Five boxes, one request. I'd save the details for after, once the interviewer has seen the whole picture and nodded.
+
+Save it for your next interview. Part seventy-six drops tonight.
+
+#systemdesign #interviewprep #softwareengineering #coding #backend
