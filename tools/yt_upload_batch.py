@@ -2,6 +2,7 @@
 
     python tools/yt_upload_batch.py <episode> "<Mon D, YYYY>" "<9:00 AM|7:00 PM>" <tabId>
     python tools/yt_upload_batch.py 79 "Dec 15, 2026" "9:00 AM" 1896772675
+    python tools/yt_upload_batch.py 47 "Dec 11, 2026" "1:00 PM" 1896772675 --catchup   # late upload: drops "Part N drops ..."
 
 The tab must already show "Your channel: Packet Path" (CLAUDE.md, "YouTube channel switch"). The batch:
 - opens the upload dialog and finds the file input. Its ref was ref_201 every time on 2026-12-10; if find returns
@@ -17,6 +18,7 @@ dialog, then confirm every row in Content -> Shorts (Visibility column says Sche
 Scheduled Episodes 69-78 on 2026-12-10.
 """
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -25,6 +27,9 @@ n, day, tm, TAB = sys.argv[1], sys.argv[2], sys.argv[3], int(sys.argv[4])
 post = Path(__file__).resolve().parent.parent / "posts" / f"sd{n}"
 T = (post / "youtube-title.txt").read_text(encoding="utf-8").strip()
 D = (post / "caption.txt").read_text(encoding="utf-8").strip()
+if "--catchup" in sys.argv:
+    # a late upload: its "Part N drops tonight/tomorrow." promise is long past, so drop that sentence
+    D = re.sub(r" ?Part [a-z-]+ drops (tonight|tomorrow)\.", "", D)
 URL = "https://studio.youtube.com/channel/UC_BEMVff3QcWWTSUoh_2Anw/videos/upload?d=ud"
 
 FILL = r"""await (async () => {

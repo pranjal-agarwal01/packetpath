@@ -6,8 +6,13 @@ a day, at 9:00 AM and 7:00 PM IST (user, 2026-10-22). Claude updates this after 
 
 **Last scheduled day: Instagram Wed 16 Dec 2026 (7:00 PM), Episode 82. YouTube: Mon 14 Dec 2026, 7:00 PM, Episode 78.** The run on 2026-12-09/10 made Episodes 69-82 (local Ryan voice, 80-90 word scripts, 35-42 s films) for Thu 10 Dec to Wed 16 Dec, 9:00 AM and 7:00 PM IST, and scheduled all 14 reels on Instagram (14 slots checked in Content → Scheduled on 10 Dec) and Shorts 69-78 on YouTube (checked in Content → Shorts). No carousels this batch: the 28 Nov pause covered the next batch, and that batch is this one. Nothing went out between Sun 29 Nov and Wed 9 Dec: the 22 slots in between were skipped, so every later target in TOPICS.md moved 11 days. Still to do:
 
-- **YouTube 79-82:** the 10-a-day upload limit. Upload them after about 00:45 on Fri 11 Dec, before their 15-16 Dec slots.
-- **YouTube 47-68** were never uploaded, and their slots have passed. Whether to post them as catch-ups is the user's call.
+- **YouTube 79-82 and the 47-68 backlog** (user, 2026-12-10: upload the backlog too). The unverified channel takes 10 uploads
+  per 24 hours, so they go up over three nights with `tools/yt_upload_batch.py` (`--catchup` drops the stale "Part N drops ..."
+  line). Catch-ups go out at 1:00 PM and 4:00 PM IST, between the regular slots, like 17-18 and 37-40 did:
+  - Fri 11 Dec, from about 1:07 AM: 79-82 in their own slots (15-16 Dec, 9 AM / 7 PM), then 47-52 (11-13 Dec).
+  - Sat 12 Dec, from about 1:27 AM: 53-62 (14-18 Dec).
+  - Sun 13 Dec, from about 1:47 AM: 63-68 (19-21 Dec).
+  Catch-up N goes out on 11 Dec + (N-47) // 2 days, at 1:00 PM for odd N and 4:00 PM for even N.
 - **Carousels:** compare reel reach for 10-16 Dec with 15-27 Nov, then ask the user whether carousels come back.
 
 **Carousels (Instagram only, 1:00 PM and 10:00 PM IST; user, 2026-11-05):** each is the twin of a reel that has
