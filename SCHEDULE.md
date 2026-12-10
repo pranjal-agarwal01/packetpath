@@ -4,12 +4,13 @@ Every episode, when it goes out and where. Episodes 01-06 went out at 7:00 PM IS
 a day, at 9:00 AM and 7:00 PM IST (user, 2026-10-22). Claude updates this after each run. Details per episode are in
 `posts/sdNN/POSTED.md`.
 
-**Last scheduled day: Instagram Wed 16 Dec 2026 (7:00 PM), Episode 82. YouTube: Mon 14 Dec 2026, 7:00 PM, Episode 78.** The run on 2026-12-09/10 made Episodes 69-82 (local Ryan voice, 80-90 word scripts, 35-42 s films) for Thu 10 Dec to Wed 16 Dec, 9:00 AM and 7:00 PM IST, and scheduled all 14 reels on Instagram (14 slots checked in Content → Scheduled on 10 Dec) and Shorts 69-78 on YouTube (checked in Content → Shorts). No carousels this batch: the 28 Nov pause covered the next batch, and that batch is this one. Nothing went out between Sun 29 Nov and Wed 9 Dec: the 22 slots in between were skipped, so every later target in TOPICS.md moved 11 days. Still to do:
+**Last scheduled day: Instagram Wed 16 Dec 2026 (7:00 PM), Episode 82. YouTube: Wed 16 Dec 2026, 7:00 PM, Episode 82 (catch-ups of 47-52 run to Sun 13 Dec, 4:00 PM).** The run on 2026-12-09/10 made Episodes 69-82 (local Ryan voice, 80-90 word scripts, 35-42 s films) for Thu 10 Dec to Wed 16 Dec, 9:00 AM and 7:00 PM IST, and scheduled all 14 reels on Instagram (14 slots checked in Content → Scheduled on 10 Dec) and Shorts 69-78 on YouTube (checked in Content → Shorts). No carousels this batch: the 28 Nov pause covered the next batch, and that batch is this one. Nothing went out between Sun 29 Nov and Wed 9 Dec: the 22 slots in between were skipped, so every later target in TOPICS.md moved 11 days. Still to do:
 
 - **YouTube 79-82 and the 47-68 backlog** (user, 2026-12-10: upload the backlog too). The unverified channel takes 10 uploads
   per 24 hours, so they go up over three nights with `tools/yt_upload_batch.py` (`--catchup` drops the stale "Part N drops ..."
   line). Catch-ups go out at 1:00 PM and 4:00 PM IST, between the regular slots, like 17-18 and 37-40 did:
-  - Fri 11 Dec, from about 1:07 AM: 79-82 in their own slots (15-16 Dec, 9 AM / 7 PM), then 47-52 (11-13 Dec).
+  - Fri 11 Dec, done 01:07-01:35: 79-82 in their own slots (15-16 Dec, 9 AM / 7 PM), then 47-52 (11-13 Dec), all checked in
+    Content → Shorts (52 was still processing to HD; its dialog said Sun 13 Dec, 4:00 PM).
   - Sat 12 Dec, from about 1:27 AM: 53-62 (14-18 Dec).
   - Sun 13 Dec, from about 1:47 AM: 63-68 (19-21 Dec).
   Catch-up N goes out on 11 Dec + (N-47) // 2 days, at 1:00 PM for odd N and 4:00 PM for even N.
@@ -113,12 +114,12 @@ were backfilled the same day, so every reel of 6-12 Nov has one (checked in Cont
 | 44 | Authentication vs authorization | Mon 16 Nov 2026, 7:00 PM | Scheduled (Business Suite) | [F4W4iJVWGgg](https://youtube.com/shorts/F4W4iJVWGgg) | Scheduled |
 | 45 | Design a notification system, part 1: one API, many channels | Tue 17 Nov 2026, 9:00 AM | Scheduled (Business Suite) | [2en1sL8BseI](https://youtube.com/shorts/2en1sL8BseI) | Scheduled |
 | 46 | How a card payment at a shop gets approved | Tue 17 Nov 2026, 7:00 PM | Scheduled (Business Suite) | [z6FSIDer_x8](https://youtube.com/shorts/z6FSIDer_x8) | Scheduled |
-| 47 | Pattern: Thundering herd | Wed 18 Nov 2026, 9:00 AM | Scheduled (Business Suite) | Not uploaded yet (daily limit) | Instagram scheduled; YouTube waiting |
-| 48 | Quiz: SQL or NoSQL? Five apps, you pick | Wed 18 Nov 2026, 7:00 PM | Scheduled (Business Suite) | Not uploaded yet (daily limit) | Instagram scheduled; YouTube waiting |
-| 49 | Powers of two and storage units, fast | Thu 19 Nov 2026, 9:00 AM | Scheduled (Business Suite) | Not uploaded yet (daily limit) | Instagram scheduled; YouTube waiting |
-| 50 | NAT: how your whole home shares one IP address | Thu 19 Nov 2026, 7:00 PM | Scheduled (Business Suite) | Not uploaded yet (daily limit) | Instagram scheduled; YouTube waiting |
-| 51 | Sessions vs JWTs | Fri 20 Nov 2026, 9:00 AM | Scheduled (Business Suite) | Not uploaded yet (daily limit) | Instagram scheduled; YouTube waiting |
-| 52 | Design a notification system, part 2: retries, dedupe, preferences | Fri 20 Nov 2026, 7:00 PM | Scheduled (Business Suite) | Not uploaded yet (daily limit) | Instagram scheduled; YouTube waiting |
+| 47 | Pattern: Thundering herd | Wed 18 Nov 2026, 9:00 AM | Scheduled (Business Suite) | [sCoPrg0ZHxo](https://youtube.com/shorts/sCoPrg0ZHxo), Fri 11 Dec, 1:00 PM (catch-up) | Instagram scheduled; YouTube scheduled |
+| 48 | Quiz: SQL or NoSQL? Five apps, you pick | Wed 18 Nov 2026, 7:00 PM | Scheduled (Business Suite) | [M0v2pQ0Gui8](https://youtube.com/shorts/M0v2pQ0Gui8), Fri 11 Dec, 4:00 PM (catch-up) | Instagram scheduled; YouTube scheduled |
+| 49 | Powers of two and storage units, fast | Thu 19 Nov 2026, 9:00 AM | Scheduled (Business Suite) | [tOfLJgPVboU](https://youtube.com/shorts/tOfLJgPVboU), Sat 12 Dec, 1:00 PM (catch-up) | Instagram scheduled; YouTube scheduled |
+| 50 | NAT: how your whole home shares one IP address | Thu 19 Nov 2026, 7:00 PM | Scheduled (Business Suite) | [XVVUXYBp0ks](https://youtube.com/shorts/XVVUXYBp0ks), Sat 12 Dec, 4:00 PM (catch-up) | Instagram scheduled; YouTube scheduled |
+| 51 | Sessions vs JWTs | Fri 20 Nov 2026, 9:00 AM | Scheduled (Business Suite) | [BBaQ1upZTwI](https://youtube.com/shorts/BBaQ1upZTwI), Sun 13 Dec, 1:00 PM (catch-up) | Instagram scheduled; YouTube scheduled |
+| 52 | Design a notification system, part 2: retries, dedupe, preferences | Fri 20 Nov 2026, 7:00 PM | Scheduled (Business Suite) | [XeZyCCzbyz4](https://youtube.com/shorts/XeZyCCzbyz4), Sun 13 Dec, 4:00 PM (catch-up) | Instagram scheduled; YouTube scheduled |
 | 53 | How an OTP SMS reaches your phone | Sat 21 Nov 2026, 9:00 AM | Scheduled (Business Suite) | Not uploaded yet (daily limit) | Instagram scheduled; YouTube waiting |
 | 54 | Outage: Cloudflare's regex takes down the WAF (Jul 2, 2019) | Sat 21 Nov 2026, 7:00 PM | Scheduled (Business Suite) | Not uploaded yet (daily limit) | Instagram scheduled; YouTube waiting |
 | 55 | Quiz: spot the single point of failure | Sun 22 Nov 2026, 9:00 AM | Scheduled (Business Suite) | Not uploaded yet (daily limit) | Instagram scheduled; YouTube waiting |
@@ -145,7 +146,7 @@ were backfilled the same day, so every reel of 6-12 Nov has one (checked in Cont
 | 76 | Design a news feed, part 2: building the feed | Sun 13 Dec 2026, 7:00 PM | Scheduled (Business Suite) | [F5GbQHxWjt4](https://youtube.com/shorts/F5GbQHxWjt4) | Scheduled |
 | 77 | What happens when you join a video call: WebRTC, STUN, TURN | Mon 14 Dec 2026, 9:00 AM | Scheduled (Business Suite) | [AoWwsbFH77Q](https://youtube.com/shorts/AoWwsbFH77Q) | Scheduled |
 | 78 | REST vs GraphQL | Mon 14 Dec 2026, 7:00 PM | Scheduled (Business Suite) | [mVsNKq52GAk](https://youtube.com/shorts/mVsNKq52GAk) | Scheduled |
-| 79 | Interview skills: find the bottleneck | Tue 15 Dec 2026, 9:00 AM | Scheduled (Business Suite) | Not uploaded yet (daily limit; after about 00:45 on Fri 11 Dec) | Instagram scheduled; YouTube waiting |
-| 80 | Transactions and ACID | Tue 15 Dec 2026, 7:00 PM | Scheduled (Business Suite) | Not uploaded yet (daily limit; after about 00:45 on Fri 11 Dec) | Instagram scheduled; YouTube waiting |
-| 81 | What happens when you git push | Wed 16 Dec 2026, 9:00 AM | Scheduled (Business Suite) | Not uploaded yet (daily limit; after about 00:45 on Fri 11 Dec) | Instagram scheduled; YouTube waiting |
-| 82 | Vertical vs horizontal scaling | Wed 16 Dec 2026, 7:00 PM | Scheduled (Business Suite) | Not uploaded yet (daily limit; after about 00:45 on Fri 11 Dec) | Instagram scheduled; YouTube waiting |
+| 79 | Interview skills: find the bottleneck | Tue 15 Dec 2026, 9:00 AM | Scheduled (Business Suite) | [PEeTQD8QOsQ](https://youtube.com/shorts/PEeTQD8QOsQ) | Instagram scheduled; YouTube scheduled |
+| 80 | Transactions and ACID | Tue 15 Dec 2026, 7:00 PM | Scheduled (Business Suite) | [kJoSrSaKyvQ](https://youtube.com/shorts/kJoSrSaKyvQ) | Instagram scheduled; YouTube scheduled |
+| 81 | What happens when you git push | Wed 16 Dec 2026, 9:00 AM | Scheduled (Business Suite) | [-XEBxgThXfk](https://youtube.com/shorts/-XEBxgThXfk) | Instagram scheduled; YouTube scheduled |
+| 82 | Vertical vs horizontal scaling | Wed 16 Dec 2026, 7:00 PM | Scheduled (Business Suite) | [6Hn1qv7CDg8](https://youtube.com/shorts/6Hn1qv7CDg8) | Instagram scheduled; YouTube scheduled |

@@ -102,12 +102,12 @@ systems, so each concept builds on the ones before.
 | 044 | Mon 16 Nov 2026, 7 PM | This vs that | Authentication vs authorization | Made 2026-11-14 (posts/sd44), local Ryan voice; Instagram reel and carousel scheduled, YouTube scheduled |
 | 045 | Tue 17 Nov 2026, 9 AM | Design | Design a notification system, part 1: one API, many channels | Made 2026-11-14 (posts/sd45), local Ryan voice; Instagram reel and carousel scheduled, YouTube scheduled |
 | 046 | Tue 17 Nov 2026, 7 PM | Real app | How a card payment at a shop gets approved | Made 2026-11-14 (posts/sd46), local Ryan voice; Instagram reel and carousel scheduled, YouTube scheduled |
-| 047 | Wed 18 Nov 2026, 9 AM | When it fails | Pattern: Thundering herd | Made 2026-11-14 (posts/sd47), local Ryan voice; Instagram reel and carousel scheduled, YouTube waiting for the daily upload limit |
-| 048 | Wed 18 Nov 2026, 7 PM | Quiz / recap | Quiz: SQL or NoSQL? Five apps, you pick | Made 2026-11-14 (posts/sd48), local Ryan voice; Instagram reel and carousel scheduled, YouTube waiting for the daily upload limit |
-| 049 | Thu 19 Nov 2026, 9 AM | Interview skills | Powers of two and storage units, fast | Made 2026-11-14 (posts/sd49), local Ryan voice; Instagram reel and carousel scheduled, YouTube waiting for the daily upload limit |
-| 050 | Thu 19 Nov 2026, 7 PM | Concept | NAT: how your whole home shares one IP address | Made 2026-11-14 (posts/sd50), local Ryan voice; Instagram reel and carousel scheduled, YouTube waiting for the daily upload limit |
-| 051 | Fri 20 Nov 2026, 9 AM | This vs that | Sessions vs JWTs | Made 2026-11-14 (posts/sd51), local Ryan voice; Instagram reel and carousel scheduled, YouTube waiting for the daily upload limit |
-| 052 | Fri 20 Nov 2026, 7 PM | Design | Design a notification system, part 2: retries, dedupe, preferences | Made 2026-11-14 (posts/sd52), local Ryan voice; Instagram reel and carousel scheduled, YouTube waiting for the daily upload limit |
+| 047 | Wed 18 Nov 2026, 9 AM | When it fails | Pattern: Thundering herd | Made 2026-11-14 (posts/sd47), local Ryan voice; Instagram reel and carousel scheduled, YouTube scheduled (catch-up Fri 11 Dec, 1:00 PM) |
+| 048 | Wed 18 Nov 2026, 7 PM | Quiz / recap | Quiz: SQL or NoSQL? Five apps, you pick | Made 2026-11-14 (posts/sd48), local Ryan voice; Instagram reel and carousel scheduled, YouTube scheduled (catch-up Fri 11 Dec, 4:00 PM) |
+| 049 | Thu 19 Nov 2026, 9 AM | Interview skills | Powers of two and storage units, fast | Made 2026-11-14 (posts/sd49), local Ryan voice; Instagram reel and carousel scheduled, YouTube scheduled (catch-up Sat 12 Dec, 1:00 PM) |
+| 050 | Thu 19 Nov 2026, 7 PM | Concept | NAT: how your whole home shares one IP address | Made 2026-11-14 (posts/sd50), local Ryan voice; Instagram reel and carousel scheduled, YouTube scheduled (catch-up Sat 12 Dec, 4:00 PM) |
+| 051 | Fri 20 Nov 2026, 9 AM | This vs that | Sessions vs JWTs | Made 2026-11-14 (posts/sd51), local Ryan voice; Instagram reel and carousel scheduled, YouTube scheduled (catch-up Sun 13 Dec, 1:00 PM) |
+| 052 | Fri 20 Nov 2026, 7 PM | Design | Design a notification system, part 2: retries, dedupe, preferences | Made 2026-11-14 (posts/sd52), local Ryan voice; Instagram reel and carousel scheduled, YouTube scheduled (catch-up Sun 13 Dec, 4:00 PM) |
 | 053 | Sat 21 Nov 2026, 9 AM | Real app | How an OTP SMS reaches your phone | Made 2026-11-14 (posts/sd53), local Ryan voice; Instagram reel and carousel scheduled, YouTube waiting for the daily upload limit |
 | 054 | Sat 21 Nov 2026, 7 PM | When it fails | Outage: Cloudflare's regex takes down the WAF (Jul 2, 2019) | Made 2026-11-14 (posts/sd54), local Ryan voice; Instagram reel and carousel scheduled, YouTube waiting for the daily upload limit |
 | 055 | Sun 22 Nov 2026, 9 AM | Quiz / recap | Quiz: spot the single point of failure | Made 2026-11-14 (posts/sd55), local Ryan voice; Instagram reel and carousel scheduled, YouTube waiting for the daily upload limit |
@@ -147,10 +147,10 @@ systems, so each concept builds on the ones before.
 | 076 | Sun 13 Dec 2026, 7 PM | Design | Design a news feed, part 2: building the feed | Made 2026-12-09 (posts/sd76), local Ryan voice; Instagram reel scheduled, YouTube scheduled |
 | 077 | Mon 14 Dec 2026, 9 AM | Real app | What happens when you join a video call: WebRTC, STUN, TURN | webrtc.org; RFC 8489 (STUN), RFC 8656 (TURN); Made 2026-12-09 (posts/sd77), local Ryan voice; Instagram reel scheduled, YouTube scheduled |
 | 078 | Mon 14 Dec 2026, 7 PM | This vs that | REST vs GraphQL | Made 2026-12-09 (posts/sd78), local Ryan voice; Instagram reel scheduled, YouTube scheduled |
-| 079 | Tue 15 Dec 2026, 9 AM | Interview skills | Find the bottleneck | Made 2026-12-09 (posts/sd79), local Ryan voice; Instagram reel scheduled, YouTube waiting for the daily upload limit |
-| 080 | Tue 15 Dec 2026, 7 PM | Concept | Transactions and ACID | Made 2026-12-09 (posts/sd80), local Ryan voice; Instagram reel scheduled, YouTube waiting for the daily upload limit |
-| 081 | Wed 16 Dec 2026, 9 AM | Real app | What happens when you git push | Pro Git, chapter "Git Internals" (objects, refs, packfiles); Made 2026-12-09 (posts/sd81), local Ryan voice; Instagram reel scheduled, YouTube waiting for the daily upload limit |
-| 082 | Wed 16 Dec 2026, 7 PM | This vs that | Vertical vs horizontal scaling | Made 2026-12-09 (posts/sd82), local Ryan voice; Instagram reel scheduled, YouTube waiting for the daily upload limit |
+| 079 | Tue 15 Dec 2026, 9 AM | Interview skills | Find the bottleneck | Made 2026-12-09 (posts/sd79), local Ryan voice; Instagram reel scheduled, YouTube scheduled |
+| 080 | Tue 15 Dec 2026, 7 PM | Concept | Transactions and ACID | Made 2026-12-09 (posts/sd80), local Ryan voice; Instagram reel scheduled, YouTube scheduled |
+| 081 | Wed 16 Dec 2026, 9 AM | Real app | What happens when you git push | Pro Git, chapter "Git Internals" (objects, refs, packfiles); Made 2026-12-09 (posts/sd81), local Ryan voice; Instagram reel scheduled, YouTube scheduled |
+| 082 | Wed 16 Dec 2026, 7 PM | This vs that | Vertical vs horizontal scaling | Made 2026-12-09 (posts/sd82), local Ryan voice; Instagram reel scheduled, YouTube scheduled |
 | 083 | Thu 17 Dec 2026, 9 AM | Interview skills | Talking about trade-offs: "it depends", done right |  |
 | 084 | Thu 17 Dec 2026, 7 PM | Real app | How Uber maps the world in hexagons | Uber H3 (h3geo.org) |
 | 085 | Fri 18 Dec 2026, 9 AM | Concept | Leader-follower replication and replication lag |  |
