@@ -108,10 +108,10 @@ systems, so each concept builds on the ones before.
 | 050 | Thu 19 Nov 2026, 7 PM | Concept | NAT: how your whole home shares one IP address | Made 2026-11-14 (posts/sd50), local Ryan voice; Instagram reel and carousel scheduled, YouTube scheduled (catch-up Sat 12 Dec, 4:00 PM) |
 | 051 | Fri 20 Nov 2026, 9 AM | This vs that | Sessions vs JWTs | Made 2026-11-14 (posts/sd51), local Ryan voice; Instagram reel and carousel scheduled, YouTube scheduled (catch-up Sun 13 Dec, 1:00 PM) |
 | 052 | Fri 20 Nov 2026, 7 PM | Design | Design a notification system, part 2: retries, dedupe, preferences | Made 2026-11-14 (posts/sd52), local Ryan voice; Instagram reel and carousel scheduled, YouTube scheduled (catch-up Sun 13 Dec, 4:00 PM) |
-| 053 | Sat 21 Nov 2026, 9 AM | Real app | How an OTP SMS reaches your phone | Made 2026-11-14 (posts/sd53), local Ryan voice; Instagram reel and carousel scheduled, YouTube waiting for the daily upload limit |
-| 054 | Sat 21 Nov 2026, 7 PM | When it fails | Outage: Cloudflare's regex takes down the WAF (Jul 2, 2019) | Made 2026-11-14 (posts/sd54), local Ryan voice; Instagram reel and carousel scheduled, YouTube waiting for the daily upload limit |
-| 055 | Sun 22 Nov 2026, 9 AM | Quiz / recap | Quiz: spot the single point of failure | Made 2026-11-14 (posts/sd55), local Ryan voice; Instagram reel and carousel scheduled, YouTube waiting for the daily upload limit |
-| 056 | Sun 22 Nov 2026, 7 PM | Interview skills | Design the API first | Made 2026-11-14 (posts/sd56), local Ryan voice; Instagram reel and carousel scheduled, YouTube waiting for the daily upload limit |
+| 053 | Sat 21 Nov 2026, 9 AM | Real app | How an OTP SMS reaches your phone | Made 2026-11-14 (posts/sd53), local Ryan voice; Instagram reel and carousel scheduled, YouTube scheduled (catch-up Mon 14 Dec, 1:00 PM) |
+| 054 | Sat 21 Nov 2026, 7 PM | When it fails | Outage: Cloudflare's regex takes down the WAF (Jul 2, 2019) | Made 2026-11-14 (posts/sd54), local Ryan voice; Instagram reel and carousel scheduled, YouTube scheduled (catch-up Mon 14 Dec, 4:00 PM) |
+| 055 | Sun 22 Nov 2026, 9 AM | Quiz / recap | Quiz: spot the single point of failure | Made 2026-11-14 (posts/sd55), local Ryan voice; Instagram reel and carousel scheduled, YouTube scheduled (catch-up Tue 15 Dec, 1:00 PM) |
+| 056 | Sun 22 Nov 2026, 7 PM | Interview skills | Design the API first | Made 2026-11-14 (posts/sd56), local Ryan voice; Instagram reel and carousel scheduled, YouTube scheduled (catch-up Tue 15 Dec, 4:00 PM) |
 
 ## Weeks 7-12: episodes 57-98
 
@@ -125,12 +125,12 @@ systems, so each concept builds on the ones before.
 
 | # | Target date | Type | Topic | Check facts against |
 |---|---|---|---|---|
-| 057 | Mon 23 Nov 2026, 9 AM | Concept | WebSockets: keeping a live line open | Made 2026-11-14 (posts/sd57), local Ryan voice; Instagram reel and carousel scheduled, YouTube waiting for the daily upload limit |
-| 058 | Mon 23 Nov 2026, 7 PM | This vs that | Hashing vs encryption | Made 2026-11-14 (posts/sd58), local Ryan voice; Instagram reel and carousel scheduled, YouTube waiting for the daily upload limit |
-| 059 | Tue 24 Nov 2026, 9 AM | Design | Design autocomplete, part 1: the trie | Made 2026-11-14 (posts/sd59), local Ryan voice; Instagram reel and carousel scheduled, YouTube waiting for the daily upload limit |
-| 060 | Tue 24 Nov 2026, 7 PM | Real app | How FASTag pays a toll | Made 2026-11-14 (posts/sd60), local Ryan voice; Instagram reel and carousel scheduled, YouTube waiting for the daily upload limit |
-| 061 | Wed 25 Nov 2026, 9 AM | When it fails | Pattern: Cache stampede | Made 2026-11-14 (posts/sd61), local Ryan voice; Instagram reel and carousel scheduled, YouTube waiting for the daily upload limit |
-| 062 | Wed 25 Nov 2026, 7 PM | Quiz / recap | Estimate: storage for 1 million photos | Made 2026-11-14 (posts/sd62), local Ryan voice; Instagram reel and carousel scheduled, YouTube waiting for the daily upload limit |
+| 057 | Mon 23 Nov 2026, 9 AM | Concept | WebSockets: keeping a live line open | Made 2026-11-14 (posts/sd57), local Ryan voice; Instagram reel and carousel scheduled, YouTube scheduled (catch-up Wed 16 Dec, 1:00 PM) |
+| 058 | Mon 23 Nov 2026, 7 PM | This vs that | Hashing vs encryption | Made 2026-11-14 (posts/sd58), local Ryan voice; Instagram reel and carousel scheduled, YouTube scheduled (catch-up Wed 16 Dec, 4:00 PM) |
+| 059 | Tue 24 Nov 2026, 9 AM | Design | Design autocomplete, part 1: the trie | Made 2026-11-14 (posts/sd59), local Ryan voice; Instagram reel and carousel scheduled, YouTube scheduled (catch-up Thu 17 Dec, 1:00 PM) |
+| 060 | Tue 24 Nov 2026, 7 PM | Real app | How FASTag pays a toll | Made 2026-11-14 (posts/sd60), local Ryan voice; Instagram reel and carousel scheduled, YouTube scheduled (catch-up Thu 17 Dec, 4:00 PM) |
+| 061 | Wed 25 Nov 2026, 9 AM | When it fails | Pattern: Cache stampede | Made 2026-11-14 (posts/sd61), local Ryan voice; Instagram reel and carousel scheduled, YouTube scheduled (catch-up Fri 18 Dec, 1:00 PM) |
+| 062 | Wed 25 Nov 2026, 7 PM | Quiz / recap | Estimate: storage for 1 million photos | Made 2026-11-14 (posts/sd62), local Ryan voice; Instagram reel and carousel scheduled, YouTube scheduled (catch-up Fri 18 Dec, 4:00 PM) |
 | 063 | Thu 26 Nov 2026, 9 AM | Interview skills | Sketch the data model | Made 2026-11-14 (posts/sd63), local Ryan voice; Instagram reel and carousel scheduled, YouTube waiting for the daily upload limit |
 | 064 | Thu 26 Nov 2026, 7 PM | Concept | Webhooks: don't call us, we'll call you | Made 2026-11-14 (posts/sd64), local Ryan voice; Instagram reel and carousel scheduled, YouTube waiting for the daily upload limit |
 | 065 | Fri 27 Nov 2026, 9 AM | This vs that | Symmetric vs asymmetric encryption | Made 2026-11-14 (posts/sd65), local Ryan voice; Instagram reel and carousel scheduled, YouTube waiting for the daily upload limit |

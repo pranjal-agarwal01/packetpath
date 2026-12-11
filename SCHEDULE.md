@@ -4,14 +4,14 @@ Every episode, when it goes out and where. Episodes 01-06 went out at 7:00 PM IS
 a day, at 9:00 AM and 7:00 PM IST (user, 2026-10-22). Claude updates this after each run. Details per episode are in
 `posts/sdNN/POSTED.md`.
 
-**Last scheduled day: Instagram Wed 16 Dec 2026 (7:00 PM), Episode 82. YouTube: Wed 16 Dec 2026, 7:00 PM, Episode 82 (catch-ups of 47-52 run to Sun 13 Dec, 4:00 PM).** The run on 2026-12-09/10 made Episodes 69-82 (local Ryan voice, 80-90 word scripts, 35-42 s films) for Thu 10 Dec to Wed 16 Dec, 9:00 AM and 7:00 PM IST, and scheduled all 14 reels on Instagram (14 slots checked in Content → Scheduled on 10 Dec) and Shorts 69-78 on YouTube (checked in Content → Shorts). No carousels this batch: the 28 Nov pause covered the next batch, and that batch is this one. Nothing went out between Sun 29 Nov and Wed 9 Dec: the 22 slots in between were skipped, so every later target in TOPICS.md moved 11 days. Still to do:
+**Last scheduled day: Instagram Wed 16 Dec 2026 (7:00 PM), Episode 82. YouTube: Wed 16 Dec 2026, 7:00 PM, Episode 82 (catch-ups of 47-62 run to Fri 18 Dec, 4:00 PM).** The run on 2026-12-09/10 made Episodes 69-82 (local Ryan voice, 80-90 word scripts, 35-42 s films) for Thu 10 Dec to Wed 16 Dec, 9:00 AM and 7:00 PM IST, and scheduled all 14 reels on Instagram (14 slots checked in Content → Scheduled on 10 Dec) and Shorts 69-78 on YouTube (checked in Content → Shorts). No carousels this batch: the 28 Nov pause covered the next batch, and that batch is this one. Nothing went out between Sun 29 Nov and Wed 9 Dec: the 22 slots in between were skipped, so every later target in TOPICS.md moved 11 days. Still to do:
 
 - **YouTube 79-82 and the 47-68 backlog** (user, 2026-12-10: upload the backlog too). The unverified channel takes 10 uploads
   per 24 hours, so they go up over three nights with `tools/yt_upload_batch.py` (`--catchup` drops the stale "Part N drops ..."
   line). Catch-ups go out at 1:00 PM and 4:00 PM IST, between the regular slots, like 17-18 and 37-40 did:
   - Fri 11 Dec, done 01:07-01:35: 79-82 in their own slots (15-16 Dec, 9 AM / 7 PM), then 47-52 (11-13 Dec), all checked in
     Content → Shorts (52 was still processing to HD; its dialog said Sun 13 Dec, 4:00 PM).
-  - Sat 12 Dec, from about 1:27 AM: 53-62 (14-18 Dec).
+  - Sat 12 Dec, done 01:28-01:39: 53-62 (14-18 Dec), all checked in Content → Shorts; 52 also shows Scheduled now.
   - Sun 13 Dec, from about 1:47 AM: 63-68 (19-21 Dec).
   Catch-up N goes out on 11 Dec + (N-47) // 2 days, at 1:00 PM for odd N and 4:00 PM for even N.
 - **Carousels:** compare reel reach for 10-16 Dec with 15-27 Nov, then ask the user whether carousels come back.
@@ -120,16 +120,16 @@ were backfilled the same day, so every reel of 6-12 Nov has one (checked in Cont
 | 50 | NAT: how your whole home shares one IP address | Thu 19 Nov 2026, 7:00 PM | Scheduled (Business Suite) | [XVVUXYBp0ks](https://youtube.com/shorts/XVVUXYBp0ks), Sat 12 Dec, 4:00 PM (catch-up) | Instagram scheduled; YouTube scheduled |
 | 51 | Sessions vs JWTs | Fri 20 Nov 2026, 9:00 AM | Scheduled (Business Suite) | [BBaQ1upZTwI](https://youtube.com/shorts/BBaQ1upZTwI), Sun 13 Dec, 1:00 PM (catch-up) | Instagram scheduled; YouTube scheduled |
 | 52 | Design a notification system, part 2: retries, dedupe, preferences | Fri 20 Nov 2026, 7:00 PM | Scheduled (Business Suite) | [XeZyCCzbyz4](https://youtube.com/shorts/XeZyCCzbyz4), Sun 13 Dec, 4:00 PM (catch-up) | Instagram scheduled; YouTube scheduled |
-| 53 | How an OTP SMS reaches your phone | Sat 21 Nov 2026, 9:00 AM | Scheduled (Business Suite) | Not uploaded yet (daily limit) | Instagram scheduled; YouTube waiting |
-| 54 | Outage: Cloudflare's regex takes down the WAF (Jul 2, 2019) | Sat 21 Nov 2026, 7:00 PM | Scheduled (Business Suite) | Not uploaded yet (daily limit) | Instagram scheduled; YouTube waiting |
-| 55 | Quiz: spot the single point of failure | Sun 22 Nov 2026, 9:00 AM | Scheduled (Business Suite) | Not uploaded yet (daily limit) | Instagram scheduled; YouTube waiting |
-| 56 | Design the API first | Sun 22 Nov 2026, 7:00 PM | Scheduled (Business Suite) | Not uploaded yet (daily limit) | Instagram scheduled; YouTube waiting |
-| 57 | WebSockets: keeping a live line open | Mon 23 Nov 2026, 9:00 AM | Scheduled (Business Suite) | Not uploaded yet (daily limit) | Instagram scheduled; YouTube waiting |
-| 58 | Hashing vs encryption | Mon 23 Nov 2026, 7:00 PM | Scheduled (Business Suite) | Not uploaded yet (daily limit) | Instagram scheduled; YouTube waiting |
-| 59 | Design autocomplete, part 1: the trie | Tue 24 Nov 2026, 9:00 AM | Scheduled (Business Suite) | Not uploaded yet (daily limit) | Instagram scheduled; YouTube waiting |
-| 60 | How FASTag pays a toll | Tue 24 Nov 2026, 7:00 PM | Scheduled (Business Suite) | Not uploaded yet (daily limit) | Instagram scheduled; YouTube waiting |
-| 61 | Pattern: Cache stampede | Wed 25 Nov 2026, 9:00 AM | Scheduled (Business Suite) | Not uploaded yet (daily limit) | Instagram scheduled; YouTube waiting |
-| 62 | Estimate: storage for 1 million photos | Wed 25 Nov 2026, 7:00 PM | Scheduled (Business Suite) | Not uploaded yet (daily limit) | Instagram scheduled; YouTube waiting |
+| 53 | How an OTP SMS reaches your phone | Sat 21 Nov 2026, 9:00 AM | Scheduled (Business Suite) | [URIqaPSLsII](https://youtube.com/shorts/URIqaPSLsII), Mon 14 Dec, 1:00 PM (catch-up) | Instagram scheduled; YouTube scheduled |
+| 54 | Outage: Cloudflare's regex takes down the WAF (Jul 2, 2019) | Sat 21 Nov 2026, 7:00 PM | Scheduled (Business Suite) | [8iOYfXPttto](https://youtube.com/shorts/8iOYfXPttto), Mon 14 Dec, 4:00 PM (catch-up) | Instagram scheduled; YouTube scheduled |
+| 55 | Quiz: spot the single point of failure | Sun 22 Nov 2026, 9:00 AM | Scheduled (Business Suite) | [-hY48AWfT8c](https://youtube.com/shorts/-hY48AWfT8c), Tue 15 Dec, 1:00 PM (catch-up) | Instagram scheduled; YouTube scheduled |
+| 56 | Design the API first | Sun 22 Nov 2026, 7:00 PM | Scheduled (Business Suite) | [zMmuKZ4muW4](https://youtube.com/shorts/zMmuKZ4muW4), Tue 15 Dec, 4:00 PM (catch-up) | Instagram scheduled; YouTube scheduled |
+| 57 | WebSockets: keeping a live line open | Mon 23 Nov 2026, 9:00 AM | Scheduled (Business Suite) | [VWqZok_fhAs](https://youtube.com/shorts/VWqZok_fhAs), Wed 16 Dec, 1:00 PM (catch-up) | Instagram scheduled; YouTube scheduled |
+| 58 | Hashing vs encryption | Mon 23 Nov 2026, 7:00 PM | Scheduled (Business Suite) | [U4nrwLAv68k](https://youtube.com/shorts/U4nrwLAv68k), Wed 16 Dec, 4:00 PM (catch-up) | Instagram scheduled; YouTube scheduled |
+| 59 | Design autocomplete, part 1: the trie | Tue 24 Nov 2026, 9:00 AM | Scheduled (Business Suite) | [vRdVK1iH_1M](https://youtube.com/shorts/vRdVK1iH_1M), Thu 17 Dec, 1:00 PM (catch-up) | Instagram scheduled; YouTube scheduled |
+| 60 | How FASTag pays a toll | Tue 24 Nov 2026, 7:00 PM | Scheduled (Business Suite) | [AgaNEig86Zg](https://youtube.com/shorts/AgaNEig86Zg), Thu 17 Dec, 4:00 PM (catch-up) | Instagram scheduled; YouTube scheduled |
+| 61 | Pattern: Cache stampede | Wed 25 Nov 2026, 9:00 AM | Scheduled (Business Suite) | [6syBORXkJpU](https://youtube.com/shorts/6syBORXkJpU), Fri 18 Dec, 1:00 PM (catch-up) | Instagram scheduled; YouTube scheduled |
+| 62 | Estimate: storage for 1 million photos | Wed 25 Nov 2026, 7:00 PM | Scheduled (Business Suite) | [iVuscfJY9T0](https://youtube.com/shorts/iVuscfJY9T0), Fri 18 Dec, 4:00 PM (catch-up) | Instagram scheduled; YouTube scheduled |
 | 63 | Sketch the data model | Thu 26 Nov 2026, 9:00 AM | Scheduled (Business Suite) | Not uploaded yet (daily limit) | Instagram scheduled; YouTube waiting |
 | 64 | Webhooks: don't call us, we'll call you | Thu 26 Nov 2026, 7:00 PM | Scheduled (Business Suite) | Not uploaded yet (daily limit) | Instagram scheduled; YouTube waiting |
 | 65 | Symmetric vs asymmetric encryption | Fri 27 Nov 2026, 9:00 AM | Scheduled (Business Suite) | Not uploaded yet (daily limit) | Instagram scheduled; YouTube waiting |
